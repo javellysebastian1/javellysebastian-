@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28",
+ "actualizado": "2026-11-29",
  "materias": {
   "Arquitectura y diseño": [
    {
@@ -111,6 +111,42 @@
   ],
   "Arte y pintura": [
    {
+    "materia": "Arte y pintura",
+    "pilar": "cultura",
+    "epoca": "c. 1665",
+    "titulo": "La joven de la perla tenía pestañas y una cortina verde detrás",
+    "dato": "En febrero y marzo de 2018, el Mauritshuis de La Haya estudió el cuadro de Vermeer con escáneres. Descubrió pestañas diminutas que ya no se ven y que el fondo negro fue una cortina verde.",
+    "explicacion": "El verde se oscureció con los siglos por cambios químicos en la pintura, y por eso hoy vemos a la joven sobre un fondo oscuro. Los investigadores también comprobaron que la perla es una ilusión: unos toques translúcidos de blanco, sin el gancho que la colgaría de la oreja.\n\nLa lección para mirar arte antiguo: lo que vemos no es exactamente lo que el pintor pintó. El tiempo también es un autor. Y la perla demuestra el genio de Vermeer: con dos pinceladas de luz, el ojo inventa una joya entera.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Meisje_met_de_parel.jpg?width=900",
+     "alt": "Retrato de una joven con turbante azul y amarillo y un gran pendiente de perla",
+     "pie": "«La joven de la perla», de Johannes Vermeer (c. 1665), en el Mauritshuis de La Haya.",
+     "credito": "Wikimedia Commons"
+    },
+    "fuente": {
+     "nombre": "Mauritshuis: Closer to Vermeer and the Girl (comunicado, 28 de abril de 2020)",
+     "url": "https://mauritshuis.nl/en/press-releases/closer-to-vermeer-and-the-girl"
+    },
+    "wiki": "La joven de la perla",
+    "claves": [
+     {
+      "nombre": "Johannes Vermeer",
+      "quien": "Pintor holandés de Delft (1632–1675), maestro de la luz; dejó solo unas 35 obras.",
+      "wiki": "Johannes Vermeer"
+     },
+     {
+      "nombre": "Barroco",
+      "quien": "El periodo artístico del siglo XVII al que pertenece la obra.",
+      "wiki": "Barroco"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Qué descubrió la investigación de 2018 sobre «La joven de la perla»?",
+     "respuesta": "Que tenía pestañas, que el fondo era una cortina verde y que la perla es una ilusión sin gancho."
+    },
+    "fecha": "2026-11-29"
+   },
+   {
     "claves": [
      {
       "nombre": "Edvard Munch",
@@ -221,17 +257,6 @@
   ],
   "Ciencia y tecnología": [
    {
-    "materia": "Ciencia y tecnología",
-    "pilar": "futuro",
-    "epoca": "2035",
-    "titulo": "Los relojes del mundo dejarán de añadir segundos en 2035",
-    "dato": "Desde 1972 se han agregado de vez en cuando «segundos intercalares» para que la hora atómica no se separe de la rotación de la Tierra. En 2022, la Conferencia General de Pesas y Medidas decidió dejar de hacerlo a más tardar en 2035.",
-    "explicacion": "Los relojes atómicos son perfectamente regulares; la Tierra no: su giro varía un poco. La regla actual permite que la diferencia entre ambas horas llegue hasta casi 0.9 segundos; por eso, cada tanto, se añade un segundo. Para las computadoras, las redes y los mercados, ese segundo extra es un dolor de cabeza: puede hacer fallar sistemas que no lo esperan.\n\nLa solución votada no elimina la diferencia, la deja crecer: se ampliará el margen permitido para que la hora oficial pueda seguir sin saltos durante al menos un siglo. El 28.º encuentro de la Conferencia, previsto para 2026, debía recibir la propuesta del nuevo límite.",
-    "fuente": {
-     "nombre": "BIPM: Resolución 4 de la 27.ª CGPM (2022)",
-     "url": "https://www.bipm.org/en/-/resolution-cgpm-27-4"
-    },
-    "wiki": "Segundo intercalar",
     "claves": [
      {
       "nombre": "Tiempo universal coordinado",
@@ -244,11 +269,22 @@
       "wiki": "Reloj atómico"
      }
     ],
+    "dato": "Desde 1972 se han agregado de vez en cuando «segundos intercalares» para que la hora atómica no se separe de la rotación de la Tierra. En 2022, la Conferencia General de Pesas y Medidas decidió dejar de hacerlo a más tardar en 2035.",
+    "epoca": "2035",
+    "explicacion": "Los relojes atómicos son perfectamente regulares; la Tierra no: su giro varía un poco. La regla actual permite que la diferencia entre ambas horas llegue hasta casi 0.9 segundos; por eso, cada tanto, se añade un segundo. Para las computadoras, las redes y los mercados, ese segundo extra es un dolor de cabeza: puede hacer fallar sistemas que no lo esperan.\n\nLa solución votada no elimina la diferencia, la deja crecer: se ampliará el margen permitido para que la hora oficial pueda seguir sin saltos durante al menos un siglo. El 28.º encuentro de la Conferencia, previsto para 2026, debía recibir la propuesta del nuevo límite.",
+    "fecha": "2026-11-28",
+    "fuente": {
+     "nombre": "BIPM: Resolución 4 de la 27.ª CGPM (2022)",
+     "url": "https://www.bipm.org/en/-/resolution-cgpm-27-4"
+    },
+    "materia": "Ciencia y tecnología",
+    "pilar": "futuro",
     "repaso": {
      "pregunta": "¿Qué se decidió en 2022 sobre el segundo intercalar?",
      "respuesta": "Dejar de añadirlo a más tardar en 2035, ampliando el margen entre la hora atómica y la rotación terrestre."
     },
-    "fecha": "2026-11-28"
+    "titulo": "Los relojes del mundo dejarán de añadir segundos en 2035",
+    "wiki": "Segundo intercalar"
    },
    {
     "claves": [
@@ -401,23 +437,6 @@
   ],
   "Cine y fotografía": [
    {
-    "materia": "Cine y fotografía",
-    "pilar": "cultura",
-    "epoca": "1861",
-    "titulo": "La primera foto en color no la hizo un fotógrafo, sino un físico",
-    "dato": "El 17 de mayo de 1861, James Clerk Maxwell, el físico del electromagnetismo, proyectó en Londres la primera fotografía en color: un listón de tela escocesa, compuesto con tres fotos tomadas con filtros rojo, verde y azul.",
-    "explicacion": "Maxwell quería probar una teoría: que el ojo ve todos los colores mezclando solo tres. El fotógrafo Thomas Sutton tomó las tres placas y Maxwell las proyectó encimadas, cada una con su filtro. Es el mismo principio de las pantallas actuales, que forman cada píxel con rojo, verde y azul.\n\nEl misterio vino después: las placas de la época casi no captaban el rojo. Un siglo más tarde se propuso que el experimento salió por suerte, porque los tintes rojos reflejaban luz ultravioleta. Un estudio de 2023 de Susanne Klein y Paul Elter cuestiona esa explicación. El primer color de la historia todavía tiene preguntas abiertas.",
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tartan_Ribbon.jpg?width=900",
-     "alt": "Fotografía antigua y algo borrosa de un listón de tela escocesa con colores rojo, verde y azul",
-     "pie": "El listón escocés de Maxwell y Sutton (1861), la primera fotografía en color.",
-     "credito": "Wikimedia Commons"
-    },
-    "fuente": {
-     "nombre": "Heritage (MDPI), 2023: The Tartan Ribbon or Further Experiments of Maxwell's Disappointment/Sutton's Accident",
-     "url": "https://www.mdpi.com/2571-9408/6/2/54"
-    },
-    "wiki": "Fotografía en color",
     "claves": [
      {
       "nombre": "James Clerk Maxwell",
@@ -430,11 +449,28 @@
       "wiki": "RGB"
      }
     ],
+    "dato": "El 17 de mayo de 1861, James Clerk Maxwell, el físico del electromagnetismo, proyectó en Londres la primera fotografía en color: un listón de tela escocesa, compuesto con tres fotos tomadas con filtros rojo, verde y azul.",
+    "epoca": "1861",
+    "explicacion": "Maxwell quería probar una teoría: que el ojo ve todos los colores mezclando solo tres. El fotógrafo Thomas Sutton tomó las tres placas y Maxwell las proyectó encimadas, cada una con su filtro. Es el mismo principio de las pantallas actuales, que forman cada píxel con rojo, verde y azul.\n\nEl misterio vino después: las placas de la época casi no captaban el rojo. Un siglo más tarde se propuso que el experimento salió por suerte, porque los tintes rojos reflejaban luz ultravioleta. Un estudio de 2023 de Susanne Klein y Paul Elter cuestiona esa explicación. El primer color de la historia todavía tiene preguntas abiertas.",
+    "fecha": "2026-11-28",
+    "fuente": {
+     "nombre": "Heritage (MDPI), 2023: The Tartan Ribbon or Further Experiments of Maxwell's Disappointment/Sutton's Accident",
+     "url": "https://www.mdpi.com/2571-9408/6/2/54"
+    },
+    "imagen": {
+     "alt": "Fotografía antigua y algo borrosa de un listón de tela escocesa con colores rojo, verde y azul",
+     "credito": "Wikimedia Commons",
+     "pie": "El listón escocés de Maxwell y Sutton (1861), la primera fotografía en color.",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tartan_Ribbon.jpg?width=900"
+    },
+    "materia": "Cine y fotografía",
+    "pilar": "cultura",
     "repaso": {
      "pregunta": "¿Cómo se hizo la primera fotografía en color en 1861?",
      "respuesta": "Con tres fotos de un listón escocés tomadas con filtros rojo, verde y azul y proyectadas encimadas (Maxwell y Sutton)."
     },
-    "fecha": "2026-11-28"
+    "titulo": "La primera foto en color no la hizo un fotógrafo, sino un físico",
+    "wiki": "Fotografía en color"
    },
    {
     "claves": [
@@ -541,23 +577,6 @@
   ],
   "Ciudades del mundo": [
    {
-    "materia": "Ciudades del mundo",
-    "pilar": "mundo",
-    "epoca": "1755",
-    "titulo": "Lisboa se reconstruyó con una jaula de madera dentro de cada muro",
-    "dato": "Después del terremoto del 1 de noviembre de 1755, Lisboa reconstruyó su centro, la Baixa, con edificios que esconden un esqueleto de madera en forma de cruces dentro de la mampostería: la «gaiola pombalina», uno de los primeros sistemas antisísmicos de Europa.",
-    "explicacion": "El ministro Sebastião José de Carvalho e Melo, futuro marqués de Pombal, impuso el método. La idea: la piedra resiste el peso pero se rompe al sacudirse; la madera trabada en diagonales se flexiona y mantiene el edificio en pie mientras los muros se agrietan. Un palacio con el mismo principio en Filogaso, en Calabria, sobrevivió al terremoto de 1783 que destruyó el resto del pueblo.\n\nLa Baixa también se trazó en cuadrícula, con calles anchas y fachadas iguales, algo nuevo para una ciudad medieval. Fue una de las primeras veces que una catástrofe se convirtió en un proyecto de ingeniería y urbanismo pensado para la siguiente.",
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1755_Lisbon_earthquake.jpg?width=900",
-     "alt": "Grabado antiguo que muestra Lisboa en ruinas y en llamas, con barcos en el río sacudidos por olas",
-     "pie": "Grabado de la época del terremoto, el incendio y el tsunami de Lisboa en 1755.",
-     "credito": "Wikimedia Commons"
-    },
-    "fuente": {
-     "nombre": "Wikipedia (inglés): Gaiola (construction)",
-     "url": "https://en.wikipedia.org/wiki/Gaiola_(construction)"
-    },
-    "wiki": "Terremoto de Lisboa de 1755",
     "claves": [
      {
       "nombre": "Marqués de Pombal",
@@ -570,11 +589,28 @@
       "wiki": "Lisboa"
      }
     ],
+    "dato": "Después del terremoto del 1 de noviembre de 1755, Lisboa reconstruyó su centro, la Baixa, con edificios que esconden un esqueleto de madera en forma de cruces dentro de la mampostería: la «gaiola pombalina», uno de los primeros sistemas antisísmicos de Europa.",
+    "epoca": "1755",
+    "explicacion": "El ministro Sebastião José de Carvalho e Melo, futuro marqués de Pombal, impuso el método. La idea: la piedra resiste el peso pero se rompe al sacudirse; la madera trabada en diagonales se flexiona y mantiene el edificio en pie mientras los muros se agrietan. Un palacio con el mismo principio en Filogaso, en Calabria, sobrevivió al terremoto de 1783 que destruyó el resto del pueblo.\n\nLa Baixa también se trazó en cuadrícula, con calles anchas y fachadas iguales, algo nuevo para una ciudad medieval. Fue una de las primeras veces que una catástrofe se convirtió en un proyecto de ingeniería y urbanismo pensado para la siguiente.",
+    "fecha": "2026-11-28",
+    "fuente": {
+     "nombre": "Wikipedia (inglés): Gaiola (construction)",
+     "url": "https://en.wikipedia.org/wiki/Gaiola_(construction)"
+    },
+    "imagen": {
+     "alt": "Grabado antiguo que muestra Lisboa en ruinas y en llamas, con barcos en el río sacudidos por olas",
+     "credito": "Wikimedia Commons",
+     "pie": "Grabado de la época del terremoto, el incendio y el tsunami de Lisboa en 1755.",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1755_Lisbon_earthquake.jpg?width=900"
+    },
+    "materia": "Ciudades del mundo",
+    "pilar": "mundo",
     "repaso": {
      "pregunta": "¿Qué es la «gaiola pombalina»?",
      "respuesta": "Un esqueleto de madera en cruces dentro de los muros, usado para reconstruir Lisboa tras el terremoto de 1755 y resistir sismos."
     },
-    "fecha": "2026-11-28"
+    "titulo": "Lisboa se reconstruyó con una jaula de madera dentro de cada muro",
+    "wiki": "Terremoto de Lisboa de 1755"
    },
    {
     "claves": [
@@ -721,6 +757,36 @@
   ],
   "Deporte y aire libre": [
    {
+    "materia": "Deporte y aire libre",
+    "pilar": "cuerpo",
+    "epoca": "490 a. C.",
+    "titulo": "Filípides no corrió de Maratón a Atenas, sino a Esparta",
+    "dato": "Según Heródoto, el historiador más cercano a los hechos, Filípides fue un corredor enviado de Atenas a Esparta para pedir ayuda contra los persas, y llegó al día siguiente: unos 240 kilómetros. No cuenta ninguna carrera de Maratón a Atenas.",
+    "explicacion": "La escena del mensajero que llega a Atenas, grita «¡Alegraos, vencimos!» y muere apareció siglos después. Plutarco menciona a un heraldo con otros nombres, y fue Luciano, ya en el siglo II, quien le atribuyó esa carrera a Filípides.\n\nLa leyenda inspiró el maratón olímpico de 1896. La historia real es todavía más dura: dos días de carrera por montañas. Hoy existe una prueba que la recrea, el Espartatlón, de 246 kilómetros entre Atenas y Esparta. Es un buen recordatorio de que el mito más famoso no siempre es el más impresionante.",
+    "fuente": {
+     "nombre": "Heródoto, Historia 6.105 (traducción inglesa, Perseus/Perseids)",
+     "url": "https://cts.perseids.org/read/greekLit/tlg0016/tlg001/perseus-eng2/6.105.1-6.105.3"
+    },
+    "wiki": "Filípides",
+    "claves": [
+     {
+      "nombre": "Heródoto",
+      "quien": "Historiador griego del siglo V a. C.; la fuente más antigua sobre Filípides.",
+      "wiki": "Heródoto"
+     },
+     {
+      "nombre": "Batalla de Maratón",
+      "quien": "Victoria ateniense sobre los persas en 490 a. C.; el origen de la leyenda.",
+      "wiki": "Batalla de Maratón"
+     }
+    ],
+    "repaso": {
+     "pregunta": "Según Heródoto, ¿a dónde corrió Filípides?",
+     "respuesta": "De Atenas a Esparta, unos 240 km, para pedir ayuda contra los persas; la carrera Maratón-Atenas es una leyenda posterior."
+    },
+    "fecha": "2026-11-29"
+   },
+   {
     "claves": [
      {
       "nombre": "Copa Mundial de Fútbol de 2026",
@@ -862,45 +928,39 @@
     },
     "titulo": "Los 42.195 km se midieron hasta el palco real",
     "wiki": "Maratón"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Campeonato de Wimbledon",
-      "quien": "El torneo más antiguo del tenis; adoptó la pelota amarilla en 1986.",
-      "wiki": "Campeonato de Wimbledon"
-     },
-     {
-      "nombre": "David Attenborough",
-      "quien": "Divulgador británico; como directivo de la BBC llevó el tenis a la televisión a color.",
-      "wiki": "David Attenborough"
-     }
-    ],
-    "dato": "Durante casi un siglo, las pelotas de tenis fueron blancas o negras. En 1972, la Federación Internacional de Tenis aprobó las amarillas porque se veían mejor en la televisión a color. Wimbledon tardó 14 años más en aceptarlas.",
-    "epoca": "1972",
-    "explicacion": "A fines de los sesenta, la televisión a color y el interés por el tenis crecían. Las investigaciones mostraron que una pelota amarilla brillante se distinguía mucho mejor en pantalla. Según el All England Club, una de las personas que impulsaron el cambio fue David Attenborough, entonces directivo de la BBC.\n\nWimbledon, fiel a su tradición de blanco, las adoptó hasta 1986. Su compendio oficial reconoce un motivo práctico: las pelotas blancas se manchaban de verde con el pasto. El color de un deporte se decidió por el espectador, no por el jugador.",
-    "fecha": "2026-11-18",
-    "fuente": {
-     "nombre": "AP vía NBC New York: Why tennis balls are yellow (jul 2024)",
-     "url": "https://www.nbcnewyork.com/news/sports/tennis/why-tennis-balls-are-yellow/5561395/"
-    },
-    "imagen": {
-     "alt": "Una pelota de tenis amarilla sobre fondo claro",
-     "credito": "Wikimedia Commons",
-     "pie": "Una pelota de tenis amarilla: el color se volvió reglamentario en 1972.",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tennis_ball_01.jpg?width=900"
-    },
-    "materia": "Deporte y aire libre",
-    "pilar": "cuerpo",
-    "repaso": {
-     "pregunta": "¿Por qué la Federación Internacional de Tenis aprobó pelotas amarillas en 1972?",
-     "respuesta": "Porque se veían mejor en la televisión a color. Wimbledon las adoptó hasta 1986."
-    },
-    "titulo": "Las pelotas de tenis se volvieron amarillas por la televisión",
-    "wiki": "Pelota de tenis"
    }
   ],
   "Derecho y poder": [
+   {
+    "materia": "Derecho y poder",
+    "pilar": "mundo",
+    "epoca": "2030",
+    "titulo": "México baja de 48 a 40 horas por semana, dos horas por año",
+    "dato": "La semana laboral máxima de 48 horas venía de la Constitución de 1917. Con la reforma publicada en el DOF en 2026, bajará a 46 horas el 1 de enero de 2027 y llegará a 40 horas en 2030.",
+    "explicacion": "Según NotiLaboral, la reforma constitucional al artículo 123 se publicó el 3 de marzo de 2026 y la de la Ley Federal del Trabajo, el 1 de mayo. El calendario: 46 horas en 2027, 44 en 2028, 42 en 2029 y 40 en 2030, sin poder reducir el salario. Las horas extra permitidas suben de 9 a 12 por semana, y desde 2027 se exige registro electrónico de la jornada.\n\nPara un emprendedor, el cambio es gradual pero real: cada año la misma plantilla da menos horas por el mismo sueldo. Las empresas que se anticipen con turnos y procesos sufrirán menos que las que esperen a 2030. Es el mayor cambio a la jornada en más de un siglo.",
+    "fuente": {
+     "nombre": "NotiLaboral: Jornada laboral en México baja a 46 horas en 2027 y a 40 en 2030",
+     "url": "https://notilaboral.com/jornada-laboral-mexico-2026/"
+    },
+    "wiki": "Reducción de la jornada de trabajo",
+    "claves": [
+     {
+      "nombre": "Jornada de ocho horas",
+      "quien": "La conquista obrera que la Constitución de 1917 incorporó en su artículo 123.",
+      "wiki": "Jornada de ocho horas"
+     },
+     {
+      "nombre": "Derecho laboral de México",
+      "quien": "El conjunto de normas que regulan el trabajo en el país, con la Ley Federal del Trabajo al centro.",
+      "wiki": "Derecho laboral de México"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Cuál es el calendario de la reducción a 40 horas en México?",
+     "respuesta": "46 horas en 2027, 44 en 2028, 42 en 2029 y 40 en 2030, sin reducir el salario."
+    },
+    "fecha": "2026-11-29"
+   },
    {
     "claves": [
      {
@@ -1041,44 +1101,45 @@
     },
     "titulo": "Antes de Hammurabi, un ojo costaba media mina de plata",
     "wiki": "Ur-Nammu"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Manuel Crescencio Rejón",
-      "quien": "Jurista yucateco (1799–1849), autor del proyecto que creó el amparo.",
-      "wiki": "Manuel Crescencio García Rejón"
-     },
-     {
-      "nombre": "Mariano Otero",
-      "quien": "Jurista jalisciense que llevó el amparo a la federación en 1847.",
-      "wiki": "Mariano Otero"
-     },
-     {
-      "nombre": "Constitución de Yucatán de 1841",
-      "quien": "El texto donde apareció el amparo por primera vez.",
-      "wiki": "Constitución de Yucatán de 1841"
-     }
-    ],
-    "dato": "El juicio de amparo, la gran defensa del ciudadano frente a la autoridad en México, apareció primero en la Constitución de Yucatán de 1841, cuando el estado se había apartado del gobierno central.",
-    "epoca": "1841",
-    "explicacion": "La redactó sobre todo Manuel Crescencio Rejón. Se sancionó el 31 de marzo de 1841 y entró en vigor el 16 de mayo. Yucatán se había distanciado de México por el [[centralismo|Régimen que concentraba el poder en el gobierno de la capital y quitaba autonomía a los estados.]].\n\nEn 1847, gracias al voto particular de Mariano Otero, el amparo pasó al nivel federal con el Acta de Reformas. De ahí llegó a la Constitución de 1857 y sigue vivo en la de 1917.",
-    "fecha": "2026-11-13",
-    "fuente": {
-     "nombre": "Poder Judicial del Estado de Yucatán: Mensaje sobre la Constitución de 1841",
-     "url": "https://www.poderjudicialyucatan.gob.mx/constitucionyucatan/pdf/MensajeMinistro.pdf"
-    },
-    "materia": "Derecho y poder",
-    "pilar": "mundo",
-    "repaso": {
-     "pregunta": "¿Dónde y cuándo apareció por primera vez el juicio de amparo?",
-     "respuesta": "En la Constitución de Yucatán de 1841, redactada sobre todo por Manuel Crescencio Rejón."
-    },
-    "titulo": "El amparo nació en Yucatán",
-    "wiki": "Juicio de amparo"
    }
   ],
   "Disciplina y hábitos": [
+   {
+    "materia": "Disciplina y hábitos",
+    "pilar": "caracter",
+    "epoca": "Finales de la década de 1980",
+    "titulo": "La técnica Pomodoro debe su nombre a un reloj de cocina",
+    "dato": "A finales de los años ochenta, un estudiante universitario italiano, Francesco Cirillo, usó un temporizador de cocina con forma de tomate para obligarse a estudiar sin distraerse. Así nació la técnica de los «pomodoros» de 25 minutos.",
+    "explicacion": "El método es sencillo: trabajas 25 minutos en una sola tarea, descansas 5, y tras cuatro rondas tomas un descanso largo de 20 a 30 minutos. El tomate de plástico importaba: darle cuerda era un ritual de arranque, y el tic-tac recordaba que el tiempo corría.\n\nSu fuerza está en volver pequeño lo grande. Es más fácil empezar «un pomodoro» que «el informe». Y el descanso programado evita la trampa de trabajar cansado. No es magia: es una forma de convertir la atención, que se agota, en bloques medibles.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Il_pomodoro.jpg?width=900",
+     "alt": "Temporizador de cocina con forma de tomate",
+     "pie": "Un temporizador de cocina con forma de tomate, como el que dio nombre a la técnica.",
+     "credito": "Wikimedia Commons"
+    },
+    "fuente": {
+     "nombre": "Wikipedia: Técnica Pomodoro",
+     "url": "https://es.wikipedia.org/wiki/T%C3%A9cnica_Pomodoro"
+    },
+    "wiki": "Técnica Pomodoro",
+    "claves": [
+     {
+      "nombre": "Gestión del tiempo",
+      "quien": "El conjunto de métodos para organizar el trabajo; el Pomodoro es uno de los más conocidos.",
+      "wiki": "Gestión del tiempo"
+     },
+     {
+      "nombre": "Procrastinación",
+      "quien": "Aplazar lo importante; la técnica la combate haciendo pequeño el primer paso.",
+      "wiki": "Procrastinación"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Cuánto dura un «pomodoro» y de dónde viene el nombre?",
+     "respuesta": "25 minutos de trabajo; del temporizador de cocina con forma de tomate que usaba Francesco Cirillo."
+    },
+    "fecha": "2026-11-29"
+   },
    {
     "claves": [
      {
@@ -1208,42 +1269,6 @@
     },
     "titulo": "Trollope escribía con el reloj enfrente",
     "wiki": "Novela realista en inglés"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Virtud",
-      "quien": "Disposición estable a obrar bien; Franklin hizo una lista de 13.",
-      "wiki": "Virtud"
-     },
-     {
-      "nombre": "Hábito",
-      "quien": "Lo que Franklin intentaba formar con su registro semanal.",
-      "wiki": "Hábito"
-     }
-    ],
-    "dato": "Benjamin Franklin se puso 13 virtudes y las vigilaba en una libreta, una por semana. Él mismo admitió que el orden fue la que más trabajo le costó y que se sentía «incorregible» en ella.",
-    "epoca": "Siglo XVIII",
-    "explicacion": "En su *Autobiografía* cuenta que trazó con tinta roja una tabla por virtud, con siete columnas para los días. Cada semana atendía una sola; así completaba el ciclo en 13 semanas y cuatro veces al año. Con el tiempo hizo menos ciclos.\n\nLo valioso no es que lo lograra, sino el método: atender una cosa a la vez y registrar las fallas sin engañarse. Hasta él reconoció que una de las 13 nunca la dominó.",
-    "fecha": "2026-11-13",
-    "fuente": {
-     "nombre": "Standard Ebooks: The Autobiography of Benjamin Franklin, capítulo 9",
-     "url": "https://standardebooks.org/ebooks/benjamin-franklin/the-autobiography-of-benjamin-franklin/text/chapter-9"
-    },
-    "imagen": {
-     "alt": "Retrato de un hombre mayor de cabello largo y gris",
-     "credito": "Wikimedia Commons",
-     "pie": "Benjamin Franklin, retratado por Joseph-Siffred Duplessis (1778)",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/BenFranklinDuplessis.jpg?width=900"
-    },
-    "materia": "Disciplina y hábitos",
-    "pilar": "caracter",
-    "repaso": {
-     "pregunta": "¿Cómo trabajaba Franklin sus 13 virtudes y cuál le costó más?",
-     "respuesta": "Una por semana, con una tabla en una libreta; el orden fue la que más le costó."
-    },
-    "titulo": "Franklin nunca pudo con la virtud del orden",
-    "wiki": "Benjamin Franklin"
    }
   ],
   "Economía y mercados": [
@@ -1406,6 +1431,42 @@
   ],
   "El cosmos": [
    {
+    "materia": "El cosmos",
+    "pilar": "futuro",
+    "epoca": "2027",
+    "titulo": "El 2 de agosto de 2027 habrá el eclipse total más largo visto desde tierra en 123 años",
+    "dato": "La Luna tapará por completo al Sol durante hasta 6 minutos y 23 segundos cerca de Luxor, Egipto. Ningún eclipse total visto desde tierra durará tanto entre 1991 y 2114.",
+    "explicacion": "La sombra cruzará el sur de España, el norte de Marruecos, Argelia, Túnez, Libia, Egipto, Arabia Saudita y Yemen. Dura tanto por una coincidencia: la Tierra estará cerca de su punto más lejano del Sol, que se ve un poco más chico, y la Luna cerca de su punto más cercano a la Tierra, que se ve más grande.\n\nLuxor tendrá unos 6 minutos y 19 segundos de oscuridad sobre los templos de Karnak. En México no se verá. Es un buen pretexto para un viaje: la mayoría de los eclipses totales duran menos de tres minutos.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Total_Solar_Eclipse_8-21-17.jpg?width=900",
+     "alt": "El Sol completamente tapado por la Luna, con la corona blanca alrededor",
+     "pie": "Eclipse total del 21 de agosto de 2017, visto en Estados Unidos.",
+     "credito": "Wikimedia Commons"
+    },
+    "fuente": {
+     "nombre": "Space.com: Total solar eclipse 2027, everything you need to know",
+     "url": "https://www.space.com/total-solar-eclipse-2027-everything-you-need-to-know-where-when-to-see"
+    },
+    "wiki": "Eclipse solar",
+    "claves": [
+     {
+      "nombre": "Corona solar",
+      "quien": "La atmósfera exterior del Sol, que solo se ve a simple vista durante un eclipse total.",
+      "wiki": "Corona solar"
+     },
+     {
+      "nombre": "Luxor",
+      "quien": "Ciudad egipcia sobre la antigua Tebas, cerca del punto de máxima duración.",
+      "wiki": "Luxor"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Cuánto durará como máximo el eclipse total del 2 de agosto de 2027 y dónde?",
+     "respuesta": "Hasta 6 minutos y 23 segundos, cerca de Luxor, Egipto."
+    },
+    "fecha": "2026-11-29"
+   },
+   {
     "claves": [
      {
       "nombre": "Victor J. Glover",
@@ -1542,57 +1603,10 @@
     },
     "titulo": "En Venus, un día dura más que un año",
     "wiki": "Venus (planeta)"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Luna",
-      "quien": "El satélite cuyas mareas frenan la rotación de la Tierra.",
-      "wiki": "Luna"
-     },
-     {
-      "nombre": "Día",
-      "quien": "La unidad que cambia de duración a escala geológica.",
-      "wiki": "Día"
-     }
-    ],
-    "dato": "Un estudio de 2018 calculó que hace 1,400 millones de años un día en la Tierra duraba poco más de 18 horas.",
-    "epoca": "Hace 1,400 millones de años",
-    "explicacion": "La Luna estaba más cerca y la Tierra giraba más rápido. Las [[mareas|Subida y bajada del mar causada sobre todo por la atracción de la Luna.]] frenan poco a poco el giro del planeta y, a cambio, empujan a la Luna hacia afuera: hoy se aleja 3.82 cm al año.\n\nStephen Meyers y Alberto Malinverno lo reconstruyeron leyendo ciclos en rocas antiguas. Es decir, el día que vivimos no es fijo: se sigue alargando, muy despacio.",
-    "fecha": "2026-11-13",
-    "fuente": {
-     "nombre": "EurekAlert (UW–Madison y Columbia): Days getting longer as Moon moves away (4 jun 2018)",
-     "url": "https://www.eurekalert.org/news-releases/772634"
-    },
-    "materia": "El cosmos",
-    "pilar": "futuro",
-    "repaso": {
-     "pregunta": "¿Cuánto duraba el día hace 1,400 millones de años y por qué se alarga?",
-     "respuesta": "Poco más de 18 horas; las mareas de la Luna frenan el giro de la Tierra."
-    },
-    "titulo": "Hace 1,400 millones de años el día duraba 18 horas",
-    "wiki": "Rotación de la Tierra"
    }
   ],
   "Etiqueta y protocolo": [
    {
-    "materia": "Etiqueta y protocolo",
-    "pilar": "gusto",
-    "epoca": "1530",
-    "titulo": "Uno de los primeros éxitos editoriales de buenos modales lo escribió Erasmo para un niño",
-    "dato": "En 1530, el humanista Erasmo de Róterdam publicó «De la urbanidad en las maneras de los niños», un librito escrito para Enrique de Borgoña, de once años. Se tradujo a muchos idiomas y se reimprimió tanto que una tipografía francesa acabó llamándose «civilité».",
-    "explicacion": "Erasmo era el intelectual más famoso de Europa, y aun así dedicó un tratado a cómo comportarse en la mesa, cómo vestirse o cómo mirar a los demás. Su idea era moderna: los modales no son un lujo de la nobleza, sino algo que se aprende y que expresa respeto por los otros.\n\nCuatro siglos después, el sociólogo Norbert Elias usó este libro como pieza clave de *El proceso de la civilización*. Mostró cómo lo que hoy nos parece «natural», como no comer con las manos del plato común, fue una conquista lenta, escrita en manuales como este.",
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hans_Holbein_d._J._-_Erasmus_-_Louvre.jpg?width=900",
-     "alt": "Retrato de perfil de Erasmo de Róterdam escribiendo, con gorro negro",
-     "pie": "Erasmo de Róterdam, retratado por Hans Holbein el Joven (Louvre).",
-     "credito": "Wikimedia Commons"
-    },
-    "fuente": {
-     "nombre": "Wikipedia (inglés): On Civility in Children",
-     "url": "https://en.wikipedia.org/wiki/On_Civility_in_Children"
-    },
-    "wiki": "Erasmo de Róterdam",
     "claves": [
      {
       "nombre": "Norbert Elias",
@@ -1605,11 +1619,28 @@
       "wiki": "Renacimiento"
      }
     ],
+    "dato": "En 1530, el humanista Erasmo de Róterdam publicó «De la urbanidad en las maneras de los niños», un librito escrito para Enrique de Borgoña, de once años. Se tradujo a muchos idiomas y se reimprimió tanto que una tipografía francesa acabó llamándose «civilité».",
+    "epoca": "1530",
+    "explicacion": "Erasmo era el intelectual más famoso de Europa, y aun así dedicó un tratado a cómo comportarse en la mesa, cómo vestirse o cómo mirar a los demás. Su idea era moderna: los modales no son un lujo de la nobleza, sino algo que se aprende y que expresa respeto por los otros.\n\nCuatro siglos después, el sociólogo Norbert Elias usó este libro como pieza clave de *El proceso de la civilización*. Mostró cómo lo que hoy nos parece «natural», como no comer con las manos del plato común, fue una conquista lenta, escrita en manuales como este.",
+    "fecha": "2026-11-28",
+    "fuente": {
+     "nombre": "Wikipedia (inglés): On Civility in Children",
+     "url": "https://en.wikipedia.org/wiki/On_Civility_in_Children"
+    },
+    "imagen": {
+     "alt": "Retrato de perfil de Erasmo de Róterdam escribiendo, con gorro negro",
+     "credito": "Wikimedia Commons",
+     "pie": "Erasmo de Róterdam, retratado por Hans Holbein el Joven (Louvre).",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hans_Holbein_d._J._-_Erasmus_-_Louvre.jpg?width=900"
+    },
+    "materia": "Etiqueta y protocolo",
+    "pilar": "gusto",
     "repaso": {
      "pregunta": "¿Para quién escribió Erasmo su manual de urbanidad de 1530?",
      "respuesta": "Para Enrique de Borgoña, un niño de once años; el libro se tradujo a muchos idiomas."
     },
-    "fecha": "2026-11-28"
+    "titulo": "Uno de los primeros éxitos editoriales de buenos modales lo escribió Erasmo para un niño",
+    "wiki": "Erasmo de Róterdam"
    },
    {
     "claves": [
@@ -1931,6 +1962,41 @@
   ],
   "Gastronomía, vino y destilados": [
    {
+    "materia": "Gastronomía, vino y destilados",
+    "pilar": "gusto",
+    "epoca": "1847",
+    "titulo": "Durante 3,000 años, el chocolate solo se bebía",
+    "dato": "De los pueblos de Mesoamérica a las cortes europeas, el chocolate fue una bebida. La primera barra para morder se fabricó en 1847, en Bristol, Inglaterra, en la fábrica de J. S. Fry & Sons.",
+    "explicacion": "El paso clave fue separar la grasa del cacao. En 1828, el holandés Coenraad van Houten patentó una prensa que extraía la manteca de cacao y dejaba un polvo. Fry mezcló cacao, azúcar y manteca extra hasta lograr una pasta que se podía moldear y que endurecía al enfriarse.\n\nEs decir: la tableta es un invento industrial de apenas 179 años sobre un alimento de miles de años. Cuando una marca premium vende «chocolate para beber» a la mexicana, no está innovando: está volviendo al origen. Y eso, bien contado, también vende.",
+    "fuente": {
+     "nombre": "Bristol Museums: Fry's chocolate",
+     "url": "https://museums.bristol.gov.uk/narratives.php?irn=13619"
+    },
+    "wiki": "Tableta de chocolate",
+    "claves": [
+     {
+      "nombre": "Historia del chocolate",
+      "quien": "De la bebida de cacao mesoamericana a la industria moderna.",
+      "wiki": "Historia del chocolate"
+     },
+     {
+      "nombre": "Van Houten",
+      "quien": "La empresa holandesa cuya prensa permitió separar la manteca de cacao.",
+      "wiki": "Van Houten (chocolate)"
+     },
+     {
+      "nombre": "Proceso holandés",
+      "quien": "Tratamiento alcalino del cacao, otro invento de Van Houten, que suaviza su sabor.",
+      "wiki": "Proceso holandés"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Cuándo y dónde se hizo la primera barra de chocolate sólido?",
+     "respuesta": "En 1847, en Bristol, por J. S. Fry & Sons."
+    },
+    "fecha": "2026-11-29"
+   },
+   {
     "claves": [
      {
       "nombre": "Reunión (Francia)",
@@ -2065,42 +2131,6 @@
     },
     "titulo": "Las burbujas del champán se describieron primero en Londres",
     "wiki": "Pierre Pérignon"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Cafetera expreso",
-      "quien": "La máquina que hace pasar agua caliente a presión por el café molido.",
-      "wiki": "Cafetera expreso"
-     },
-     {
-      "nombre": "Turín",
-      "quien": "La ciudad italiana donde Moriondo presentó su máquina.",
-      "wiki": "Turín"
-     }
-    ],
-    "dato": "Angelo Moriondo patentó en Turín, en 1884, una máquina de café a vapor y la mostró funcionando en la Exposición General. Pero preparaba café en cantidad, no taza por taza.",
-    "epoca": "1884",
-    "explicacion": "La patente es del 16 de mayo de 1884. La idea de una taza al momento llegó después: Luigi Bezzera registró sus mejoras en 1901 y Desiderio Pavoni compró la patente y fundó La Pavoni en Milán en 1905.\n\nPor eso el *espresso* es, literalmente, café «hecho expresamente» para ti: la clave no fue la presión, sino servir al instante.",
-    "fecha": "2026-11-13",
-    "fuente": {
-     "nombre": "Wikipedia: Cafetera expreso",
-     "url": "https://es.wikipedia.org/wiki/Cafetera_expreso"
-    },
-    "imagen": {
-     "alt": "Taza pequeña de café espresso con crema",
-     "credito": "Wikimedia Commons",
-     "pie": "Un espresso",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/A_cup_of_espresso.jpg?width=900"
-    },
-    "materia": "Gastronomía, vino y destilados",
-    "pilar": "gusto",
-    "repaso": {
-     "pregunta": "¿Qué diferenciaba la máquina de Moriondo (1884) de las de Bezzera y Pavoni?",
-     "respuesta": "Moriondo hacía café en cantidad; Bezzera y Pavoni lograron la taza individual al momento (1901–1905)."
-    },
-    "titulo": "La primera máquina de espresso no servía tazas",
-    "wiki": "Café expreso"
    }
   ],
   "Historia y geopolítica": [
@@ -2468,17 +2498,6 @@
   ],
   "Inversión y finanzas personales": [
    {
-    "materia": "Inversión y finanzas personales",
-    "pilar": "patrimonio",
-    "epoca": "2027",
-    "titulo": "Desde octubre de 2027, una acción en Europa se pagará en un día",
-    "dato": "El 11 de octubre de 2027, la Unión Europea pasará a liquidar las compraventas de acciones y bonos en un día hábil (T+1) en lugar de dos. El 16 de octubre de 2026 la autoridad europea de valores anunció que el marco legal ya está completo.",
-    "explicacion": "Cuando compras una acción, la operación se pacta al instante, pero el intercambio real del dinero y el título, la [[liquidación|Momento en que el comprador recibe los valores y el vendedor el dinero; antes de eso, la operación está pactada pero no cumplida.]], tarda. «T+2» significa dos días después de la operación. Mientras tanto, ambas partes corren el riesgo de que la otra no cumpla.\n\nAcortar el plazo reduce ese riesgo y el dinero que los intermediarios deben tener inmovilizado como garantía. Pero exige que todo funcione más rápido: la autoridad europea fijó desde el 7 de diciembre de 2026 los primeros plazos para que los participantes confirmen sus operaciones. Estados Unidos ya hizo ese cambio antes.",
-    "fuente": {
-     "nombre": "ESMA: One year to go for T+1 settlement (16 de octubre de 2026)",
-     "url": "https://esma.europa.eu/press-news/esma-news/one-year-go-t1-settlement-regulatory-framework-complete-now-lets-make-it"
-    },
-    "wiki": "Autoridad Europea de Valores y Mercados",
     "claves": [
      {
       "nombre": "Autoridad Europea de Valores y Mercados",
@@ -2491,11 +2510,22 @@
       "wiki": "Bolsa de valores"
      }
     ],
+    "dato": "El 11 de octubre de 2027, la Unión Europea pasará a liquidar las compraventas de acciones y bonos en un día hábil (T+1) en lugar de dos. El 16 de octubre de 2026 la autoridad europea de valores anunció que el marco legal ya está completo.",
+    "epoca": "2027",
+    "explicacion": "Cuando compras una acción, la operación se pacta al instante, pero el intercambio real del dinero y el título, la [[liquidación|Momento en que el comprador recibe los valores y el vendedor el dinero; antes de eso, la operación está pactada pero no cumplida.]], tarda. «T+2» significa dos días después de la operación. Mientras tanto, ambas partes corren el riesgo de que la otra no cumpla.\n\nAcortar el plazo reduce ese riesgo y el dinero que los intermediarios deben tener inmovilizado como garantía. Pero exige que todo funcione más rápido: la autoridad europea fijó desde el 7 de diciembre de 2026 los primeros plazos para que los participantes confirmen sus operaciones. Estados Unidos ya hizo ese cambio antes.",
+    "fecha": "2026-11-28",
+    "fuente": {
+     "nombre": "ESMA: One year to go for T+1 settlement (16 de octubre de 2026)",
+     "url": "https://esma.europa.eu/press-news/esma-news/one-year-go-t1-settlement-regulatory-framework-complete-now-lets-make-it"
+    },
+    "materia": "Inversión y finanzas personales",
+    "pilar": "patrimonio",
     "repaso": {
      "pregunta": "¿Qué significa que Europa pase a T+1 el 11 de octubre de 2027?",
      "respuesta": "Que las compraventas de valores se liquidarán (dinero y títulos cambiarán de manos) un día hábil después de la operación, no dos."
     },
-    "fecha": "2026-11-28"
+    "titulo": "Desde octubre de 2027, una acción en Europa se pagará en un día",
+    "wiki": "Autoridad Europea de Valores y Mercados"
    },
    {
     "claves": [
@@ -2644,23 +2674,6 @@
   ],
   "Liderazgo e influencia": [
    {
-    "materia": "Liderazgo e influencia",
-    "pilar": "caracter",
-    "epoca": "2009",
-    "titulo": "El «milagro del Hudson» fue también un trabajo de equipo",
-    "dato": "El 15 de enero de 2009, un Airbus A320 de US Airways perdió casi todo el empuje de sus dos motores al chocar con aves y acuatizó en el río Hudson. Sobrevivieron los 155 a bordo, y la autoridad investigadora no lo atribuyó solo al piloto.",
-    "explicacion": "El capitán Chesley «Sully» Sullenberger se volvió héroe nacional. Pero la Junta Nacional de Seguridad del Transporte (NTSB) señaló entre los factores de supervivencia «la toma de decisiones de los tripulantes y su gestión de los recursos de la cabina»: copiloto y sobrecargos trabajaron como equipo, con listas de procedimiento y roles claros. Iban 150 pasajeros, entre ellos un bebé en brazos, y 5 tripulantes.\n\nEs una lección de liderazgo: en una crisis, el líder no lo hace todo. Decide lo esencial y confía en un equipo entrenado para ejecutar. El mismo informe pidió mejorar el diseño de las listas de emergencia, porque estaban pensadas para fallas a gran altura.",
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/US_Airways_Flight_1549_(N106US)_after_crashing_into_the_Hudson_River_(crop_2).jpg?width=900",
-     "alt": "Un avión flotando en el río Hudson con pasajeros de pie sobre las alas y lanchas alrededor",
-     "pie": "El vuelo 1549 en el Hudson, con los pasajeros sobre las alas.",
-     "credito": "Wikimedia Commons"
-    },
-    "fuente": {
-     "nombre": "NTSB: Loss of Thrust in Both Engines… Ditching on the Hudson River",
-     "url": "https://www.ntsb.gov/investigations/Pages/DCA09MA026.aspx"
-    },
-    "wiki": "Vuelo 1549 de US Airways",
     "claves": [
      {
       "nombre": "Chesley Sullenberger",
@@ -2673,11 +2686,28 @@
       "wiki": "Airbus A320"
      }
     ],
+    "dato": "El 15 de enero de 2009, un Airbus A320 de US Airways perdió casi todo el empuje de sus dos motores al chocar con aves y acuatizó en el río Hudson. Sobrevivieron los 155 a bordo, y la autoridad investigadora no lo atribuyó solo al piloto.",
+    "epoca": "2009",
+    "explicacion": "El capitán Chesley «Sully» Sullenberger se volvió héroe nacional. Pero la Junta Nacional de Seguridad del Transporte (NTSB) señaló entre los factores de supervivencia «la toma de decisiones de los tripulantes y su gestión de los recursos de la cabina»: copiloto y sobrecargos trabajaron como equipo, con listas de procedimiento y roles claros. Iban 150 pasajeros, entre ellos un bebé en brazos, y 5 tripulantes.\n\nEs una lección de liderazgo: en una crisis, el líder no lo hace todo. Decide lo esencial y confía en un equipo entrenado para ejecutar. El mismo informe pidió mejorar el diseño de las listas de emergencia, porque estaban pensadas para fallas a gran altura.",
+    "fecha": "2026-11-28",
+    "fuente": {
+     "nombre": "NTSB: Loss of Thrust in Both Engines… Ditching on the Hudson River",
+     "url": "https://www.ntsb.gov/investigations/Pages/DCA09MA026.aspx"
+    },
+    "imagen": {
+     "alt": "Un avión flotando en el río Hudson con pasajeros de pie sobre las alas y lanchas alrededor",
+     "credito": "Wikimedia Commons",
+     "pie": "El vuelo 1549 en el Hudson, con los pasajeros sobre las alas.",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/US_Airways_Flight_1549_(N106US)_after_crashing_into_the_Hudson_River_(crop_2).jpg?width=900"
+    },
+    "materia": "Liderazgo e influencia",
+    "pilar": "caracter",
     "repaso": {
      "pregunta": "¿A qué atribuyó la NTSB, además del piloto, la supervivencia del vuelo 1549?",
      "respuesta": "A las decisiones de toda la tripulación y su gestión de los recursos de la cabina (trabajo en equipo)."
     },
-    "fecha": "2026-11-28"
+    "titulo": "El «milagro del Hudson» fue también un trabajo de equipo",
+    "wiki": "Vuelo 1549 de US Airways"
    },
    {
     "claves": [
@@ -2983,6 +3013,36 @@
   ],
   "Mente y decisiones": [
    {
+    "materia": "Mente y decisiones",
+    "pilar": "mente",
+    "epoca": "1935",
+    "titulo": "No puedes dejar de leer aunque lo intentes",
+    "dato": "Si la palabra ROJO está escrita con tinta azul, tardas más en decir «azul» que si ves un simple cuadro azul. Lo midió John Ridley Stroop en 1935, y casi cien años después el efecto sigue apareciendo.",
+    "explicacion": "Leer es un proceso tan automático en un adulto que no se puede apagar. Cuando la palabra y el color se contradicen, el cerebro tiene que frenar la lectura para nombrar el color, y ese freno cuesta tiempo y errores. Stroop lo publicó en el *Journal of Experimental Psychology*, en un artículo sobre la [[interferencia|Cuando una información estorba el procesamiento de otra que llega al mismo tiempo.]].\n\nLa prueba se volvió una de las más usadas en psicología para medir la atención y el autocontrol. La lección cotidiana: lo que ya aprendiste a hacer en automático actúa aunque no quieras. Por eso un mal hábito de lectura de datos, como mirar solo el titular, es tan difícil de corregir.",
+    "fuente": {
+     "nombre": "Wikipedia: Efecto de Stroop",
+     "url": "https://es.wikipedia.org/wiki/Efecto_de_Stroop"
+    },
+    "wiki": "Efecto de Stroop",
+    "claves": [
+     {
+      "nombre": "Teoría de la interferencia",
+      "quien": "Explica por qué una información choca con otra; el efecto Stroop es su ejemplo clásico.",
+      "wiki": "Teoría de la interferencia"
+     },
+     {
+      "nombre": "Paradigma experimental",
+      "quien": "Un diseño de experimento que se repite en muchos estudios; la prueba de Stroop es uno de los más usados.",
+      "wiki": "Paradigma experimental"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Qué mide el efecto Stroop?",
+     "respuesta": "El retraso al nombrar el color de la tinta cuando la palabra escrita nombra otro color: leer es automático y estorba."
+    },
+    "fecha": "2026-11-29"
+   },
+   {
     "claves": [
      {
       "nombre": "Paradoja del cumpleaños",
@@ -3117,42 +3177,6 @@
     },
     "titulo": "Diez mil cartas contra la respuesta correcta",
     "wiki": "Problema de Monty Hall"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Daniel Kahneman",
-      "quien": "Psicólogo, Nobel de Economía 2002 por estudiar cómo decidimos.",
-      "wiki": "Daniel Kahneman"
-     },
-     {
-      "nombre": "Amos Tversky",
-      "quien": "Psicólogo cognitivo, su socio en el estudio de los sesgos.",
-      "wiki": "Amos Tversky"
-     }
-    ],
-    "dato": "Tversky y Kahneman giraban una ruleta que caía en 10 o en 65 y luego pedían estimar qué porcentaje de los países de la ONU eran africanos. Quienes vieron 10 respondieron 25%; quienes vieron 65, 45%.",
-    "epoca": "1974",
-    "explicacion": "El número de la ruleta era obviamente irrelevante, y aun así sirvió de punto de partida. La gente «ajustaba» desde ahí, pero se quedaba corta. A esto lo llamaron [[efecto de anclaje|Tendencia a apoyarse demasiado en el primer número que se ve al hacer una estimación.]].\n\nEn una negociación, el primer precio que se dice funciona igual. Por eso quien abre la conversación con una cifra suele mover el resultado a su favor.",
-    "fecha": "2026-11-13",
-    "fuente": {
-     "nombre": "Plous, «Anchoring and Adjustment» (resumen del estudio de Tversky y Kahneman, Science 1974)",
-     "url": "https://courses.eller.arizona.edu/mgmt/delaney/p_chapter13.pdf"
-    },
-    "imagen": {
-     "alt": "Retrato de un hombre mayor con anteojos",
-     "credito": "Wikimedia Commons",
-     "pie": "Daniel Kahneman, coautor del estudio con Amos Tversky",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Daniel_Kahneman_(3283955327).jpg?width=900"
-    },
-    "materia": "Mente y decisiones",
-    "pilar": "mente",
-    "repaso": {
-     "pregunta": "¿Qué mostró la ruleta trucada de Tversky y Kahneman?",
-     "respuesta": "Que un número irrelevante ancla las estimaciones: con 10 la mediana fue 25%; con 65, 45%."
-    },
-    "titulo": "Una ruleta trucada movió las respuestas 20 puntos",
-    "wiki": "Efecto de anclaje"
    }
   ],
   "Música": [
@@ -3295,6 +3319,40 @@
    }
   ],
   "Negocios y estrategia": [
+   {
+    "materia": "Negocios y estrategia",
+    "pilar": "patrimonio",
+    "epoca": "1956",
+    "titulo": "El mueble en caja de IKEA nació de una mesa que no cabía en un coche",
+    "dato": "En 1956, el dibujante Gillis Lundgren no lograba meter una mesa en su auto. Le quitó las patas. Esa mesa, la Lövet, fue el primer producto que IKEA vendió desmontado en una caja plana.",
+    "explicacion": "Lundgren llevó la idea a Ingvar Kamprad, el fundador. Según Guinness World Records, el invento ocurrió en Älmhult, al sur de Suecia. El mueble plano cambió la economía del negocio: ocupa menos espacio en bodegas y camiones, se daña menos y el cliente se lo lleva a casa el mismo día. El montaje, que antes pagaba la fábrica, lo hace el comprador.\n\nLa lección estratégica: a veces la ventaja no está en el producto, sino en cómo viaja. IKEA convirtió un problema de logística en un modelo de precios bajos. En 2013 relanzó la mesa con el nombre de Lövbacken.",
+    "fuente": {
+     "nombre": "Guinness World Records: First flatpack furniture",
+     "url": "https://www.guinnessworldrecords.com/world-records/107974-first-flatpack-furniture"
+    },
+    "profundizar": {
+     "titulo": "Dezeen: IKEA relanza la mesa que inició el mueble en caja (2013, en inglés)",
+     "url": "https://www.dezeen.com/2013/07/22/ikea-revives-three-legged-diy-side-table/"
+    },
+    "wiki": "IKEA",
+    "claves": [
+     {
+      "nombre": "Ingvar Kamprad",
+      "quien": "Fundador de IKEA; las letras I y K del nombre son sus iniciales.",
+      "wiki": "Ingvar Kamprad"
+     },
+     {
+      "nombre": "Logística",
+      "quien": "La gestión de cómo se mueven y almacenan los productos: el terreno donde IKEA ganó su ventaja.",
+      "wiki": "Logística"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Cómo nació el mueble en caja plana de IKEA?",
+     "respuesta": "En 1956, Gillis Lundgren le quitó las patas a la mesa Lövet para meterla en su auto; fue el primer producto vendido desmontado."
+    },
+    "fecha": "2026-11-29"
+   },
    {
     "claves": [
      {
@@ -4061,23 +4119,6 @@
   ],
   "Retórica y oratoria": [
    {
-    "materia": "Retórica y oratoria",
-    "pilar": "mente",
-    "epoca": "1941",
-    "titulo": "«Infamia» fue una corrección de última hora",
-    "dato": "El primer borrador del discurso de Roosevelt tras Pearl Harbor decía que el 7 de diciembre de 1941 era «una fecha que vivirá en la historia mundial». Él mismo tachó «historia mundial» y escribió a mano «infamia».",
-    "explicacion": "Roosevelt dictó el texto a su secretaria, Grace Tully, al anochecer del 7 de diciembre, y luego lo corrigió a lápiz. También cambió «simultáneamente» por «de repente». El discurso, de poco más de 500 palabras, duró unos seis minutos ante el Congreso, al día siguiente.\n\nLa corrección muestra una regla de oro de la retórica: «historia mundial» describe; «infamia» juzga. Una palabra con carga moral convierte un dato en una emoción compartida. Por eso hoy nadie recuerda el borrador y todos recuerdan «el día de la infamia».",
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fdr_delivers_speech.jpg?width=900",
-     "alt": "Franklin D. Roosevelt de pie ante un atril con micrófonos, frente al Congreso",
-     "pie": "Roosevelt pronuncia el discurso ante el Congreso, el 8 de diciembre de 1941.",
-     "credito": "Wikimedia Commons"
-    },
-    "fuente": {
-     "nombre": "National Archives (EE. UU.), Prologue: Crafting the «Day of Infamy» speech",
-     "url": "https://www.archives.gov/publications/prologue/2001/winter/crafting-day-of-infamy-speech.html"
-    },
-    "wiki": "Ataque a Pearl Harbor",
     "claves": [
      {
       "nombre": "Franklin D. Roosevelt",
@@ -4090,11 +4131,28 @@
       "wiki": "Ataque a Pearl Harbor"
      }
     ],
+    "dato": "El primer borrador del discurso de Roosevelt tras Pearl Harbor decía que el 7 de diciembre de 1941 era «una fecha que vivirá en la historia mundial». Él mismo tachó «historia mundial» y escribió a mano «infamia».",
+    "epoca": "1941",
+    "explicacion": "Roosevelt dictó el texto a su secretaria, Grace Tully, al anochecer del 7 de diciembre, y luego lo corrigió a lápiz. También cambió «simultáneamente» por «de repente». El discurso, de poco más de 500 palabras, duró unos seis minutos ante el Congreso, al día siguiente.\n\nLa corrección muestra una regla de oro de la retórica: «historia mundial» describe; «infamia» juzga. Una palabra con carga moral convierte un dato en una emoción compartida. Por eso hoy nadie recuerda el borrador y todos recuerdan «el día de la infamia».",
+    "fecha": "2026-11-28",
+    "fuente": {
+     "nombre": "National Archives (EE. UU.), Prologue: Crafting the «Day of Infamy» speech",
+     "url": "https://www.archives.gov/publications/prologue/2001/winter/crafting-day-of-infamy-speech.html"
+    },
+    "imagen": {
+     "alt": "Franklin D. Roosevelt de pie ante un atril con micrófonos, frente al Congreso",
+     "credito": "Wikimedia Commons",
+     "pie": "Roosevelt pronuncia el discurso ante el Congreso, el 8 de diciembre de 1941.",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fdr_delivers_speech.jpg?width=900"
+    },
+    "materia": "Retórica y oratoria",
+    "pilar": "mente",
     "repaso": {
      "pregunta": "¿Qué decía el borrador antes de «infamia»?",
      "respuesta": "«Una fecha que vivirá en la historia mundial»; Roosevelt lo corrigió a mano."
     },
-    "fecha": "2026-11-28"
+    "titulo": "«Infamia» fue una corrección de última hora",
+    "wiki": "Ataque a Pearl Harbor"
    },
    {
     "claves": [
@@ -4237,23 +4295,6 @@
   ],
   "Salud y longevidad": [
    {
-    "materia": "Salud y longevidad",
-    "pilar": "cuerpo",
-    "epoca": "1858",
-    "titulo": "Florence Nightingale salvó vidas con una gráfica",
-    "dato": "La enfermera más famosa del siglo XIX fue también una pionera de la estadística. En 1858 diseñó un diagrama en forma de rosa que mostraba que, en la guerra de Crimea, morían muchos más soldados por enfermedades evitables que por heridas de batalla.",
-    "explicacion": "En algunos hospitales militares, la mortalidad llegó a superar 40%. Nightingale reunió los datos mes por mes y los pintó por colores: azul para las enfermedades prevenibles, rojo para las heridas, negro para otras causas. Comparó dos «rosas»: el año antes y el año después de las reformas sanitarias. El azul se encogía de forma evidente.\n\nLos generales no leían tablas, pero entendían un dibujo. La gráfica ayudó a convencer al gobierno británico de que la higiene, el agua limpia y la ventilación salvaban más vidas que los cirujanos. Hoy es un clásico de la visualización de datos.",
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nightingale-mortality.jpg?width=900",
-     "alt": "Diagrama circular de Florence Nightingale con cuñas de colores que muestran las causas de muerte por mes",
-     "pie": "El «diagrama de las causas de mortalidad en el ejército de Oriente», de Nightingale.",
-     "credito": "Wikimedia Commons"
-    },
-    "fuente": {
-     "nombre": "McGill University, Office for Science and Society: How Florence Nightingale used data visualization to save lives",
-     "url": "https://www.mcgill.ca/oss/article/how-florence-nightingale-used-data-visualization-save-lives"
-    },
-    "wiki": "Florence Nightingale",
     "claves": [
      {
       "nombre": "Guerra de Crimea",
@@ -4266,11 +4307,28 @@
       "wiki": "Estadística"
      }
     ],
+    "dato": "La enfermera más famosa del siglo XIX fue también una pionera de la estadística. En 1858 diseñó un diagrama en forma de rosa que mostraba que, en la guerra de Crimea, morían muchos más soldados por enfermedades evitables que por heridas de batalla.",
+    "epoca": "1858",
+    "explicacion": "En algunos hospitales militares, la mortalidad llegó a superar 40%. Nightingale reunió los datos mes por mes y los pintó por colores: azul para las enfermedades prevenibles, rojo para las heridas, negro para otras causas. Comparó dos «rosas»: el año antes y el año después de las reformas sanitarias. El azul se encogía de forma evidente.\n\nLos generales no leían tablas, pero entendían un dibujo. La gráfica ayudó a convencer al gobierno británico de que la higiene, el agua limpia y la ventilación salvaban más vidas que los cirujanos. Hoy es un clásico de la visualización de datos.",
+    "fecha": "2026-11-28",
+    "fuente": {
+     "nombre": "McGill University, Office for Science and Society: How Florence Nightingale used data visualization to save lives",
+     "url": "https://www.mcgill.ca/oss/article/how-florence-nightingale-used-data-visualization-save-lives"
+    },
+    "imagen": {
+     "alt": "Diagrama circular de Florence Nightingale con cuñas de colores que muestran las causas de muerte por mes",
+     "credito": "Wikimedia Commons",
+     "pie": "El «diagrama de las causas de mortalidad en el ejército de Oriente», de Nightingale.",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nightingale-mortality.jpg?width=900"
+    },
+    "materia": "Salud y longevidad",
+    "pilar": "cuerpo",
     "repaso": {
      "pregunta": "¿Qué mostraba la «rosa» de Florence Nightingale?",
      "respuesta": "Que en la guerra de Crimea morían más soldados por enfermedades evitables que por heridas, y cómo bajaron tras las reformas sanitarias."
     },
-    "fecha": "2026-11-28"
+    "titulo": "Florence Nightingale salvó vidas con una gráfica",
+    "wiki": "Florence Nightingale"
    },
    {
     "claves": [

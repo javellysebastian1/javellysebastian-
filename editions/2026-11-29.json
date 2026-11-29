@@ -1,0 +1,824 @@
+{
+ "schemaVersion": 6,
+ "id": "auxo-2026-11-29",
+ "numero": 38,
+ "fecha": "2026-11-29",
+ "disponibleDesde": "2026-11-29T08:00:00-06:00",
+ "titulo": "313: el edicto de Milán, cuando Roma dejó de perseguir a los cristianos",
+ "temporada": {
+  "id": "t07",
+  "numero": 7,
+  "titulo": "Las religiones que formaron el mundo",
+  "episodio": 3,
+  "totalEpisodios": 6
+ },
+ "portada": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Head_Constantine_Musei_Capitolini_MC1072.jpg?width=900",
+  "alt": "Enorme cabeza de mármol del emperador Constantino, con los ojos mirando hacia arriba",
+  "pie": "La cabeza colosal de Constantino, en los Museos Capitolinos de Roma: medía unos 2.5 metros y formaba parte de una estatua sedente.",
+  "credito": "Wikimedia Commons"
+ },
+ "calentamiento": [
+  {
+   "pregunta": "¿Qué propuso el Buda en su primer sermón, en Sarnath?",
+   "respuesta": "El camino medio entre la autocomplacencia y la mortificación, junto con las Cuatro Nobles Verdades.",
+   "origen": "Edición #37"
+  },
+  {
+   "pregunta": "¿Qué crisis de 1858 obligó a Londres a construir su red de alcantarillado?",
+   "respuesta": "El Gran Hedor: el Támesis olía tan mal en el verano de 1858 que el Parlamento aprobó las obras.",
+   "origen": "Edición #37"
+  },
+  {
+   "pregunta": "¿Cuánto se queda un artista de cada 100 dólares vendidos en Bandcamp?",
+   "respuesta": "Alrededor de 82, en promedio.",
+   "origen": "Edición #37"
+  }
+ ],
+ "noticias": [
+  {
+   "id": "n1",
+   "ambito": "mexico",
+   "ambitoTexto": "México",
+   "fecha": "2026-11-26",
+   "historiaEnCurso": {
+    "id": "tasas-banxico",
+    "titulo": "Tasas de Banxico y el peso",
+    "capitulo": 13,
+    "dondeIbamos": "El viernes 27 de noviembre el peso cerró cerca de 19.67 por dólar, su nivel más débil en meses, presionado por la diferencia de tasas entre Banxico y la Reserva Federal."
+   },
+   "titular": "Banxico sube a 1.9% su pronóstico de crecimiento para 2026, pero ve riesgos a la baja",
+   "quePaso": "En su Informe Trimestral, publicado el 26 de noviembre, el Banco de México elevó su pronóstico de crecimiento para 2026 de 1.5% a 1.9%, con un rango de 1.7% a 2.1%. Para 2027 lo dejó en 2.0%.\n\nLa razón es el tercer trimestre: según el INEGI, la economía creció 0.9% contra el trimestre anterior y 3.3% contra un año antes. Banxico espera que se modere en el cuarto trimestre.",
+   "aMiQue": "Un año que cierra mejor de lo esperado ayuda al consumo, incluido el premium. Pero Banxico recortó su estimación de empleos formales de 2026 a entre 180,000 y 280,000, cuando antes esperaba hasta 400,000: hay más actividad, pero no tanta contratación.\n\nPara tu planeación de 2027, el dato clave es la inflación. Banxico subió su pronóstico para el cierre de 2026 de 3.5% a 3.7% y no espera llegar a su meta de 3% hasta finales de 2027. Precios de insumos y tasas seguirán sin bajar rápido.",
+   "contexto": "**Hecho:** la gobernadora Victoria Rodríguez Ceja dijo que «no esperamos que la recuperación reciente implique presiones para la inflación».\n\n**Hecho:** Banxico considera que el balance de riesgos para el crecimiento está «sesgado a la baja». Menciona la revisión anual del T-MEC, la política comercial de Estados Unidos, los conflictos geopolíticos, una menor inversión en proyectos de inteligencia artificial en EE. UU. y los fenómenos climáticos.\n\n**Hecho:** la inflación general de la primera quincena de noviembre fue de 3.96% anual (subyacente, 3.68%).\n\n**Interpretación:** Banxico ve una economía mejor de lo que temía, pero frágil. La revisión del T-MEC es el riesgo que más puede cambiar el panorama.",
+   "queVigilar": "La decisión de tasas de Banxico de diciembre y la reunión entre Sheinbaum y Trump prevista en el G20 de Miami.",
+   "fuentes": [
+    {
+     "nombre": "Expansión: Banxico sube la expectativa para la economía de México de 1.5% a 1.9% para el cierre de 2026",
+     "url": "https://expansion.mx/economia/2026/11/26/banxico-expectativa-pib-economia-2026-2027"
+    },
+    {
+     "nombre": "Quadratín Chihuahua: Crece economía mexicana 0.88% y repunta inflación a 3.96%",
+     "url": "https://chihuahua.quadratin.com.mx/economia/crece-economia-mexicana-0-88-y-repunta-inflacion-a-3-96-banxico/"
+    }
+   ]
+  },
+  {
+   "id": "n2",
+   "ambito": "mundo",
+   "ambitoTexto": "Mundo",
+   "fecha": "2026-11-29",
+   "historiaEnCurso": {
+    "id": "golfo-petroleo",
+    "titulo": "Tensión en el Golfo y precio del petróleo",
+    "capitulo": 33,
+    "dondeIbamos": "La OPEP+ llegaba a su reunión del 29 de noviembre con una auditoría de capacidad en disputa: Irak dice poder producir 5.2 millones de barriles diarios y rechaza una evaluación menor a 5 millones."
+   },
+   "titular": "La OPEP+ se reúne hoy para fijar sus cuotas de 2027 en una de sus juntas más difíciles",
+   "quePaso": "Los 21 países de la OPEP+, encabezados por Arabia Saudita y Rusia, se reúnen este domingo 29 de noviembre por videoconferencia. Deben decidir cuánto producirán desde el 1 de enero de 2027 y cómo repartir las cuotas.\n\nEl recorte de 2 millones de barriles diarios acordado a finales de 2022 vence el 31 de diciembre. Según EFE, el grupo produjo 41.23 millones de barriles diarios en octubre.",
+   "aMiQue": "El petróleo caro llega a tu bolsillo por la gasolina, el diésel de la distribución y el plástico de los envases. El Brent cerró el viernes en 95.44 dólares, un nivel alto.\n\nSi la OPEP+ congela cuotas, como anticipan fuentes del grupo, el precio no recibe alivio por oferta. Para una marca de bebidas o suplementos, eso significa costos de flete y empaque firmes en el primer trimestre de 2027.",
+   "contexto": "**Hecho:** la evaluación de capacidad de cada país la hizo la consultora DeGolyer and MacNaughton durante dos años. El secretario general, Haitham al-Ghais, dijo que las capacidades se fijaron con «un proceso independiente y objetivo».\n\n**Hecho:** Irak rechaza la cifra que le asignaron, inferior a 5 millones de barriles diarios. Su ministro de Petróleo, Bassem Khudair, dijo el viernes que negocia un límite mayor. EFE menciona también a Kazajistán y Rusia entre quienes quieren más cuota.\n\n**Hecho:** Jorge León, de la consultora Rystad, la llamó «una de las reuniones de la OPEP+ más complicadas de los últimos años».\n\n**Interpretación:** con los Emiratos fuera del grupo desde mayo, la cohesión de la OPEP+ está a prueba. Extender las cuotas unos meses compra tiempo, pero no resuelve la disputa.",
+   "queVigilar": "El comunicado de esta tarde: si se congelan las cuotas para el primer trimestre o solo para enero, y si Irak acepta su nueva capacidad.",
+   "fuentes": [
+    {
+     "nombre": "El Diario (EFE): La OPEP+ se reunirá este 29 de noviembre para acordar su oferta petrolera de 2027",
+     "url": "https://eldiario.com/2026/11/28/opep-se-reunira-acordar-oferta-petrolera-2027/"
+    },
+    {
+     "nombre": "KCH Comunicación (Infobae): OPEP+ enfrenta tensas negociaciones por cuotas petroleras 2027",
+     "url": "https://kchcomunicacion.com/2026/11/29/opep-enfrenta-tensas-negociaciones-por-cuotas-petroleras-2027/"
+    }
+   ]
+  }
+ ],
+ "historia": {
+  "tarjetas": [
+   {
+    "tipo": "adivina",
+    "gancho": "Un documento de 313 que todos citan y casi nadie ha leído: ¿qué decía de verdad el edicto de Milán?",
+    "contexto": "Año 303. El emperador Diocleciano ordena destruir iglesias, quemar libros cristianos y obligar a todos a sacrificar a los dioses de Roma. Es la [[Gran Persecución|La última y más dura persecución contra los cristianos en el Imperio romano, iniciada por Diocleciano en 303.]].\n\nDiez años después, dos emperadores se reúnen en Milán. Uno es **Constantino**, que gobierna el Occidente. El otro es **Licinio**, que gobierna el Oriente. De esa reunión sale el texto que hoy llamamos *edicto de Milán*.\n\nCasi todos los manuales lo resumen en una frase. Esa frase, como verás, no es del todo cierta.",
+    "pregunta": "¿Qué hizo realmente el edicto de Milán?",
+    "opciones": [
+     "Convirtió al cristianismo en la religión oficial del Imperio romano",
+     "Dio libertad de culto a los cristianos y a todos los demás, y ordenó devolverles sus bienes",
+     "Prohibió los cultos a los dioses tradicionales de Roma"
+    ]
+   },
+   {
+    "tipo": "historia",
+    "titulo": "Un puente, un sueño y un pacto",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Giulio_Romano_-_The_Battle_of_the_Milvian_Bridge.jpg?width=900",
+     "alt": "Fresco renacentista de una gran batalla con caballos y soldados junto a un río",
+     "pie": "«La batalla del puente Milvio», fresco del taller de Rafael pintado por Giulio Romano en el Vaticano.",
+     "credito": "Wikimedia Commons"
+    },
+    "texto": "En 312, el Imperio romano tiene varios dueños. Constantino baja de la Galia con su ejército para quitarle Roma a **Majencio**, su rival.\n\nEl 28 de octubre de 312 se enfrentan junto al [[puente Milvio|Puente de piedra sobre el río Tíber, al norte de Roma; hoy sigue en pie y se llama Ponte Milvio.]], sobre el Tíber. Majencio pierde y muere ahogado en el río.\n\nLos cristianos contaron la victoria como un milagro, pero con dos versiones distintas. [[Lactancio|Escritor cristiano y maestro de retórica (c. 250–c. 325); fue tutor de un hijo de Constantino y escribió «Sobre la muerte de los perseguidores».]] dice que Constantino soñó, la noche anterior, que debía marcar los escudos de sus soldados con un signo de Dios. [[Eusebio de Cesarea|Obispo e historiador (c. 263–339); escribió una biografía elogiosa de Constantino.]], años después, cuenta que el emperador vio de día una cruz sobre el sol con las palabras «con este signo vencerás».\n\nEl símbolo que usó Constantino fue probablemente el [[crismón|Monograma formado por las letras griegas ji (X) y ro (P), las dos primeras de «Cristo».]], la X y la P superpuestas.\n\nA principios de 313, Constantino se reúne en Milán con Licinio. Hay boda de por medio: Licinio se casa con Constancia, hermana de Constantino. Y hay un acuerdo religioso. En junio de ese año, Licinio lo publica en Nicomedia, su capital, en forma de carta a los gobernadores.\n\nEn juego estaba la paz de un imperio dividido. Los cristianos eran una minoría creciente, presente en el ejército, en la administración y en las ciudades. Perseguirlos había fracasado."
+   },
+   {
+    "tipo": "giro",
+    "titulo": "No fue edicto, no se publicó en Milán y no hizo oficial al cristianismo",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Roma-pontemilvio.jpg?width=900",
+     "alt": "Puente romano de piedra con arcos sobre el río Tíber",
+     "pie": "El puente Milvio, en Roma, donde Constantino venció a Majencio en 312.",
+     "credito": "Wikimedia Commons"
+    },
+    "texto": "La respuesta correcta es la segunda. El texto da libertad religiosa a todos, no solo a los cristianos. Dice que se concede «a los cristianos y a los demás» plena libertad de seguir la religión que cada uno prefiera. Y ordena devolver a las iglesias, sin cobro, los edificios y terrenos confiscados.\n\nAhora, las sorpresas. Primera: no era un edicto formal, sino una carta de Licinio a sus gobernadores. Segunda: no se publicó en Milán, sino en Nicomedia, en la actual Turquía. Tercera: no fue el primero. En abril de 311, el emperador Galerio, uno de los grandes perseguidores, ya había firmado en su lecho de muerte un [[edicto de tolerancia|Decreto del 30 de abril de 311 que puso fin legal a la Gran Persecución y permitió a los cristianos reunirse.]].\n\nLa cuarta sorpresa es la más grande. El cristianismo se volvió religión oficial casi 70 años después, con el [[edicto de Tesalónica|Decreto del 27 de febrero de 380, de los emperadores Graciano, Valentiniano II y Teodosio, que impuso el credo de Nicea a todos los súbditos.]], en 380. Milán no impuso una fe. Hizo algo más moderno: declaró que el Estado no obligaría a nadie en su culto.\n\nLo conocemos casi palabra por palabra porque Lactancio copió la carta en su libro *Sobre la muerte de los perseguidores*."
+   },
+   {
+    "tipo": "herramienta",
+    "nombre": "Lee el documento, no la leyenda",
+    "texto": "Todo documento famoso tiene dos vidas: lo que dice y lo que la gente cree que dice. El edicto de Milán es un caso perfecto. Su leyenda habla de una religión oficial; su texto habla de libertad para todos.\n\nLa herramienta tiene tres pasos. **Uno:** antes de citar algo importante, busca el texto original o la fuente más cercana. **Dos:** pregunta quién lo escribió, cuándo y para quién. Una carta a gobernadores no es una ley universal. **Tres:** separa lo que el texto dice de lo que pasó después. El cristianismo sí ganó el imperio, pero no por este documento.\n\nEs la regla que un abogado aplica a un contrato: no importa lo que el cliente recuerda que firmó, importa la cláusula."
+   },
+   {
+    "tipo": "dondeMas",
+    "titulo": "De Nicomedia a Veracruz",
+    "texto": "**México, 1860.** En plena Guerra de Reforma, el gobierno de Benito Juárez expide en Veracruz, el 4 de diciembre de 1860, la [[Ley sobre Libertad de Cultos|Una de las Leyes de Reforma; garantizó que el Estado protegería por igual el ejercicio de todos los cultos.]]. La lógica es pariente de la de Milán: el Estado deja de decidir la fe de las personas. La diferencia es que Juárez separa la Iglesia del Estado; Constantino, en cambio, terminó muy cerca de los obispos.\n\n**En tu oficina.** Cada sector tiene su «edicto de Milán»: la regla que todos citan sin haber leído. «La ley prohíbe esto», «el contrato dice aquello», «la NOM exige lo otro». Antes de cambiar una etiqueta o un precio por una regla de oídas, pide el artículo exacto. Muchas veces dice menos, o algo distinto."
+   },
+   {
+    "tipo": "llevaloATuVida",
+    "pregunta": "¿Qué regla de tu negocio o de tu vida das por cierta sin haber leído nunca el texto original?",
+    "texto": "Elige una sola: una cláusula, una norma, un reglamento. Esta semana, busca el documento y léelo completo."
+   },
+   {
+    "tipo": "paraRecordar",
+    "frase": "La leyenda de un documento viaja más rápido que su texto. Antes de obedecer una regla, léela."
+   }
+  ],
+  "paraProfundizar": {
+   "titulo": "Texto del edicto de Milán según Lactancio (Fordham University, en inglés)",
+   "url": "https://sourcebooks.web.fordham.edu/source/edict-milan.asp",
+   "minutos": 8
+  },
+  "repaso": [
+   {
+    "pregunta": "¿Qué ordenó el texto de Milán, además de la libertad de culto?",
+    "respuesta": "Devolver a los cristianos, sin cobro, los edificios y terrenos que les habían confiscado."
+   },
+   {
+    "pregunta": "¿Cuándo se volvió el cristianismo religión oficial del Imperio?",
+    "respuesta": "Con el edicto de Tesalónica, el 27 de febrero de 380, casi 70 años después de Milán."
+   }
+  ],
+  "fuentes": [
+   {
+    "nombre": "Fordham University, Internet History Sourcebooks: Galerius and Constantine, Edicts of Toleration",
+    "url": "https://sourcebooks.web.fordham.edu/source/edict-milan.asp"
+   },
+   {
+    "nombre": "Wikipedia: Edicto de Milán",
+    "url": "https://es.wikipedia.org/wiki/Edicto_de_Mil%C3%A1n"
+   },
+   {
+    "nombre": "Wikipedia: Batalla del Puente Milvio",
+    "url": "https://es.wikipedia.org/wiki/Batalla_del_Puente_Milvio"
+   },
+   {
+    "nombre": "Wikipedia: Edicto de Tesalónica",
+    "url": "https://es.wikipedia.org/wiki/Edicto_de_Tesal%C3%B3nica"
+   },
+   {
+    "nombre": "Wikipedia: Leyes de Reforma",
+    "url": "https://es.wikipedia.org/wiki/Leyes_de_Reforma"
+   }
+  ]
+ },
+ "materias": [
+  {
+   "materia": "Deporte y aire libre",
+   "pilar": "cuerpo",
+   "formato": "mitoRealidad",
+   "titulo": "¿Las agujetas son ácido láctico que se quedó en el músculo?",
+   "contexto": "Volviste al gimnasio después de un mes, o subiste el Cerro del Cuatro corriendo. Al día siguiente te duele bajar las escaleras. Desde niño escuchaste la explicación: es el ácido láctico que se acumuló y se cristalizó en el músculo. Y el remedio de la abuela: agua con azúcar.\n\nEl dolor tiene nombre técnico: [[dolor muscular de aparición tardía|Molestia que aparece horas después de un ejercicio desacostumbrado; en español se le llama agujetas.]]. La idea del ácido láctico se popularizó en el siglo XX y sigue en muchos gimnasios.",
+   "pregunta": "¿Mito o realidad: las agujetas las causa el ácido láctico acumulado?",
+   "opciones": [
+    "Realidad: son cristales de ácido láctico",
+    "Mito: las causan microlesiones en las fibras musculares",
+    "Realidad, pero solo si no te estiras"
+   ],
+   "correcta": 1,
+   "revelacion": "Es un mito. Los fisiólogos Robert Robergs y Samuel Torrens, de la Universidad Tecnológica de Sídney, explican que las células producen lactato, no ácido láctico, y que el lactato no tiene relación con el dolor tardío. La explicación más aceptada es otra: el esfuerzo al que no estás acostumbrado produce daños microscópicos en las fibras y en sus uniones con los tendones. Eso inflama la zona y estimula las terminaciones nerviosas.\n\nPor eso el dolor aparece uno o dos días después, y no durante el ejercicio. Según la Wikipedia, suele alcanzar su máximo en los primeros tres días y puede durar hasta una semana. Los estudios clásicos lo asocian sobre todo con las contracciones [[excéntricas|Cuando el músculo trabaja mientras se alarga, como al bajar una escalera o frenar en una bajada.]].\n\n¿Y el agua con azúcar? Maldita.es revisó la evidencia y no encontró ninguna prueba de que funcione. Lo que sí ayuda es lo aburrido: subir la intensidad poco a poco. Según Robergs y Torrens, el músculo se adapta en unas dos semanas.",
+   "idea": "El dolor del día siguiente no es veneno acumulado: es el músculo reparándose para la próxima vez.",
+   "fuente": {
+    "nombre": "La Tercera (The Conversation): Por qué me duelen los músculos después del ejercicio",
+    "url": "https://www.latercera.com/que-pasa/noticia/por-que-me-duelen-los-musculos-despues-del-ejercicio-pista-no-tiene-nada-que-ver-con-el-acido-lactico/B2PWSYSXUJA7TOV653C5WIJW7M/"
+   },
+   "wiki": "Agujetas",
+   "claves": [
+    {
+     "nombre": "Ácido láctico",
+     "quien": "Molécula que se culpó durante décadas de las agujetas; el cuerpo produce en realidad lactato.",
+     "wiki": "Ácido láctico"
+    },
+    {
+     "nombre": "Rabdomiólisis",
+     "quien": "Daño muscular grave, distinto de las agujetas: orina oscura y dolor intenso exigen ir al médico.",
+     "wiki": "Rabdomiólisis"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué causa las agujetas, según la evidencia actual?",
+    "respuesta": "Microlesiones en las fibras musculares por un esfuerzo desacostumbrado, sobre todo excéntrico; no el ácido láctico."
+   }
+  },
+  {
+   "materia": "Filosofía para vivir",
+   "pilar": "mente",
+   "formato": "dilema",
+   "titulo": "El barco de Teseo: si cambias todas las piezas, ¿sigue siendo el mismo?",
+   "contexto": "El historiador griego **Plutarco** cuenta que los atenienses conservaron durante siglos el barco de treinta remos en el que el héroe Teseo volvió de Creta. Cada vez que una tabla se pudría, la cambiaban por una nueva.\n\nLlegó un momento en que ninguna tabla era original. Los filósofos discutían: unos decían que seguía siendo el barco de Teseo; otros, que no.\n\nSiglos después, el inglés **Thomas Hobbes** le añadió un giro: ¿y si alguien guardó todas las tablas viejas y armó con ellas otro barco? Ahora hay dos. ¿Cuál es el de Teseo?",
+   "pregunta": "Tú qué dices: ¿cuál es el verdadero barco de Teseo?",
+   "opciones": [
+    "El que siguió navegando, aunque no le quede una tabla original",
+    "El que se armó con las tablas viejas",
+    "Ninguno: el barco de Teseo dejó de existir en algún punto"
+   ],
+   "revelacion": "No hay respuesta correcta, y por eso el dilema sigue vivo. Si eliges el primero, crees que la identidad está en la continuidad y en la función: el barco que nunca dejó de ser cuidado y usado. Si eliges el segundo, crees que está en la materia. Si eliges el tercero, aceptas que las identidades tienen bordes borrosos.\n\nLa pregunta no es solo de barcos. Tu cuerpo renueva sus células sin parar. Una empresa cambia de empleados, de dueños y hasta de producto. El filósofo Heráclito ya lo decía: nadie se baña dos veces en el mismo río.\n\nPara una marca, la respuesta práctica suele ser la primera: lo que permanece no son las piezas, sino la forma de hacer las cosas. Por eso una casa como Hermès puede cambiar a todos sus artesanos y seguir siendo Hermès. Y por eso una marca que cambia de dueño puede perder su identidad aunque conserve el logo.",
+   "idea": "Lo que hace que algo siga siendo lo mismo no siempre son sus piezas, sino lo que las une.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_trireme_Olympias_on_23_February_2019.jpg?width=900",
+    "alt": "Réplica de un barco de guerra griego con remos sobre el agua",
+    "pie": "La Olympias, réplica moderna de una trirreme ateniense: un barco de madera que también ha necesitado cambiar piezas.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Wikipedia: Paradoja de Teseo (con el pasaje de Plutarco, Vida de Teseo 23.1)",
+    "url": "https://es.wikipedia.org/wiki/Paradoja_de_Teseo"
+   },
+   "wiki": "Paradoja de Teseo",
+   "claves": [
+    {
+     "nombre": "Plutarco",
+     "quien": "Historiador y biógrafo griego (c. 46–c. 120); contó la historia del barco en su Vida de Teseo.",
+     "wiki": "Plutarco"
+    },
+    {
+     "nombre": "Identidad (filosofía)",
+     "quien": "La pregunta de qué hace que algo siga siendo lo mismo a través del tiempo.",
+     "wiki": "Identidad (filosofía)"
+    },
+    {
+     "nombre": "Heráclito",
+     "quien": "Filósofo griego del siglo VI–V a. C., famoso por la idea de que todo fluye.",
+     "wiki": "Heráclito"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué giro le añadió Hobbes a la paradoja del barco de Teseo?",
+    "respuesta": "Que alguien armara otro barco con las tablas viejas: entonces hay dos barcos y hay que decidir cuál es el original."
+   }
+  },
+  {
+   "materia": "Oficios del lujo y estilo",
+   "pilar": "gusto",
+   "formato": "comoFunciona",
+   "titulo": "Cachemira: cómo saber si un suéter vale lo que cuesta",
+   "contexto": "Dos suéteres dicen «100% cachemira». Uno cuesta 800 pesos y el otro, 8,000. Los dos pueden ser legales. ¿Dónde está la diferencia?\n\nLa [[cachemira|Fibra muy fina del subpelo de ciertas cabras de Asia central, que crece en invierno para protegerlas del frío.]] no es la lana exterior de la cabra, sino el vellón fino que crece debajo para el invierno. Se obtiene peinando o esquilando al animal en primavera. Según la Wikipedia, cada cabra da unos 150 gramos al año. China produce unas 10,000 toneladas y Mongolia es el segundo productor.",
+   "pregunta": "En Estados Unidos, ¿qué tiene que cumplir una prenda para llamarse legalmente «cachemira»?",
+   "opciones": [
+    "Que la fibra venga de la región de Cachemira",
+    "Que el diámetro promedio de la fibra no pase de 19 micras",
+    "Que el hilo tenga al menos dos cabos"
+   ],
+   "correcta": 1,
+   "revelacion": "La regla federal estadounidense (16 CFR 300.19) define la cachemira por su finura: el diámetro promedio no puede pasar de 19 [[micras|Una micra es la milésima parte de un milímetro; un cabello humano mide unas 70.]], y no más de 3% del peso puede ser de fibras de más de 30 micras. No importa de qué país venga.\n\nEsa regla marca el piso, no la calidad. Dentro del rango legal, la diferencia está en dos cosas. La finura: una fibra de 14 o 15 micras se siente mucho más suave que una de 18.5. Y la longitud: las fibras largas se hilan más firmes; las cortas dejan puntas sueltas que, con el roce, forman bolitas.\n\nCómo reconocerla en la tienda: estira un poco el tejido y suéltalo; debe recuperar la forma. Míralo contra la luz: un tejido denso no deja ver a través. Y desconfía de un precio muy bajo: la fibra cara no puede salir barata.",
+   "idea": "La etiqueta dice qué es; el tacto, la densidad y el precio dicen qué tan bueno es.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shawl_makers_in_Kashmir_(1867).jpg?width=900",
+    "alt": "Grabado antiguo de artesanos tejiendo chales en un taller",
+    "pie": "Tejedores de chales en Cachemira (1867): de esta región tomó su nombre la fibra.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Legal Information Institute (Cornell): 16 CFR § 300.19, uso de los términos «mohair» y «cashmere»",
+    "url": "https://www.law.cornell.edu/cfr/text/16/300.19"
+   },
+   "wiki": "Cachemira (fibra)",
+   "claves": [
+    {
+     "nombre": "Mongolia",
+     "quien": "Segundo productor mundial de cachemira, después de China.",
+     "wiki": "Mongolia"
+    },
+    {
+     "nombre": "Lana",
+     "quien": "Fibra animal con la que se compara la cachemira; la de oveja merino fina ronda 18–20 micras.",
+     "wiki": "Lana"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Cuál es el límite de finura para llamar «cachemira» a una fibra en EE. UU.?",
+    "respuesta": "Un diámetro promedio de 19 micras o menos, con no más de 3% de fibras de más de 30 micras."
+   }
+  },
+  {
+   "materia": "Productos digitales escalables",
+   "pilar": "patrimonio",
+   "formato": "elCaso",
+   "titulo": "Figma: el editor en el navegador que Adobe quiso comprar por 20,000 millones",
+   "contexto": "En 2011, dos estudiantes de la Universidad Brown, **Dylan Field** y **Evan Wallace**, tuvieron una idea. Querían que diseñar una pantalla fuera tan fácil de compartir como un documento de Google: sin instalar nada, en el navegador, con varias personas editando a la vez.\n\nDesde 2012 construyeron **Figma**. Lo regalaron a diseñadores individuales y cobraron a los equipos y a las empresas. Es el modelo [[freemium|Ofrecer gratis la versión básica de un producto y cobrar por las funciones avanzadas o el uso en equipo.]]: cada usuario gratis que invita a su jefe o a un cliente es un vendedor que no cuesta nada.\n\nEl 15 de septiembre de 2022, Adobe, dueña de Photoshop, anunció que compraría Figma por unos 20,000 millones de dólares.",
+   "pregunta": "¿Qué pasó con esa compra?",
+   "opciones": [
+    "Se cerró y Figma pasó a formar parte de Creative Cloud",
+    "Se cayó por los reguladores, y Adobe le pagó a Figma 1,000 millones de dólares",
+    "Figma la rechazó para salir a bolsa ese mismo año"
+   ],
+   "correcta": 1,
+   "revelacion": "El 18 de diciembre de 2023, Adobe y Figma cancelaron el acuerdo. La Comisión Europea y la autoridad de competencia del Reino Unido (CMA) veían que Adobe compraba a su rival más peligroso. Por contrato, Adobe tuvo que pagar a Figma una penalización de 1,000 millones de dólares.\n\nLa lección económica está en el precio. ¿Por qué valía tanto una empresa que regalaba su producto? Porque su [[costo marginal|Lo que cuesta producir o atender a un cliente adicional; en software en la nube es casi cero.]] es casi cero y porque cada equipo que adopta Figma arrastra a otros: diseñadores, programadores, clientes. El navegador eliminó la fricción de instalar; el trabajo simultáneo la volvió adictiva.\n\nPara un emprendedor, la idea transferible no es «haz software». Es esta: si tu producto mejora cuando más gente lo usa junta, regalar la entrada puede ser tu mejor canal de ventas. Pero solo funciona si alguien, el equipo o la empresa, termina pagando.",
+   "idea": "Regala la puerta de entrada solo si sabes quién pagará la casa.",
+   "fuente": {
+    "nombre": "Fortune (Bloomberg): Adobe to pay Figma a $1B breakup fee after European regulators scuttle proposed merger",
+    "url": "https://fortune.com/2023/12/18/adobe-figma-breakup-european-regulators-merger/"
+   },
+   "wiki": "Figma (software)",
+   "claves": [
+    {
+     "nombre": "Freemium",
+     "quien": "El modelo de Figma: gratis para individuos, de pago para equipos y empresas.",
+     "wiki": "Freemium"
+    },
+    {
+     "nombre": "Software como servicio",
+     "quien": "Programas que se usan por internet con suscripción, sin instalarse; Figma funciona así.",
+     "wiki": "Software como servicio"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Por qué se canceló la compra de Figma por Adobe y cuánto le costó a Adobe?",
+    "respuesta": "Por la oposición de la Comisión Europea y la CMA británica; Adobe pagó 1,000 millones de dólares de penalización (diciembre de 2023)."
+   }
+  }
+ ],
+ "hechos": [
+  {
+   "materia": "Mente y decisiones",
+   "pilar": "mente",
+   "epoca": "1935",
+   "titulo": "No puedes dejar de leer aunque lo intentes",
+   "dato": "Si la palabra ROJO está escrita con tinta azul, tardas más en decir «azul» que si ves un simple cuadro azul. Lo midió John Ridley Stroop en 1935, y casi cien años después el efecto sigue apareciendo.",
+   "explicacion": "Leer es un proceso tan automático en un adulto que no se puede apagar. Cuando la palabra y el color se contradicen, el cerebro tiene que frenar la lectura para nombrar el color, y ese freno cuesta tiempo y errores. Stroop lo publicó en el *Journal of Experimental Psychology*, en un artículo sobre la [[interferencia|Cuando una información estorba el procesamiento de otra que llega al mismo tiempo.]].\n\nLa prueba se volvió una de las más usadas en psicología para medir la atención y el autocontrol. La lección cotidiana: lo que ya aprendiste a hacer en automático actúa aunque no quieras. Por eso un mal hábito de lectura de datos, como mirar solo el titular, es tan difícil de corregir.",
+   "fuente": {
+    "nombre": "Wikipedia: Efecto de Stroop",
+    "url": "https://es.wikipedia.org/wiki/Efecto_de_Stroop"
+   },
+   "wiki": "Efecto de Stroop",
+   "claves": [
+    {
+     "nombre": "Teoría de la interferencia",
+     "quien": "Explica por qué una información choca con otra; el efecto Stroop es su ejemplo clásico.",
+     "wiki": "Teoría de la interferencia"
+    },
+    {
+     "nombre": "Paradigma experimental",
+     "quien": "Un diseño de experimento que se repite en muchos estudios; la prueba de Stroop es uno de los más usados.",
+     "wiki": "Paradigma experimental"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué mide el efecto Stroop?",
+    "respuesta": "El retraso al nombrar el color de la tinta cuando la palabra escrita nombra otro color: leer es automático y estorba."
+   }
+  },
+  {
+   "materia": "Disciplina y hábitos",
+   "pilar": "caracter",
+   "epoca": "Finales de la década de 1980",
+   "titulo": "La técnica Pomodoro debe su nombre a un reloj de cocina",
+   "dato": "A finales de los años ochenta, un estudiante universitario italiano, Francesco Cirillo, usó un temporizador de cocina con forma de tomate para obligarse a estudiar sin distraerse. Así nació la técnica de los «pomodoros» de 25 minutos.",
+   "explicacion": "El método es sencillo: trabajas 25 minutos en una sola tarea, descansas 5, y tras cuatro rondas tomas un descanso largo de 20 a 30 minutos. El tomate de plástico importaba: darle cuerda era un ritual de arranque, y el tic-tac recordaba que el tiempo corría.\n\nSu fuerza está en volver pequeño lo grande. Es más fácil empezar «un pomodoro» que «el informe». Y el descanso programado evita la trampa de trabajar cansado. No es magia: es una forma de convertir la atención, que se agota, en bloques medibles.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Il_pomodoro.jpg?width=900",
+    "alt": "Temporizador de cocina con forma de tomate",
+    "pie": "Un temporizador de cocina con forma de tomate, como el que dio nombre a la técnica.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Wikipedia: Técnica Pomodoro",
+    "url": "https://es.wikipedia.org/wiki/T%C3%A9cnica_Pomodoro"
+   },
+   "wiki": "Técnica Pomodoro",
+   "claves": [
+    {
+     "nombre": "Gestión del tiempo",
+     "quien": "El conjunto de métodos para organizar el trabajo; el Pomodoro es uno de los más conocidos.",
+     "wiki": "Gestión del tiempo"
+    },
+    {
+     "nombre": "Procrastinación",
+     "quien": "Aplazar lo importante; la técnica la combate haciendo pequeño el primer paso.",
+     "wiki": "Procrastinación"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Cuánto dura un «pomodoro» y de dónde viene el nombre?",
+    "respuesta": "25 minutos de trabajo; del temporizador de cocina con forma de tomate que usaba Francesco Cirillo."
+   }
+  },
+  {
+   "materia": "Deporte y aire libre",
+   "pilar": "cuerpo",
+   "epoca": "490 a. C.",
+   "titulo": "Filípides no corrió de Maratón a Atenas, sino a Esparta",
+   "dato": "Según Heródoto, el historiador más cercano a los hechos, Filípides fue un corredor enviado de Atenas a Esparta para pedir ayuda contra los persas, y llegó al día siguiente: unos 240 kilómetros. No cuenta ninguna carrera de Maratón a Atenas.",
+   "explicacion": "La escena del mensajero que llega a Atenas, grita «¡Alegraos, vencimos!» y muere apareció siglos después. Plutarco menciona a un heraldo con otros nombres, y fue Luciano, ya en el siglo II, quien le atribuyó esa carrera a Filípides.\n\nLa leyenda inspiró el maratón olímpico de 1896. La historia real es todavía más dura: dos días de carrera por montañas. Hoy existe una prueba que la recrea, el Espartatlón, de 246 kilómetros entre Atenas y Esparta. Es un buen recordatorio de que el mito más famoso no siempre es el más impresionante.",
+   "fuente": {
+    "nombre": "Heródoto, Historia 6.105 (traducción inglesa, Perseus/Perseids)",
+    "url": "https://cts.perseids.org/read/greekLit/tlg0016/tlg001/perseus-eng2/6.105.1-6.105.3"
+   },
+   "wiki": "Filípides",
+   "claves": [
+    {
+     "nombre": "Heródoto",
+     "quien": "Historiador griego del siglo V a. C.; la fuente más antigua sobre Filípides.",
+     "wiki": "Heródoto"
+    },
+    {
+     "nombre": "Batalla de Maratón",
+     "quien": "Victoria ateniense sobre los persas en 490 a. C.; el origen de la leyenda.",
+     "wiki": "Batalla de Maratón"
+    }
+   ],
+   "repaso": {
+    "pregunta": "Según Heródoto, ¿a dónde corrió Filípides?",
+    "respuesta": "De Atenas a Esparta, unos 240 km, para pedir ayuda contra los persas; la carrera Maratón-Atenas es una leyenda posterior."
+   }
+  },
+  {
+   "materia": "Arte y pintura",
+   "pilar": "cultura",
+   "epoca": "c. 1665",
+   "titulo": "La joven de la perla tenía pestañas y una cortina verde detrás",
+   "dato": "En febrero y marzo de 2018, el Mauritshuis de La Haya estudió el cuadro de Vermeer con escáneres. Descubrió pestañas diminutas que ya no se ven y que el fondo negro fue una cortina verde.",
+   "explicacion": "El verde se oscureció con los siglos por cambios químicos en la pintura, y por eso hoy vemos a la joven sobre un fondo oscuro. Los investigadores también comprobaron que la perla es una ilusión: unos toques translúcidos de blanco, sin el gancho que la colgaría de la oreja.\n\nLa lección para mirar arte antiguo: lo que vemos no es exactamente lo que el pintor pintó. El tiempo también es un autor. Y la perla demuestra el genio de Vermeer: con dos pinceladas de luz, el ojo inventa una joya entera.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Meisje_met_de_parel.jpg?width=900",
+    "alt": "Retrato de una joven con turbante azul y amarillo y un gran pendiente de perla",
+    "pie": "«La joven de la perla», de Johannes Vermeer (c. 1665), en el Mauritshuis de La Haya.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Mauritshuis: Closer to Vermeer and the Girl (comunicado, 28 de abril de 2020)",
+    "url": "https://mauritshuis.nl/en/press-releases/closer-to-vermeer-and-the-girl"
+   },
+   "wiki": "La joven de la perla",
+   "claves": [
+    {
+     "nombre": "Johannes Vermeer",
+     "quien": "Pintor holandés de Delft (1632–1675), maestro de la luz; dejó solo unas 35 obras.",
+     "wiki": "Johannes Vermeer"
+    },
+    {
+     "nombre": "Barroco",
+     "quien": "El periodo artístico del siglo XVII al que pertenece la obra.",
+     "wiki": "Barroco"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué descubrió la investigación de 2018 sobre «La joven de la perla»?",
+    "respuesta": "Que tenía pestañas, que el fondo era una cortina verde y que la perla es una ilusión sin gancho."
+   }
+  },
+  {
+   "materia": "Derecho y poder",
+   "pilar": "mundo",
+   "epoca": "2030",
+   "titulo": "México baja de 48 a 40 horas por semana, dos horas por año",
+   "dato": "La semana laboral máxima de 48 horas venía de la Constitución de 1917. Con la reforma publicada en el DOF en 2026, bajará a 46 horas el 1 de enero de 2027 y llegará a 40 horas en 2030.",
+   "explicacion": "Según NotiLaboral, la reforma constitucional al artículo 123 se publicó el 3 de marzo de 2026 y la de la Ley Federal del Trabajo, el 1 de mayo. El calendario: 46 horas en 2027, 44 en 2028, 42 en 2029 y 40 en 2030, sin poder reducir el salario. Las horas extra permitidas suben de 9 a 12 por semana, y desde 2027 se exige registro electrónico de la jornada.\n\nPara un emprendedor, el cambio es gradual pero real: cada año la misma plantilla da menos horas por el mismo sueldo. Las empresas que se anticipen con turnos y procesos sufrirán menos que las que esperen a 2030. Es el mayor cambio a la jornada en más de un siglo.",
+   "fuente": {
+    "nombre": "NotiLaboral: Jornada laboral en México baja a 46 horas en 2027 y a 40 en 2030",
+    "url": "https://notilaboral.com/jornada-laboral-mexico-2026/"
+   },
+   "wiki": "Reducción de la jornada de trabajo",
+   "claves": [
+    {
+     "nombre": "Jornada de ocho horas",
+     "quien": "La conquista obrera que la Constitución de 1917 incorporó en su artículo 123.",
+     "wiki": "Jornada de ocho horas"
+    },
+    {
+     "nombre": "Derecho laboral de México",
+     "quien": "El conjunto de normas que regulan el trabajo en el país, con la Ley Federal del Trabajo al centro.",
+     "wiki": "Derecho laboral de México"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Cuál es el calendario de la reducción a 40 horas en México?",
+    "respuesta": "46 horas en 2027, 44 en 2028, 42 en 2029 y 40 en 2030, sin reducir el salario."
+   }
+  },
+  {
+   "materia": "Negocios y estrategia",
+   "pilar": "patrimonio",
+   "epoca": "1956",
+   "titulo": "El mueble en caja de IKEA nació de una mesa que no cabía en un coche",
+   "dato": "En 1956, el dibujante Gillis Lundgren no lograba meter una mesa en su auto. Le quitó las patas. Esa mesa, la Lövet, fue el primer producto que IKEA vendió desmontado en una caja plana.",
+   "explicacion": "Lundgren llevó la idea a Ingvar Kamprad, el fundador. Según Guinness World Records, el invento ocurrió en Älmhult, al sur de Suecia. El mueble plano cambió la economía del negocio: ocupa menos espacio en bodegas y camiones, se daña menos y el cliente se lo lleva a casa el mismo día. El montaje, que antes pagaba la fábrica, lo hace el comprador.\n\nLa lección estratégica: a veces la ventaja no está en el producto, sino en cómo viaja. IKEA convirtió un problema de logística en un modelo de precios bajos. En 2013 relanzó la mesa con el nombre de Lövbacken.",
+   "fuente": {
+    "nombre": "Guinness World Records: First flatpack furniture",
+    "url": "https://www.guinnessworldrecords.com/world-records/107974-first-flatpack-furniture"
+   },
+   "profundizar": {
+    "titulo": "Dezeen: IKEA relanza la mesa que inició el mueble en caja (2013, en inglés)",
+    "url": "https://www.dezeen.com/2013/07/22/ikea-revives-three-legged-diy-side-table/"
+   },
+   "wiki": "IKEA",
+   "claves": [
+    {
+     "nombre": "Ingvar Kamprad",
+     "quien": "Fundador de IKEA; las letras I y K del nombre son sus iniciales.",
+     "wiki": "Ingvar Kamprad"
+    },
+    {
+     "nombre": "Logística",
+     "quien": "La gestión de cómo se mueven y almacenan los productos: el terreno donde IKEA ganó su ventaja.",
+     "wiki": "Logística"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Cómo nació el mueble en caja plana de IKEA?",
+    "respuesta": "En 1956, Gillis Lundgren le quitó las patas a la mesa Lövet para meterla en su auto; fue el primer producto vendido desmontado."
+   }
+  },
+  {
+   "materia": "El cosmos",
+   "pilar": "futuro",
+   "epoca": "2027",
+   "titulo": "El 2 de agosto de 2027 habrá el eclipse total más largo visto desde tierra en 123 años",
+   "dato": "La Luna tapará por completo al Sol durante hasta 6 minutos y 23 segundos cerca de Luxor, Egipto. Ningún eclipse total visto desde tierra durará tanto entre 1991 y 2114.",
+   "explicacion": "La sombra cruzará el sur de España, el norte de Marruecos, Argelia, Túnez, Libia, Egipto, Arabia Saudita y Yemen. Dura tanto por una coincidencia: la Tierra estará cerca de su punto más lejano del Sol, que se ve un poco más chico, y la Luna cerca de su punto más cercano a la Tierra, que se ve más grande.\n\nLuxor tendrá unos 6 minutos y 19 segundos de oscuridad sobre los templos de Karnak. En México no se verá. Es un buen pretexto para un viaje: la mayoría de los eclipses totales duran menos de tres minutos.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Total_Solar_Eclipse_8-21-17.jpg?width=900",
+    "alt": "El Sol completamente tapado por la Luna, con la corona blanca alrededor",
+    "pie": "Eclipse total del 21 de agosto de 2017, visto en Estados Unidos.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Space.com: Total solar eclipse 2027, everything you need to know",
+    "url": "https://www.space.com/total-solar-eclipse-2027-everything-you-need-to-know-where-when-to-see"
+   },
+   "wiki": "Eclipse solar",
+   "claves": [
+    {
+     "nombre": "Corona solar",
+     "quien": "La atmósfera exterior del Sol, que solo se ve a simple vista durante un eclipse total.",
+     "wiki": "Corona solar"
+    },
+    {
+     "nombre": "Luxor",
+     "quien": "Ciudad egipcia sobre la antigua Tebas, cerca del punto de máxima duración.",
+     "wiki": "Luxor"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Cuánto durará como máximo el eclipse total del 2 de agosto de 2027 y dónde?",
+    "respuesta": "Hasta 6 minutos y 23 segundos, cerca de Luxor, Egipto."
+   }
+  },
+  {
+   "materia": "Gastronomía, vino y destilados",
+   "pilar": "gusto",
+   "epoca": "1847",
+   "titulo": "Durante 3,000 años, el chocolate solo se bebía",
+   "dato": "De los pueblos de Mesoamérica a las cortes europeas, el chocolate fue una bebida. La primera barra para morder se fabricó en 1847, en Bristol, Inglaterra, en la fábrica de J. S. Fry & Sons.",
+   "explicacion": "El paso clave fue separar la grasa del cacao. En 1828, el holandés Coenraad van Houten patentó una prensa que extraía la manteca de cacao y dejaba un polvo. Fry mezcló cacao, azúcar y manteca extra hasta lograr una pasta que se podía moldear y que endurecía al enfriarse.\n\nEs decir: la tableta es un invento industrial de apenas 179 años sobre un alimento de miles de años. Cuando una marca premium vende «chocolate para beber» a la mexicana, no está innovando: está volviendo al origen. Y eso, bien contado, también vende.",
+   "fuente": {
+    "nombre": "Bristol Museums: Fry's chocolate",
+    "url": "https://museums.bristol.gov.uk/narratives.php?irn=13619"
+   },
+   "wiki": "Tableta de chocolate",
+   "claves": [
+    {
+     "nombre": "Historia del chocolate",
+     "quien": "De la bebida de cacao mesoamericana a la industria moderna.",
+     "wiki": "Historia del chocolate"
+    },
+    {
+     "nombre": "Van Houten",
+     "quien": "La empresa holandesa cuya prensa permitió separar la manteca de cacao.",
+     "wiki": "Van Houten (chocolate)"
+    },
+    {
+     "nombre": "Proceso holandés",
+     "quien": "Tratamiento alcalino del cacao, otro invento de Van Houten, que suaviza su sabor.",
+     "wiki": "Proceso holandés"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Cuándo y dónde se hizo la primera barra de chocolate sólido?",
+    "respuesta": "En 1847, en Bristol, por J. S. Fry & Sons."
+   }
+  }
+ ],
+ "lectura": {
+  "libro": "La Odisea",
+  "autor": "Homero",
+  "capitulo": {
+   "numero": 2,
+   "total": 6,
+   "titulo": "Odiseo deja a Calipso y llega a la tierra de los feacios"
+  },
+  "minutos": 9,
+  "imagen": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lastman_Odysseus_and_Nausica%C3%A4.jpg?width=900",
+   "alt": "Pintura barroca de un hombre que sale de entre los arbustos frente a un grupo de jóvenes asustadas junto a un río",
+   "pie": "«Odiseo y Nausícaa», de Pieter Lastman (1619).",
+   "credito": "Wikimedia Commons"
+  },
+  "secciones": [
+   {
+    "tipo": "texto",
+    "texto": "¿Qué harías si una diosa te ofreciera vivir para siempre, joven y sin dolor, a cambio de no volver nunca a tu casa?\n\nOdiseo lleva siete años con esa oferta sobre la mesa. Vive en [[Ogigia|La isla remota donde vive la ninfa Calipso; Homero la sitúa en el «ombligo del mar».]], la isla de la ninfa **Calipso**. Tiene comida, una cueva perfumada con cedro, viñas y fuentes. Y cada tarde se sienta en la playa a llorar mirando el mar.\n\nEn el capítulo anterior conocimos a su hijo, Telémaco. Hoy, en los cantos V a VIII, por fin aparece el héroe. Y lo primero que vemos de él no es su fuerza: es su nostalgia."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "La orden de Zeus"
+   },
+   {
+    "tipo": "texto",
+    "texto": "En el Olimpo, Atenea vuelve a quejarse: Odiseo sufre y los dioses no hacen nada. Zeus cede y envía a **Hermes**, el mensajero, a Ogigia. Calipso tiene que dejarlo ir.\n\nLa ninfa obedece, pero no se calla. Acusa a los dioses de ser celosos: a ellos se les permite amar a quien quieran, pero no toleran que una diosa se una a un mortal. Es una de las primeras protestas contra un doble estándar en la literatura.\n\nLuego va a la playa y le dice a Odiseo que construya una balsa. Él desconfía: ¿y si es una trampa? Ella jura que no. Esa noche le hace la última oferta: quédate y serás inmortal. Odiseo responde con una cortesía perfecta:"
+   },
+   {
+    "tipo": "cita",
+    "texto": "Diosa venerable, no te enojes conmigo por esto. Sé muy bien que la prudente Penélope es inferior a ti en belleza y estatura. Pero aun así quiero y anhelo cada día volver a casa y ver el día de mi regreso.",
+    "fuente": "Odisea, canto V, versos 215–220"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Fíjate en lo que hace. No dice que Penélope sea mejor. Concede todo lo que es cierto: Calipso es más hermosa, es inmortal. Y aun así elige su casa. Su argumento no es de comparación, es de pertenencia. Elegimos lo nuestro no porque sea perfecto, sino porque es nuestro.\n\nRechazar la inmortalidad es la decisión más radical del poema. Odiseo prefiere una vida humana, con vejez y muerte, pero con nombre, esposa, hijo y lugar. Sin eso, la eternidad le parece una cárcel bonita."
+   },
+   {
+    "tipo": "pregunta",
+    "pregunta": "¿Por qué Calipso deja ir a Odiseo después de siete años?",
+    "opciones": [
+     "Porque se cansó de su tristeza",
+     "Porque Zeus le envía a Hermes con la orden de liberarlo",
+     "Porque Odiseo la engaña con una promesa falsa"
+    ],
+    "correcta": 1,
+    "explicacion": "Atenea convence a Zeus, que manda a Hermes. Calipso obedece, aunque protesta por la injusticia de los dioses."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "La tormenta"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Odiseo corta veinte árboles y construye una balsa en cuatro días. Al quinto zarpa. Navega diecisiete días guiándose por las estrellas, como le enseñó Calipso. Al día dieciocho ve tierra.\n\nEntonces lo descubre **Poseidón**, que vuelve de un banquete. El dios del mar sigue furioso porque Odiseo cegó a su hijo, el cíclope. Levanta una tormenta enorme. Odiseo, empapado y desesperado, dice algo terrible: que ojalá hubiera muerto en Troya."
+   },
+   {
+    "tipo": "cita",
+    "texto": "Tres y cuatro veces dichosos los dánaos que murieron en la ancha Troya. Ojalá yo hubiera muerto entonces: habría tenido funerales y los aqueos cantarían mi gloria.",
+    "fuente": "Odisea, canto V, versos 306–311"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Para un griego, morir en el mar era lo peor: sin tumba, sin nombre, sin memoria. El héroe no teme a la muerte; teme al olvido.\n\nLa balsa se rompe. Una diosa del mar, [[Ino|Antigua princesa de Tebas convertida en divinidad marina, llamada Leucótea; ayuda a los náufragos.]], se le aparece como un ave y le da un velo mágico que lo mantendrá a flote. Y aquí aparece el Odiseo de siempre: no se fía ni de una diosa. Decide quedarse en la balsa mientras aguanten las tablas, y solo usar el velo cuando ya no haya otra salida. Es su estilo: agradecer la ayuda, pero no depender de ella hasta que sea necesario. Cuando una ola gigante deshace la balsa, se monta en un tronco como en un caballo, se quita la ropa pesada que le regaló Calipso y se ata el velo al pecho.\n\nOdiseo nada dos días y dos noches. Cerca de la costa, las olas lo estrellan contra las rocas y se despelleja las manos. Atenea le inspira la idea de nadar a lo largo de la orilla hasta encontrar un lugar seguro. Llega a la desembocadura de un río, besa la tierra y se duerme desnudo bajo unos arbustos, cubierto de hojas."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Nausícaa en el río"
+   },
+   {
+    "tipo": "imagen",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Salvator_Rosa_-_Odysseus_and_Nausicaa_-_WGA20052.jpg?width=900",
+    "alt": "Pintura de paisaje con un hombre que se acerca a un grupo de mujeres junto al agua",
+    "pie": "«Odiseo y Nausícaa», de Salvator Rosa (siglo XVII).",
+    "credito": "Wikimedia Commons"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Está en la isla de los [[feacios|Pueblo de marinos legendarios que vive en la isla de Esqueria; son hospitalarios y tienen barcos que navegan solos.]]. Esa noche, Atenea se le aparece en sueños a **Nausícaa**, la hija del rey, y le sugiere ir al río a lavar la ropa: pronto se casará y debe tenerla lista.\n\nNausícaa va en carro con sus criadas. Lavan, comen y juegan a la pelota. La pelota cae al agua, las jóvenes gritan y Odiseo despierta. Sale de los arbustos cubriéndose con una rama. Está sucio de sal, irreconocible. Las criadas huyen. Nausícaa se queda.\n\nAquí Odiseo muestra su talento mayor: hablar. Duda si abrazarle las rodillas, como suplicante, o hablarle de lejos. Elige la distancia, para no asustarla. La compara con una diosa, le cuenta su naufragio y le desea lo mejor que un griego podía desear:"
+   },
+   {
+    "tipo": "cita",
+    "texto": "Que los dioses te den un esposo, una casa y la concordia; porque no hay nada mejor ni más valioso que cuando un hombre y una mujer gobiernan su casa con un mismo sentir.",
+    "fuente": "Odisea, canto VI, versos 180–184"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Nausícaa le da ropa y comida, y le explica cómo llegar al palacio sin que la gente murmure al verla con un extranjero. Le aconseja algo astuto: no hablar primero con el rey **Alcínoo**, sino con la reina **Arete**. Si ella lo acoge, todo saldrá bien."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "El extranjero que llora"
+   },
+   {
+    "tipo": "texto",
+    "texto": "En el palacio, Odiseo se arrodilla ante la reina y pide ayuda para volver a casa. Alcínoo promete darle un barco. Al día siguiente hay banquete, juegos y canto. El cantor ciego, [[Demódoco|Aedo, es decir, poeta que canta acompañado de la lira, en la corte de los feacios; muchos lo ven como un retrato del propio Homero.]], canta historias de Troya. Cada vez que oye su propio nombre, Odiseo se cubre la cara con el manto y llora.\n\nEn los juegos, un joven llamado Euríalo lo provoca: parece un comerciante, no un atleta. Odiseo responde con una lección y luego con un disco lanzado más lejos que nadie. Su lección es de las más sabias del poema: los dioses no dan a nadie todos los dones. Uno es poco agraciado, pero habla con tal gracia que todos lo miran como a un dios; otro es bello, pero sus palabras no tienen encanto."
+   },
+   {
+    "tipo": "pregunta",
+    "pregunta": "¿Qué hace llorar a Odiseo en el banquete de los feacios?",
+    "opciones": [
+     "El insulto de Euríalo durante los juegos",
+     "Los cantos de Demódoco sobre la guerra de Troya, en los que aparece él mismo",
+     "La despedida de Nausícaa"
+    ],
+    "correcta": 1,
+    "explicacion": "Al oír su propia historia contada por otro, Odiseo no puede contenerse. Alcínoo lo nota y le pide, por fin, que diga quién es."
+   },
+   {
+    "tipo": "nota",
+    "titulo": "Una escena que inventa la literatura",
+    "texto": "Un hombre escucha a un poeta cantar su propia vida y llora como si fuera la de otro. Es quizá la primera vez que la literatura se mira a sí misma. Al final del canto VIII, Alcínoo le pregunta su nombre. En el siguiente capítulo, Odiseo responderá y contará él mismo sus aventuras."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Estos cuatro cantos son un estudio sobre cómo se gana la confianza de extraños. Odiseo llega sin nada: sin barco, sin ropa, sin nombre. Lo único que conserva es su inteligencia y su forma de hablar. Con eso consigue ropa de una princesa, un lugar en la mesa de un rey y un barco para volver.\n\nEs una lección que sirve igual en una negociación que en una primera reunión: cuando no tienes con qué impresionar, tu manera de presentarte es tu capital."
+   }
+  ],
+  "paraLlevar": [
+   "Elegimos lo nuestro no porque sea perfecto, sino porque es nuestro.",
+   "Cuando no tienes con qué impresionar, tu manera de hablar es tu capital.",
+   "Nadie tiene todos los dones: conoce el tuyo y úsalo bien."
+  ],
+  "repaso": [
+   {
+    "pregunta": "¿Qué le ofrece Calipso a Odiseo y qué responde él?",
+    "respuesta": "La inmortalidad si se queda; él la rechaza porque anhela volver a casa con Penélope."
+   },
+   {
+    "pregunta": "¿Por qué Nausícaa le aconseja a Odiseo hablar primero con la reina Arete?",
+    "respuesta": "Porque si la reina lo acoge, conseguirá la ayuda para volver a su patria."
+   }
+  ],
+  "proximo": "La Odisea (Homero) · Capítulo 3: El cíclope y el hombre que se llamó Nadie",
+  "fuentes": [
+   {
+    "nombre": "Proyecto Gutenberg: The Odyssey, trad. de Samuel Butler (1900)",
+    "url": "https://www.gutenberg.org/ebooks/1727"
+   },
+   {
+    "nombre": "Wikipedia: Feacios",
+    "url": "https://es.wikipedia.org/wiki/Feacios"
+   },
+   {
+    "nombre": "Wikipedia: Calipso",
+    "url": "https://es.wikipedia.org/wiki/Calipso"
+   }
+  ],
+  "nota": "Citas traducidas por AUXO a partir del texto griego de la Odisea (dominio público), con la traducción inglesa de Samuel Butler (1900, Proyecto Gutenberg) como referencia."
+ },
+ "palabra": {
+  "palabra": "Ecuménico",
+  "categoria": "Adjetivo",
+  "pronunciacion": "e-cu-MÉ-ni-co",
+  "definicion": "Universal, que se extiende a todo el orbe. En religión, lo que reúne o busca unir a distintas iglesias cristianas; se dice de los grandes concilios de toda la Iglesia.",
+  "origen": "Del latín tardío *oecumenicus*, y este del griego *oikoumenikós*, de *oikouménē*, «la tierra habitada». El primer concilio llamado ecuménico fue el de Nicea, en 325, convocado por el propio Constantino doce años después de Milán.",
+  "ejemplo": "La feria reunió a productores de vino, mezcal y tequila con un espíritu casi ecuménico: nadie vino a pelear, todos vinieron a aprender.",
+  "repaso": {
+   "pregunta": "¿De qué palabra griega viene «ecuménico» y qué significaba?",
+   "respuesta": "De *oikouménē*, «la tierra habitada»: por eso significa universal."
+  }
+ },
+ "frances": {
+  "frase": "Il ne faut pas mettre tous ses œufs dans le même panier.",
+  "traduccion": "«No hay que poner todos los huevos en la misma canasta.»",
+  "pronunciacion": "il ne fo pa METR tu se-SÖ dan le mem pa-NIÉ",
+  "uso": "Negocios y finanzas. Se usa para recomendar diversificar: clientes, proveedores, canales de venta o inversiones. En una junta suena natural y nada cursi. Ojo: «œufs» en plural se pronuncia «ö», sin la f final.",
+  "variante": "Más corta: « Ne mets pas tous tes œufs dans le même panier » (tuteando).",
+  "repaso": {
+   "pregunta": "¿Cómo dices en francés «no hay que poner todos los huevos en la misma canasta»?",
+   "respuesta": "« Il ne faut pas mettre tous ses œufs dans le même panier. »"
+  }
+ },
+ "microexamen": [
+  {
+   "origen": "historia",
+   "pregunta": "¿Qué cambió en 380 con el edicto de Tesalónica?",
+   "opciones": [
+    "Se puso fin a la Gran Persecución",
+    "El cristianismo niceno se volvió la religión oficial del Imperio",
+    "Se dio libertad de culto a todas las religiones"
+   ],
+   "correcta": 1,
+   "explicacion": "La persecución terminó legalmente en 311 y la libertad de culto llegó en 313. La religión oficial fue obra de Teodosio y sus coemperadores en 380."
+  },
+  {
+   "origen": "noticias",
+   "pregunta": "¿A cuánto elevó Banxico su pronóstico de crecimiento para 2026?",
+   "opciones": [
+    "1.9%",
+    "1.5%",
+    "2.5%"
+   ],
+   "correcta": 0,
+   "explicacion": "Lo subió de 1.5% a 1.9% por un tercer trimestre mejor de lo esperado, aunque ve los riesgos sesgados a la baja."
+  },
+  {
+   "origen": "hechos",
+   "pregunta": "¿A dónde corrió Filípides según Heródoto?",
+   "opciones": [
+    "De Maratón a Atenas",
+    "De Atenas a Olimpia",
+    "De Atenas a Esparta"
+   ],
+   "correcta": 2,
+   "explicacion": "Heródoto cuenta que corrió de Atenas a Esparta para pedir ayuda. La carrera de Maratón a Atenas es una leyenda posterior."
+  }
+ ],
+ "libro": null,
+ "proximo": "622: la Hégira, el viaje que inicia el calendario islámico"
+}
