@@ -1,7 +1,43 @@
 {
- "actualizado": "2026-11-29",
+ "actualizado": "2026-11-30",
  "materias": {
   "Arquitectura y diseño": [
+   {
+    "materia": "Arquitectura y diseño",
+    "pilar": "cultura",
+    "epoca": "1818",
+    "titulo": "Las torres de la Catedral de Guadalajara son las terceras",
+    "dato": "Las torres que hoy son símbolo de Guadalajara no son las originales. Un terremoto las derribó en 1818, las que las reemplazaron cayeron en otro sismo en 1849, y las actuales se terminaron en 1854.",
+    "explicacion": "El temblor de la madrugada del 31 de mayo de 1818 tiró las torres y la cúpula de la catedral. Tras la segunda caída, el obispo Diego Aranda encargó unas nuevas al arquitecto tapatío Manuel Gómez Ibarra. Se construyeron de 1851 a 1854, según el catálogo del INAH.\n\nGómez Ibarra usó [[piedra pómez|Roca volcánica muy porosa y ligera.]] para aligerarlas: menos peso arriba significa menos fuerza en un sismo. Por eso su silueta de agujas es tan distinta del resto del edificio, de los siglos XVI y XVII. Siguieron sufriendo daños en sismos como los de 1932, 1957 y 1985, y se restauraron en 1993.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Catedral_metropolitana_de_Guadalajara_01.jpg?width=900",
+     "alt": "Fachada de la catedral de Guadalajara con dos torres de agujas amarillas y azules",
+     "pie": "La Catedral de Guadalajara y sus torres de 1854.",
+     "credito": "Wikimedia Commons"
+    },
+    "fuente": {
+     "nombre": "INAH, Catálogo Nacional de Monumentos Históricos: Catedral de Guadalajara",
+     "url": "https://catalogonacionalmhi.inah.gob.mx/consulta_publica/generarPdfDetallePublico/26839"
+    },
+    "wiki": "Catedral metropolitana de Guadalajara",
+    "claves": [
+     {
+      "nombre": "Sagrario Metropolitano de Guadalajara",
+      "quien": "Templo anexo a la catedral, en la misma manzana del centro histórico.",
+      "wiki": "Sagrario Metropolitano de Guadalajara"
+     },
+     {
+      "nombre": "Guadalajara",
+      "quien": "La ciudad cuya imagen más reconocible son estas torres.",
+      "wiki": "Guadalajara"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Por qué se usó piedra pómez en las torres actuales de la catedral?",
+     "respuesta": "Para aligerarlas y reducir el riesgo en los sismos, después de que las anteriores cayeran en 1818 y 1849."
+    },
+    "fecha": "2026-11-30"
+   },
    {
     "claves": [
      {
@@ -111,23 +147,6 @@
   ],
   "Arte y pintura": [
    {
-    "materia": "Arte y pintura",
-    "pilar": "cultura",
-    "epoca": "c. 1665",
-    "titulo": "La joven de la perla tenía pestañas y una cortina verde detrás",
-    "dato": "En febrero y marzo de 2018, el Mauritshuis de La Haya estudió el cuadro de Vermeer con escáneres. Descubrió pestañas diminutas que ya no se ven y que el fondo negro fue una cortina verde.",
-    "explicacion": "El verde se oscureció con los siglos por cambios químicos en la pintura, y por eso hoy vemos a la joven sobre un fondo oscuro. Los investigadores también comprobaron que la perla es una ilusión: unos toques translúcidos de blanco, sin el gancho que la colgaría de la oreja.\n\nLa lección para mirar arte antiguo: lo que vemos no es exactamente lo que el pintor pintó. El tiempo también es un autor. Y la perla demuestra el genio de Vermeer: con dos pinceladas de luz, el ojo inventa una joya entera.",
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Meisje_met_de_parel.jpg?width=900",
-     "alt": "Retrato de una joven con turbante azul y amarillo y un gran pendiente de perla",
-     "pie": "«La joven de la perla», de Johannes Vermeer (c. 1665), en el Mauritshuis de La Haya.",
-     "credito": "Wikimedia Commons"
-    },
-    "fuente": {
-     "nombre": "Mauritshuis: Closer to Vermeer and the Girl (comunicado, 28 de abril de 2020)",
-     "url": "https://mauritshuis.nl/en/press-releases/closer-to-vermeer-and-the-girl"
-    },
-    "wiki": "La joven de la perla",
     "claves": [
      {
       "nombre": "Johannes Vermeer",
@@ -140,11 +159,28 @@
       "wiki": "Barroco"
      }
     ],
+    "dato": "En febrero y marzo de 2018, el Mauritshuis de La Haya estudió el cuadro de Vermeer con escáneres. Descubrió pestañas diminutas que ya no se ven y que el fondo negro fue una cortina verde.",
+    "epoca": "c. 1665",
+    "explicacion": "El verde se oscureció con los siglos por cambios químicos en la pintura, y por eso hoy vemos a la joven sobre un fondo oscuro. Los investigadores también comprobaron que la perla es una ilusión: unos toques translúcidos de blanco, sin el gancho que la colgaría de la oreja.\n\nLa lección para mirar arte antiguo: lo que vemos no es exactamente lo que el pintor pintó. El tiempo también es un autor. Y la perla demuestra el genio de Vermeer: con dos pinceladas de luz, el ojo inventa una joya entera.",
+    "fecha": "2026-11-29",
+    "fuente": {
+     "nombre": "Mauritshuis: Closer to Vermeer and the Girl (comunicado, 28 de abril de 2020)",
+     "url": "https://mauritshuis.nl/en/press-releases/closer-to-vermeer-and-the-girl"
+    },
+    "imagen": {
+     "alt": "Retrato de una joven con turbante azul y amarillo y un gran pendiente de perla",
+     "credito": "Wikimedia Commons",
+     "pie": "«La joven de la perla», de Johannes Vermeer (c. 1665), en el Mauritshuis de La Haya.",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Meisje_met_de_parel.jpg?width=900"
+    },
+    "materia": "Arte y pintura",
+    "pilar": "cultura",
     "repaso": {
      "pregunta": "¿Qué descubrió la investigación de 2018 sobre «La joven de la perla»?",
      "respuesta": "Que tenía pestañas, que el fondo era una cortina verde y que la perla es una ilusión sin gancho."
     },
-    "fecha": "2026-11-29"
+    "titulo": "La joven de la perla tenía pestañas y una cortina verde detrás",
+    "wiki": "La joven de la perla"
    },
    {
     "claves": [
@@ -757,17 +793,6 @@
   ],
   "Deporte y aire libre": [
    {
-    "materia": "Deporte y aire libre",
-    "pilar": "cuerpo",
-    "epoca": "490 a. C.",
-    "titulo": "Filípides no corrió de Maratón a Atenas, sino a Esparta",
-    "dato": "Según Heródoto, el historiador más cercano a los hechos, Filípides fue un corredor enviado de Atenas a Esparta para pedir ayuda contra los persas, y llegó al día siguiente: unos 240 kilómetros. No cuenta ninguna carrera de Maratón a Atenas.",
-    "explicacion": "La escena del mensajero que llega a Atenas, grita «¡Alegraos, vencimos!» y muere apareció siglos después. Plutarco menciona a un heraldo con otros nombres, y fue Luciano, ya en el siglo II, quien le atribuyó esa carrera a Filípides.\n\nLa leyenda inspiró el maratón olímpico de 1896. La historia real es todavía más dura: dos días de carrera por montañas. Hoy existe una prueba que la recrea, el Espartatlón, de 246 kilómetros entre Atenas y Esparta. Es un buen recordatorio de que el mito más famoso no siempre es el más impresionante.",
-    "fuente": {
-     "nombre": "Heródoto, Historia 6.105 (traducción inglesa, Perseus/Perseids)",
-     "url": "https://cts.perseids.org/read/greekLit/tlg0016/tlg001/perseus-eng2/6.105.1-6.105.3"
-    },
-    "wiki": "Filípides",
     "claves": [
      {
       "nombre": "Heródoto",
@@ -780,11 +805,22 @@
       "wiki": "Batalla de Maratón"
      }
     ],
+    "dato": "Según Heródoto, el historiador más cercano a los hechos, Filípides fue un corredor enviado de Atenas a Esparta para pedir ayuda contra los persas, y llegó al día siguiente: unos 240 kilómetros. No cuenta ninguna carrera de Maratón a Atenas.",
+    "epoca": "490 a. C.",
+    "explicacion": "La escena del mensajero que llega a Atenas, grita «¡Alegraos, vencimos!» y muere apareció siglos después. Plutarco menciona a un heraldo con otros nombres, y fue Luciano, ya en el siglo II, quien le atribuyó esa carrera a Filípides.\n\nLa leyenda inspiró el maratón olímpico de 1896. La historia real es todavía más dura: dos días de carrera por montañas. Hoy existe una prueba que la recrea, el Espartatlón, de 246 kilómetros entre Atenas y Esparta. Es un buen recordatorio de que el mito más famoso no siempre es el más impresionante.",
+    "fecha": "2026-11-29",
+    "fuente": {
+     "nombre": "Heródoto, Historia 6.105 (traducción inglesa, Perseus/Perseids)",
+     "url": "https://cts.perseids.org/read/greekLit/tlg0016/tlg001/perseus-eng2/6.105.1-6.105.3"
+    },
+    "materia": "Deporte y aire libre",
+    "pilar": "cuerpo",
     "repaso": {
      "pregunta": "Según Heródoto, ¿a dónde corrió Filípides?",
      "respuesta": "De Atenas a Esparta, unos 240 km, para pedir ayuda contra los persas; la carrera Maratón-Atenas es una leyenda posterior."
     },
-    "fecha": "2026-11-29"
+    "titulo": "Filípides no corrió de Maratón a Atenas, sino a Esparta",
+    "wiki": "Filípides"
    },
    {
     "claves": [
@@ -932,17 +968,6 @@
   ],
   "Derecho y poder": [
    {
-    "materia": "Derecho y poder",
-    "pilar": "mundo",
-    "epoca": "2030",
-    "titulo": "México baja de 48 a 40 horas por semana, dos horas por año",
-    "dato": "La semana laboral máxima de 48 horas venía de la Constitución de 1917. Con la reforma publicada en el DOF en 2026, bajará a 46 horas el 1 de enero de 2027 y llegará a 40 horas en 2030.",
-    "explicacion": "Según NotiLaboral, la reforma constitucional al artículo 123 se publicó el 3 de marzo de 2026 y la de la Ley Federal del Trabajo, el 1 de mayo. El calendario: 46 horas en 2027, 44 en 2028, 42 en 2029 y 40 en 2030, sin poder reducir el salario. Las horas extra permitidas suben de 9 a 12 por semana, y desde 2027 se exige registro electrónico de la jornada.\n\nPara un emprendedor, el cambio es gradual pero real: cada año la misma plantilla da menos horas por el mismo sueldo. Las empresas que se anticipen con turnos y procesos sufrirán menos que las que esperen a 2030. Es el mayor cambio a la jornada en más de un siglo.",
-    "fuente": {
-     "nombre": "NotiLaboral: Jornada laboral en México baja a 46 horas en 2027 y a 40 en 2030",
-     "url": "https://notilaboral.com/jornada-laboral-mexico-2026/"
-    },
-    "wiki": "Reducción de la jornada de trabajo",
     "claves": [
      {
       "nombre": "Jornada de ocho horas",
@@ -955,11 +980,22 @@
       "wiki": "Derecho laboral de México"
      }
     ],
+    "dato": "La semana laboral máxima de 48 horas venía de la Constitución de 1917. Con la reforma publicada en el DOF en 2026, bajará a 46 horas el 1 de enero de 2027 y llegará a 40 horas en 2030.",
+    "epoca": "2030",
+    "explicacion": "Según NotiLaboral, la reforma constitucional al artículo 123 se publicó el 3 de marzo de 2026 y la de la Ley Federal del Trabajo, el 1 de mayo. El calendario: 46 horas en 2027, 44 en 2028, 42 en 2029 y 40 en 2030, sin poder reducir el salario. Las horas extra permitidas suben de 9 a 12 por semana, y desde 2027 se exige registro electrónico de la jornada.\n\nPara un emprendedor, el cambio es gradual pero real: cada año la misma plantilla da menos horas por el mismo sueldo. Las empresas que se anticipen con turnos y procesos sufrirán menos que las que esperen a 2030. Es el mayor cambio a la jornada en más de un siglo.",
+    "fecha": "2026-11-29",
+    "fuente": {
+     "nombre": "NotiLaboral: Jornada laboral en México baja a 46 horas en 2027 y a 40 en 2030",
+     "url": "https://notilaboral.com/jornada-laboral-mexico-2026/"
+    },
+    "materia": "Derecho y poder",
+    "pilar": "mundo",
     "repaso": {
      "pregunta": "¿Cuál es el calendario de la reducción a 40 horas en México?",
      "respuesta": "46 horas en 2027, 44 en 2028, 42 en 2029 y 40 en 2030, sin reducir el salario."
     },
-    "fecha": "2026-11-29"
+    "titulo": "México baja de 48 a 40 horas por semana, dos horas por año",
+    "wiki": "Reducción de la jornada de trabajo"
    },
    {
     "claves": [
@@ -1105,23 +1141,6 @@
   ],
   "Disciplina y hábitos": [
    {
-    "materia": "Disciplina y hábitos",
-    "pilar": "caracter",
-    "epoca": "Finales de la década de 1980",
-    "titulo": "La técnica Pomodoro debe su nombre a un reloj de cocina",
-    "dato": "A finales de los años ochenta, un estudiante universitario italiano, Francesco Cirillo, usó un temporizador de cocina con forma de tomate para obligarse a estudiar sin distraerse. Así nació la técnica de los «pomodoros» de 25 minutos.",
-    "explicacion": "El método es sencillo: trabajas 25 minutos en una sola tarea, descansas 5, y tras cuatro rondas tomas un descanso largo de 20 a 30 minutos. El tomate de plástico importaba: darle cuerda era un ritual de arranque, y el tic-tac recordaba que el tiempo corría.\n\nSu fuerza está en volver pequeño lo grande. Es más fácil empezar «un pomodoro» que «el informe». Y el descanso programado evita la trampa de trabajar cansado. No es magia: es una forma de convertir la atención, que se agota, en bloques medibles.",
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Il_pomodoro.jpg?width=900",
-     "alt": "Temporizador de cocina con forma de tomate",
-     "pie": "Un temporizador de cocina con forma de tomate, como el que dio nombre a la técnica.",
-     "credito": "Wikimedia Commons"
-    },
-    "fuente": {
-     "nombre": "Wikipedia: Técnica Pomodoro",
-     "url": "https://es.wikipedia.org/wiki/T%C3%A9cnica_Pomodoro"
-    },
-    "wiki": "Técnica Pomodoro",
     "claves": [
      {
       "nombre": "Gestión del tiempo",
@@ -1134,11 +1153,28 @@
       "wiki": "Procrastinación"
      }
     ],
+    "dato": "A finales de los años ochenta, un estudiante universitario italiano, Francesco Cirillo, usó un temporizador de cocina con forma de tomate para obligarse a estudiar sin distraerse. Así nació la técnica de los «pomodoros» de 25 minutos.",
+    "epoca": "Finales de la década de 1980",
+    "explicacion": "El método es sencillo: trabajas 25 minutos en una sola tarea, descansas 5, y tras cuatro rondas tomas un descanso largo de 20 a 30 minutos. El tomate de plástico importaba: darle cuerda era un ritual de arranque, y el tic-tac recordaba que el tiempo corría.\n\nSu fuerza está en volver pequeño lo grande. Es más fácil empezar «un pomodoro» que «el informe». Y el descanso programado evita la trampa de trabajar cansado. No es magia: es una forma de convertir la atención, que se agota, en bloques medibles.",
+    "fecha": "2026-11-29",
+    "fuente": {
+     "nombre": "Wikipedia: Técnica Pomodoro",
+     "url": "https://es.wikipedia.org/wiki/T%C3%A9cnica_Pomodoro"
+    },
+    "imagen": {
+     "alt": "Temporizador de cocina con forma de tomate",
+     "credito": "Wikimedia Commons",
+     "pie": "Un temporizador de cocina con forma de tomate, como el que dio nombre a la técnica.",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Il_pomodoro.jpg?width=900"
+    },
+    "materia": "Disciplina y hábitos",
+    "pilar": "caracter",
     "repaso": {
      "pregunta": "¿Cuánto dura un «pomodoro» y de dónde viene el nombre?",
      "respuesta": "25 minutos de trabajo; del temporizador de cocina con forma de tomate que usaba Francesco Cirillo."
     },
-    "fecha": "2026-11-29"
+    "titulo": "La técnica Pomodoro debe su nombre a un reloj de cocina",
+    "wiki": "Técnica Pomodoro"
    },
    {
     "claves": [
@@ -1273,6 +1309,36 @@
   ],
   "Economía y mercados": [
    {
+    "materia": "Economía y mercados",
+    "pilar": "patrimonio",
+    "epoca": "2027",
+    "titulo": "India dijo en 2025 que ya había superado a Japón; el FMI dice que será en 2027",
+    "dato": "En diciembre de 2025, el gobierno de India anunció que ya era la cuarta economía del mundo, por encima de Japón. En octubre de 2026, el FMI proyectó que eso ocurrirá apenas en 2027.",
+    "explicacion": "Ambas cosas pueden parecer ciertas porque el PIB se compara en dólares, y los dólares se mueven. Entre una estimación y otra, la rupia se debilitó de unos 84.6 a 88.5 por dólar y los datos se revisaron. Según el FMI de octubre de 2026, Japón tendrá un PIB de unos 4.47 billones de dólares en 2027 y la India, 4.52.\n\nLa lección: el tamaño de una economía no es lo mismo que la riqueza de su gente. El PIB por persona de la India es unas 12 veces menor que el de Japón. Y cualquier titular de «país X supera a país Y» depende del tipo de cambio del día.",
+    "fuente": {
+     "nombre": "Nippon.com (Jiji): FMI proyecta que India supere a Japón en 2027",
+     "url": "https://www.nippon.com/en/news/yjj2026101700307/"
+    },
+    "wiki": "Economía de la India",
+    "claves": [
+     {
+      "nombre": "Economía de Japón",
+      "quien": "Cuarta economía del mundo en dólares hasta ahora; el yen débil reduce su tamaño medido en dólares.",
+      "wiki": "Economía de Japón"
+     },
+     {
+      "nombre": "Fondo Monetario Internacional",
+      "quien": "Publica dos veces al año las Perspectivas de la Economía Mundial con estas proyecciones.",
+      "wiki": "Fondo Monetario Internacional"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Por qué cambió la fecha en que India supera a Japón?",
+     "respuesta": "Porque el PIB se compara en dólares: la rupia se debilitó y los datos se revisaron; el FMI ahora lo proyecta para 2027."
+    },
+    "fecha": "2026-11-30"
+   },
+   {
     "claves": [
      {
       "nombre": "Milagro mexicano",
@@ -1397,57 +1463,10 @@
     },
     "titulo": "En un campo de prisioneros, el cigarro se volvió dinero",
     "wiki": "Dinero mercancía"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "The Economist",
-      "quien": "Semanario británico fundado en 1843; creó y actualiza el índice.",
-      "wiki": "The Economist"
-     },
-     {
-      "nombre": "Tipo de cambio",
-      "quien": "El precio de una moneda expresado en otra, como pesos por dólar.",
-      "wiki": "Tipo de cambio"
-     }
-    ],
-    "dato": "En 1986, la revista The Economist inventó medio en broma el índice Big Mac: comparar el precio de esa hamburguesa en cada país para saber si una moneda está cara o barata.",
-    "epoca": "1986",
-    "explicacion": "La idea viene de una teoría seria, la [[paridad del poder adquisitivo|Idea de que, a la larga, el tipo de cambio debería igualar el precio de una misma canasta de bienes en dos países.]]. Si un Big Mac cuesta más en dólares en un país que en Estados Unidos, su moneda estaría «sobrevaluada», y al revés. La hamburguesa sirve porque es casi igual en todas partes.\n\nThe Economist lo presentó como una guía «desenfadada», y así hay que tomarlo: el precio también depende de salarios, rentas e impuestos locales. Aun así, se volvió una de las formas más citadas de explicar el tipo de cambio. Una buena metáfora vale más que una tabla.",
-    "fecha": "2026-11-09",
-    "fuente": {
-     "nombre": "The Economist: The Big Mac index",
-     "url": "https://www.economist.com/big-mac-index"
-    },
-    "materia": "Economía y mercados",
-    "pilar": "patrimonio",
-    "repaso": {
-     "pregunta": "¿En qué teoría se basa el índice Big Mac?",
-     "respuesta": "En la paridad del poder adquisitivo: a la larga, el tipo de cambio debería igualar el precio de lo mismo en dos países."
-    },
-    "titulo": "Una hamburguesa para medir monedas",
-    "wiki": "Índice Big Mac"
    }
   ],
   "El cosmos": [
    {
-    "materia": "El cosmos",
-    "pilar": "futuro",
-    "epoca": "2027",
-    "titulo": "El 2 de agosto de 2027 habrá el eclipse total más largo visto desde tierra en 123 años",
-    "dato": "La Luna tapará por completo al Sol durante hasta 6 minutos y 23 segundos cerca de Luxor, Egipto. Ningún eclipse total visto desde tierra durará tanto entre 1991 y 2114.",
-    "explicacion": "La sombra cruzará el sur de España, el norte de Marruecos, Argelia, Túnez, Libia, Egipto, Arabia Saudita y Yemen. Dura tanto por una coincidencia: la Tierra estará cerca de su punto más lejano del Sol, que se ve un poco más chico, y la Luna cerca de su punto más cercano a la Tierra, que se ve más grande.\n\nLuxor tendrá unos 6 minutos y 19 segundos de oscuridad sobre los templos de Karnak. En México no se verá. Es un buen pretexto para un viaje: la mayoría de los eclipses totales duran menos de tres minutos.",
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Total_Solar_Eclipse_8-21-17.jpg?width=900",
-     "alt": "El Sol completamente tapado por la Luna, con la corona blanca alrededor",
-     "pie": "Eclipse total del 21 de agosto de 2017, visto en Estados Unidos.",
-     "credito": "Wikimedia Commons"
-    },
-    "fuente": {
-     "nombre": "Space.com: Total solar eclipse 2027, everything you need to know",
-     "url": "https://www.space.com/total-solar-eclipse-2027-everything-you-need-to-know-where-when-to-see"
-    },
-    "wiki": "Eclipse solar",
     "claves": [
      {
       "nombre": "Corona solar",
@@ -1460,11 +1479,28 @@
       "wiki": "Luxor"
      }
     ],
+    "dato": "La Luna tapará por completo al Sol durante hasta 6 minutos y 23 segundos cerca de Luxor, Egipto. Ningún eclipse total visto desde tierra durará tanto entre 1991 y 2114.",
+    "epoca": "2027",
+    "explicacion": "La sombra cruzará el sur de España, el norte de Marruecos, Argelia, Túnez, Libia, Egipto, Arabia Saudita y Yemen. Dura tanto por una coincidencia: la Tierra estará cerca de su punto más lejano del Sol, que se ve un poco más chico, y la Luna cerca de su punto más cercano a la Tierra, que se ve más grande.\n\nLuxor tendrá unos 6 minutos y 19 segundos de oscuridad sobre los templos de Karnak. En México no se verá. Es un buen pretexto para un viaje: la mayoría de los eclipses totales duran menos de tres minutos.",
+    "fecha": "2026-11-29",
+    "fuente": {
+     "nombre": "Space.com: Total solar eclipse 2027, everything you need to know",
+     "url": "https://www.space.com/total-solar-eclipse-2027-everything-you-need-to-know-where-when-to-see"
+    },
+    "imagen": {
+     "alt": "El Sol completamente tapado por la Luna, con la corona blanca alrededor",
+     "credito": "Wikimedia Commons",
+     "pie": "Eclipse total del 21 de agosto de 2017, visto en Estados Unidos.",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Total_Solar_Eclipse_8-21-17.jpg?width=900"
+    },
+    "materia": "El cosmos",
+    "pilar": "futuro",
     "repaso": {
      "pregunta": "¿Cuánto durará como máximo el eclipse total del 2 de agosto de 2027 y dónde?",
      "respuesta": "Hasta 6 minutos y 23 segundos, cerca de Luxor, Egipto."
     },
-    "fecha": "2026-11-29"
+    "titulo": "El 2 de agosto de 2027 habrá el eclipse total más largo visto desde tierra en 123 años",
+    "wiki": "Eclipse solar"
    },
    {
     "claves": [
@@ -1781,6 +1817,42 @@
   ],
   "Filosofía para vivir": [
    {
+    "materia": "Filosofía para vivir",
+    "pilar": "mente",
+    "epoca": "1650",
+    "titulo": "Descartes murió tras dar clases a las cinco de la mañana",
+    "dato": "El filósofo que escribió «pienso, luego existo» amaba quedarse en cama hasta tarde. Murió en Estocolmo, en febrero de 1650, pocas semanas después de empezar a dar clases a la reina Cristina a las cinco de la mañana.",
+    "explicacion": "Descartes llegó a Suecia en octubre de 1649, invitado por la reina. En diciembre empezaron las lecciones: él caminaba al castillo de madrugada, en pleno invierno nórdico. Murió el 11 de febrero de 1650. La causa oficial fue una neumonía.\n\nHay una teoría alternativa. El filósofo alemán Theodor Ebert sostuvo en 2009, y amplió en 2019, que lo envenenaron con arsénico. Es una hipótesis minoritaria, no un consenso. Lo seguro es que cambiar de golpe el horario de un hombre de 53 años en el invierno sueco no ayudó.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Frans_Hals_-_Portret_van_René_Descartes.jpg?width=900",
+     "alt": "Retrato al óleo de un hombre de pelo largo, bigote y cuello blanco",
+     "pie": "Retrato de René Descartes atribuido a Frans Hals.",
+     "credito": "Wikimedia Commons"
+    },
+    "fuente": {
+     "nombre": "Hektoen International: René Descartes found that Sweden was hazardous to his health",
+     "url": "https://hekint.org/2024/03/28/rene-descartes-found-that-sweden-was-hazardous-to-his-health/"
+    },
+    "wiki": "René Descartes",
+    "claves": [
+     {
+      "nombre": "Cristina de Suecia",
+      "quien": "Reina culta que invitó a Descartes a su corte y le pidió clases de madrugada.",
+      "wiki": "Cristina de Suecia"
+     },
+     {
+      "nombre": "Las pasiones del alma",
+      "quien": "Último libro publicado por Descartes (1649), sobre las emociones.",
+      "wiki": "Las pasiones del alma"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Cuál fue la causa oficial de la muerte de Descartes?",
+     "respuesta": "Una neumonía, en Estocolmo, en 1650; el envenenamiento es solo una hipótesis minoritaria."
+    },
+    "fecha": "2026-11-30"
+   },
+   {
     "claves": [
      {
       "nombre": "Guillermo de Ockham",
@@ -1922,57 +1994,10 @@
     },
     "titulo": "Spinoza rechazó una cátedra para seguir puliendo lentes",
     "wiki": "Baruch Spinoza"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Aristóteles",
-      "quien": "El filósofo que contó la anécdota en su Política.",
-      "wiki": "Aristóteles"
-     },
-     {
-      "nombre": "Opción financiera",
-      "quien": "Contrato que da el derecho, no la obligación, de comprar o usar algo a un precio fijado.",
-      "wiki": "Opción financiera"
-     }
-    ],
-    "dato": "Según Aristóteles, a Tales de Mileto le reprochaban que la filosofía no servía para nada. Previó una gran cosecha de aceituna, apartó en invierno, con pequeños depósitos, todas las prensas de aceite de Mileto y Quíos, y en la cosecha las realquiló caras.",
-    "epoca": "Siglo VI a. C.",
-    "explicacion": "Aristóteles lo cuenta en la *Política* como ejemplo de [[monopolio|Situación en la que un solo vendedor controla toda la oferta de un bien.]]. Tales no compró las prensas: pagó poco por el derecho a usarlas cuando nadie las quería. Es la lógica de una opción financiera, más de dos mil años antes de que existiera el nombre.\n\nLa moraleja que saca Aristóteles es otra: el filósofo puede hacerse rico si quiere, pero no es eso lo que le interesa. Tales quería demostrar un punto, no fundar un negocio.",
-    "fecha": "2026-11-14",
-    "fuente": {
-     "nombre": "Aristóteles, Política I, 11 (1259a), traducción en Perseus",
-     "url": "https://hsalbert.blogspot.com/2017/09/aristotle-politics-1259a.html"
-    },
-    "imagen": {
-     "alt": "Grabado antiguo del rostro de Tales de Mileto",
-     "credito": "Wikimedia Commons",
-     "pie": "Tales de Mileto, considerado el primer filósofo griego",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Thales.jpg?width=900"
-    },
-    "materia": "Filosofía para vivir",
-    "pilar": "mente",
-    "repaso": {
-     "pregunta": "¿Cómo ganó dinero Tales de Mileto según Aristóteles?",
-     "respuesta": "Apartó barato en invierno todas las prensas de aceite y las realquiló caras en una gran cosecha que había previsto."
-    },
-    "titulo": "El primer filósofo ganó dinero para callar una burla",
-    "wiki": "Tales de Mileto"
    }
   ],
   "Gastronomía, vino y destilados": [
    {
-    "materia": "Gastronomía, vino y destilados",
-    "pilar": "gusto",
-    "epoca": "1847",
-    "titulo": "Durante 3,000 años, el chocolate solo se bebía",
-    "dato": "De los pueblos de Mesoamérica a las cortes europeas, el chocolate fue una bebida. La primera barra para morder se fabricó en 1847, en Bristol, Inglaterra, en la fábrica de J. S. Fry & Sons.",
-    "explicacion": "El paso clave fue separar la grasa del cacao. En 1828, el holandés Coenraad van Houten patentó una prensa que extraía la manteca de cacao y dejaba un polvo. Fry mezcló cacao, azúcar y manteca extra hasta lograr una pasta que se podía moldear y que endurecía al enfriarse.\n\nEs decir: la tableta es un invento industrial de apenas 179 años sobre un alimento de miles de años. Cuando una marca premium vende «chocolate para beber» a la mexicana, no está innovando: está volviendo al origen. Y eso, bien contado, también vende.",
-    "fuente": {
-     "nombre": "Bristol Museums: Fry's chocolate",
-     "url": "https://museums.bristol.gov.uk/narratives.php?irn=13619"
-    },
-    "wiki": "Tableta de chocolate",
     "claves": [
      {
       "nombre": "Historia del chocolate",
@@ -1990,11 +2015,22 @@
       "wiki": "Proceso holandés"
      }
     ],
+    "dato": "De los pueblos de Mesoamérica a las cortes europeas, el chocolate fue una bebida. La primera barra para morder se fabricó en 1847, en Bristol, Inglaterra, en la fábrica de J. S. Fry & Sons.",
+    "epoca": "1847",
+    "explicacion": "El paso clave fue separar la grasa del cacao. En 1828, el holandés Coenraad van Houten patentó una prensa que extraía la manteca de cacao y dejaba un polvo. Fry mezcló cacao, azúcar y manteca extra hasta lograr una pasta que se podía moldear y que endurecía al enfriarse.\n\nEs decir: la tableta es un invento industrial de apenas 179 años sobre un alimento de miles de años. Cuando una marca premium vende «chocolate para beber» a la mexicana, no está innovando: está volviendo al origen. Y eso, bien contado, también vende.",
+    "fecha": "2026-11-29",
+    "fuente": {
+     "nombre": "Bristol Museums: Fry's chocolate",
+     "url": "https://museums.bristol.gov.uk/narratives.php?irn=13619"
+    },
+    "materia": "Gastronomía, vino y destilados",
+    "pilar": "gusto",
     "repaso": {
      "pregunta": "¿Cuándo y dónde se hizo la primera barra de chocolate sólido?",
      "respuesta": "En 1847, en Bristol, por J. S. Fry & Sons."
     },
-    "fecha": "2026-11-29"
+    "titulo": "Durante 3,000 años, el chocolate solo se bebía",
+    "wiki": "Tableta de chocolate"
    },
    {
     "claves": [
@@ -2135,6 +2171,36 @@
   ],
   "Historia y geopolítica": [
    {
+    "materia": "Historia y geopolítica",
+    "pilar": "mundo",
+    "epoca": "1373",
+    "titulo": "La alianza más antigua del mundo sigue vigente desde 1373",
+    "dato": "Inglaterra y Portugal firmaron una alianza en Londres en 1373. Más de 650 años después sigue en vigor, y se invocó en plena Segunda Guerra Mundial.",
+    "explicacion": "El tratado lo firmaron Eduardo III de Inglaterra y Fernando I de Portugal. Se renovó en el Tratado de Windsor de 1386. Los Archivos Nacionales británicos la llaman «la alianza continua más larga de la historia».\n\nNo es un museo diplomático. El 23 de junio de 1943, Gran Bretaña invocó la «alianza de 600 años» para pedir a Portugal, que era neutral, el uso de las islas Azores. Portugal aceptó en agosto, y las Azores se volvieron clave contra los submarinos alemanes en el Atlántico. Churchill dijo que la alianza no tenía «paralelo en la historia del mundo».",
+    "fuente": {
+     "nombre": "The National Archives (Reino Unido): History's unparalleled alliance, the Anglo-Portuguese Treaty of Windsor",
+     "url": "https://history.blog.gov.uk/2016/05/09/historys-unparalleled-alliance-the-anglo-portuguese-treaty-of-windsor-9th-may-1386/"
+    },
+    "wiki": "Alianza anglo-portuguesa",
+    "claves": [
+     {
+      "nombre": "Tratado anglo-portugués de 1373",
+      "quien": "El acuerdo original firmado en Londres.",
+      "wiki": "Tratado anglo-portugués de 1373"
+     },
+     {
+      "nombre": "Portugal durante la Segunda Guerra Mundial",
+      "quien": "Neutral, pero cedió las Azores a los Aliados invocando la alianza.",
+      "wiki": "Portugal durante la Segunda Guerra Mundial"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Para qué invocó Gran Bretaña la alianza con Portugal en 1943?",
+     "respuesta": "Para usar las islas Azores contra los submarinos alemanes en el Atlántico."
+    },
+    "fecha": "2026-11-30"
+   },
+   {
     "claves": [
      {
       "nombre": "Juana de Arco",
@@ -2265,45 +2331,39 @@
     },
     "titulo": "La guerra más corta duró menos que un partido de futbol",
     "wiki": "Guerra anglo-zanzibariana"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Galería de los Espejos",
-      "quien": "El salón del palacio de Versalles donde ocurrieron ambos actos.",
-      "wiki": "Galería de los Espejos"
-     },
-     {
-      "nombre": "Imperio alemán",
-      "quien": "El Estado proclamado en 1871 bajo Guillermo I y Bismarck.",
-      "wiki": "Imperio alemán"
-     }
-    ],
-    "dato": "El Imperio alemán se proclamó el 18 de enero de 1871 en la Galería de los Espejos de Versalles, tras vencer a Francia. Francia eligió esa misma sala para que Alemania firmara su derrota el 28 de junio de 1919, cinco años exactos después del atentado de Sarajevo.",
-    "epoca": "1919",
-    "explicacion": "Los lugares y las fechas fueron una forma de hablar. En 1871, Prusia coronó a su rey como emperador en el palacio del rey de Francia. En 1919, Francia devolvió el gesto en el mismo salón, y en el aniversario del disparo que abrió la guerra.\n\nEl [[Tratado de Versalles|Acuerdo de paz de 1919 que impuso a Alemania pérdidas territoriales, desarme y reparaciones de guerra.]] entró en vigor el 10 de enero de 1920. Muchos historiadores ven en su dureza, y en esa humillación simbólica, una de las semillas del resentimiento que Hitler explotó después.",
-    "fecha": "2026-11-14",
-    "fuente": {
-     "nombre": "Wikipedia: Tratado de Versalles (1919)",
-     "url": "https://es.wikipedia.org/wiki/Tratado_de_Versalles_(1919)"
-    },
-    "imagen": {
-     "alt": "Pintura de diplomáticos en una mesa larga bajo un salón de espejos",
-     "credito": "Wikimedia Commons",
-     "pie": "La firma de la paz en la Galería de los Espejos, pintada por William Orpen (1919)",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/William_Orpen_-_The_Signing_of_Peace_in_the_Hall_of_Mirrors.jpg?width=900"
-    },
-    "materia": "Historia y geopolítica",
-    "pilar": "mundo",
-    "repaso": {
-     "pregunta": "¿Qué dos actos ocurrieron en la Galería de los Espejos de Versalles?",
-     "respuesta": "La proclamación del Imperio alemán (18 ene 1871) y la firma del Tratado de Versalles (28 jun 1919)."
-    },
-    "titulo": "Alemania nació y fue humillada en la misma sala",
-    "wiki": "Tratado de Versalles (1919)"
    }
   ],
   "IA y el futuro": [
+   {
+    "materia": "IA y el futuro",
+    "pilar": "futuro",
+    "epoca": "2026",
+    "titulo": "Europa aplazó a diciembre de 2027 sus reglas para la IA de alto riesgo",
+    "dato": "Las obligaciones de la ley europea de IA para sistemas de «alto riesgo», como los que filtran candidatos o deciden créditos, iban a aplicar en agosto de 2026. Un reglamento de julio de 2026 las movió al 2 de diciembre de 2027.",
+    "explicacion": "El cambio llegó con el llamado Ómnibus Digital: el Reglamento (UE) 2026/1744, en vigor desde el 27 de julio de 2026. Para la IA integrada en productos, como máquinas o dispositivos médicos, el plazo pasa de agosto de 2027 a agosto de 2028. La razón oficial: dar tiempo a que existan normas técnicas para cumplir.\n\nPero no todo se aplazó. Este 2 de diciembre de 2026 entra en vigor una nueva prohibición: los sistemas de IA que generan imágenes íntimas sin consentimiento o material de abuso infantil. Para una empresa mexicana que vende en Europa, la regla práctica es que el calendario se mueve, pero la dirección no.",
+    "fuente": {
+     "nombre": "White & Case: EU AI Omnibus enters into force, amending the AI Act",
+     "url": "https://www.whitecase.com/insight-alert/eu-ai-omnibus-enters-force-amending-ai-act"
+    },
+    "wiki": "Ley de Inteligencia Artificial",
+    "claves": [
+     {
+      "nombre": "Regulación de la inteligencia artificial",
+      "quien": "Panorama de cómo países y bloques regulan la IA.",
+      "wiki": "Regulación de la inteligencia artificial"
+     },
+     {
+      "nombre": "Unión Europea",
+      "quien": "El bloque que aprobó en 2024 la primera ley integral de IA.",
+      "wiki": "Unión Europea"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Hasta cuándo se aplazaron las reglas europeas para la IA de alto riesgo?",
+     "respuesta": "Hasta el 2 de diciembre de 2027 (y agosto de 2028 para la IA integrada en productos)."
+    },
+    "fecha": "2026-11-30"
+   },
    {
     "claves": [
      {
@@ -2449,51 +2509,6 @@
     },
     "titulo": "La secretaria que pidió privacidad para hablar con un programa",
     "wiki": "Bot conversacional"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Premio Nobel de Química",
-      "quien": "El premio que en 2024 reconoció la predicción de proteínas con IA.",
-      "wiki": "Premio Nobel de Química"
-     },
-     {
-      "nombre": "Aprendizaje profundo",
-      "quien": "La técnica de IA detrás de AlphaFold.",
-      "wiki": "Aprendizaje profundo"
-     },
-     {
-      "nombre": "Proteína",
-      "quien": "Las moléculas cuya forma predice AlphaFold.",
-      "wiki": "Proteína"
-     }
-    ],
-    "dato": "En julio de 2022, DeepMind y el EMBL-EBI ampliaron la base de datos de AlphaFold de casi un millón a más de 200 millones de estructuras de proteínas: prácticamente todas las conocidas por la ciencia.",
-    "epoca": "2022",
-    "explicacion": "La forma tridimensional de una proteína decide qué hace en el cuerpo. Antes, descubrirla en el laboratorio podía tomar años por cada proteína. AlphaFold aprendió a predecirla a partir de su secuencia de aminoácidos.\n\nEn 2024, Demis Hassabis y John Jumper compartieron media parte del Premio Nobel de Química por esa predicción; la otra mitad fue para David Baker, por diseñar proteínas nuevas por computadora. Es uno de los primeros Nobel ganados con [[aprendizaje profundo|Técnica de inteligencia artificial que aprende patrones con redes neuronales de muchas capas.]].",
-    "fecha": "2026-11-14",
-    "fuente": {
-     "nombre": "Google DeepMind: AlphaFold reveals the structure of the protein universe (28 jul 2022)",
-     "url": "https://deepmind.google/blog/alphafold-reveals-the-structure-of-the-protein-universe/"
-    },
-    "imagen": {
-     "alt": "Estructura de proteína en forma de cintas de colores",
-     "credito": "Wikimedia Commons",
-     "pie": "Estructura de una proteína humana predicha por AlphaFold",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/C12orf29_AlphaFold.png?width=900"
-    },
-    "materia": "IA y el futuro",
-    "pilar": "futuro",
-    "profundizar": {
-     "titulo": "Lindau Nobel: Premio Nobel de Química 2024",
-     "url": "https://www.lindau-nobel.org/news-nobel-prize-in-chemistry-2024/"
-    },
-    "repaso": {
-     "pregunta": "¿Cuántas estructuras de proteínas publicó AlphaFold en 2022 y qué premio siguió?",
-     "respuesta": "Más de 200 millones; en 2024, Hassabis y Jumper compartieron el Nobel de Química (con David Baker)."
-    },
-    "titulo": "Una IA predijo en dos años lo que costaba décadas",
-    "wiki": "Predicción de la estructura de las proteínas"
    }
   ],
   "Inversión y finanzas personales": [
@@ -3013,17 +3028,6 @@
   ],
   "Mente y decisiones": [
    {
-    "materia": "Mente y decisiones",
-    "pilar": "mente",
-    "epoca": "1935",
-    "titulo": "No puedes dejar de leer aunque lo intentes",
-    "dato": "Si la palabra ROJO está escrita con tinta azul, tardas más en decir «azul» que si ves un simple cuadro azul. Lo midió John Ridley Stroop en 1935, y casi cien años después el efecto sigue apareciendo.",
-    "explicacion": "Leer es un proceso tan automático en un adulto que no se puede apagar. Cuando la palabra y el color se contradicen, el cerebro tiene que frenar la lectura para nombrar el color, y ese freno cuesta tiempo y errores. Stroop lo publicó en el *Journal of Experimental Psychology*, en un artículo sobre la [[interferencia|Cuando una información estorba el procesamiento de otra que llega al mismo tiempo.]].\n\nLa prueba se volvió una de las más usadas en psicología para medir la atención y el autocontrol. La lección cotidiana: lo que ya aprendiste a hacer en automático actúa aunque no quieras. Por eso un mal hábito de lectura de datos, como mirar solo el titular, es tan difícil de corregir.",
-    "fuente": {
-     "nombre": "Wikipedia: Efecto de Stroop",
-     "url": "https://es.wikipedia.org/wiki/Efecto_de_Stroop"
-    },
-    "wiki": "Efecto de Stroop",
     "claves": [
      {
       "nombre": "Teoría de la interferencia",
@@ -3036,11 +3040,22 @@
       "wiki": "Paradigma experimental"
      }
     ],
+    "dato": "Si la palabra ROJO está escrita con tinta azul, tardas más en decir «azul» que si ves un simple cuadro azul. Lo midió John Ridley Stroop en 1935, y casi cien años después el efecto sigue apareciendo.",
+    "epoca": "1935",
+    "explicacion": "Leer es un proceso tan automático en un adulto que no se puede apagar. Cuando la palabra y el color se contradicen, el cerebro tiene que frenar la lectura para nombrar el color, y ese freno cuesta tiempo y errores. Stroop lo publicó en el *Journal of Experimental Psychology*, en un artículo sobre la [[interferencia|Cuando una información estorba el procesamiento de otra que llega al mismo tiempo.]].\n\nLa prueba se volvió una de las más usadas en psicología para medir la atención y el autocontrol. La lección cotidiana: lo que ya aprendiste a hacer en automático actúa aunque no quieras. Por eso un mal hábito de lectura de datos, como mirar solo el titular, es tan difícil de corregir.",
+    "fecha": "2026-11-29",
+    "fuente": {
+     "nombre": "Wikipedia: Efecto de Stroop",
+     "url": "https://es.wikipedia.org/wiki/Efecto_de_Stroop"
+    },
+    "materia": "Mente y decisiones",
+    "pilar": "mente",
     "repaso": {
      "pregunta": "¿Qué mide el efecto Stroop?",
      "respuesta": "El retraso al nombrar el color de la tinta cuando la palabra escrita nombra otro color: leer es automático y estorba."
     },
-    "fecha": "2026-11-29"
+    "titulo": "No puedes dejar de leer aunque lo intentes",
+    "wiki": "Efecto de Stroop"
    },
    {
     "claves": [
@@ -3320,21 +3335,6 @@
   ],
   "Negocios y estrategia": [
    {
-    "materia": "Negocios y estrategia",
-    "pilar": "patrimonio",
-    "epoca": "1956",
-    "titulo": "El mueble en caja de IKEA nació de una mesa que no cabía en un coche",
-    "dato": "En 1956, el dibujante Gillis Lundgren no lograba meter una mesa en su auto. Le quitó las patas. Esa mesa, la Lövet, fue el primer producto que IKEA vendió desmontado en una caja plana.",
-    "explicacion": "Lundgren llevó la idea a Ingvar Kamprad, el fundador. Según Guinness World Records, el invento ocurrió en Älmhult, al sur de Suecia. El mueble plano cambió la economía del negocio: ocupa menos espacio en bodegas y camiones, se daña menos y el cliente se lo lleva a casa el mismo día. El montaje, que antes pagaba la fábrica, lo hace el comprador.\n\nLa lección estratégica: a veces la ventaja no está en el producto, sino en cómo viaja. IKEA convirtió un problema de logística en un modelo de precios bajos. En 2013 relanzó la mesa con el nombre de Lövbacken.",
-    "fuente": {
-     "nombre": "Guinness World Records: First flatpack furniture",
-     "url": "https://www.guinnessworldrecords.com/world-records/107974-first-flatpack-furniture"
-    },
-    "profundizar": {
-     "titulo": "Dezeen: IKEA relanza la mesa que inició el mueble en caja (2013, en inglés)",
-     "url": "https://www.dezeen.com/2013/07/22/ikea-revives-three-legged-diy-side-table/"
-    },
-    "wiki": "IKEA",
     "claves": [
      {
       "nombre": "Ingvar Kamprad",
@@ -3347,11 +3347,26 @@
       "wiki": "Logística"
      }
     ],
+    "dato": "En 1956, el dibujante Gillis Lundgren no lograba meter una mesa en su auto. Le quitó las patas. Esa mesa, la Lövet, fue el primer producto que IKEA vendió desmontado en una caja plana.",
+    "epoca": "1956",
+    "explicacion": "Lundgren llevó la idea a Ingvar Kamprad, el fundador. Según Guinness World Records, el invento ocurrió en Älmhult, al sur de Suecia. El mueble plano cambió la economía del negocio: ocupa menos espacio en bodegas y camiones, se daña menos y el cliente se lo lleva a casa el mismo día. El montaje, que antes pagaba la fábrica, lo hace el comprador.\n\nLa lección estratégica: a veces la ventaja no está en el producto, sino en cómo viaja. IKEA convirtió un problema de logística en un modelo de precios bajos. En 2013 relanzó la mesa con el nombre de Lövbacken.",
+    "fecha": "2026-11-29",
+    "fuente": {
+     "nombre": "Guinness World Records: First flatpack furniture",
+     "url": "https://www.guinnessworldrecords.com/world-records/107974-first-flatpack-furniture"
+    },
+    "materia": "Negocios y estrategia",
+    "pilar": "patrimonio",
+    "profundizar": {
+     "titulo": "Dezeen: IKEA relanza la mesa que inició el mueble en caja (2013, en inglés)",
+     "url": "https://www.dezeen.com/2013/07/22/ikea-revives-three-legged-diy-side-table/"
+    },
     "repaso": {
      "pregunta": "¿Cómo nació el mueble en caja plana de IKEA?",
      "respuesta": "En 1956, Gillis Lundgren le quitó las patas a la mesa Lövet para meterla en su auto; fue el primer producto vendido desmontado."
     },
-    "fecha": "2026-11-29"
+    "titulo": "El mueble en caja de IKEA nació de una mesa que no cabía en un coche",
+    "wiki": "IKEA"
    },
    {
     "claves": [
@@ -3497,6 +3512,36 @@
   ],
   "Oficios del lujo y estilo": [
    {
+    "materia": "Oficios del lujo y estilo",
+    "pilar": "gusto",
+    "epoca": "Siglo XIX",
+    "titulo": "El sombrero Panamá se teje en Ecuador",
+    "dato": "El famoso sombrero «Panamá» no es de Panamá: se teje a mano en Ecuador con paja toquilla. Se llamó así porque se vendía y embarcaba en el istmo.",
+    "explicacion": "El nombre aparece impreso desde 1828: los sombreros tomaban el nombre del puerto donde se compraban. Se popularizó con los buscadores de oro que cruzaban Panamá rumbo a California hacia 1848, y después con la construcción del canal. En 1906, Theodore Roosevelt se fotografió con uno en las obras, y la imagen dio la vuelta al mundo.\n\nLos más finos vienen de Montecristi y Pile, en la costa ecuatoriana, y pueden tardar meses en tejerse. Cuenca concentra la mayor parte de la exportación. En 2012, la UNESCO inscribió el tejido del sombrero de [[paja toquilla|Fibra de la planta *Carludovica palmata*, que crece en la costa de Ecuador.]] como patrimonio cultural inmaterial. La calidad se reconoce por la finura y regularidad del tejido.",
+    "fuente": {
+     "nombre": "UNESCO: Tejido tradicional del sombrero ecuatoriano de paja toquilla",
+     "url": "https://ich.unesco.org/en/RL/traditional-weaving-of-the-ecuadorian-toquilla-straw-hat-00729"
+    },
+    "wiki": "Sombrero de paja toquilla",
+    "claves": [
+     {
+      "nombre": "Montecristi",
+      "quien": "Ciudad de la costa de Ecuador famosa por los sombreros más finos; tiene denominación de origen desde 2011.",
+      "wiki": "Montecristi (Ecuador)"
+     },
+     {
+      "nombre": "Cuenca",
+      "quien": "Ciudad andina de Ecuador que concentra el acabado y la exportación.",
+      "wiki": "Cuenca (Ecuador)"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Por qué el sombrero de paja toquilla se llama «Panamá»?",
+     "respuesta": "Porque se vendía y embarcaba en el istmo de Panamá; se popularizó con la fiebre del oro y la construcción del canal."
+    },
+    "fecha": "2026-11-30"
+   },
+   {
     "claves": [
      {
       "nombre": "Hans Wilsdorf",
@@ -3636,42 +3681,6 @@
     },
     "titulo": "Chanel N.º 5 no inventó los aldehídos: los subió de volumen",
     "wiki": "Chanel n.º 5"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Algarrobo",
-      "quien": "El árbol mediterráneo cuyas semillas dieron nombre al quilate.",
-      "wiki": "Ceratonia siliqua"
-     },
-     {
-      "nombre": "Diamante",
-      "quien": "La piedra que más se asocia con el peso en quilates.",
-      "wiki": "Diamante"
-     }
-    ],
-    "dato": "Se repite que el quilate viene de la semilla del algarrobo porque todas pesan lo mismo. Un estudio de 2006 midió miles: varían tanto como las semillas de otras especies.",
-    "epoca": "2006",
-    "explicacion": "El equipo de Lindsay Turnbull, publicado en la revista *Proceedings of the Royal Society B*, encontró que el peso de las semillas de algarrobo varía alrededor de 23%, frente a 25% de promedio en 63 especies. No son especialmente uniformes. Una persona, eso sí, apenas distingue diferencias de 5% al sostener objetos, y los antiguos patrones de quilate variaban más o menos eso. Los autores concluyen que el mito nació de los humanos, no de la naturaleza.\n\nEl nombre sí viene del algarrobo (en griego, *kerátion*). Pero desde 1907 el [[quilate métrico|Unidad de peso de las piedras preciosas: exactamente 200 miligramos.]] mide exactamente 200 miligramos, sin semillas de por medio.",
-    "fecha": "2026-11-14",
-    "fuente": {
-     "nombre": "University of Oxford, Department of Biology: Seed size variability, from carob to carats",
-     "url": "https://www.biology.ox.ac.uk/node/1156836"
-    },
-    "imagen": {
-     "alt": "Semillas de algarrobo marrones y brillantes",
-     "credito": "Wikimedia Commons",
-     "pie": "Semillas de algarrobo (Ceratonia siliqua)",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ceratonia_silica_seeds.jpg?width=900"
-    },
-    "materia": "Oficios del lujo y estilo",
-    "pilar": "gusto",
-    "repaso": {
-     "pregunta": "¿Es cierto que las semillas de algarrobo pesan siempre lo mismo?",
-     "respuesta": "No. Un estudio de 2006 halló que varían cerca de 23%, como otras semillas. Desde 1907 el quilate métrico es de 200 mg."
-    },
-    "titulo": "Las semillas del quilate no pesaban todas igual",
-    "wiki": "Quilate"
    }
   ],
   "Productos digitales escalables": [
@@ -3843,6 +3852,36 @@
   ],
   "Relaciones y vida social": [
    {
+    "materia": "Relaciones y vida social",
+    "pilar": "caracter",
+    "epoca": "2010",
+    "titulo": "«La soledad equivale a 15 cigarros al día» es una comparación, no una medición",
+    "dato": "Un metaanálisis de 2010 con 148 estudios y más de 300,000 personas encontró que tener relaciones sociales fuertes aumenta en 50% la probabilidad de sobrevivir. La famosa cifra de los «15 cigarros» vino después, como aproximación visual.",
+    "explicacion": "Julianne Holt-Lunstad y sus colegas publicaron el estudio en *PLoS Medicine*. Su texto dice que el efecto es comparable al de dejar de fumar y mayor que el de la obesidad o la inactividad. En 2023, el cirujano general de EE. UU., Vivek Murthy, lo resumió así: la falta de conexión social es tan peligrosa como fumar «hasta 15 cigarros al día».\n\nOjo con lo que la frase no dice. Compara riesgos de mortalidad, no mecanismos, y los estudios muestran asociación, no causa probada. Aun así, el mensaje de fondo es sólido: los amigos no son un lujo, son un factor de salud tan serio como los que sí cuidamos.",
+    "fuente": {
+     "nombre": "PLoS Medicine: Social Relationships and Mortality Risk, a Meta-analytic Review (2010)",
+     "url": "https://journals.plos.org/plosmedicine/article/info:doi/10.1371/journal.pmed.1000316"
+    },
+    "wiki": "Soledad",
+    "claves": [
+     {
+      "nombre": "Aislamiento social",
+      "quien": "Falta objetiva de contacto con otros; distinta de la soledad, que es un sentimiento.",
+      "wiki": "Aislamiento social"
+     },
+     {
+      "nombre": "Cirujano General de los Estados Unidos",
+      "quien": "Cargo de salud pública que en 2023 declaró la soledad una epidemia.",
+      "wiki": "Cirujano general de los Estados Unidos"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿De dónde sale la comparación de la soledad con «hasta 15 cigarros al día»?",
+     "respuesta": "De una aproximación visual del cirujano general de EE. UU. (2023) basada en metaanálisis como el de Holt-Lunstad (2010)."
+    },
+    "fecha": "2026-11-30"
+   },
+   {
     "claves": [
      {
       "nombre": "Psicología social",
@@ -3975,42 +4014,6 @@
     },
     "titulo": "El límite de 150 amigos es más frágil de lo que parece",
     "wiki": "Número de Dunbar"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Emoción",
-      "quien": "Lo que, según Duchenne, solo una sonrisa sincera revela.",
-      "wiki": "Emoción"
-     },
-     {
-      "nombre": "Paul Ekman",
-      "quien": "Psicólogo que estudió las expresiones faciales y las emociones.",
-      "wiki": "Paul Ekman"
-     }
-    ],
-    "dato": "En 1862, el médico francés Guillaume Duchenne aplicó corrientes eléctricas a la cara de voluntarios y las fotografió. Descubrió que la boca sonríe a voluntad, pero el músculo que arruga los ojos solo se contrae con una alegría real.",
-    "epoca": "1862",
-    "explicacion": "La sonrisa sincera combina dos músculos: el cigomático mayor, que sube las comisuras, y el [[orbicular de los ojos|Músculo que rodea el ojo; al contraerse forma las «patas de gallo».]]. Duchenne escribió que este último solo obedece a las «dulces emociones del alma». En el siglo XX, Paul Ekman y sus colegas retomaron la distinción y popularizaron el nombre de «sonrisa de Duchenne».\n\nNo es un detector infalible: algunas personas pueden imitarla. Pero explica por qué una sonrisa de foto oficial se siente fría y la de un amigo no.",
-    "fecha": "2026-11-14",
-    "fuente": {
-     "nombre": "APS Observer: The Psychological Study of Smiling",
-     "url": "https://www.psychologicalscience.org/observer/the-psychological-study-of-smiling"
-    },
-    "imagen": {
-     "alt": "Fotografías antiguas de un hombre con electrodos en la cara mostrando expresiones",
-     "credito": "Wikimedia Commons",
-     "pie": "Láminas de Duchenne de Boulogne en Mecanismo de la fisonomía humana (1862)",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Duchenne-FacialExpressions.jpg?width=900"
-    },
-    "materia": "Relaciones y vida social",
-    "pilar": "caracter",
-    "repaso": {
-     "pregunta": "¿Qué distingue una sonrisa sincera según Duchenne?",
-     "respuesta": "Que además de la boca se contrae el músculo orbicular de los ojos, que no se mueve fácilmente a voluntad."
-    },
-    "titulo": "Una sonrisa falsa se delata en los ojos",
-    "wiki": "Sonrisa de Duchenne"
    }
   ],
   "Religiones y grandes textos": [
@@ -4295,6 +4298,42 @@
   ],
   "Salud y longevidad": [
    {
+    "materia": "Salud y longevidad",
+    "pilar": "cuerpo",
+    "epoca": "1895",
+    "titulo": "La primera radiografía de la historia médica fue la mano de una esposa",
+    "dato": "El 22 de diciembre de 1895, Wilhelm Röntgen fotografió con sus nuevos rayos la mano de su esposa, Anna Bertha. Se veían los huesos y el anillo de bodas.",
+    "explicacion": "Röntgen había descubierto los rayos X el 8 de noviembre de 1895 en Würzburg, mientras experimentaba con tubos de vacío. Publicó su hallazgo el 28 de diciembre. Según se cuenta, al ver la imagen su esposa dijo: «He visto mi muerte». La frase es parte de la leyenda, no está documentada.\n\nLo que sí está documentado es su decisión: nunca patentó el descubrimiento, por razones éticas, para que cualquiera pudiera usarlo. En 1901 recibió el primer Premio Nobel de Física y dejó el dinero a la Universidad de Würzburg. En pocos meses, los hospitales de todo el mundo ya hacían radiografías.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/First_medical_X-ray_by_Wilhelm_Röntgen_of_his_wife_Anna_Bertha_Ludwig's_hand_-_18951222.jpg?width=900",
+     "alt": "Radiografía antigua de una mano con los huesos visibles y un anillo oscuro en un dedo",
+     "pie": "La radiografía de la mano de Anna Bertha Röntgen, 22 de diciembre de 1895.",
+     "credito": "Wikimedia Commons"
+    },
+    "fuente": {
+     "nombre": "Oficina Alemana de Patentes (DPMA): Röntgen's X-rays",
+     "url": "https://www.dpma.de/en/explore/milestones/inventions-that-made-history/roentgens-x-rays"
+    },
+    "wiki": "Wilhelm Conrad Röntgen",
+    "claves": [
+     {
+      "nombre": "Rayos X",
+      "quien": "Radiación capaz de atravesar tejidos blandos; base de la radiografía moderna.",
+      "wiki": "Rayos X"
+     },
+     {
+      "nombre": "Radiografía",
+      "quien": "La prueba diagnóstica que nació de la imagen de 1895.",
+      "wiki": "Radiografía (prueba diagnóstica)"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Por qué Röntgen no patentó los rayos X?",
+     "respuesta": "Por razones éticas: quería que el descubrimiento fuera de uso libre."
+    },
+    "fecha": "2026-11-30"
+   },
+   {
     "claves": [
      {
       "nombre": "Guerra de Crimea",
@@ -4431,42 +4470,6 @@
     },
     "titulo": "El estetoscopio nació por pudor",
     "wiki": "René Laënnec"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "George Washington",
-      "quien": "Primer presidente de EE. UU.; tenía 67 años al morir.",
-      "wiki": "George Washington"
-     },
-     {
-      "nombre": "Teoría de los cuatro humores",
-      "quien": "La base teórica de la sangría durante más de 2,000 años.",
-      "wiki": "Teoría de los cuatro humores"
-     }
-    ],
-    "dato": "En sus últimas 12 horas, Washington fue sangrado cuatro veces: más de 2.3 litros. Uno de sus tres médicos se opuso a la última sangría.",
-    "epoca": "1799",
-    "explicacion": "El 14 de diciembre de 1799, Washington despertó con dolor de garganta y dificultad para respirar. Siguiendo la [[teoría de los humores|Idea médica antigua: la enfermedad viene de un desequilibrio de cuatro líquidos del cuerpo.]], la sangría era el tratamiento estándar. Su capataz hizo la primera. Los médicos James Craik, Gustavus Brown y Elisha Dick hicieron el resto. Dick, el más joven, protestó antes de la última, de unos 950 ml. Murió esa noche.\n\nNo se sabe si la sangría lo mató: probablemente tenía una infección grave de la epiglotis. Pero sí lo debilitó. La medicina tardó décadas en abandonar la práctica, hasta que los primeros estudios con números, como los de Pierre Louis en París en 1835, mostraron que no ayudaba.",
-    "fecha": "2026-11-19",
-    "fuente": {
-     "nombre": "PBS NewsHour: Dec. 14, 1799: The excruciating final hours of President George Washington",
-     "url": "https://www.pbs.org/newshour/health/dec-14-1799-excruciating-final-hours-president-george-washington"
-    },
-    "imagen": {
-     "alt": "Escena pintada de un hombre en su lecho de muerte rodeado de familiares y médicos",
-     "credito": "Wikimedia Commons",
-     "pie": "Washington en su lecho de muerte, en la serie de Junius Brutus Stearns (1851).",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Life_of_George_Washington%2C_Deathbed.jpg?width=900"
-    },
-    "materia": "Salud y longevidad",
-    "pilar": "cuerpo",
-    "repaso": {
-     "pregunta": "¿Cuánta sangre le sacaron a Washington en su último día?",
-     "respuesta": "Más de 2.3 litros en cuatro sangrías, cerca de 40% de su volumen de sangre."
-    },
-    "titulo": "A George Washington le sacaron cerca de 40% de su sangre",
-    "wiki": "Sangría (tratamiento médico)"
    }
   ]
  }

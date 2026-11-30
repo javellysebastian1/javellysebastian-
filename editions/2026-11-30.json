@@ -1,0 +1,850 @@
+{
+ "schemaVersion": 6,
+ "id": "auxo-2026-11-30",
+ "numero": 39,
+ "fecha": "2026-11-30",
+ "disponibleDesde": "2026-11-30T08:00:00-06:00",
+ "titulo": "622: la Hégira, el viaje que inicia el calendario islámico",
+ "temporada": {
+  "id": "t07",
+  "numero": 7,
+  "titulo": "Las religiones que formaron el mundo",
+  "episodio": 4,
+  "totalEpisodios": 6
+ },
+ "portada": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Masjid_Nabawi_The_Prophet's_Mosque,_Madina.jpg?width=900",
+  "alt": "Vista de la Mezquita del Profeta en Medina, con sus minaretes y la cúpula verde",
+  "pie": "La Mezquita del Profeta, en Medina, la ciudad que recibió a Mahoma en 622.",
+  "credito": "Wikimedia Commons"
+ },
+ "calentamiento": [
+  {
+   "pregunta": "¿Qué hizo realmente el texto de Milán de 313?",
+   "respuesta": "Dio libertad de culto a los cristianos y a todos los demás, y ordenó devolverles sus bienes; no hizo oficial al cristianismo.",
+   "origen": "Edición #38"
+  },
+  {
+   "pregunta": "Según Heródoto, ¿a dónde corrió Filípides?",
+   "respuesta": "De Atenas a Esparta, para pedir ayuda; la carrera de Maratón a Atenas es una leyenda posterior.",
+   "origen": "Edición #38"
+  },
+  {
+   "pregunta": "¿Qué le ofrece Calipso a Odiseo para que se quede?",
+   "respuesta": "La inmortalidad; él la rechaza porque quiere volver a Ítaca.",
+   "origen": "Edición #38"
+  }
+ ],
+ "noticias": [
+  {
+   "id": "n1",
+   "ambito": "mundo",
+   "ambitoTexto": "Mundo",
+   "fecha": "2026-11-29",
+   "historiaEnCurso": {
+    "id": "golfo-petroleo",
+    "titulo": "Tensión en el Golfo y precio del petróleo",
+    "capitulo": 34,
+    "dondeIbamos": "El domingo 29, los 21 países de la OPEP+ se reunían por videoconferencia. Irak, Kazajistán y Rusia pedían cuotas más altas, y el Brent había cerrado el viernes en 95.44 dólares."
+   },
+   "titular": "La OPEP+ congela su producción y deja para junio de 2027 la pelea por las cuotas",
+   "quePaso": "La OPEP+, encabezada por Arabia Saudita y Rusia, mantuvo sin cambios su nivel de producción para los próximos meses. El recorte de 2 millones de barriles diarios, vigente desde noviembre de 2022 y que vencía el 31 de diciembre, se extiende. El techo conjunto sigue en 36.23 millones de barriles diarios.\n\nLa decisión sobre las nuevas cuotas pasa a la próxima reunión plenaria, el 6 de junio de 2027, «o antes si las condiciones del mercado lo permiten». Siete países, entre ellos Arabia Saudita, Rusia e Irak, dejarán de reunirse cada mes; el comité de vigilancia revisará el mercado cada dos meses.",
+   "aMiQue": "Un petróleo que no baja mantiene caros el diésel y los fletes. Para una bebida lista para tomar, que viaja en camión y se vende fría, el transporte es uno de los costos que más se mueven.\n\nPara planear 2027, la señal es que no habrá más barriles pronto. Si presupuestas distribución o envases, conviene suponer energía cara al menos durante el primer semestre.",
+   "contexto": "**Hecho:** el año pasado se pidió a dos consultoras independientes medir la capacidad máxima sostenible de cada país. Los resultados no son públicos. Algunos miembros pidieron más conversaciones con los consultores, que terminarían a finales de marzo de 2027, según La Prensa de Monagas con datos de EFE.\n\n**Hecho:** en octubre, los 21 miembros produjeron 41.23 millones de barriles diarios, el 39% de la demanda mundial que prevé la OPEP. Venezuela, Irán y Libia están exentos de cuotas.\n\n**Hecho:** el grupo de los siete advirtió en otro comunicado sobre presiones inflacionarias por ataques a infraestructura energética y bloqueos marítimos: «Restaurar los activos energéticos dañados a su plena capacidad es costoso y requiere mucho tiempo».\n\n**Interpretación:** congelar es la salida cuando nadie quiere ceder. Irak, Kazajistán y Rusia quieren producir más; Arabia Saudita prefiere no inundar el mercado. La pelea solo se aplazó.",
+   "queVigilar": "El precio del Brent esta semana, la primera revisión bimestral del comité y si la reunión de junio se adelanta.",
+   "fuentes": [
+    {
+     "nombre": "Infobae (EFE): La OPEP+ mantendrá sin cambios su oferta petrolera en los primeros meses de 2027",
+     "url": "https://www.infobae.com/america/agencias/2026/11/29/la-opep-mantendra-sin-cambios-su-oferta-petrolera-en-los-primeros-meses-de-2027/"
+    },
+    {
+     "nombre": "La Prensa de Monagas: La OPEP+ mantiene sin cambios su oferta de petróleo y aplaza hasta junio de 2027 el reparto de nuevas cuotas",
+     "url": "https://laprensademonagas.com/la-opep-mantiene-sin-cambios-su-oferta-de-petroleo-y-aplaza-hasta-junio-de-2027-el-reparto-de-nuevas-cuotas/"
+    }
+   ]
+  },
+  {
+   "id": "n2",
+   "ambito": "mexico",
+   "ambitoTexto": "México",
+   "fecha": "2026-11-27",
+   "historiaEnCurso": {
+    "id": "aranceles-eeuu-mexico",
+    "titulo": "Aranceles de Estados Unidos y México",
+    "capitulo": 7,
+    "dondeIbamos": "El 25 de noviembre, la oficina comercial de Estados Unidos propuso aranceles de la Sección 301 a 14 economías por «sobrecapacidad». México no estaba en esa lista, pero negocia la revisión del T-MEC."
+   },
+   "titular": "Sheinbaum espera cerrar en diciembre un acuerdo con Estados Unidos; el nudo son los aranceles al acero, el aluminio y los autos",
+   "quePaso": "En su conferencia del viernes 27 de noviembre, la presidenta Claudia Sheinbaum dijo: «Claro que esperamos poder llegar a un acuerdo este diciembre». Aclaró que depende de las propuestas.\n\nMéxico busca reducir los aranceles de la [[Sección 232|Ley de EE. UU. que permite imponer aranceles por motivos de seguridad nacional; se ha usado contra acero, aluminio y autos.]] a autos, acero, aluminio y sus derivados. Ese punto sigue en negociación. La próxima reunión con Donald Trump sería en la cumbre del G20, el 14 y 15 de diciembre, en Mar-a-Lago, Florida.",
+   "aMiQue": "El aluminio es la lata de una bebida lista para tomar. Un arancel más bajo al aluminio y sus derivados abarataría insumos en toda la cadena, aunque el efecto tarda meses en llegar al precio.\n\nMás importante aún es la certidumbre. Un acuerdo en diciembre despejaría la revisión del T-MEC antes de que en enero lleguen el nuevo Congreso de Estados Unidos y nuevos gobernadores. Eso ayuda al peso y a las decisiones de inversión de 2027.",
+   "contexto": "**Hecho:** Sheinbaum dijo que «algunas cosas nos pide Estados Unidos, que no son públicas» y que México ha rechazado las que considera desfavorables.\n\n**Hecho:** como gesto, mencionó que se compran turbinas a General Electric en lugar de a empresas chinas. Y afirmó que «México es el país que más compra a Estados Unidos».\n\n**Hecho:** el 18 de noviembre se reunió con Trump en la cumbre de APEC en Shenzhen. Al día siguiente habló de llegar a «un acuerdo más definitivo en este diciembre» y dijo que, en barreras no arancelarias, «prácticamente todo ha sido cumplido».\n\n**Interpretación:** el gobierno pone una fecha pública, lo que sube el costo de no cumplirla. Lo no publicado es justamente lo que más puede cambiar el resultado.",
+   "queVigilar": "La reunión del G20 del 14 y 15 de diciembre y cualquier anuncio sobre la Sección 232 para acero y aluminio.",
+   "fuentes": [
+    {
+     "nombre": "N+: Sheinbaum espera en diciembre llegar a acuerdo con EUA sobre T-MEC",
+     "url": "https://www.nmas.com.mx/economia/sheinbaum-espera-en-diciembre-llegar-a-acuerdo-con-eua-sobre-t-mec/"
+    },
+    {
+     "nombre": "Animal Político: Sheinbaum prevé llegar a un acuerdo comercial «definitivo» con EU en diciembre",
+     "url": "https://grupoanimal.mx/politica/sheinbaum-preve-acuerdo-comercial-eu-diciembre"
+    }
+   ]
+  },
+  {
+   "id": "n3",
+   "ambito": "guadalajara",
+   "ambitoTexto": "Guadalajara",
+   "fecha": "2026-11-29",
+   "titular": "La FIL cumple 40 ediciones con Italia como invitada; afuera, familias de desaparecidos piden ser vistas",
+   "quePaso": "La Feria Internacional del Libro de Guadalajara celebra su edición 40 del 28 de noviembre al 6 de diciembre en Expo Guadalajara. Italia vuelve como invitada de honor después de 18 años, con 61 autores, un pabellón de 1,200 m² y unos 8,200 libros.\n\nEl domingo 29, familias de personas desaparecidas y de víctimas de violencia protestaron afuera del recinto. Entre los casos, el de un adolescente de 14 años desaparecido desde el 15 de noviembre.",
+   "aMiQue": "Durante nueve días, Guadalajara concentra a editores, autores y lectores de todo el mundo hispano. Es una vitrina para marcas premium: hoteles, restaurantes y eventos en torno a la feria reciben público con alto interés cultural.\n\nItalia trae diseño, vino y literatura: un buen pretexto para conectar con importadores y con la comunidad italiana en la ciudad. Y la protesta recuerda que la seguridad sigue siendo el tema que más pesa en la imagen de Jalisco.",
+   "contexto": "**Hecho:** según Excélsior, la feria reúne a más de 900 autores de 41 países, unas 3,000 actividades y más de 2,800 editoriales, en 43,000 m².\n\n**Hecho:** el escritor [[Salman Rushdie|Novelista británico-indio; sobrevivió a un ataque con cuchillo en 2022.]] dio una conferencia magistral el sábado 28 con un protocolo especial de seguridad. Alessandro Baricco abrió el Salón Literario Carlos Fuentes.\n\n**Hecho:** el lema del pabellón italiano es «El mundo nos habla como un gran libro».\n\n**Interpretación:** la FIL es el mayor escaparate cultural de la ciudad, y por eso mismo es el lugar donde las familias buscan visibilidad.",
+   "queVigilar": "La cifra de asistencia al cierre, el 6 de diciembre, y la votación del Congreso sobre la condonación del agua, prevista para hoy.",
+   "fuentes": [
+    {
+     "nombre": "El Informador: FIL 2026, familiares de desaparecidos y víctimas de violencia protestan afuera de Expo Guadalajara",
+     "url": "https://www.informador.mx/jalisco/fil-2026-familiares-de-desaparecidos-y-victimas-de-violencia-protestan-afuera-de-expo-guadalajara-20261129-0079.html"
+    },
+    {
+     "nombre": "Excélsior: FIL Guadalajara 2026 suma a Salman Rushdie y Siri Hustvedt a su programa",
+     "url": "https://www.excelsior.com.mx/cultura/fil-guadalajara-2026-salman-rushdie-siri-hustvedt-programa"
+    }
+   ]
+  }
+ ],
+ "historia": {
+  "tarjetas": [
+   {
+    "tipo": "adivina",
+    "gancho": "El año 1 del calendario islámico no empieza con un nacimiento ni con un milagro. Empieza con una mudanza.",
+    "contexto": "Casi todos los calendarios cuentan desde un origen: el nacimiento de alguien, la fundación de una ciudad, el inicio de un reinado. El cristiano cuenta desde el nacimiento de Jesús. Roma contaba desde su fundación.\n\nEl calendario islámico, que hoy usan cerca de dos mil millones de personas para sus fiestas religiosas, eligió otra cosa. Su año 1 corresponde al 622 de nuestra era. Este 2026 corre el año 1448 de la [[Hégira|Del árabe *hiŷra*, «emigración»: el viaje de Mahoma y sus seguidores de La Meca a Medina.]].",
+    "pregunta": "¿Desde qué momento cuenta los años el calendario islámico?",
+    "opciones": [
+     "Desde el nacimiento de Mahoma",
+     "Desde la primera revelación que Mahoma dijo recibir, hacia 610",
+     "Desde el año en que Mahoma y sus seguidores emigraron de La Meca a Medina"
+    ]
+   },
+   {
+    "tipo": "historia",
+    "titulo": "Una ciudad que ya no lo quería",
+    "texto": "La Meca, principios del siglo VII. Es una ciudad de comerciantes en medio del desierto. Su riqueza depende de las caravanas y de la [[Kaaba|Santuario cúbico en el centro de La Meca; antes del islam reunía ídolos de muchas tribus y atraía peregrinos.]], que atrae peregrinos de toda Arabia.\n\nUn comerciante llamado **Mahoma** empieza a predicar que hay un solo Dios. Para la tribu que gobierna la ciudad, los **Quraysh**, el mensaje es una amenaza. Si caen los ídolos, caen la peregrinación y el negocio.\n\nDurante años, sus seguidores sufren burlas, boicots y golpes. Entonces llega una salida: habitantes de **Yathrib**, una ciudad agrícola a más de 300 kilómetros al norte, lo invitan a vivir con ellos y a arbitrar sus conflictos.\n\nEn 622, los musulmanes empiezan a irse en pequeños grupos. Según la tradición, los Quraysh planean matar a Mahoma. Su primo **Alí** se acuesta en su cama para despistar a los asesinos. Mahoma huye de noche con su amigo **Abu Bakr** y se esconde tres días en una cueva del monte Thawr.\n\nLlegan a Yathrib en septiembre de 622. La ciudad cambiará de nombre: Madīnat an-Nabī, «la ciudad del Profeta». Hoy la llamamos **Medina**.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Madina_Haram_at_evening.jpg?width=900",
+     "alt": "Gran mezquita iluminada al atardecer con minaretes y explanadas llenas de gente",
+     "pie": "La Mezquita del Profeta, en Medina, al atardecer. Se levanta donde Mahoma construyó su primera casa y mezquita tras la Hégira.",
+     "credito": "Wikimedia Commons"
+    }
+   },
+   {
+    "tipo": "giro",
+    "titulo": "El calendario se inventó 17 años después, y no empieza el día del viaje",
+    "texto": "La respuesta correcta es la tercera. Pero hay dos sorpresas.\n\nLa primera: nadie contaba los años así en 622. El calendario lo fijó el califa **Omar** hacia 638 o 639, unos 17 años después. El imperio crecía, llegaban cartas y contratos sin año, y hacía falta un punto de partida común. Se discutieron otras opciones. Ganó la emigración.\n\nLa segunda: el año 1 no arranca el día de la huida. Arranca el 1 de [[muharram|Primer mes del calendario islámico.]] de ese año, que equivale al 16 de julio de 622 en el calendario juliano. Es decir, semanas antes del viaje.\n\n¿Por qué la Hégira y no el nacimiento? Porque en Medina los musulmanes dejaron de ser un grupo perseguido y se volvieron una comunidad con reglas, alianzas y gobierno. Un documento conocido como la [[Carta de Medina|Acuerdo atribuido a Mahoma que regula las relaciones entre los grupos de Medina; los historiadores discuten su fecha exacta y si fue revisado después.]] lo refleja.\n\nY un detalle práctico: el año islámico es lunar, de 354 o 355 días. Es unos 11 días más corto que el solar. Por eso el Ramadán recorre todas las estaciones. El año 1448 empezó el 16 de junio de 2026, según el anuncio de Arabia Saudita.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Green_Dome_at_the_Prophet's_Mosque,_Medina.jpg?width=900",
+     "alt": "Cúpula verde sobre un edificio de piedra clara bajo un cielo azul",
+     "pie": "La Cúpula Verde de la Mezquita del Profeta, en Medina.",
+     "credito": "Wikimedia Commons"
+    }
+   },
+   {
+    "tipo": "herramienta",
+    "nombre": "El punto cero: cuenta desde la decisión, no desde el origen",
+    "texto": "Cuando una organización o un proyecto elige su fecha de inicio, elige también qué cuenta como su esencia. Omar pudo elegir un nacimiento. Eligió el momento en que una comunidad decidió irse, organizarse y empezar de nuevo.\n\nLa herramienta tiene tres preguntas. **¿Qué nos define?** No quién nos fundó, sino qué hacemos distinto. **¿Cuándo empezó eso de verdad?** Casi nunca coincide con el acta constitutiva. **¿Qué historia contamos al elegir esa fecha?** Toda fecha fundacional es también un mensaje.\n\nSirve para una marca, una empresa familiar o una etapa personal. La pregunta de fondo es la misma: ¿cuándo dejaste de ser una idea y te volviste algo?"
+   },
+   {
+    "tipo": "dondeMas",
+    "titulo": "De Medina a Dolores",
+    "texto": "**México hace lo mismo.** La independencia se consumó el 27 de septiembre de 1821, cuando el Ejército Trigarante entró a la Ciudad de México. Pero la fiesta nacional es el 16 de septiembre, por el [[Grito de Dolores|Llamado del cura Miguel Hidalgo a levantarse contra el gobierno virreinal, la madrugada del 16 de septiembre de 1810.]] de 1810.\n\nEl país eligió celebrar la chispa, no la firma. Ya la [[Constitución de Apatzingán|Primera constitución insurgente, de 1814; entre otras cosas fijó el 16 de septiembre como fiesta.]] fijó esa fecha. Es una decisión sobre qué historia contarse: la de un pueblo que se levanta, no la de un acuerdo entre élites.\n\n**En los negocios** pasa igual. Muchas marcas cuentan su historia desde el primer producto vendido o el primer cliente fiel, no desde el día del notario. Esa fecha, bien elegida, se vuelve parte del relato de marca."
+   },
+   {
+    "tipo": "llevaloATuVida",
+    "pregunta": "En tu marca o en tu vida, ¿cuál es el verdadero «año 1»: el día que nació la idea o el día que decidiste comprometerte con ella?",
+    "texto": "Piénsalo con una de tus marcas. La fecha que eliges contar dice qué valoras."
+   },
+   {
+    "tipo": "paraRecordar",
+    "frase": "Las comunidades no cuentan el tiempo desde que nacen, sino desde que deciden quiénes son."
+   }
+  ],
+  "paraProfundizar": {
+   "titulo": "Britannica: Hijrah (en inglés)",
+   "url": "https://www.britannica.com/event/Hijrah-Islam",
+   "minutos": 6
+  },
+  "repaso": [
+   {
+    "pregunta": "¿Quién fijó el calendario de la Hégira y cuándo?",
+    "respuesta": "El califa Omar, hacia 638 o 639, unos 17 años después de la emigración."
+   },
+   {
+    "pregunta": "¿Por qué el Ramadán cae cada año en una fecha distinta del calendario solar?",
+    "respuesta": "Porque el año islámico es lunar, de 354 o 355 días: unos 11 días más corto."
+   }
+  ],
+  "fuentes": [
+   {
+    "nombre": "Encyclopaedia Britannica: Hijrah",
+    "url": "https://www.britannica.com/event/Hijrah-Islam"
+   },
+   {
+    "nombre": "Wikipedia: Hégira",
+    "url": "https://es.wikipedia.org/wiki/H%C3%A9gira"
+   },
+   {
+    "nombre": "Wikipedia: Calendario musulmán",
+    "url": "https://es.wikipedia.org/wiki/Calendario_musulm%C3%A1n"
+   },
+   {
+    "nombre": "The Siasat Daily: New Islamic year 1448, Muharram moon spotted in Saudi Arabia",
+    "url": "https://www.siasat.com/new-islamic-year-1448-muharram-moon-spotted-in-saudi-arabia-3489850/amp/"
+   },
+   {
+    "nombre": "Expansión: Independencia de México, 27 de septiembre",
+    "url": "https://expansion.mx/tendencias/2025/09/26/independencia-de-mexico-27-de-septiembre"
+   }
+  ]
+ },
+ "materias": [
+  {
+   "materia": "Mente y decisiones",
+   "pilar": "mente",
+   "formato": "queHarias",
+   "titulo": "Montecarlo, 1913: la noche que el negro salió 26 veces seguidas",
+   "contexto": "Casino de Montecarlo, 18 de agosto de 1913. En una mesa de ruleta, la bola cae en negro. Y otra vez. Y otra. Al décimo quinto negro, la gente se amontona alrededor de la mesa.\n\nTodos piensan lo mismo: «ya le toca al rojo». Tú tienes fichas en la mano. La bola acaba de caer en negro por vigésima vez.",
+   "pregunta": "¿Qué haces con tus fichas?",
+   "opciones": [
+    "Apuesto fuerte al rojo: después de 20 negros, el rojo es casi seguro",
+    "Apuesto al negro: la mesa está «caliente»",
+    "Nada cambia: la ruleta no recuerda, el rojo tiene la misma probabilidad que en el primer giro"
+   ],
+   "revelacion": "Esa noche, el negro salió **26 veces seguidas**. Los jugadores que doblaban sus apuestas al rojo perdieron millones de francos. El error tiene nombre: [[falacia del apostador|Creer que un resultado aleatorio se vuelve más probable porque no ha salido en un tiempo.]], también llamada falacia de Montecarlo.\n\nLa ruleta no tiene memoria. En una ruleta europea, cada giro da al rojo 18 de 37 posibilidades, haya salido lo que haya salido antes. La cifra que suele citarse para 26 negros seguidos es de 1 entre unos 67 millones; contando el cero, la probabilidad es todavía menor, de alrededor de 1 entre 137 millones. Rarísimo, sí. Pero una vez que ya salieron 25 negros, el giro 26 sigue siendo una moneda casi al aire.\n\nEl mismo error aparece fuera del casino. «Llevamos tres trimestres malos, el próximo tiene que ser bueno». «Ya me rechazaron cinco clientes, el sexto dirá que sí». Si los eventos son independientes, el pasado no empuja al futuro. Lo que sí cambia el resultado es cambiar la jugada.",
+   "idea": "El azar no lleva la cuenta: si los eventos son independientes, una racha no hace más probable lo que falta.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Le_casino_de_Monte-Carlo.JPG?width=900",
+    "alt": "Fachada del Casino de Montecarlo, edificio ornamentado con dos torres y una plaza ajardinada",
+    "pie": "El Casino de Montecarlo, en Mónaco, escenario de la racha de 1913.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "IFLScience: At the Monte Carlo Casino on August 18, 1913, patrons witnessed a 1-in-67-million event",
+    "url": "https://www.iflscience.com/at-the-monte-carlo-casino-on-august-18-1913-patrons-witnessed-a-1-in-67-million-event-and-lost-millions-in-the-process-84063"
+   },
+   "wiki": "Falacia del apostador",
+   "claves": [
+    {
+     "nombre": "Heurística de la representatividad",
+     "quien": "Atajo mental que nos hace esperar que una serie corta «se parezca» al azar; explica por qué la racha nos parece imposible.",
+     "wiki": "Heurística de la representatividad"
+    },
+    {
+     "nombre": "Falacia del apostador",
+     "quien": "El nombre técnico del error de los jugadores de Montecarlo.",
+     "wiki": "Falacia del apostador"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué es la falacia del apostador?",
+    "respuesta": "Creer que un resultado al azar se vuelve más probable porque lleva tiempo sin salir; en eventos independientes, no es así."
+   }
+  },
+  {
+   "materia": "Liderazgo e influencia",
+   "pilar": "caracter",
+   "formato": "elCaso",
+   "titulo": "Alcoa, 1987: el director que habló de accidentes en lugar de ganancias",
+   "contexto": "En 1987, Alcoa, el gigante estadounidense del aluminio, presenta a su nuevo director general: **Paul O'Neill**, un exfuncionario de gobierno. En su primera reunión con inversionistas, todos esperan hablar de márgenes, inventarios y costos.\n\nO'Neill sube al estrado y empieza a hablar de otra cosa.",
+   "pregunta": "¿De qué habló O'Neill en su primer discurso a los inversionistas?",
+   "opciones": [
+    "De recortar personal para subir las ganancias",
+    "De la seguridad de los trabajadores: su meta era cero lesiones",
+    "De comprar a sus competidores en Europa"
+   ],
+   "correcta": 1,
+   "revelacion": "Dijo: «Quiero hacer de Alcoa la empresa más segura de Estados Unidos. Quiero llegar a cero lesiones». En una fábrica de metal fundido, sonaba a ingenuidad.\n\nPero era una estrategia. Para que nadie se lastimara, cada accidente debía llegar rápido a la dirección, con su causa y un plan para que no se repitiera. Eso obligó a que la información subiera rápido desde el piso hasta la dirección. Y una empresa que aprende rápido de sus accidentes también aprende rápido de sus defectos y desperdicios. La tasa de días perdidos por lesión bajó de 1.86 a cerca de 0.2 por cada 100 trabajadores.\n\nCuando O'Neill se retiró, 13 años después, la utilidad neta de Alcoa era cinco veces mayor, y su valor de mercado había pasado de unos 3,000 a unos 27,500 millones de dólares. El periodista Charles Duhigg lo explicó en *El poder de los hábitos* como un [[hábito clave|Una rutina que, al cambiar, arrastra cambios en muchas otras.]]: una sola prioridad indiscutible que reordena todo lo demás.",
+   "idea": "Elige una prioridad que nadie pueda discutir y úsala para cambiar cómo fluye la información.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_of_Paul_H._O'Neill.jpg?width=900",
+    "alt": "Retrato oficial de un hombre de traje y corbata con anteojos",
+    "pie": "Paul O'Neill dirigió Alcoa durante 13 años y luego fue secretario del Tesoro de Estados Unidos.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "EHS Today: Paul O'Neill, liderazgo en seguridad",
+    "url": "https://www.ehstoday.com/nsc-2013-leadership"
+   },
+   "wiki": "El poder de los hábitos",
+   "claves": [
+    {
+     "nombre": "Paul O'Neill",
+     "quien": "Director de Alcoa desde 1987 y secretario del Tesoro de EE. UU. (2001–2002); convirtió la seguridad en su palanca de cambio.",
+     "wiki": "Paul O'Neill (secretario)"
+    },
+    {
+     "nombre": "Hábito",
+     "quien": "Conducta que se repite casi en automático; Duhigg la usa para explicar cómo cambian las organizaciones.",
+     "wiki": "Hábito"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué meta anunció Paul O'Neill al llegar a Alcoa?",
+    "respuesta": "Cero lesiones: hacer de Alcoa la empresa más segura de Estados Unidos."
+   }
+  },
+  {
+   "materia": "Economía y mercados",
+   "pilar": "patrimonio",
+   "formato": "sigueDinero",
+   "titulo": "Hanói, 1902: pagaban un centavo por cola de rata y la gente empezó a criar ratas",
+   "contexto": "Hanói, capital de la Indochina francesa, 1902. La ciudad acaba de estrenar un moderno drenaje en el barrio europeo. Las alcantarillas resultan ser un paraíso para las ratas, y el gobierno colonial teme la peste.\n\nPrimero contrata cazadores. Luego tiene una idea que parece brillante: pagar a cualquier habitante un centavo por cada rata. Como prueba, basta entregar la cola.",
+   "pregunta": "¿Qué pasó con el programa?",
+   "opciones": [
+    "Las ratas casi desaparecieron en pocas semanas",
+    "La gente cortaba la cola y soltaba la rata viva; aparecieron criaderos de ratas",
+    "El gobierno se quedó sin dinero y nadie cobró"
+   ],
+   "correcta": 1,
+   "revelacion": "Al principio, las cifras eran espectaculares. Según el historiador Michael G. Vann, que encontró los archivos en Francia, hubo días con más de 20,000 ratas registradas. Atlas Obscura cita 20,112 el 21 de junio de 1902.\n\nPero pronto aparecieron ratas sin cola por la ciudad. La gente las atrapaba, les cortaba la cola, cobraba y las soltaba para que siguieran reproduciéndose. Los inspectores encontraron incluso criaderos en las afueras. El gobierno canceló la recompensa. En 1906, Hanói tuvo un brote de peste.\n\nSigue el dinero: el pago no premiaba menos ratas, premiaba más colas. A esto se le llama [[efecto cobra|Cuando un incentivo para resolver un problema termina agravándolo.]]. El economista Charles Goodhart lo resumió en una ley: cuando una medida se convierte en meta, deja de ser buena medida. Pasa con bonos por ventas que premian descuentos o con metas de llamadas que premian llamadas cortas.",
+   "idea": "Antes de pagar por un resultado, pregúntate cómo lo falsificaría alguien listo.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hanoï_-_Rue_Paul_Bert.jpg?width=900",
+    "alt": "Calle colonial de Hanói con edificios de dos pisos, árboles y transeúntes, en una fotografía antigua",
+    "pie": "La rue Paul Bert, en el barrio francés de Hanói, a principios del siglo XX.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "World History Connected: entrevista con Michael G. Vann sobre la gran cacería de ratas de Hanói",
+    "url": "https://worldhistoryconnected.press.uillinois.edu/15.2/vann_interview.html"
+   },
+   "wiki": "Efecto cobra",
+   "claves": [
+    {
+     "nombre": "Ley de Goodhart",
+     "quien": "Principio del economista Charles Goodhart (1975): una regularidad estadística se rompe cuando se usa para controlar.",
+     "wiki": "Ley de Goodhart"
+    },
+    {
+     "nombre": "Consecuencias imprevistas",
+     "quien": "Resultados no buscados de una acción; el caso de Hanói es un ejemplo de manual.",
+     "wiki": "Consecuencias imprevistas"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Por qué fracasó la recompensa por colas de rata en Hanói?",
+    "respuesta": "Porque premiaba colas, no menos ratas: la gente cortaba colas, soltaba las ratas y hasta las criaba."
+   }
+  },
+  {
+   "materia": "Productos digitales escalables",
+   "pilar": "patrimonio",
+   "formato": "elCaso",
+   "titulo": "Slack: el chat interno de un videojuego fracasado que Salesforce compró por 27,700 millones",
+   "contexto": "San Francisco, 2012. **Stewart Butterfield** dirige Tiny Speck, una empresa que lleva años construyendo un videojuego en línea llamado *Glitch*. Salió en septiembre de 2011, pero no consigue suficientes jugadores.\n\nNo es su primer tropiezo. Años antes, su juego *Game Neverending* tampoco despegó; de una de sus funciones nació Flickr, que Yahoo compró en 2005. Ahora *Glitch* cierra el 9 de diciembre de 2012. Le queda un equipo, algo de dinero y una herramienta que nadie fuera de la oficina conoce.",
+   "pregunta": "¿Qué hizo Butterfield cuando cerró *Glitch*?",
+   "opciones": [
+    "Buscó más inversión para relanzar el juego",
+    "Convirtió en producto la herramienta de chat que su equipo usaba para coordinarse",
+    "Vendió el código del juego a un estudio grande"
+   ],
+   "correcta": 1,
+   "revelacion": "Durante el desarrollo, el equipo había creado su propio sistema de mensajes para trabajar entre oficinas. Butterfield vio que eso sí funcionaba. Lo pulieron y lo lanzaron como **Slack**: versión de prueba el 14 de agosto de 2013 y lanzamiento público el 12 de febrero de 2014.\n\nEl modelo fue [[freemium|Versión gratuita útil y otra de pago con más funciones o capacidad.]]: gratis hasta los 10,000 mensajes más recientes; para ver el historial completo, había que pagar por usuario. Cada equipo nuevo casi no costaba nada atender, porque el software ya existía. Y los equipos que lo adoptaban gratis se convertían en vendedores: invitaban a otras áreas, y cuando su historial crecía, pagaban.\n\nEl 1 de diciembre de 2020, Salesforce anunció la compra de Slack por 27,700 millones de dólares. Se cerró el 21 de julio de 2021. La lección no es «fracasa y te harás rico»: es mirar qué herramienta resolvió un problema real dentro de tu propia casa.",
+   "idea": "A veces el producto no es lo que vendes, sino lo que construiste para poder venderlo.",
+   "fuente": {
+    "nombre": "TechCrunch: Slack exits beta (12 de febrero de 2014)",
+    "url": "https://techcrunch.com/2014/02/12/slack-exits-beta/"
+   },
+   "wiki": "Stewart Butterfield",
+   "claves": [
+    {
+     "nombre": "Flickr",
+     "quien": "Sitio de fotos que Butterfield cofundó a partir de otro juego fallido; Yahoo lo compró en 2005.",
+     "wiki": "Flickr"
+    },
+    {
+     "nombre": "Salesforce",
+     "quien": "Empresa de software de ventas que compró Slack por 27,700 millones de dólares (anunciado en 2020).",
+     "wiki": "Salesforce"
+    },
+    {
+     "nombre": "Freemium",
+     "quien": "Modelo de negocio con versión gratuita y versión de pago; el motor de crecimiento de Slack.",
+     "wiki": "Freemium"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿De dónde salió Slack?",
+    "respuesta": "De la herramienta de chat interna del equipo que hacía el videojuego Glitch, que cerró en 2012."
+   }
+  }
+ ],
+ "hechos": [
+  {
+   "materia": "Filosofía para vivir",
+   "pilar": "mente",
+   "epoca": "1650",
+   "titulo": "Descartes murió tras dar clases a las cinco de la mañana",
+   "dato": "El filósofo que escribió «pienso, luego existo» amaba quedarse en cama hasta tarde. Murió en Estocolmo, en febrero de 1650, pocas semanas después de empezar a dar clases a la reina Cristina a las cinco de la mañana.",
+   "explicacion": "Descartes llegó a Suecia en octubre de 1649, invitado por la reina. En diciembre empezaron las lecciones: él caminaba al castillo de madrugada, en pleno invierno nórdico. Murió el 11 de febrero de 1650. La causa oficial fue una neumonía.\n\nHay una teoría alternativa. El filósofo alemán Theodor Ebert sostuvo en 2009, y amplió en 2019, que lo envenenaron con arsénico. Es una hipótesis minoritaria, no un consenso. Lo seguro es que cambiar de golpe el horario de un hombre de 53 años en el invierno sueco no ayudó.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Frans_Hals_-_Portret_van_René_Descartes.jpg?width=900",
+    "alt": "Retrato al óleo de un hombre de pelo largo, bigote y cuello blanco",
+    "pie": "Retrato de René Descartes atribuido a Frans Hals.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Hektoen International: René Descartes found that Sweden was hazardous to his health",
+    "url": "https://hekint.org/2024/03/28/rene-descartes-found-that-sweden-was-hazardous-to-his-health/"
+   },
+   "wiki": "René Descartes",
+   "claves": [
+    {
+     "nombre": "Cristina de Suecia",
+     "quien": "Reina culta que invitó a Descartes a su corte y le pidió clases de madrugada.",
+     "wiki": "Cristina de Suecia"
+    },
+    {
+     "nombre": "Las pasiones del alma",
+     "quien": "Último libro publicado por Descartes (1649), sobre las emociones.",
+     "wiki": "Las pasiones del alma"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Cuál fue la causa oficial de la muerte de Descartes?",
+    "respuesta": "Una neumonía, en Estocolmo, en 1650; el envenenamiento es solo una hipótesis minoritaria."
+   }
+  },
+  {
+   "materia": "Relaciones y vida social",
+   "pilar": "caracter",
+   "epoca": "2010",
+   "titulo": "«La soledad equivale a 15 cigarros al día» es una comparación, no una medición",
+   "dato": "Un metaanálisis de 2010 con 148 estudios y más de 300,000 personas encontró que tener relaciones sociales fuertes aumenta en 50% la probabilidad de sobrevivir. La famosa cifra de los «15 cigarros» vino después, como aproximación visual.",
+   "explicacion": "Julianne Holt-Lunstad y sus colegas publicaron el estudio en *PLoS Medicine*. Su texto dice que el efecto es comparable al de dejar de fumar y mayor que el de la obesidad o la inactividad. En 2023, el cirujano general de EE. UU., Vivek Murthy, lo resumió así: la falta de conexión social es tan peligrosa como fumar «hasta 15 cigarros al día».\n\nOjo con lo que la frase no dice. Compara riesgos de mortalidad, no mecanismos, y los estudios muestran asociación, no causa probada. Aun así, el mensaje de fondo es sólido: los amigos no son un lujo, son un factor de salud tan serio como los que sí cuidamos.",
+   "fuente": {
+    "nombre": "PLoS Medicine: Social Relationships and Mortality Risk, a Meta-analytic Review (2010)",
+    "url": "https://journals.plos.org/plosmedicine/article/info:doi/10.1371/journal.pmed.1000316"
+   },
+   "wiki": "Soledad",
+   "claves": [
+    {
+     "nombre": "Aislamiento social",
+     "quien": "Falta objetiva de contacto con otros; distinta de la soledad, que es un sentimiento.",
+     "wiki": "Aislamiento social"
+    },
+    {
+     "nombre": "Cirujano General de los Estados Unidos",
+     "quien": "Cargo de salud pública que en 2023 declaró la soledad una epidemia.",
+     "wiki": "Cirujano general de los Estados Unidos"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿De dónde sale la comparación de la soledad con «hasta 15 cigarros al día»?",
+    "respuesta": "De una aproximación visual del cirujano general de EE. UU. (2023) basada en metaanálisis como el de Holt-Lunstad (2010)."
+   }
+  },
+  {
+   "materia": "Salud y longevidad",
+   "pilar": "cuerpo",
+   "epoca": "1895",
+   "titulo": "La primera radiografía de la historia médica fue la mano de una esposa",
+   "dato": "El 22 de diciembre de 1895, Wilhelm Röntgen fotografió con sus nuevos rayos la mano de su esposa, Anna Bertha. Se veían los huesos y el anillo de bodas.",
+   "explicacion": "Röntgen había descubierto los rayos X el 8 de noviembre de 1895 en Würzburg, mientras experimentaba con tubos de vacío. Publicó su hallazgo el 28 de diciembre. Según se cuenta, al ver la imagen su esposa dijo: «He visto mi muerte». La frase es parte de la leyenda, no está documentada.\n\nLo que sí está documentado es su decisión: nunca patentó el descubrimiento, por razones éticas, para que cualquiera pudiera usarlo. En 1901 recibió el primer Premio Nobel de Física y dejó el dinero a la Universidad de Würzburg. En pocos meses, los hospitales de todo el mundo ya hacían radiografías.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/First_medical_X-ray_by_Wilhelm_Röntgen_of_his_wife_Anna_Bertha_Ludwig's_hand_-_18951222.jpg?width=900",
+    "alt": "Radiografía antigua de una mano con los huesos visibles y un anillo oscuro en un dedo",
+    "pie": "La radiografía de la mano de Anna Bertha Röntgen, 22 de diciembre de 1895.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Oficina Alemana de Patentes (DPMA): Röntgen's X-rays",
+    "url": "https://www.dpma.de/en/explore/milestones/inventions-that-made-history/roentgens-x-rays"
+   },
+   "wiki": "Wilhelm Conrad Röntgen",
+   "claves": [
+    {
+     "nombre": "Rayos X",
+     "quien": "Radiación capaz de atravesar tejidos blandos; base de la radiografía moderna.",
+     "wiki": "Rayos X"
+    },
+    {
+     "nombre": "Radiografía",
+     "quien": "La prueba diagnóstica que nació de la imagen de 1895.",
+     "wiki": "Radiografía (prueba diagnóstica)"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Por qué Röntgen no patentó los rayos X?",
+    "respuesta": "Por razones éticas: quería que el descubrimiento fuera de uso libre."
+   }
+  },
+  {
+   "materia": "Arquitectura y diseño",
+   "pilar": "cultura",
+   "epoca": "1818",
+   "titulo": "Las torres de la Catedral de Guadalajara son las terceras",
+   "dato": "Las torres que hoy son símbolo de Guadalajara no son las originales. Un terremoto las derribó en 1818, las que las reemplazaron cayeron en otro sismo en 1849, y las actuales se terminaron en 1854.",
+   "explicacion": "El temblor de la madrugada del 31 de mayo de 1818 tiró las torres y la cúpula de la catedral. Tras la segunda caída, el obispo Diego Aranda encargó unas nuevas al arquitecto tapatío Manuel Gómez Ibarra. Se construyeron de 1851 a 1854, según el catálogo del INAH.\n\nGómez Ibarra usó [[piedra pómez|Roca volcánica muy porosa y ligera.]] para aligerarlas: menos peso arriba significa menos fuerza en un sismo. Por eso su silueta de agujas es tan distinta del resto del edificio, de los siglos XVI y XVII. Siguieron sufriendo daños en sismos como los de 1932, 1957 y 1985, y se restauraron en 1993.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Catedral_metropolitana_de_Guadalajara_01.jpg?width=900",
+    "alt": "Fachada de la catedral de Guadalajara con dos torres de agujas amarillas y azules",
+    "pie": "La Catedral de Guadalajara y sus torres de 1854.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "INAH, Catálogo Nacional de Monumentos Históricos: Catedral de Guadalajara",
+    "url": "https://catalogonacionalmhi.inah.gob.mx/consulta_publica/generarPdfDetallePublico/26839"
+   },
+   "wiki": "Catedral metropolitana de Guadalajara",
+   "claves": [
+    {
+     "nombre": "Sagrario Metropolitano de Guadalajara",
+     "quien": "Templo anexo a la catedral, en la misma manzana del centro histórico.",
+     "wiki": "Sagrario Metropolitano de Guadalajara"
+    },
+    {
+     "nombre": "Guadalajara",
+     "quien": "La ciudad cuya imagen más reconocible son estas torres.",
+     "wiki": "Guadalajara"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Por qué se usó piedra pómez en las torres actuales de la catedral?",
+    "respuesta": "Para aligerarlas y reducir el riesgo en los sismos, después de que las anteriores cayeran en 1818 y 1849."
+   }
+  },
+  {
+   "materia": "Historia y geopolítica",
+   "pilar": "mundo",
+   "epoca": "1373",
+   "titulo": "La alianza más antigua del mundo sigue vigente desde 1373",
+   "dato": "Inglaterra y Portugal firmaron una alianza en Londres en 1373. Más de 650 años después sigue en vigor, y se invocó en plena Segunda Guerra Mundial.",
+   "explicacion": "El tratado lo firmaron Eduardo III de Inglaterra y Fernando I de Portugal. Se renovó en el Tratado de Windsor de 1386. Los Archivos Nacionales británicos la llaman «la alianza continua más larga de la historia».\n\nNo es un museo diplomático. El 23 de junio de 1943, Gran Bretaña invocó la «alianza de 600 años» para pedir a Portugal, que era neutral, el uso de las islas Azores. Portugal aceptó en agosto, y las Azores se volvieron clave contra los submarinos alemanes en el Atlántico. Churchill dijo que la alianza no tenía «paralelo en la historia del mundo».",
+   "fuente": {
+    "nombre": "The National Archives (Reino Unido): History's unparalleled alliance, the Anglo-Portuguese Treaty of Windsor",
+    "url": "https://history.blog.gov.uk/2016/05/09/historys-unparalleled-alliance-the-anglo-portuguese-treaty-of-windsor-9th-may-1386/"
+   },
+   "wiki": "Alianza anglo-portuguesa",
+   "claves": [
+    {
+     "nombre": "Tratado anglo-portugués de 1373",
+     "quien": "El acuerdo original firmado en Londres.",
+     "wiki": "Tratado anglo-portugués de 1373"
+    },
+    {
+     "nombre": "Portugal durante la Segunda Guerra Mundial",
+     "quien": "Neutral, pero cedió las Azores a los Aliados invocando la alianza.",
+     "wiki": "Portugal durante la Segunda Guerra Mundial"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Para qué invocó Gran Bretaña la alianza con Portugal en 1943?",
+    "respuesta": "Para usar las islas Azores contra los submarinos alemanes en el Atlántico."
+   }
+  },
+  {
+   "materia": "Economía y mercados",
+   "pilar": "patrimonio",
+   "epoca": "2027",
+   "titulo": "India dijo en 2025 que ya había superado a Japón; el FMI dice que será en 2027",
+   "dato": "En diciembre de 2025, el gobierno de India anunció que ya era la cuarta economía del mundo, por encima de Japón. En octubre de 2026, el FMI proyectó que eso ocurrirá apenas en 2027.",
+   "explicacion": "Ambas cosas pueden parecer ciertas porque el PIB se compara en dólares, y los dólares se mueven. Entre una estimación y otra, la rupia se debilitó de unos 84.6 a 88.5 por dólar y los datos se revisaron. Según el FMI de octubre de 2026, Japón tendrá un PIB de unos 4.47 billones de dólares en 2027 y la India, 4.52.\n\nLa lección: el tamaño de una economía no es lo mismo que la riqueza de su gente. El PIB por persona de la India es unas 12 veces menor que el de Japón. Y cualquier titular de «país X supera a país Y» depende del tipo de cambio del día.",
+   "fuente": {
+    "nombre": "Nippon.com (Jiji): FMI proyecta que India supere a Japón en 2027",
+    "url": "https://www.nippon.com/en/news/yjj2026101700307/"
+   },
+   "wiki": "Economía de la India",
+   "claves": [
+    {
+     "nombre": "Economía de Japón",
+     "quien": "Cuarta economía del mundo en dólares hasta ahora; el yen débil reduce su tamaño medido en dólares.",
+     "wiki": "Economía de Japón"
+    },
+    {
+     "nombre": "Fondo Monetario Internacional",
+     "quien": "Publica dos veces al año las Perspectivas de la Economía Mundial con estas proyecciones.",
+     "wiki": "Fondo Monetario Internacional"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Por qué cambió la fecha en que India supera a Japón?",
+    "respuesta": "Porque el PIB se compara en dólares: la rupia se debilitó y los datos se revisaron; el FMI ahora lo proyecta para 2027."
+   }
+  },
+  {
+   "materia": "IA y el futuro",
+   "pilar": "futuro",
+   "epoca": "2026",
+   "titulo": "Europa aplazó a diciembre de 2027 sus reglas para la IA de alto riesgo",
+   "dato": "Las obligaciones de la ley europea de IA para sistemas de «alto riesgo», como los que filtran candidatos o deciden créditos, iban a aplicar en agosto de 2026. Un reglamento de julio de 2026 las movió al 2 de diciembre de 2027.",
+   "explicacion": "El cambio llegó con el llamado Ómnibus Digital: el Reglamento (UE) 2026/1744, en vigor desde el 27 de julio de 2026. Para la IA integrada en productos, como máquinas o dispositivos médicos, el plazo pasa de agosto de 2027 a agosto de 2028. La razón oficial: dar tiempo a que existan normas técnicas para cumplir.\n\nPero no todo se aplazó. Este 2 de diciembre de 2026 entra en vigor una nueva prohibición: los sistemas de IA que generan imágenes íntimas sin consentimiento o material de abuso infantil. Para una empresa mexicana que vende en Europa, la regla práctica es que el calendario se mueve, pero la dirección no.",
+   "fuente": {
+    "nombre": "White & Case: EU AI Omnibus enters into force, amending the AI Act",
+    "url": "https://www.whitecase.com/insight-alert/eu-ai-omnibus-enters-force-amending-ai-act"
+   },
+   "wiki": "Ley de Inteligencia Artificial",
+   "claves": [
+    {
+     "nombre": "Regulación de la inteligencia artificial",
+     "quien": "Panorama de cómo países y bloques regulan la IA.",
+     "wiki": "Regulación de la inteligencia artificial"
+    },
+    {
+     "nombre": "Unión Europea",
+     "quien": "El bloque que aprobó en 2024 la primera ley integral de IA.",
+     "wiki": "Unión Europea"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Hasta cuándo se aplazaron las reglas europeas para la IA de alto riesgo?",
+    "respuesta": "Hasta el 2 de diciembre de 2027 (y agosto de 2028 para la IA integrada en productos)."
+   }
+  },
+  {
+   "materia": "Oficios del lujo y estilo",
+   "pilar": "gusto",
+   "epoca": "Siglo XIX",
+   "titulo": "El sombrero Panamá se teje en Ecuador",
+   "dato": "El famoso sombrero «Panamá» no es de Panamá: se teje a mano en Ecuador con paja toquilla. Se llamó así porque se vendía y embarcaba en el istmo.",
+   "explicacion": "El nombre aparece impreso desde 1828: los sombreros tomaban el nombre del puerto donde se compraban. Se popularizó con los buscadores de oro que cruzaban Panamá rumbo a California hacia 1848, y después con la construcción del canal. En 1906, Theodore Roosevelt se fotografió con uno en las obras, y la imagen dio la vuelta al mundo.\n\nLos más finos vienen de Montecristi y Pile, en la costa ecuatoriana, y pueden tardar meses en tejerse. Cuenca concentra la mayor parte de la exportación. En 2012, la UNESCO inscribió el tejido del sombrero de [[paja toquilla|Fibra de la planta *Carludovica palmata*, que crece en la costa de Ecuador.]] como patrimonio cultural inmaterial. La calidad se reconoce por la finura y regularidad del tejido.",
+   "fuente": {
+    "nombre": "UNESCO: Tejido tradicional del sombrero ecuatoriano de paja toquilla",
+    "url": "https://ich.unesco.org/en/RL/traditional-weaving-of-the-ecuadorian-toquilla-straw-hat-00729"
+   },
+   "wiki": "Sombrero de paja toquilla",
+   "claves": [
+    {
+     "nombre": "Montecristi",
+     "quien": "Ciudad de la costa de Ecuador famosa por los sombreros más finos; tiene denominación de origen desde 2011.",
+     "wiki": "Montecristi (Ecuador)"
+    },
+    {
+     "nombre": "Cuenca",
+     "quien": "Ciudad andina de Ecuador que concentra el acabado y la exportación.",
+     "wiki": "Cuenca (Ecuador)"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Por qué el sombrero de paja toquilla se llama «Panamá»?",
+    "respuesta": "Porque se vendía y embarcaba en el istmo de Panamá; se popularizó con la fiebre del oro y la construcción del canal."
+   }
+  }
+ ],
+ "lectura": {
+  "libro": "La Odisea",
+  "autor": "Homero",
+  "capitulo": {
+   "numero": 3,
+   "total": 6,
+   "titulo": "El cíclope y el hombre que se llamó Nadie"
+  },
+  "minutos": 9,
+  "imagen": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Arnold_Böcklin_-_Odysseus_and_Polyphemus.jpg?width=900",
+   "alt": "Pintura de un gigante sobre un acantilado que arroja una roca a una pequeña barca en un mar agitado",
+   "pie": "«Odiseo y Polifemo», de Arnold Böcklin (1896), Museo de Bellas Artes de Boston.",
+   "credito": "Wikimedia Commons"
+  },
+  "secciones": [
+   {
+    "tipo": "texto",
+    "texto": "¿Qué vale más cuando estás en peligro: la fuerza o el nombre que das?\n\nEn el capítulo anterior, Odiseo llegó desnudo y náufrago a la isla de los [[feacios|Pueblo de navegantes que acoge a Odiseo en la isla de Esqueria.]]. En el banquete del rey Alcínoo, el aedo canta la guerra de Troya y Odiseo llora. El rey le pregunta quién es. Y por fin, en el canto IX, el héroe se presenta y empieza a contar su viaje.\n\nEs uno de los grandes trucos de Homero. Durante cuatro cantos, lo que sigue lo narra el propio Odiseo, en primera persona, frente a un público que lo escucha fascinado. Todo lo que oímos es su versión. Y Odiseo, ya lo sabemos, es el hombre de las mil astucias."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Antes de contar nada, Odiseo dice quién es. Se presenta como hijo de Laertes, famoso entre los hombres por sus astucias, y habla de su isla, Ítaca: pequeña, rocosa, áspera, «pero buena criadora de jóvenes». Y añade una idea que atraviesa todo el poema: nada es más dulce para un hombre que su propia tierra y sus padres, aunque viva lejos en una casa rica.\n\nFíjate en el contraste. En la corte de los feacios, Odiseo no tiene ejército, ni barco, ni oro. Lo único que tiene es su nombre y su relato. Y lo usa con cuidado: se presenta, se gana al público y solo entonces empieza a narrar. Es la misma lección del capítulo anterior, cuando habló primero con la reina: quien no tiene poder, administra bien su palabra.\n\nEste detalle importa para lo que viene. El canto IX es, en el fondo, una historia sobre nombres: cuándo conviene decir quién eres y cuándo conviene ser nadie."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Los lotófagos: el olvido dulce"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Tras salir de Troya, Odiseo y sus doce naves saquean una ciudad de los cícones y pierden hombres por quedarse a celebrar. Luego una tormenta los arrastra nueve días hasta la tierra de los [[lotófagos|«Comedores de loto»: pueblo cuyo fruto hace olvidar el deseo de volver a casa.]].\n\nLos habitantes no son hostiles. Simplemente ofrecen a tres marineros el fruto del loto. Quien lo prueba pierde las ganas de regresar: solo quiere quedarse ahí, comiendo. Odiseo tiene que arrastrarlos llorando a las naves y atarlos a los bancos de remo.\n\nEs el primer peligro del viaje y no tiene garras ni colmillos. Es el olvido placentero. Homero lo pone al inicio como advertencia: lo que más amenaza el regreso no siempre es lo que da miedo, sino lo que da gusto."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "La cueva del cíclope"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Después llegan a la tierra de los [[cíclopes|Gigantes de un solo ojo que en la Odisea viven sin leyes, sin asambleas y sin agricultura.]]. Homero los describe con desprecio de griego: no siembran, no tienen asambleas ni leyes, cada uno manda en su cueva sobre su familia. No construyen barcos. Son lo contrario de una ciudad.\n\nOdiseo podría pasar de largo. Pero quiere saber quiénes son y si lo recibirán como huésped. Escoge a doce hombres, carga un odre de vino excelente y entra en una cueva enorme llena de quesos y corderos.\n\nSus hombres le ruegan robar unos quesos y huir. Él se niega: quiere conocer al dueño y recibir regalos de hospitalidad. Es un error de curiosidad y de ambición, y él mismo lo admite al contarlo.\n\nAl anochecer llega **Polifemo**, hijo de Poseidón. Mete su rebaño, cierra la entrada con una roca que ni veintidós carretas podrían mover y descubre a los intrusos. No ofrece pan ni vino. Se burla de los dioses, agarra a dos hombres, los estrella contra el suelo y se los come."
+   },
+   {
+    "tipo": "pregunta",
+    "pregunta": "¿Por qué Odiseo no mata a Polifemo mientras duerme, esa primera noche?",
+    "opciones": [
+     "Porque teme la venganza de Poseidón",
+     "Porque nadie más podría mover la roca que cierra la cueva",
+     "Porque Atenea se lo prohíbe en un sueño"
+    ],
+    "correcta": 1,
+    "explicacion": "Odiseo lo piensa con la espada en la mano, pero se detiene: si el cíclope muere, ellos quedarían encerrados para siempre. La fuerza no basta; necesita un plan que lo saque vivo."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Me llamo Nadie"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Odiseo pasa la noche pensando. Encuentra en la cueva un tronco de olivo verde, lo afila y endurece la punta en el fuego. Lo esconde bajo el estiércol.\n\nAl día siguiente, cuando Polifemo vuelve del pastoreo, Odiseo le ofrece vino puro. El gigante lo prueba, pide más y, contento, le pregunta su nombre para darle un regalo. Odiseo responde con la mentira más célebre de la literatura:"
+   },
+   {
+    "tipo": "cita",
+    "texto": "«Mi nombre es Nadie. Así me llaman mi madre, mi padre y todos mis compañeros».",
+    "fuente": "La Odisea, canto IX (traducción de AUXO)"
+   },
+   {
+    "tipo": "texto",
+    "texto": "El cíclope, borracho, le da su «regalo»: «A Nadie me lo comeré el último». Y cae dormido.\n\nOdiseo y cuatro compañeros calientan la estaca en las brasas y se la clavan en el ojo. Homero lo describe con una imagen de taller: como un herrero que mete un hacha al rojo vivo en agua fría y la hace chirriar.\n\nPolifemo grita. Los otros cíclopes acuden y le preguntan desde afuera si alguien lo está matando. Y él responde:"
+   },
+   {
+    "tipo": "cita",
+    "texto": "«¡Amigos, Nadie me está matando con engaño, y no por la fuerza!»",
+    "fuente": "La Odisea, canto IX (traducción de AUXO)"
+   },
+   {
+    "tipo": "texto",
+    "texto": "«Si nadie te hace daño», contestan, «será una enfermedad que manda Zeus. Pídele ayuda a tu padre Poseidón». Y se van.\n\nEl truco esconde un juego de palabras. En griego, «Nadie» se dice *Outis*. Cuando los cíclopes responden «si nadie te hace daño», usan otra forma, *mē tis*, que suena casi igual a *mētis*: astucia, la cualidad que define a Odiseo. El héroe sobrevive anulándose a sí mismo."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Bajo el vientre de los carneros"
+   },
+   {
+    "tipo": "imagen",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacob_jordaens,_ulisse_nella_grotta_di_polifemo,_1630-35_(mosca,_museo_pushkin).jpg?width=900",
+    "alt": "Pintura barroca de hombres que salen de una cueva escondidos entre ovejas y carneros mientras un gigante tantea en la entrada",
+    "pie": "«Ulises en la cueva de Polifemo», de Jacob Jordaens (1630–1635), Museo Pushkin de Moscú.",
+    "credito": "Wikimedia Commons"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Queda el problema de la roca. Al amanecer, Polifemo, ciego, la aparta para sacar al rebaño y se sienta en la entrada con las manos extendidas, palpando a cada animal.\n\nOdiseo ata a sus hombres bajo los carneros, de tres en tres, con el del centro cargando a uno. Él se agarra al vellón del carnero más grande. El cíclope acaricia el lomo de su animal favorito y le habla con ternura: ¿por qué sales el último, tú que siempre ibas primero? Es una de las escenas más extrañas del poema: el monstruo tiene un momento de tristeza humana, y nosotros sabemos que Odiseo está colgado justo debajo."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "El error del orgullo"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Ya en el barco, a salvo, Odiseo comete el error que le costará diez años. No se aguanta las ganas de que el cíclope sepa quién lo venció. Sus hombres le ruegan callar. Él grita su nombre verdadero, el de su padre y el de su isla: Odiseo, hijo de Laertes, de Ítaca.\n\nPolifemo lanza una roca que casi hunde la nave. Y luego hace algo peor: reza."
+   },
+   {
+    "tipo": "cita",
+    "texto": "«Escúchame, Poseidón: si de verdad soy tu hijo, concede que Odiseo nunca llegue vivo a su casa».",
+    "fuente": "La Odisea, canto IX (traducción de AUXO)"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Agrega una condición: si su destino es volver, que vuelva tarde, solo, en barco ajeno y que encuentre desgracias en su casa. Poseidón lo escucha. Todo lo que sigue en el poema es, en buena parte, el cumplimiento de esa maldición."
+   },
+   {
+    "tipo": "pregunta",
+    "pregunta": "¿Qué le permite a Polifemo maldecir a Odiseo?",
+    "opciones": [
+     "Que Odiseo le robó su carnero favorito",
+     "Que Odiseo, ya a salvo, gritó su nombre verdadero",
+     "Que los otros cíclopes le dijeron quién era"
+    ],
+    "correcta": 1,
+    "explicacion": "Mientras fue «Nadie», Odiseo era invisible para la venganza. Al presumir su nombre, le dio al cíclope lo que necesitaba para pedir a Poseidón un castigo dirigido."
+   },
+   {
+    "tipo": "nota",
+    "titulo": "¿Por qué importa la hospitalidad?",
+    "texto": "Para los griegos, recibir al extranjero era una ley sagrada protegida por Zeus: la *xenía*. El anfitrión ofrecía comida, baño y regalos; el huésped respetaba la casa. Los feacios la cumplen de forma ejemplar; Polifemo la viola de la peor forma posible: se come a sus huéspedes. Pero Odiseo tampoco es inocente: entró sin invitación y esperando regalos."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Este canto deja dos lecciones que se tiran una a la otra. La primera: la astucia vence a la fuerza bruta. Un hombre pequeño, con un nombre falso y un tronco afilado, derrota a un gigante.\n\nLa segunda es más incómoda: el mismo ingenio que te salva puede hundirte si lo usas para presumir. Odiseo escapó por ser Nadie y se condenó por necesitar ser alguien. En el próximo capítulo veremos el precio: vientos, magia, el reino de los muertos y el canto de las sirenas."
+   }
+  ],
+  "paraLlevar": [
+   "La astucia vence a la fuerza cuando sabes qué problema resolver primero: matar al gigante no te saca de la cueva.",
+   "El peligro más dulce es el que te hace olvidar a dónde ibas.",
+   "El ingenio que te salva puede hundirte si lo usas para presumir."
+  ],
+  "repaso": [
+   {
+    "pregunta": "¿Qué nombre falso le da Odiseo a Polifemo y por qué funciona?",
+    "respuesta": "«Nadie»: cuando Polifemo grita que Nadie lo mata, los otros cíclopes creen que nadie lo ataca y se van."
+   },
+   {
+    "pregunta": "¿Qué pide Polifemo a Poseidón?",
+    "respuesta": "Que Odiseo nunca llegue a casa o, si debe llegar, que llegue tarde, solo, en barco ajeno y encuentre desgracias."
+   }
+  ],
+  "proximo": "La Odisea (Homero) · Capítulo 4: Circe, el reino de los muertos y las sirenas",
+  "fuentes": [
+   {
+    "nombre": "Proyecto Gutenberg: The Odyssey, trad. de Samuel Butler (1900)",
+    "url": "https://www.gutenberg.org/ebooks/1727"
+   },
+   {
+    "nombre": "Wikipedia: Polifemo",
+    "url": "https://es.wikipedia.org/wiki/Polifemo"
+   }
+  ],
+  "nota": "Citas traducidas por AUXO a partir de la traducción inglesa de Samuel Butler (1900, Proyecto Gutenberg, dominio público), cotejada con el texto griego."
+ },
+ "palabra": {
+  "palabra": "Efeméride",
+  "categoria": "Sustantivo femenino",
+  "pronunciacion": "e-fe-MÉ-ri-de",
+  "definicion": "Acontecimiento notable que se recuerda en su aniversario, y también la conmemoración de ese aniversario. En plural, *efemérides*, es el registro de lo que pasó en cada fecha.",
+  "origen": "Del latín *ephemeris*, «diario», y este del griego *ephēmerís*, de *epí* («sobre») y *hēméra* («día»). Es pariente de «efímero»: lo que dura un solo día.",
+  "ejemplo": "El 16 de julio de 622 no es una fecha cualquiera: es la efeméride que abre el calendario islámico.",
+  "repaso": {
+   "pregunta": "¿Qué palabra griega comparten «efeméride» y «efímero»?",
+   "respuesta": "*Hēméra*, «día»."
+  }
+ },
+ "frances": {
+  "frase": "Il faut battre le fer pendant qu'il est chaud.",
+  "traduccion": "«Hay que golpear el hierro mientras está caliente.»",
+  "pronunciacion": "il fo BATR le FER pan-DAN kil e SHO",
+  "uso": "Negocios y vida diaria. Equivale a nuestro «hay que aprovechar la ocasión». Útil cuando un cliente está entusiasmado o una negociación va bien: «Ils sont intéressés, il faut battre le fer pendant qu'il est chaud». Nota: «fer» rima con «mer», y «chaud» suena «sho».",
+  "variante": "Más breve, en una junta: « Profitons-en ! » («¡Aprovechémoslo!»).",
+  "repaso": {
+   "pregunta": "¿Cómo dices en francés «hay que aprovechar la ocasión», con la imagen del herrero?",
+   "respuesta": "« Il faut battre le fer pendant qu'il est chaud. »"
+  }
+ },
+ "microexamen": [
+  {
+   "origen": "historia",
+   "pregunta": "¿Qué fecha corresponde al día 1 del calendario islámico?",
+   "opciones": [
+    "El día en que Mahoma llegó a Medina, en septiembre de 622",
+    "El 16 de julio de 622, el 1 de muharram de ese año",
+    "El día del nacimiento de Mahoma"
+   ],
+   "correcta": 1,
+   "explicacion": "El califa Omar fijó el inicio en el primer día del año lunar de la Hégira, semanas antes del viaje."
+  },
+  {
+   "origen": "noticias",
+   "pregunta": "¿Cuándo es la próxima reunión plenaria de la OPEP+ que decidirá las nuevas cuotas?",
+   "opciones": [
+    "El 6 de junio de 2027, o antes si el mercado lo permite",
+    "El 1 de enero de 2027",
+    "En diciembre de 2026"
+   ],
+   "correcta": 0,
+   "explicacion": "La OPEP+ congeló su producción y extendió el recorte de 2 millones de barriles diarios; la decisión sobre cuotas pasó a junio de 2027."
+  },
+  {
+   "origen": "hechos",
+   "pregunta": "¿Dónde se tejen los sombreros llamados «Panamá»?",
+   "opciones": [
+    "En Panamá",
+    "En Colombia",
+    "En Ecuador"
+   ],
+   "correcta": 2,
+   "explicacion": "Se tejen con paja toquilla en Ecuador; tomaron el nombre del istmo donde se vendían y embarcaban."
+  }
+ ],
+ "libro": null,
+ "proximo": "1531: Guadalupe y el encuentro de dos mundos"
+}
