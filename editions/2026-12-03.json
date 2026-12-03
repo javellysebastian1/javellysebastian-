@@ -1,0 +1,844 @@
+{
+ "schemaVersion": 6,
+ "id": "auxo-2026-12-03",
+ "numero": 42,
+ "fecha": "2026-12-03",
+ "disponibleDesde": "2026-12-03T08:00:00-06:00",
+ "titulo": "1929: Bernays convierte el cigarro en «antorcha de la libertad»",
+ "temporada": {
+  "id": "t09",
+  "numero": 9,
+  "titulo": "Cómo te manipulan",
+  "episodio": 1,
+  "totalEpisodios": 6
+ },
+ "portada": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/5th_Ave.,_Easter_Parade_LOC_2163492448.jpg?width=900",
+  "alt": "Multitud bien vestida caminando por la Quinta Avenida de Nueva York en Pascua",
+  "pie": "El desfile de Pascua en la Quinta Avenida, en una foto de la Biblioteca del Congreso de principios del siglo XX. En 1929, Bernays eligió este escenario.",
+  "credito": "Wikimedia Commons"
+ },
+ "calentamiento": [
+  {
+   "pregunta": "¿Qué propone la «cerca de Chesterton»?",
+   "respuesta": "Antes de quitar una regla o costumbre, averigua para qué se puso.",
+   "origen": "Edición #41"
+  },
+  {
+   "pregunta": "En la Odisea, ¿quién reconoce primero a Odiseo pese al disfraz de mendigo?",
+   "respuesta": "Argos, su perro viejo, que muere después de verlo.",
+   "origen": "Edición #41"
+  },
+  {
+   "pregunta": "¿Qué encontró en 2025 un metaanálisis sobre el famoso efecto Zeigarnik?",
+   "respuesta": "Que no hay ventaja general de memoria para lo inconcluso; sí una tendencia a retomarlo.",
+   "origen": "Edición #41"
+  }
+ ],
+ "noticias": [
+  {
+   "id": "n1",
+   "ambito": "mexico",
+   "ambitoTexto": "México",
+   "fecha": "2026-12-03",
+   "titular": "México y EE. UU. buscan un acuerdo arancelario provisional para el G20 del 14 y 15 de diciembre",
+   "quePaso": "El Financiero publicó el 3 de diciembre que Claudia Sheinbaum y Donald Trump podrían firmar un acuerdo comercial provisional en la cumbre del G20 en Doral, Florida, el 14 y 15 de diciembre. Según Politico, citado por el diario, los equipos se reunieron el 1 de diciembre para afinar detalles.\n\nPor México negocia Marcelo Ebrard; por EE. UU., Howard Lutnick y Jamieson Greer. El acuerdo bajaría aranceles al acero, al aluminio y al sector automotor. A cambio, México crearía un mecanismo para revisar inversión extranjera en sectores sensibles y vigilaría más las importaciones de acero y aluminio. La nota no da tasas concretas.",
+   "aMiQue": "Hecho: el acuerdo tocaría el aluminio y endurecería el monitoreo de sus importaciones. El peso abrió el 2 de diciembre en torno a 19.60 por dólar.\n\nInterpretación: una bebida lista para tomar vive de la lata de aluminio. Un arreglo podría estabilizar el costo del envase, pero más controles a la importación podrían retrasar insumos. Como sería provisional, conviene no cerrar contratos largos suponiendo aranceles bajos.",
+   "contexto": "La revisión del T-MEC no se cerró en 2026: reglas de origen y temas laborales pasaron a 2027, según el CCE y el Comce. México quedó fuera de la nueva lista de aranceles de la Sección 301, pero sigue pendiente una investigación de EE. UU. sobre sobrecapacidad industrial mexicana.\n\nEl titular de El Financiero habla de «cumbre del T-MEC», pero el texto se refiere al G20. Por ahora es una negociación reportada, no un acuerdo firmado.",
+   "queVigilar": "Si el texto final incluye aluminio y autopartes, y con qué tasas. La fecha clave: 14 y 15 de diciembre.",
+   "fuentes": [
+    {
+     "nombre": "El Financiero (3 dic 2026)",
+     "url": "https://www.elfinanciero.com.mx/economia/2026/12/03/sheinbaum-y-trump-firmarian-acuerdo-provisional-en-cumbre-del-t-mec-reduciran-aranceles/"
+    },
+    {
+     "nombre": "Imagen Radio: la revisión del T-MEC seguirá en 2027",
+     "url": "https://www.imagenradio.com.mx/finanzas/revision-t-mec-seguira-2027-mexico-buscara-trato-preferencial-aranceles"
+    },
+    {
+     "nombre": "Infobae México: dólar hoy, 2 de diciembre",
+     "url": "https://www.infobae.com/mexico/2026/12/02/dolar-hoy-en-mexico-cotizacion-de-apertura-del-2-de-diciembre/"
+    }
+   ]
+  },
+  {
+   "id": "n2",
+   "ambito": "mundo",
+   "ambitoTexto": "Mundo",
+   "fecha": "2026-12-02",
+   "historiaEnCurso": {
+    "id": "golfo-petroleo",
+    "titulo": "Tensión en el Golfo y precio del petróleo",
+    "capitulo": 36,
+    "dondeIbamos": "El Brent cerró noviembre con una caída cercana a 18.7%, la mayor desde marzo de 2020, por expectativas de exceso de oferta."
+   },
+   "titular": "Irán reporta petroleros dañados por minas en Ormuz y el Brent rebota hasta casi 99 dólares",
+   "quePaso": "El 1 de diciembre, la Guardia Revolucionaria de Irán dijo que tres petroleros chocaron con minas en el estrecho de Ormuz. Ese día el Brent subió casi 4%, a unos 93 dólares. Según Fortune, la mañana del 2 de diciembre marcaba 98.98 dólares.\n\nEl 2 de diciembre, la Guardia elevó a cinco los petroleros dañados, y el 3 reportó otro buque incendiado. Ese día el Brent bajó 1.6%, a 93.79 dólares, porque los inventarios de crudo de EE. UU. subieron 3.288 millones de barriles.",
+   "aMiQue": "Hecho: el Brent se movió entre 93 y 99 dólares en tres días y sigue 57% arriba de hace un año.\n\nInterpretación: fletes, PET, vidrio y aluminio siguen caros y volátiles. La baja de noviembre no garantiza logística más barata en Guadalajara. Para cotizar diciembre y enero, conviene dejar margen en lugar de fijar costos.",
+   "contexto": "Irán cerró el estrecho tras los ataques de Israel y EE. UU. a fines de febrero, y dice que no lo reabrirá mientras siga el bloqueo naval estadounidense a sus puertos. Los ataques con minas son afirmaciones de la Guardia: nadie los ha confirmado de forma independiente, y las agencias marítimas reportan menos incidentes.\n\nDel otro lado, EE. UU. produjo crudo récord por sexta semana seguida. El mercado oscila entre el miedo geopolítico y el exceso de oferta.",
+   "queVigilar": "Si agencias independientes confirman los incidentes, y el reporte semanal de inventarios de EE. UU. de la próxima semana.",
+   "fuentes": [
+    {
+     "nombre": "Middle East Eye",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/oil-prices-surge-after-irgc-says-three-tankers-hit-mines-hormuz"
+    },
+    {
+     "nombre": "Asharq Al-Awsat",
+     "url": "https://english.aawsat.com/world/5348529-irans-revolutionary-guards-say-tanker-hit-sea-mine-strait-hormuz"
+    },
+    {
+     "nombre": "Fortune: precio del petróleo, 2 dic 2026",
+     "url": "https://fortune.com/article/price-of-oil-12-02-2026/"
+    },
+    {
+     "nombre": "Trading Economics: Brent",
+     "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+    }
+   ]
+  }
+ ],
+ "historia": {
+  "tarjetas": [
+   {
+    "tipo": "adivina",
+    "gancho": "En 1929, diez mujeres encendieron un cigarro en la Quinta Avenida. Era un acto de libertad, o eso parecía.",
+    "contexto": "Nueva York, domingo de Pascua, 31 de marzo de 1929. Miles de personas desfilan por la Quinta Avenida con sus mejores trajes. A media mañana, un grupo de jóvenes elegantes saca cigarros y los enciende frente a la catedral de San Patricio.\n\nEn esa época, una mujer fumando en la calle era un escándalo. Al día siguiente, la noticia estaba en la portada del *New York Times*. Parecía un gesto espontáneo de rebeldía.",
+    "pregunta": "¿Quién organizó en realidad esa escena?",
+    "opciones": [
+     "Un grupo sufragista que pedía igualdad para las mujeres",
+     "Un publicista contratado por una tabacalera",
+     "Un fotógrafo que buscaba la portada del día"
+    ]
+   },
+   {
+    "tipo": "historia",
+    "titulo": "El negocio que se perdía la mitad del mercado",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lucky_Strike_ad_1925-01.png?width=900",
+     "alt": "Anuncio antiguo de cigarros Lucky Strike",
+     "pie": "Un anuncio de Lucky Strike de 1925. La marca era de la American Tobacco Company.",
+     "credito": "Wikimedia Commons"
+    },
+    "texto": "George Washington Hill presidía la American Tobacco Company, dueña de los cigarros Lucky Strike. Tenía un problema de números. Fumar era cosa de hombres, y las mujeres casi no fumaban en público.\n\nEn 1928 lo dijo sin rodeos: si lograba que las mujeres fumaran en la calle, sería «como abrir una mina de oro en nuestro propio jardín». Para eso contrató a Edward Bernays.\n\nBernays era sobrino de [[Sigmund Freud|Médico austriaco (1856–1939), creador del psicoanálisis.]] por partida doble: su madre era hermana de Freud y su padre, hermano de la esposa de Freud. Ese mismo año publicó *Propaganda*, un libro con una tesis inquietante: quien entiende la mente de las masas puede dirigir su conducta sin que lo noten.\n\nBernays consultó al psicoanalista [[Abraham Brill|Psiquiatra estadounidense (1874–1948), alumno de Freud y traductor de su obra al inglés.]]. Brill le dio la frase clave: para las mujeres, el cigarro, asociado con los hombres, era una «antorcha de la libertad». Bernays ya no necesitaba vender tabaco. Podía vender emancipación."
+   },
+   {
+    "tipo": "giro",
+    "titulo": "La rebeldía tenía guion y cliente",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Edward_Bernays_cropped.png?width=900",
+     "alt": "Retrato en blanco y negro de un hombre de traje",
+     "pie": "Edward Bernays (1891–1995), llamado a menudo «el padre de las relaciones públicas».",
+     "credito": "Wikimedia Commons"
+    },
+    "texto": "La respuesta es la segunda: todo lo organizó Bernays para la tabacalera. Su secretaria, Bertha Hunt, se hizo pasar por defensora de los derechos de la mujer. Firmó un telegrama para invitar a jóvenes de sociedad a marchar «por la igualdad». La lista de invitadas salió de un contacto en la revista *Vogue*.\n\nBernays cuidó todo: quiénes iban, dónde encender y qué fotógrafos estarían. Contrató a los suyos para que las imágenes circularan. El *Times* tituló el 1 de abril: «Grupo de chicas fuma cigarros como gesto de \"libertad\"». La marca nunca apareció. Esa era la clave: si nadie ve al cliente, nadie desconfía del mensaje.\n\nAhora el dato incómodo. El efecto real está en duda. La investigadora Vanessa Murphree revisó la prensa de la época en 2015. Halló cobertura, pero mucho menos entusiasta de lo que Bernays contó después en sus memorias. La venta a mujeres ya subía antes: pasó de 5% del total en 1923 a 12% en 1929. Bernays no inventó la tendencia, pero sí la historia de que él la había creado. Su mejor campaña quizá fue la de su propia leyenda."
+   },
+   {
+    "tipo": "herramienta",
+    "nombre": "Buscar al cliente invisible",
+    "texto": "Los romanos tenían una pregunta para los crímenes: *cui bono*, ¿a quién beneficia? Sirve igual para los mensajes. Ante una tendencia, una causa o una noticia que parece espontánea, haz tres preguntas.\n\n**Uno: ¿quién gana si yo creo esto o compro esto?** No siempre es quien habla.\n\n**Dos: ¿qué parte del mensaje está escondida?** En 1929 faltaba la marca. Hoy suele faltar la palabra «publicidad».\n\n**Tres: ¿me venden un producto o una identidad?** Bernays no vendía tabaco, vendía libertad. Cuando un anuncio te habla de quién eres y no de lo que compras, sube la guardia.\n\nNo se trata de desconfiar de todo. Se trata de ver el guion antes de aplaudir la función."
+   },
+   {
+    "tipo": "dondeMas",
+    "titulo": "La antorcha sigue encendida",
+    "texto": "En México, la publicidad del tabaco hoy está prohibida casi por completo. Una reforma al [[Reglamento de la Ley General para el Control del Tabaco|Norma federal que detalla cómo se aplica la ley antitabaco en México.]] se publicó el 16 de diciembre de 2022 y entró en vigor el 15 de enero de 2023. Prohíbe anunciar y promover tabaco por cualquier canal, incluidas redes sociales, y hasta exhibir las cajetillas en el punto de venta.\n\nPero la técnica de Bernays no necesita tabaco. Un influencer que «descubre» una bebida en una fiesta, sin decir que le pagaron, repite el desfile de 1929. Por eso muchas plataformas exigen etiquetar el contenido pagado.\n\nPara una marca premium como Pingüinos RTD o Deyun Pharma, la lección corre en dos sentidos. Asociar un producto a una idea poderosa funciona. Pero esconder quién paga es una apuesta: cuando se descubre, la confianza se cae con todo y la marca."
+   },
+   {
+    "tipo": "llevaloATuVida",
+    "pregunta": "¿Qué compraste este año porque te prometía ser alguien, más que por lo que hacía?",
+    "texto": "Piensa en una compra. Separa lo que el producto hace de la identidad que te vendió. Si quitas la identidad, ¿lo volverías a comprar al mismo precio?"
+   },
+   {
+    "tipo": "paraRecordar",
+    "frase": "Cuando un mensaje parece espontáneo, busca quién paga la función."
+   }
+  ],
+  "paraProfundizar": {
+   "titulo": "History Today: Edward Bernays, el influencer original",
+   "url": "https://www.historytoday.com/miscellanies/original-influencer",
+   "minutos": 6
+  },
+  "repaso": [
+   {
+    "pregunta": "¿Qué frase le dio el psicoanalista A. A. Brill a Bernays para la campaña de 1929?",
+    "respuesta": "Que el cigarro, asociado con los hombres, era para las mujeres una «antorcha de la libertad»."
+   },
+   {
+    "pregunta": "¿Por qué se duda del efecto real de la campaña?",
+    "respuesta": "Porque la cobertura fue menos entusiasta de lo que Bernays contó, y la venta a mujeres ya subía antes (5% en 1923, 12% en 1929)."
+   }
+  ],
+  "fuentes": [
+   {
+    "nombre": "Wikipedia (en): Torches of Freedom",
+    "url": "https://en.wikipedia.org/wiki/Torches_of_Freedom"
+   },
+   {
+    "nombre": "Wikipedia (en): Public relations campaigns of Edward Bernays",
+    "url": "https://en.wikipedia.org/wiki/Public_relations_campaigns_of_Edward_Bernays"
+   },
+   {
+    "nombre": "History Today: Edward Bernays, The Original Influencer",
+    "url": "https://www.historytoday.com/miscellanies/original-influencer"
+   },
+   {
+    "nombre": "APA Monitor (2009): Freud's nephew and the origins of public relations",
+    "url": "https://www.apa.org/monitor/2009/12/consumer.html"
+   },
+   {
+    "nombre": "Expansión Política: decreto que prohíbe exhibir cigarros (18 dic 2022)",
+    "url": "https://politica.expansion.mx/mexico/2022/12/18/publican-decreto-que-prohibe-exhibir-cigarros-en-puntos-de-venta"
+   }
+  ]
+ },
+ "materias": [
+  {
+   "materia": "Arquitectura y diseño",
+   "pilar": "cultura",
+   "formato": "comoFunciona",
+   "titulo": "Florencia, 1420: la cúpula que se sostuvo sola mientras crecía",
+   "contexto": "Florencia tenía un agujero en su catedral. Santa María del Fiore llevaba décadas con un hueco octagonal de 45.5 metros de ancho, a unos 55 metros del suelo. Nadie sabía cómo cerrarlo.\n\nEl método normal era la [[cimbra|Armazón provisional, casi siempre de madera, que sostiene un arco o una bóveda mientras fragua.]]: un andamio de madera con la forma de la cúpula. Pero no había árboles tan grandes ni manera de sostener tanto peso. En 1420, un orfebre llamado Filippo Brunelleschi dijo que él podía hacerlo sin cimbra.",
+   "pregunta": "¿Cómo sostuvo Brunelleschi la cúpula mientras la construía?",
+   "opciones": [
+    "Con un andamio gigante de madera traído de los Alpes",
+    "Con ladrillos acomodados de forma que cada anillo se sostenía solo",
+    "Llenando la nave de tierra con monedas para que el pueblo la retirara después"
+   ],
+   "correcta": 1,
+   "revelacion": "La respuesta es la segunda. Brunelleschi colocó los ladrillos en [[espina de pez|Aparejo en zigzag: algunos ladrillos van de canto, cruzando las hiladas, y trabajan como topes.]]. Cada cierto tramo, un ladrillo vertical cortaba la hilada horizontal. Así, cada anillo nuevo quedaba trabado con el anterior y aguantaba su propio peso antes de cerrarse. Usó más de cuatro millones de ladrillos, y la obra pesa unas 37,000 toneladas.\n\nEl otro truco fue hacer dos cáscaras, una dentro de otra, unidas por 24 costillas, con un hueco por donde hoy suben los visitantes. Dos cáscaras delgadas pesan menos que una gruesa y resisten igual. La cúpula quedó terminada en 1436, sin la linterna, que llegó en 1462.\n\nLa tercera opción es una leyenda temprana: un rival habría propuesto llenar el templo de tierra con monedas para que la gente la sacara buscando el dinero. Es buena historia, pero no hay prueba de que se discutiera en serio.",
+   "idea": "Cuando no puedes sostener algo desde fuera, diseña cada parte para que se sostenga sola.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cupola_santamariadelfiore.jpg?width=900",
+    "alt": "Gran cúpula de ladrillo rojo sobre la ciudad de Florencia",
+    "pie": "La cúpula de Santa María del Fiore, terminada en 1436.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Museo Galileo: The Dome of Santa Maria del Fiore",
+    "url": "https://brunelleschi.imss.fi.it/itineraries/place/TheDomeOfSantaMariaFiore.html"
+   },
+   "wiki": "Cúpula de Santa María del Fiore",
+   "claves": [
+    {
+     "nombre": "Filippo Brunelleschi",
+     "quien": "Orfebre y arquitecto florentino (1377–1446) que ganó el encargo de la cúpula.",
+     "wiki": "Filippo Brunelleschi"
+    },
+    {
+     "nombre": "Opus spicatum",
+     "quien": "El aparejo en espiga que usó para trabar los ladrillos.",
+     "wiki": "Opus spicatum"
+    },
+    {
+     "nombre": "Cimbra",
+     "quien": "El armazón de madera del que logró prescindir.",
+     "wiki": "Cimbra"
+    },
+    {
+     "nombre": "Catedral de Santa María del Fiore",
+     "quien": "La catedral de Florencia que la cúpula corona.",
+     "wiki": "Catedral de Santa María del Fiore"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué dos ideas permitieron a Brunelleschi levantar la cúpula sin cimbra?",
+    "respuesta": "Ladrillos en espina de pez, que trababan cada anillo, y una doble cáscara más ligera."
+   }
+  },
+  {
+   "materia": "Inversión y finanzas personales",
+   "pilar": "patrimonio",
+   "formato": "elCaso",
+   "titulo": "1998: el fondo de dos premios Nobel que perdió 4,600 millones en cuatro meses",
+   "contexto": "Greenwich, Connecticut, 1994. John Meriwether, estrella de Salomon Brothers, funda Long-Term Capital Management. Entre sus socios están Robert Merton y Myron Scholes, que en 1997 ganarían el Nobel de Economía por su trabajo sobre el precio de las opciones.\n\nLa estrategia: apostar a que pequeñas diferencias de precio entre bonos parecidos se cerrarían. Ganaban poco por apuesta, así que pedían prestado muchísimo. A inicios de 1998 tenían más de 25 dólares de deuda por cada dólar propio. Entonces, el 17 de agosto de 1998, Rusia dejó de pagar su deuda.",
+   "pregunta": "En septiembre de 1998, cuando LTCM estaba a punto de quebrar, ¿quién puso el dinero para rescatarlo?",
+   "opciones": [
+    "La Reserva Federal, con dinero público",
+    "Catorce bancos y casas de bolsa privados, convocados por la Fed de Nueva York",
+    "El Tesoro de EE. UU. junto con el FMI"
+   ],
+   "correcta": 1,
+   "revelacion": "La segunda. El 23 de septiembre de 1998, la Reserva Federal de Nueva York reunió a los grandes bancos. Catorce pusieron 3,625 millones de dólares. No hubo dinero público. La Fed solo puso la mesa, por miedo a que una venta forzada de todas las posiciones arrastrara a los mercados.\n\nTras la moratoria rusa, los inversionistas huyeron a lo más seguro y las diferencias de precio, en lugar de cerrarse, se abrieron. Solo en agosto el fondo perdió 44% de su valor. En menos de cuatro meses perdió 4,600 millones. Sus contratos de derivados sumaban cerca de 1.25 billones de dólares.\n\nLa lección no es que los modelos sean inútiles. Es que el [[apalancamiento|Usar dinero prestado para multiplicar una inversión; multiplica igual las ganancias que las pérdidas.]] convierte un error pequeño en uno mortal, y que en una crisis todos quieren vender lo mismo al mismo tiempo. Un modelo puede tener razón a largo plazo y quebrar antes de que llegue ese plazo.",
+   "idea": "No basta con tener razón: hay que poder sobrevivir hasta que el mercado te la dé.",
+   "fuente": {
+    "nombre": "Federal Reserve History: Near Failure of Long-Term Capital Management",
+    "url": "https://www.federalreservehistory.org/essays/ltcm-near-failure"
+   },
+   "wiki": "Long-Term Capital Management",
+   "claves": [
+    {
+     "nombre": "Robert C. Merton",
+     "quien": "Economista, Nobel 1997 y socio de LTCM (no confundir con el sociólogo Robert K. Merton).",
+     "wiki": "Robert C. Merton"
+    },
+    {
+     "nombre": "Myron Scholes",
+     "quien": "Coautor del modelo de valuación de opciones; Nobel 1997 y socio del fondo.",
+     "wiki": "Myron Scholes"
+    },
+    {
+     "nombre": "Apalancamiento",
+     "quien": "La deuda que multiplicó las ganancias del fondo y luego sus pérdidas.",
+     "wiki": "Apalancamiento"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Cuánto pusieron los 14 bancos para rescatar a LTCM en 1998?",
+    "respuesta": "3,625 millones de dólares, sin dinero público; la Fed de Nueva York solo organizó la reunión."
+   }
+  },
+  {
+   "materia": "Derecho y poder",
+   "pilar": "mundo",
+   "formato": "elCaso",
+   "titulo": "Londres, 1772: el esclavo que pidió un hábeas corpus",
+   "contexto": "James Somerset fue comprado en Boston por Charles Stewart, un funcionario de aduanas, que lo llevó a Inglaterra en 1769. En 1771, Somerset escapó. Fue recapturado y encerrado en el barco *Ann and Mary*, que iba a Jamaica para venderlo.\n\nSus padrinos de bautizo pidieron un [[hábeas corpus|Orden que obliga a presentar ante un juez a una persona detenida para que se revise si su encierro es legal.]]. El caso llegó a Lord Mansfield, el juez más poderoso de Inglaterra. Había mucho dinero en juego: miles de esclavos vivían en Inglaterra con sus amos.",
+   "pregunta": "¿Qué decidió Lord Mansfield el 22 de junio de 1772?",
+   "opciones": [
+    "Que la esclavitud quedaba abolida en toda Inglaterra",
+    "Que Stewart no podía sacar a Somerset de Inglaterra por la fuerza",
+    "Que Somerset debía volver con Stewart, pero este debía pagarle un salario"
+   ],
+   "correcta": 1,
+   "revelacion": "La segunda, y es más estrecha de lo que se cree. Mansfield dijo que la esclavitud era tan «odiosa» que solo una ley expresa podía sostenerla, y en Inglaterra no la había. Por eso Stewart no podía sacar a Somerset del país por la fuerza. Somerset quedó libre.\n\nPero el fallo no abolió la esclavitud en Inglaterra. En 1785, el mismo Mansfield aclaró que su decisión no iba más allá. Aun así, el público lo entendió como una abolición, y esa lectura alimentó al movimiento abolicionista. A veces una sentencia pesa más por cómo se cuenta que por lo que dice.\n\nDos frases famosas suelen atribuírsele mal. «El aire de Inglaterra es demasiado puro para un esclavo» la dijo un abogado de Somerset. Y *fiat justitia, ruat caelum*, «hágase justicia aunque se caiga el cielo», Mansfield la pronunció en una audiencia de mayo, no en el fallo.",
+   "idea": "Un fallo estrecho puede cambiar el mundo si la sociedad lo lee en grande.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/William_Murray,_Earl_of_Mansfield_LCJ.jpg?width=900",
+    "alt": "Retrato de un juez inglés con toga roja y peluca",
+    "pie": "William Murray, primer conde de Mansfield, presidente del Tribunal del Rey.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Wikipedia (en): Somerset v Stewart",
+    "url": "https://en.wikipedia.org/wiki/Somerset_v_Stewart"
+   },
+   "wiki": "Somerset contra Stewart",
+   "claves": [
+    {
+     "nombre": "Lord Mansfield",
+     "quien": "William Murray (1705–1793), juez que resolvió el caso y modernizó el derecho mercantil inglés.",
+     "wiki": "William Murray"
+    },
+    {
+     "nombre": "Esclavitud",
+     "quien": "La institución cuya legalidad en suelo inglés se discutió en el caso.",
+     "wiki": "Esclavitud"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Abolió el caso Somerset (1772) la esclavitud en Inglaterra?",
+    "respuesta": "No. Solo impidió sacar a un esclavo del país por la fuerza; el público lo leyó como abolición."
+   }
+  },
+  {
+   "materia": "Productos digitales escalables",
+   "pilar": "patrimonio",
+   "formato": "comoFunciona",
+   "titulo": "Una plantilla de 10 dólares en Etsy: cuánto llega de verdad a tu bolsillo",
+   "contexto": "Etsy nació como mercado de artesanías, pero hoy vende millones de archivos: planeadores, invitaciones, hojas de cálculo, contratos modelo. Para un [[bien digital|Producto que se entrega como archivo; copiarlo para otro cliente casi no cuesta nada.]] no hay envío ni inventario. Cada venta extra cuesta casi cero.\n\nPero el mercado no es gratis. Imagina un vendedor en EE. UU. que vende una plantilla en 10 dólares, sin anuncios.",
+   "pregunta": "¿Cuánto le queda después de las comisiones de Etsy?",
+   "opciones": [
+    "9.80 dólares",
+    "8.60 dólares",
+    "7.00 dólares"
+   ],
+   "correcta": 1,
+   "revelacion": "Le quedan unos 8.60 dólares. Así se arma la cuenta, según las páginas oficiales de Etsy. Publicar el producto cuesta 0.20 dólares, y se renueva cada cuatro meses o al venderse. La comisión por transacción es 6.5%: 0.65. El cobro con tarjeta en EE. UU. es 3% más 0.25: otros 0.55. Total: 1.40 dólares, 14% de la venta. En México, el procesamiento es 4.5% más 8 pesos por pedido.\n\nHay un costo escondido: los anuncios externos. Si un cliente llega por un anuncio que Etsy pagó en Google o redes, Etsy cobra 15% de esa venta (12% para quien vendió más de 10,000 dólares en un año). Esa misma plantilla deja entonces unos 7.10 dólares.\n\nLa lección: un mercado te presta su tráfico, y lo cobra. Muchos vendedores usan Etsy para que los descubran y luego llevan a sus clientes fieles a su propia tienda. No es una promesa de ingresos: es la aritmética que conviene saber antes de fijar un precio.",
+   "idea": "En un producto digital, el costo no está en fabricar: está en quién te trae al cliente.",
+   "fuente": {
+    "nombre": "Etsy Help: Fees and Taxes for Selling on Etsy",
+    "url": "https://help.etsy.com/hc/en-us/articles/115014483627-"
+   },
+   "wiki": "Bien digital",
+   "claves": [
+    {
+     "nombre": "Comercio electrónico",
+     "quien": "El canal en el que se mueven los mercados como Etsy, Gumroad o Hotmart.",
+     "wiki": "Comercio electrónico"
+    },
+    {
+     "nombre": "Infoproducto",
+     "quien": "Producto digital que vende conocimiento: guías, cursos, plantillas.",
+     "wiki": "Infoproducto"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué tres cobros básicos hace Etsy a una venta digital en EE. UU.?",
+    "respuesta": "0.20 dólares por publicar, 6.5% por transacción y 3% + 0.25 por procesar el pago (más 12–15% si la venta viene de anuncios externos)."
+   }
+  }
+ ],
+ "hechos": [
+  {
+   "materia": "Filosofía para vivir",
+   "pilar": "mente",
+   "epoca": "1739",
+   "titulo": "La obra maestra de Hume «nació muerta», según él mismo",
+   "dato": "David Hume publicó su *Tratado de la naturaleza humana* a los 28 años. Casi nadie lo leyó. Él escribió después que «nació muerto de la imprenta».",
+   "explicacion": "Hume lo escribió en Francia, primero en Reims y sobre todo en La Flèche, un pueblo de Anjou. Salió en 1739 y 1740. En su breve autobiografía de 1776 recordó que no causó ni un murmullo entre los fanáticos. No se rindió: reescribió sus ideas en ensayos más cortos y claros.\n\nEn vida, la fama le llegó por otro lado: su *Historia de Inglaterra*, publicada entre 1754 y 1762. Hoy el *Tratado* se considera una de las grandes obras de la filosofía. La lección es incómoda y útil: un fracaso inicial puede ser un problema de forma, no de fondo.",
+   "fuente": {
+    "nombre": "Hume Texts Online: My Own Life (1776)",
+    "url": "https://davidhume.org/texts/mol/"
+   },
+   "wiki": "David Hume",
+   "claves": [
+    {
+     "nombre": "Tratado de la naturaleza humana",
+     "quien": "La obra de 1739–1740 que nadie leyó y hoy es un clásico.",
+     "wiki": "Tratado de la naturaleza humana"
+    },
+    {
+     "nombre": "Empirismo",
+     "quien": "La corriente que sostiene que todo conocimiento nace de la experiencia; Hume la llevó al límite.",
+     "wiki": "Empirismo"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué dijo Hume del destino de su *Tratado de la naturaleza humana*?",
+    "respuesta": "Que «nació muerto de la imprenta»: casi nadie lo leyó."
+   }
+  },
+  {
+   "materia": "Relaciones y vida social",
+   "pilar": "caracter",
+   "epoca": "1812",
+   "titulo": "Dos presidentes dejaron de hablarse 11 años; un amigo los reconcilió",
+   "dato": "John Adams y Thomas Jefferson rompieron por política y dejaron de escribirse. En 1812, el médico Benjamin Rush los convenció de retomar. Murieron el mismo día: el 4 de julio de 1826.",
+   "explicacion": "Fueron aliados en 1776 y rivales feroces después. La elección de 1800, que Jefferson le ganó a Adams, terminó de romperlos. Rush, amigo de ambos, insistió durante años. El 1 de enero de 1812 Adams escribió primero, y la correspondencia duró hasta su muerte.\n\nMurieron con horas de diferencia, a los 50 años exactos de la Declaración de Independencia. Según el diario de su hijo, Adams dijo al final: «Thomas Jefferson sobrevive». No sabía que Jefferson había muerto unas horas antes. A veces una amistad rota no necesita una disculpa, sino a alguien que dé el primer paso de por medio.",
+   "fuente": {
+    "nombre": "Monticello: Jefferson and Adams",
+    "url": "https://www.monticello.org/jefferson-day/drudging/jefferson-and-adams"
+   },
+   "wiki": "John Adams",
+   "claves": [
+    {
+     "nombre": "Thomas Jefferson",
+     "quien": "Tercer presidente de EE. UU. y autor principal de la Declaración.",
+     "wiki": "Thomas Jefferson"
+    },
+    {
+     "nombre": "Declaración de Independencia",
+     "quien": "El documento de 1776 que ambos firmaron; murieron en su 50.º aniversario.",
+     "wiki": "Declaración de Independencia de los Estados Unidos"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Quién reconcilió a Adams y Jefferson en 1812?",
+    "respuesta": "El médico Benjamin Rush, amigo de ambos."
+   }
+  },
+  {
+   "materia": "Deporte y aire libre",
+   "pilar": "cuerpo",
+   "epoca": "2030",
+   "titulo": "El Mundial de 2030 se jugará en seis países y tres continentes",
+   "dato": "Por primera vez, un Mundial se repartirá en tres continentes. España, Portugal y Marruecos serán sedes, y Uruguay, Argentina y Paraguay tendrán un partido cada uno.",
+   "explicacion": "La FIFA lo confirmó en un congreso extraordinario el 11 de diciembre de 2024. Los tres partidos sudamericanos celebran el centenario del primer Mundial, jugado en Uruguay en 1930. El resto del torneo se jugará en la península ibérica y en el norte de África.\n\nEs la cara de una tendencia: los torneos ya son demasiado grandes para un solo país. Desde 2026 juegan 48 selecciones. Repartir sedes reparte costos y estadios, pero también alarga viajes y complica la logística de los aficionados.",
+   "fuente": {
+    "nombre": "FIFA: el Congreso nombra a las sedes de 2030 y 2034",
+    "url": "https://inside.fifa.com/es/news/el-congreso-extraordinario-de-la-fifa-nombra-a-las-federaciones-anfitrionas-de-las-ediciones-de-2030-y-2034-de-la-copa-mundial-de-la-fifatm"
+   },
+   "wiki": "Copa Mundial de Fútbol de 2030",
+   "claves": [
+    {
+     "nombre": "FIFA",
+     "quien": "La federación que decidió repartir el torneo en tres continentes.",
+     "wiki": "FIFA"
+    },
+    {
+     "nombre": "Marruecos",
+     "quien": "Primer país africano coanfitrión desde Sudáfrica 2010.",
+     "wiki": "Marruecos"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Cuántos países y continentes tendrá el Mundial de 2030?",
+    "respuesta": "Seis países en tres continentes: España, Portugal, Marruecos, Uruguay, Argentina y Paraguay."
+   }
+  },
+  {
+   "materia": "Literatura y mitología",
+   "pilar": "cultura",
+   "epoca": "1926",
+   "titulo": "Un 3 de diciembre, Agatha Christie desapareció 11 días",
+   "dato": "La noche del 3 de diciembre de 1926, Agatha Christie salió de su casa y no volvió. La encontraron 11 días después en un hotel de Harrogate, registrada con el apellido de la amante de su esposo.",
+   "explicacion": "Su coche apareció al día siguiente en Newlands Corner, junto a una cantera. Cientos de policías y miles de voluntarios la buscaron. Ella estaba en el Swan Hydropathic Hotel, firmada como «Teresa Neele». Nancy Neele era la amante de su esposo, Archie Christie, que luego se casó con ella.\n\nChristie nunca explicó qué pasó. Se habló de amnesia, de una crisis nerviosa, de venganza contra su esposo y hasta de un truco publicitario. La autora que resolvía todos los misterios dejó uno sin resolver: el suyo.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dame_Agatha_Christie_(cropped).jpg?width=900",
+    "alt": "Retrato de una mujer mayor con collar de perlas",
+    "pie": "Agatha Christie (1890–1976).",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "National Geographic: por qué desapareció Agatha Christie",
+    "url": "https://www.nationalgeographicla.com/historia/2025/01/por-que-desaparecio-agatha-christie-desde-la-amnesia-hasta-el-truco-publicitario-las-4-teorias-que-buscan-resolver-el-misterio"
+   },
+   "wiki": "Agatha Christie",
+   "claves": [
+    {
+     "nombre": "Harrogate",
+     "quien": "Ciudad balneario del norte de Inglaterra donde la encontraron.",
+     "wiki": "Harrogate"
+    },
+    {
+     "nombre": "Agatha (película)",
+     "quien": "Película de 1979 que imagina lo que hizo esos 11 días.",
+     "wiki": "Agatha (película)"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Con qué nombre se registró Agatha Christie en el hotel de Harrogate?",
+    "respuesta": "«Teresa Neele», el apellido de la amante de su esposo."
+   }
+  },
+  {
+   "materia": "Historia y geopolítica",
+   "pilar": "mundo",
+   "epoca": "2026",
+   "titulo": "Bulgaria entró al euro con el tipo de cambio del marco alemán",
+   "dato": "El 1 de enero de 2026, Bulgaria se volvió el miembro 21 de la eurozona. Su tipo de cambio, 1.95583 leva por euro, es idéntico al del marco alemán.",
+   "explicacion": "En 1997, tras una crisis con hiperinflación, Bulgaria creó una [[caja de conversión|Régimen en el que cada billete emitido está respaldado por reservas en una moneda extranjera, a un tipo fijo.]] y ató su moneda al marco alemán. Desde la redenominación de 1999, un lev valía un marco. Cuando el marco se convirtió en euro, a 1.95583, el lev heredó esa misma cifra.\n\nLa leva circuló junto al euro hasta el 31 de enero de 2026. Bulgaria llevaba casi 30 años usando, en la práctica, la política monetaria alemana y luego la europea. El cambio final fue más simbólico que económico: pasó a tener voto en el Banco Central Europeo.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bulgaria_1_Stotinka_2000.jpg?width=900",
+    "alt": "Moneda búlgara de una stotinka",
+    "pie": "Una stotinka búlgara de 2000, la centésima parte de un lev.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Banco Central Europeo: Bulgaria adopta el euro (1 ene 2026)",
+    "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260101~c830245e42.en.html"
+   },
+   "wiki": "Leva búlgara",
+   "claves": [
+    {
+     "nombre": "Marco alemán",
+     "quien": "La moneda a la que Bulgaria ató la suya en 1997.",
+     "wiki": "Marco alemán"
+    },
+    {
+     "nombre": "Ampliación de la eurozona",
+     "quien": "El proceso por el que nuevos países adoptan el euro.",
+     "wiki": "Ampliación de la eurozona"
+    },
+    {
+     "nombre": "Caja de conversión",
+     "quien": "El régimen monetario búlgaro de 1997 a 2025.",
+     "wiki": "Caja de conversión"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Por qué el euro búlgaro se cambió a 1.95583 leva?",
+    "respuesta": "Porque desde 1999 un lev valía un marco alemán, y esa era la tasa de conversión del marco al euro."
+   }
+  },
+  {
+   "materia": "Negocios y estrategia",
+   "pilar": "patrimonio",
+   "epoca": "1983",
+   "titulo": "Un reloj de plástico de 51 piezas rescató a la relojería suiza",
+   "dato": "Los relojes de cuarzo baratos de Asia casi acabaron con la industria suiza: sus empleos cayeron de 90,000 en 1970 a 28,000 en 1978. La respuesta fue el Swatch, lanzado en Zúrich el 1 de marzo de 1983.",
+   "explicacion": "Un reloj convencional tenía unas 100 piezas. El Swatch bajó a 51 y se armaba en una línea automática. Así, Suiza pudo competir en precio: los 12 primeros modelos costaban de 39 a 50 francos. Y lo vendió como moda, no como instrumento: colores, colecciones, un reloj para cada ocasión.\n\nEse mismo año, Nicolas Hayek recomendó fusionar a los dos grandes grupos relojeros suizos, ASUAG y SSIH, ambos al borde de la liquidación. Nació la SMH, y en 1989 ya era el mayor fabricante de relojes del mundo. Lo barato financió lo caro: el grupo después sostuvo marcas como Omega.",
+   "fuente": {
+    "nombre": "Swissinfo: The Swatch celebrates its 20th birthday",
+    "url": "https://www.swissinfo.ch/eng/the-swatch-celebrates-its-20th-birthday/3183378"
+   },
+   "wiki": "Swatch",
+   "claves": [
+    {
+     "nombre": "Crisis del cuarzo",
+     "quien": "El golpe de los relojes de cuarzo asiáticos a la relojería mecánica suiza en los años setenta.",
+     "wiki": "Crisis del cuarzo"
+    },
+    {
+     "nombre": "Nicolas Hayek",
+     "quien": "Empresario (1928–2010) que encabezó la fusión y el grupo detrás del Swatch.",
+     "wiki": "Nicolas Hayek"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Cuántas piezas tenía el Swatch frente a un reloj convencional?",
+    "respuesta": "51 piezas frente a unas 100."
+   }
+  },
+  {
+   "materia": "IA y el futuro",
+   "pilar": "futuro",
+   "epoca": "1997",
+   "titulo": "La jugada de Deep Blue que inquietó a Kaspárov pudo ser un error de programa",
+   "dato": "En la primera partida de 1997, Deep Blue hizo una jugada extraña que hizo pensar en una inteligencia profunda. Uno de sus creadores dijo años después que fue un error: el programa eligió una jugada al azar.",
+   "explicacion": "Kaspárov ganó esa partida, pero la máquina tenía la partida perdida y jugó algo que nadie esperaba. Murray Campbell, del equipo de IBM, le contó a Nate Silver en 2012 que un fallo hizo que Deep Blue moviera sin cálculo. Su hipótesis: Kaspárov sobrevaloró a la máquina por esa jugada.\n\nEl entorno de Kaspárov lo niega: dicen que el golpe psicológico llegó en la segunda partida. El propio Campbell admitió que solo Kaspárov podría saberlo. La lección vale hoy: ante una IA, solemos ver genio donde a veces solo hay ruido.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Deep_Blue.jpg?width=900",
+    "alt": "Gabinete negro de una supercomputadora en un museo",
+    "pie": "Uno de los gabinetes de Deep Blue, la computadora de IBM.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "NBC News: Glitch may have helped supercomputer beat chess champ",
+    "url": "https://www.nbcnews.com/tech/tech-news/glitch-may-have-helped-supercomputer-beat-chess-champ-historic-match-flna6206532"
+   },
+   "wiki": "Deep Blue (computadora)",
+   "claves": [
+    {
+     "nombre": "Garri Kaspárov",
+     "quien": "Campeón mundial de ajedrez que perdió el duelo de 1997.",
+     "wiki": "Garri Kaspárov"
+    },
+    {
+     "nombre": "Ajedrez entre humanos y computadoras",
+     "quien": "La historia de los duelos hombre contra máquina.",
+     "wiki": "Torneos de ajedrez entre hombres y computadoras"
+    }
+   ],
+   "repaso": {
+    "pregunta": "Según Murray Campbell, ¿qué causó la jugada extraña de Deep Blue en la primera partida de 1997?",
+    "respuesta": "Un error del programa que le hizo elegir una jugada al azar (Kaspárov lo discute)."
+   }
+  },
+  {
+   "materia": "Oficios del lujo y estilo",
+   "pilar": "gusto",
+   "epoca": "1879",
+   "titulo": "La gabardina viajó al Polo Sur antes de llegar a las pasarelas",
+   "dato": "Thomas Burberry inventó la gabardina en 1879, una tela que repelía la lluvia y dejaba respirar. Amundsen llegó al Polo Sur en 1911 con ropa y tienda de gabardina Burberry.",
+   "explicacion": "Las telas impermeables de la época, engomadas, no dejaban salir el sudor. Burberry, un pañero de Basingstoke, impermeabilizó el hilo antes de tejerlo, en una trama muy cerrada. Lo inventó en 1879 y lo patentó en 1888. Shackleton también vistió gabardina en sus expediciones a la Antártida.\n\nEn la Primera Guerra Mundial, la versión militar del abrigo Tielocken se volvió el abrigo de los oficiales, que debían comprarlo ellos mismos. De ahí el nombre en inglés: *trench coat*, abrigo de trinchera. Una prenda de lujo nació como equipo técnico: la calidad se probó en el hielo antes que en la calle.",
+   "fuente": {
+    "nombre": "Burberry plc: Company history",
+    "url": "https://www.burberryplc.com/company/history"
+   },
+   "wiki": "Burberry",
+   "claves": [
+    {
+     "nombre": "Roald Amundsen",
+     "quien": "Explorador noruego que llegó primero al Polo Sur, en diciembre de 1911.",
+     "wiki": "Roald Amundsen"
+    },
+    {
+     "nombre": "Ernest Shackleton",
+     "quien": "Explorador británico de la Antártida que también usó gabardina Burberry.",
+     "wiki": "Ernest Shackleton"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué expedición llevó gabardina Burberry al Polo Sur en 1911?",
+    "respuesta": "La de Roald Amundsen."
+   }
+  }
+ ],
+ "lectura": {
+  "libro": "La Odisea",
+  "autor": "Homero",
+  "capitulo": {
+   "numero": 6,
+   "total": 6,
+   "titulo": "La cicatriz, el arco y la prueba de Penélope"
+  },
+  "minutos": 9,
+  "imagen": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Penelope_Painter_ARV_1300_1_Odysseus_killing_the_suitors_(04).jpg?width=900",
+   "alt": "Vaso griego de figuras rojas con un arquero disparando",
+   "pie": "Odiseo mata a los pretendientes, en un vaso ático del siglo V a. C. (Museos de Berlín).",
+   "credito": "Wikimedia Commons"
+  },
+  "secciones": [
+   {
+    "tipo": "texto",
+    "texto": "¿Cómo pruebas que eres tú cuando nadie puede reconocerte?\n\nEn el capítulo anterior, Odiseo volvió a Ítaca disfrazado de mendigo. Solo su hijo Telémaco conoce el secreto. Su perro Argos lo reconoció y murió. Los pretendientes se burlan de él en su propia casa. Hoy cerramos el libro: Odiseo recupera su nombre, su casa y a su esposa. Pero cada paso exige una prueba distinta."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "La cicatriz"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Esa noche, Penélope habla a solas con el mendigo. No sabe quién es, pero le pregunta por Odiseo. Él le inventa una historia: dice que lo conoció y que volverá pronto. Penélope llora y, por cortesía, ordena que le laven los pies.\n\nLo hace [[Euriclea|La anciana nodriza de Odiseo; lo crió desde niño.]], la vieja nodriza que lo cuidó de bebé. Odiseo se da cuenta del peligro demasiado tarde. Tiene en la pierna una cicatriz que le dejó un jabalí en su juventud. Euriclea la conoce mejor que nadie."
+   },
+   {
+    "tipo": "cita",
+    "texto": "En cuanto Euriclea tuvo en sus manos la pierna con la cicatriz, la reconoció y soltó el pie de golpe. La pierna cayó en la tina, que resonó y se volcó. Entre la alegría y el dolor, sus ojos se llenaron de lágrimas, y le dijo: «Hijo mío, estoy segura de que eres Ulises, y no te reconocí hasta que te toqué».",
+    "fuente": "Odisea, canto XIX"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Odiseo la toma del cuello y le exige silencio. Penélope no ve nada: Atenea le ha distraído la mente. El cuerpo lo delató antes que cualquier palabra. Homero sugiere algo fino: el disfraz engaña a los ojos, pero no a la memoria de unas manos que te conocen desde niño."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "El concurso del arco"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Penélope ya no puede retrasar más su decisión. Propone un concurso: se casará con quien tense el gran arco de Odiseo y dispare una flecha a través de doce hachas alineadas. Era una prueba que solo su esposo sabía superar.\n\nLos pretendientes lo intentan uno por uno. Calientan el arco junto al fuego y lo untan de sebo. Ninguno logra siquiera tensarlo. Entonces el mendigo pide su turno. Los pretendientes se indignan: ¿un vagabundo en un concurso de príncipes? Telémaco impone su autoridad y manda a su madre a sus habitaciones. Afuera, Eumeo y el boyero Filetio, ya enterados del secreto, cierran las puertas del salón."
+   },
+   {
+    "tipo": "cita",
+    "texto": "Ulises lo tomó, lo examinó de punta a punta y lo tensó con la facilidad con que un buen cantor pone una cuerda nueva a su lira. Luego, con la mano derecha, probó la cuerda, y cantó dulcemente bajo su toque, como el trino de una golondrina.",
+    "fuente": "Odisea, canto XXI"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Fíjate en la comparación. En el momento de máxima tensión, Homero no habla de un guerrero, sino de un músico. La fuerza de Odiseo es [[maestría|Dominio de un oficio tan completo que hace parecer fácil lo difícil.]], no esfuerzo bruto. Dispara, y la flecha cruza las doce hachas sin tocar ninguna."
+   },
+   {
+    "tipo": "pregunta",
+    "pregunta": "¿Por qué Homero compara a Odiseo con un músico que afina una lira, y no con un guerrero?",
+    "opciones": [
+     "Porque Odiseo también era poeta",
+     "Para mostrar que su fuerza es maestría: hace fácil lo que otros no pueden ni empezar",
+     "Porque el arco era un regalo de Apolo, dios de la música"
+    ],
+    "correcta": 1,
+    "explicacion": "Los pretendientes fallan con esfuerzo, sebo y fuego. Odiseo lo logra como quien hace un gesto cotidiano. La imagen convierte la fuerza en dominio."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "La venganza"
+   },
+   {
+    "tipo": "texto",
+    "texto": "La siguiente flecha va contra Antínoo, el más arrogante, que bebía de una copa de oro. Entonces Odiseo se arranca el disfraz con palabras."
+   },
+   {
+    "tipo": "cita",
+    "texto": "Perros, ¿creyeron que no volvería de Troya? Han malgastado mis bienes, han abusado de mis criadas y han cortejado a mi esposa estando yo vivo.",
+    "fuente": "Odisea, canto XXII"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Sigue una matanza larga y brutal. Odiseo, Telémaco y los dos siervos leales pelean contra más de cien pretendientes, con ayuda de Atenea. Homero no la suaviza. Para su público, la violación de la [[xenia|Hospitalidad griega: un pacto protegido por Zeus que obliga a recibir, alimentar y proteger al extranjero.]] durante años merecía ese castigo.\n\nOdiseo perdona solo a dos: al cantor Femio, que cantaba por la fuerza, y al heraldo Medonte. Distingue entre quien abusó y quien fue obligado a servir. Aun en la venganza hay una idea de justicia."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "La prueba de la cama"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Euriclea corre a despertar a Penélope: «¡Odiseo está aquí!». Penélope baja, pero no corre a abrazarlo. Se sienta frente a él, en silencio. Telémaco le reprocha su frialdad. Ella responde que, si de verdad es Odiseo, hay señales que solo ellos dos conocen.\n\nEntonces le tiende una trampa. Ordena a Euriclea que saque de la habitación la cama que Odiseo construyó y la prepare afuera para el huésped. Odiseo estalla."
+   },
+   {
+    "tipo": "cita",
+    "texto": "Mujer, me disgusta mucho lo que acabas de decir. ¿Quién movió mi cama del lugar donde la dejé? Habría sido una tarea difícil para cualquier artesano, a menos que un dios viniera a ayudarlo.",
+    "fuente": "Odisea, canto XXIII"
+   },
+   {
+    "tipo": "texto",
+    "texto": "La cama no se puede mover. Odiseo la construyó alrededor de un olivo que crecía dentro del patio. Levantó la habitación en torno al árbol, cortó la copa y talló el tronco como pata de la cama, todavía con raíces. Solo él y Penélope, y una criada, conocían ese secreto.\n\nPenélope no probó su fuerza ni su astucia: eso cualquier impostor podía fingir. Probó su memoria del hogar. Y su enojo fue la mejor prueba: solo el verdadero Odiseo se indignaría por esa cama."
+   },
+   {
+    "tipo": "pregunta",
+    "pregunta": "¿Qué demuestra la reacción de Odiseo ante la trampa de la cama?",
+    "opciones": [
+     "Que es más fuerte que los pretendientes",
+     "Que conoce un secreto íntimo de la casa que solo él y Penélope compartían",
+     "Que Atenea le dijo lo que debía responder"
+    ],
+    "correcta": 1,
+    "explicacion": "La cama está tallada en un olivo enraizado. Solo quien la construyó sabe que no se puede mover, y solo él se enojaría al oír que la movieron."
+   },
+   {
+    "tipo": "cita",
+    "texto": "No te enojes conmigo, Ulises, tú que eres el más sabio de los hombres. Los dioses nos negaron la dicha de pasar juntos la juventud y llegar juntos a la vejez.",
+    "fuente": "Odisea, canto XXIII (Penélope)"
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "El final"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Atenea alarga la noche para que los esposos puedan contarse todo. Al día siguiente, Odiseo va a ver a su padre Laertes, viejo y descuidado, que trabaja en su huerto. Lo reconoce por la cicatriz y por los árboles que le regaló de niño: trece perales, diez manzanos, cuarenta higueras.\n\nLas familias de los pretendientes quieren venganza. Está por empezar una guerra civil en Ítaca. Atenea la detiene y Zeus impone el olvido y la paz. El poema no termina en triunfo, sino en un pacto: la violencia tiene que acabar en algún momento."
+   },
+   {
+    "tipo": "nota",
+    "titulo": "Lo que deja la Odisea",
+    "texto": "Cerramos el libro. La Odisea cuenta un regreso, pero sobre todo una pregunta: ¿qué te hace ser quien eres? Odiseo es reconocido cuatro veces, y nunca por lo mismo. Argos, por instinto. Euriclea, por una cicatriz. Los pretendientes, por un arco. Penélope, por un secreto compartido. La identidad no es una sola cosa: es la suma de lo que otros recuerdan de ti."
+   }
+  ],
+  "paraLlevar": [
+   "La fuerza verdadera parece fácil: es maestría, no esfuerzo.",
+   "Prueba a la gente con lo que no puede fingir, no con lo que puede actuar.",
+   "Hasta la justicia necesita un final: sin pacto, la venganza no termina."
+  ],
+  "repaso": [
+   {
+    "pregunta": "¿Cómo reconoce Euriclea a Odiseo?",
+    "respuesta": "Por la cicatriz que un jabalí le dejó en la pierna, al lavarle los pies."
+   },
+   {
+    "pregunta": "¿Por qué la cama de Odiseo no se puede mover?",
+    "respuesta": "Porque la talló en el tronco de un olivo que seguía enraizado en el suelo."
+   }
+  ],
+  "proximo": "El banquete (Platón) · Capítulo 1",
+  "fuentes": [
+   {
+    "nombre": "The Odyssey, trad. de Samuel Butler (1900), en MIT Internet Classics Archive",
+    "url": "https://classics.mit.edu/Homer/odyssey.mb.txt"
+   },
+   {
+    "nombre": "Proyecto Gutenberg: The Odyssey, trad. de Samuel Butler",
+    "url": "https://www.gutenberg.org/ebooks/1727"
+   }
+  ],
+  "nota": "Citas traducidas por AUXO a partir de la traducción inglesa de Samuel Butler (1900, dominio público), que usa los nombres latinos de los dioses y llama Ulises a Odiseo."
+ },
+ "palabra": {
+  "palabra": "Sofisma",
+  "categoria": "Sustantivo",
+  "pronunciacion": "so-FIS-ma",
+  "definicion": "Razonamiento falso que se presenta con apariencia de verdad, a menudo para engañar.",
+  "origen": "Del griego *sóphisma*, «invención ingeniosa», de *sophós*, «sabio». Los sofistas cobraban por enseñar a ganar discusiones.",
+  "ejemplo": "Decir que fumar era libertad porque lo hacían los hombres era un sofisma con cajetilla incluida.",
+  "repaso": {
+   "pregunta": "¿Cómo se llama un razonamiento falso que parece verdadero?",
+   "respuesta": "Sofisma."
+  }
+ },
+ "frances": {
+  "frase": "Il ne faut pas se fier aux apparences.",
+  "traduccion": "«No hay que fiarse de las apariencias.»",
+  "pronunciacion": "il ne fo PA se fi-É o-za-pa-RANS",
+  "uso": "Cultura y negocios. Sirve para advertir que algo, o alguien, puede no ser lo que parece: una oferta, un socio o una campaña. Es una frase común y nada formal.",
+  "variante": "Más breve: « Les apparences sont trompeuses. » («Las apariencias engañan.»)",
+  "repaso": {
+   "pregunta": "¿Cómo dices en francés «no hay que fiarse de las apariencias»?",
+   "respuesta": "« Il ne faut pas se fier aux apparences. »"
+  }
+ },
+ "microexamen": [
+  {
+   "origen": "Historia",
+   "pregunta": "¿Quién le dio a Bernays la idea de llamar al cigarro «antorcha de la libertad»?",
+   "opciones": [
+    "Su tío Sigmund Freud",
+    "George Washington Hill, de American Tobacco",
+    "El psicoanalista A. A. Brill"
+   ],
+   "correcta": 2,
+   "explicacion": "Brill, alumno de Freud, le dijo que para las mujeres el cigarro, asociado a los hombres, era una antorcha de la libertad."
+  },
+  {
+   "origen": "Noticias",
+   "pregunta": "¿Por qué bajó el Brent el 3 de diciembre pese a los reportes de minas en Ormuz?",
+   "opciones": [
+    "Porque los inventarios de crudo de EE. UU. subieron",
+    "Porque Irán reabrió el estrecho",
+    "Porque la OPEP+ subió sus cuotas"
+   ],
+   "correcta": 0,
+   "explicacion": "Los inventarios de EE. UU. crecieron 3.288 millones de barriles, y el Brent bajó 1.6%, a 93.79 dólares."
+  },
+  {
+   "origen": "Materias",
+   "pregunta": "¿Qué permitió a Brunelleschi levantar la cúpula de Florencia sin cimbra?",
+   "opciones": [
+    "Un andamio de hierro",
+    "Ladrillos en espina de pez y una doble cáscara",
+    "Tierra con monedas que el pueblo retiró"
+   ],
+   "correcta": 1,
+   "explicacion": "Los ladrillos en espiga trababan cada anillo para que se sostuviera solo, y la doble cáscara aligeró el peso."
+  }
+ ],
+ "libro": null,
+ "proximo": "1938: La guerra de los mundos y el pánico que fue menor de lo que se contó"
+}
