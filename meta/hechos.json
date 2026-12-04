@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03",
+ "actualizado": "2026-12-04",
  "materias": {
   "Arquitectura y diseño": [
    {
@@ -293,6 +293,36 @@
   ],
   "Ciencia y tecnología": [
    {
+    "materia": "Ciencia y tecnología",
+    "pilar": "futuro",
+    "epoca": "2027",
+    "titulo": "Desde febrero de 2027, en Europa podrás cambiar tú mismo la batería del celular",
+    "dato": "Un reglamento europeo exige que, desde el 18 de febrero de 2027, las baterías portátiles de los aparatos puedan ser retiradas y reemplazadas por el usuario, con herramientas comunes.",
+    "explicacion": "Lo dice el artículo 11 del Reglamento de baterías de la UE (2023/1542): la batería debe ser «fácilmente extraíble y reemplazable por el usuario final» durante toda la vida del producto, sin dañarlo. Hay excepciones estrechas, por ejemplo para aparatos hechos para usarse bajo el agua, y la Comisión propuso en 2026 nuevas excepciones.\n\nEs un golpe a la [[obsolescencia programada|Diseñar productos para que duren menos o sean difíciles de reparar.]] por diseño: hoy, una batería gastada suele ser la razón para cambiar de teléfono. Como pasó con el USB-C, una regla europea puede cambiar los productos que se venden en todo el mundo.",
+    "fuente": {
+     "nombre": "Cooley: guía de la Comisión sobre extracción de baterías (13 feb 2025)",
+     "url": "https://products.cooley.com/2025/02/13/european-commission-publishes-guidance-on-eu-batteries-regulation-removability-requirements/"
+    },
+    "wiki": "Obsolescencia programada",
+    "claves": [
+     {
+      "nombre": "Unión Europea",
+      "quien": "El bloque cuyo reglamento obliga el cambio.",
+      "wiki": "Unión Europea"
+     },
+     {
+      "nombre": "Batería de ion de litio",
+      "quien": "El tipo de batería de casi todos los celulares.",
+      "wiki": "Batería de ion de litio"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Desde qué fecha exige la UE baterías reemplazables por el usuario?",
+     "respuesta": "Desde el 18 de febrero de 2027 (artículo 11 del Reglamento 2023/1542)."
+    },
+    "fecha": "2026-12-04"
+   },
+   {
     "claves": [
      {
       "nombre": "Universal Serial Bus",
@@ -393,50 +423,39 @@
     },
     "titulo": "La primera llamada de celular fue para presumirle al rival",
     "wiki": "Motorola DynaTAC"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Historia del metro",
-      "quien": "Cómo pasamos de una medida de la Tierra a la velocidad de la luz.",
-      "wiki": "Historia del metro (unidad de medida)"
-     },
-     {
-      "nombre": "Jean-Baptiste Delambre",
-      "quien": "Astrónomo que midió de Dunkerque a Rodez y descubrió el secreto de Méchain.",
-      "wiki": "Jean-Baptiste Joseph Delambre"
-     },
-     {
-      "nombre": "Castillo de Montjuic",
-      "quien": "La fortaleza de Barcelona desde la que Méchain hizo parte de sus mediciones.",
-      "wiki": "Castillo de Montjuic"
-     }
-    ],
-    "dato": "El metro se definió como la diezmillonésima parte de la distancia del polo al ecuador. Salió corto por 0.2 mm, y ese error sigue en cada regla del mundo.",
-    "epoca": "1799",
-    "explicacion": "Entre 1792 y 1798, dos astrónomos midieron el meridiano de Dunkerque a Barcelona: Delambre el norte y Méchain el sur. En Barcelona, Méchain encontró que dos mediciones de latitud no coincidían. Lo ocultó y retocó sus notas, esperando corregirlo después. Murió en 1804 sin hacerlo. Delambre descubrió el secreto al ordenar sus papeles.\n\nPero el error de Méchain no fue la causa principal del metro corto. Lo fue el valor que se usó para el achatamiento de la Tierra, que no es una esfera perfecta. Cuando el metro se redefinió después, se ajustó al anterior, así que el error de 0.2 mm se quedó para siempre.",
-    "fecha": "2026-11-21",
-    "fuente": {
-     "nombre": "Physics Today: reseña de «The Measure of All Things», de Ken Alder",
-     "url": "https://physicstoday.aip.org/reviews/the-measure-of-all-things-the-seven-year-odyssey-and-hidden-error-that-transformed-the-world"
-    },
-    "imagen": {
-     "alt": "Retrato grabado de un hombre del siglo XVIII con peluca y levita",
-     "credito": "Wikimedia Commons",
-     "pie": "Jean-Baptiste Delambre, que midió la parte norte del meridiano.",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean_Baptiste_Joseph_Delambre.jpg?width=900"
-    },
-    "materia": "Ciencia y tecnología",
-    "pilar": "futuro",
-    "repaso": {
-     "pregunta": "¿Por qué el metro salió 0.2 mm corto?",
-     "respuesta": "Sobre todo por el valor usado para el achatamiento de la Tierra. El error que ocultó Méchain no fue la causa principal."
-    },
-    "titulo": "El metro mide 0.2 milímetros menos de lo que debía",
-    "wiki": "Medición del arco de meridiano de Delambre y Méchain"
    }
   ],
   "Cine y fotografía": [
+   {
+    "materia": "Cine y fotografía",
+    "pilar": "cultura",
+    "epoca": "2029",
+    "titulo": "Desde 2029, los Óscar dejarán la televisión abierta: se verán en YouTube",
+    "dato": "La Academia anunció en diciembre de 2025 que, a partir de 2029, la ceremonia se transmitirá en YouTube, gratis y en todo el mundo. ABC la tendrá hasta 2028, la edición número 100.",
+    "explicacion": "ABC transmite los Óscar desde 1961, salvo de 1971 a 1975, cuando volvieron a NBC. En 2025, la ceremonia tuvo 19.7 millones de espectadores en ABC. YouTube tendrá los derechos globales hasta 2033, con audio en varios idiomas y subtítulos; no se revelaron las cifras del contrato.\n\nEl cambio dice mucho del cine: su gran noche se muda a la plataforma donde hoy se ven más videos, no a la que tiene más historia. Para una marca, es la misma lección: el prestigio va a donde está la atención.",
+    "fuente": {
+     "nombre": "PBS NewsHour / AP (17 dic 2025)",
+     "url": "https://www.pbs.org/newshour/arts/the-oscars-will-move-to-youtube-in-2029-leaving-longtime-broadcasting-home-abc"
+    },
+    "wiki": "Premios Óscar",
+    "claves": [
+     {
+      "nombre": "YouTube",
+      "quien": "La plataforma de video de Google que transmitirá la ceremonia.",
+      "wiki": "YouTube"
+     },
+     {
+      "nombre": "American Broadcasting Company",
+      "quien": "ABC, la cadena que transmitió los Óscar por más de medio siglo.",
+      "wiki": "American Broadcasting Company"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Desde qué año se transmitirán los Óscar en YouTube?",
+     "respuesta": "Desde 2029; ABC conserva la ceremonia hasta 2028."
+    },
+    "fecha": "2026-12-04"
+   },
    {
     "claves": [
      {
@@ -544,39 +563,45 @@
     },
     "titulo": "Nadie huyó del tren de los Lumière",
     "wiki": "Hermanos Lumière"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Robert Doisneau",
-      "quien": "Fotógrafo francés de la vida cotidiana de París.",
-      "wiki": "Robert Doisneau"
-     },
-     {
-      "nombre": "Fotografía humanista",
-      "quien": "Corriente francesa de posguerra que retrató a la gente común con ternura; Doisneau fue su figura central.",
-      "wiki": "Fotografía humanista"
-     }
-    ],
-    "dato": "«El beso del Hôtel de Ville», de Robert Doisneau, parece un momento robado en la calle. Lo hizo con dos jóvenes estudiantes de teatro a quienes pidió posar.",
-    "epoca": "1950",
-    "explicacion": "En 1950, la revista *Life* le encargó a Doisneau fotos de enamorados en París. Vio a Françoise Bornet y Jacques Carteaud besarse en un café y les pidió que repitieran el beso para su cámara. Se supo en los años noventa, cuando otras personas reclamaron ser la pareja y fueron a juicio.\n\nBornet lo resumió así: «La foto fue posada. Pero el beso era real». En 2005, su copia original se subastó en París por unos 202,000 dólares. Muchas fotos «espontáneas» célebres son escenas dirigidas: no las hace menos bellas, pero sí cambia lo que documentan.",
-    "fecha": "2026-11-09",
-    "fuente": {
-     "nombre": "Fox News/AP: Doisneau photo sells for $202K (abr 2005)",
-     "url": "https://www.foxnews.com/story/doisneau-photo-sells-for-202k"
-    },
-    "materia": "Cine y fotografía",
-    "pilar": "cultura",
-    "repaso": {
-     "pregunta": "¿Fue espontánea la foto «El beso del Hôtel de Ville»?",
-     "respuesta": "No. Doisneau pidió a dos estudiantes de teatro que posaran para un encargo de Life en 1950."
-    },
-    "titulo": "El beso más famoso de París fue posado",
-    "wiki": "Le baiser de l'hôtel de ville"
    }
   ],
   "Ciudades del mundo": [
+   {
+    "materia": "Ciudades del mundo",
+    "pilar": "mundo",
+    "epoca": "Década de 1980",
+    "titulo": "35,000 personas vivían en 2.6 hectáreas de Hong Kong",
+    "dato": "A finales de los años ochenta, la Ciudad amurallada de Kowloon tenía unos 35,000 habitantes en 2.6 hectáreas: más de un millón de personas por kilómetro cuadrado.",
+    "explicacion": "Era una rareza legal. Cuando Gran Bretaña arrendó los Nuevos Territorios en 1898, ese pequeño fuerte quedó como un [[enclave|Territorio rodeado por otro, con un estatus político distinto.]] cuya soberanía ninguno de los dos gobiernos ejercía del todo. Sin reglas de construcción, los edificios crecieron pegados unos a otros hasta formar un solo bloque.\n\nSe demolió entre marzo de 1993 y abril de 1994, y en diciembre de 1995 abrió un parque en su lugar. Para un urbanista es un experimento extremo: muestra lo que la gente construye cuando nadie gobierna el espacio.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kowloon_Walled_City_-_1989_Aerial.jpg?width=900",
+     "alt": "Vista aérea de un bloque compacto de edificios altos y desiguales",
+     "pie": "La Ciudad amurallada de Kowloon vista desde el aire en 1989.",
+     "credito": "Wikimedia Commons"
+    },
+    "fuente": {
+     "nombre": "Wikipedia (en): Kowloon Walled City",
+     "url": "https://en.wikipedia.org/wiki/Kowloon_Walled_City"
+    },
+    "wiki": "Ciudad amurallada de Kowloon",
+    "claves": [
+     {
+      "nombre": "Hong Kong",
+      "quien": "La colonia británica, hoy región china, donde estaba el enclave.",
+      "wiki": "Hong Kong"
+     },
+     {
+      "nombre": "Densidad de población",
+      "quien": "Habitantes por unidad de superficie; aquí llegó a un extremo.",
+      "wiki": "Densidad de población"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Cuántas personas vivían en la Ciudad amurallada de Kowloon y en cuánto espacio?",
+     "respuesta": "Unas 35,000 en 2.6 hectáreas, a finales de los años ochenta."
+    },
+    "fecha": "2026-12-04"
+   },
    {
     "claves": [
      {
@@ -678,57 +703,10 @@
     },
     "titulo": "Nueva York se llamó Nueva Orange durante un año",
     "wiki": "Nueva Ámsterdam"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Cementerio de los Santos Inocentes",
-      "quien": "El gran cementerio del centro de París cuyo cierre en 1780 inició los traslados.",
-      "wiki": "Cementerio de los Santos Inocentes"
-     },
-     {
-      "nombre": "Osario",
-      "quien": "Lugar donde se reúnen los huesos sacados de las tumbas.",
-      "wiki": "Osario"
-     }
-    ],
-    "dato": "Las catacumbas de París guardan los huesos de varios millones de personas: unos seis millones, según estimaciones. La ciudad tiene hoy cerca de dos millones de habitantes.",
-    "epoca": "1786",
-    "explicacion": "A fines del siglo XVIII, los cementerios de París estaban saturados. El de los Santos Inocentes se cerró en 1780. Desde 1785, de noche, los huesos se trasladaron a viejas canteras de piedra caliza bajo la llanura de Montrouge. El 7 de abril de 1786 el lugar se consagró como osario municipal.\n\nLos traslados siguieron hasta 1814. Entre 1810 y 1814, el inspector Héricart de Thury acomodó los huesos en muros de fémures y cráneos, con altares y columnas. Se abrió al público en 1809. Las canteras explican otra cosa: buena parte de la piedra de los edificios de París salió de debajo de la propia ciudad.",
-    "fecha": "2026-11-21",
-    "fuente": {
-     "nombre": "Catacombes de Paris: historia del sitio (sitio oficial)",
-     "url": "https://catacombes.paris.fr/en/history/site-history"
-    },
-    "imagen": {
-     "alt": "Muro de huesos y cráneos acomodados en filas en un túnel subterráneo",
-     "credito": "Wikimedia Commons",
-     "pie": "Huesos ordenados en las catacumbas de París.",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ossements_catacombes_Paris.JPG?width=900"
-    },
-    "materia": "Ciudades del mundo",
-    "pilar": "mundo",
-    "repaso": {
-     "pregunta": "¿De dónde vienen los huesos de las catacumbas de París?",
-     "respuesta": "De cementerios saturados, como el de los Santos Inocentes, trasladados desde 1785 a viejas canteras bajo la ciudad."
-    },
-    "titulo": "Bajo París hay más parisinos de los que viven arriba",
-    "wiki": "Catacumbas de París"
    }
   ],
   "Deporte y aire libre": [
    {
-    "materia": "Deporte y aire libre",
-    "pilar": "cuerpo",
-    "epoca": "2030",
-    "titulo": "El Mundial de 2030 se jugará en seis países y tres continentes",
-    "dato": "Por primera vez, un Mundial se repartirá en tres continentes. España, Portugal y Marruecos serán sedes, y Uruguay, Argentina y Paraguay tendrán un partido cada uno.",
-    "explicacion": "La FIFA lo confirmó en un congreso extraordinario el 11 de diciembre de 2024. Los tres partidos sudamericanos celebran el centenario del primer Mundial, jugado en Uruguay en 1930. El resto del torneo se jugará en la península ibérica y en el norte de África.\n\nEs la cara de una tendencia: los torneos ya son demasiado grandes para un solo país. Desde 2026 juegan 48 selecciones. Repartir sedes reparte costos y estadios, pero también alarga viajes y complica la logística de los aficionados.",
-    "fuente": {
-     "nombre": "FIFA: el Congreso nombra a las sedes de 2030 y 2034",
-     "url": "https://inside.fifa.com/es/news/el-congreso-extraordinario-de-la-fifa-nombra-a-las-federaciones-anfitrionas-de-las-ediciones-de-2030-y-2034-de-la-copa-mundial-de-la-fifatm"
-    },
-    "wiki": "Copa Mundial de Fútbol de 2030",
     "claves": [
      {
       "nombre": "FIFA",
@@ -741,11 +719,22 @@
       "wiki": "Marruecos"
      }
     ],
+    "dato": "Por primera vez, un Mundial se repartirá en tres continentes. España, Portugal y Marruecos serán sedes, y Uruguay, Argentina y Paraguay tendrán un partido cada uno.",
+    "epoca": "2030",
+    "explicacion": "La FIFA lo confirmó en un congreso extraordinario el 11 de diciembre de 2024. Los tres partidos sudamericanos celebran el centenario del primer Mundial, jugado en Uruguay en 1930. El resto del torneo se jugará en la península ibérica y en el norte de África.\n\nEs la cara de una tendencia: los torneos ya son demasiado grandes para un solo país. Desde 2026 juegan 48 selecciones. Repartir sedes reparte costos y estadios, pero también alarga viajes y complica la logística de los aficionados.",
+    "fecha": "2026-12-03",
+    "fuente": {
+     "nombre": "FIFA: el Congreso nombra a las sedes de 2030 y 2034",
+     "url": "https://inside.fifa.com/es/news/el-congreso-extraordinario-de-la-fifa-nombra-a-las-federaciones-anfitrionas-de-las-ediciones-de-2030-y-2034-de-la-copa-mundial-de-la-fifatm"
+    },
+    "materia": "Deporte y aire libre",
+    "pilar": "cuerpo",
     "repaso": {
      "pregunta": "¿Cuántos países y continentes tendrá el Mundial de 2030?",
      "respuesta": "Seis países en tres continentes: España, Portugal, Marruecos, Uruguay, Argentina y Paraguay."
     },
-    "fecha": "2026-12-03"
+    "titulo": "El Mundial de 2030 se jugará en seis países y tres continentes",
+    "wiki": "Copa Mundial de Fútbol de 2030"
    },
    {
     "claves": [
@@ -1125,6 +1114,42 @@
   ],
   "Economía y mercados": [
    {
+    "materia": "Economía y mercados",
+    "pilar": "patrimonio",
+    "epoca": "2025",
+    "titulo": "Estados Unidos dejó de fabricar el centavo porque costaba casi 4 centavos",
+    "dato": "El 12 de noviembre de 2025, la Casa de Moneda acuñó en Filadelfia el último centavo para circulación, tras 232 años. Fabricar cada uno costaba 3.69 centavos.",
+    "explicacion": "Hace una década costaba 1.42 centavos; los metales y la producción encarecieron la moneda hasta que valía menos que su propia fabricación. Es [[señoreaje|Ganancia del gobierno al emitir dinero: la diferencia entre su valor y su costo de producción.]] negativo: el Estado perdía dinero con cada centavo.\n\nLos cerca de 300,000 millones de centavos en circulación siguen siendo moneda legal, y los comercios redondean los pagos en efectivo. La lección: el dinero también es un producto, y cuando cuesta más que lo que vale, desaparece.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/US_One_Cent_Obv.png?width=900",
+     "alt": "Moneda de cobre con el perfil de Abraham Lincoln",
+     "pie": "El anverso del centavo de Estados Unidos, con Abraham Lincoln.",
+     "credito": "Wikimedia Commons"
+    },
+    "fuente": {
+     "nombre": "U.S. Mint (12 nov 2025)",
+     "url": "https://www.usmint.gov/news/press-releases/united-states-mint-hosts-historic-ceremonial-strike-for-final-production-of-the-circulating-one-cent-coin"
+    },
+    "wiki": "Moneda de 1 centavo de Estados Unidos",
+    "claves": [
+     {
+      "nombre": "Señoreaje",
+      "quien": "La ganancia o pérdida de un Estado al fabricar dinero.",
+      "wiki": "Señoreaje"
+     },
+     {
+      "nombre": "Centavo Lincoln",
+      "quien": "El diseño con Lincoln que se acuñó desde 1909.",
+      "wiki": "Centavo Lincoln"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Cuánto costaba fabricar un centavo de dólar en 2025?",
+     "respuesta": "3.69 centavos; por eso se dejó de acuñar en noviembre de 2025."
+    },
+    "fecha": "2026-12-04"
+   },
+   {
     "claves": [
      {
       "nombre": "Economía de Japón",
@@ -1219,36 +1244,6 @@
     },
     "titulo": "El dólar se llama así por un valle de Bohemia",
     "wiki": "Tálero"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Plinio el Viejo",
-      "quien": "Naturalista romano del siglo I, autor de la *Historia natural*.",
-      "wiki": "Plinio el Viejo"
-     },
-     {
-      "nombre": "Historia de la sal",
-      "quien": "Cómo la sal fue moneda de cambio, impuesto y motivo de guerras.",
-      "wiki": "Historia de la sal"
-     }
-    ],
-    "dato": "Se repite que «salario» viene de que a los soldados romanos les pagaban con sal. La única fuente antigua es una frase de Plinio el Viejo, y no dice eso.",
-    "epoca": "Siglo I",
-    "explicacion": "En su *Historia natural*, del siglo I, Plinio habla de la importancia de la sal y dice que de ahí viene la palabra *salarium*. No dice que se pagara en sal. Los documentos de pago romanos que sobreviven muestran sueldos en monedas, el [[stipendium|La paga en dinero de los soldados romanos.]].\n\nLo más probable es que *salarium* fuera una asignación en dinero, quizá ligada en su origen a comprar sal, o que la palabra tenga otra historia. El dato real es más interesante que el mito: el dinero ganó porque se puede contar, guardar y cambiar, y la sal no.",
-    "fecha": "2026-11-17",
-    "fuente": {
-     "nombre": "Peter Gainsford, Kiwi Hellenist: Salt and salary — were Roman soldiers paid in salt? (2017)",
-     "url": "https://kiwihellenist.blogspot.com/2017/01"
-    },
-    "materia": "Economía y mercados",
-    "pilar": "patrimonio",
-    "repaso": {
-     "pregunta": "¿Hay pruebas de que a los soldados romanos se les pagara con sal?",
-     "respuesta": "No. La única fuente antigua es Plinio el Viejo, que liga la palabra *salarium* a la sal, pero no dice que se pagara en sal. Los sueldos eran en monedas."
-    },
-    "titulo": "No hay pruebas de que a los romanos les pagaran con sal",
-    "wiki": "Salario"
    }
   ],
   "El cosmos": [
@@ -1393,6 +1388,36 @@
   ],
   "Etiqueta y protocolo": [
    {
+    "materia": "Etiqueta y protocolo",
+    "pilar": "gusto",
+    "epoca": "Hoy",
+    "titulo": "En Rusia, un ramo con número par de flores es para un funeral",
+    "dato": "En Rusia y en buena parte de Europa del Este, las flores para una persona viva se regalan en número impar. Los ramos pares se llevan a las tumbas.",
+    "explicacion": "Una guía del *Moscow Times* lo dice sin rodeos: nunca le des a una persona viva un número par de flores, porque simboliza la muerte y se reserva para funerales. El origen de la costumbre no está claro; se repite como superstición, pero la gente la respeta.\n\nPara alguien que viaja o negocia fuera, el dato es útil por lo que enseña: un regalo bien intencionado puede decir lo contrario de lo que quieres. Antes de regalar en otra cultura, pregunta qué significan el número, el color y la ocasión.",
+    "fuente": {
+     "nombre": "The Moscow Times: Giving flowers? Beware of some thorny issues",
+     "url": "https://www.themoscowtimes.com/archive/giving-flowers-beware-of-some-thorny-issues"
+    },
+    "wiki": "Cultura de Rusia",
+    "claves": [
+     {
+      "nombre": "Superstición",
+      "quien": "Creencia sin base comprobada que aun así guía costumbres.",
+      "wiki": "Superstición"
+     },
+     {
+      "nombre": "Lenguaje de las flores",
+      "quien": "La tradición de dar significado a cada flor y color.",
+      "wiki": "Lenguaje de las flores"
+     }
+    ],
+    "repaso": {
+     "pregunta": "En Rusia, ¿cuándo se regala un número par de flores?",
+     "respuesta": "Solo en funerales; a una persona viva se le da un número impar."
+    },
+    "fecha": "2026-12-04"
+   },
+   {
     "claves": [
      {
       "nombre": "Museo de Victoria y Alberto",
@@ -1493,57 +1518,10 @@
     },
     "titulo": "«Tip» no significa «To Insure Promptness»",
     "wiki": "Propina"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Servicio a la francesa",
-      "quien": "El estilo de banquete que dominó Europa hasta el siglo XIX.",
-      "wiki": "Servicio a la francesa"
-     },
-     {
-      "nombre": "Gastronomía de Francia",
-      "quien": "La cocina que hizo del orden de los platos un arte.",
-      "wiki": "Gastronomía de Francia"
-     }
-    ],
-    "dato": "En la Francia del siglo XVIII, todos los platos de un tiempo se ponían en la mesa a la vez. Servir uno tras otro, ya porcionado, llegó como «servicio a la rusa».",
-    "epoca": "1810",
-    "explicacion": "En el [[servicio a la francesa|Estilo de banquete en que todos los platos de cada tiempo se colocan juntos sobre la mesa.]], la mesa era un espectáculo: decenas de fuentes al mismo tiempo. Pero la comida se enfriaba y cada quien alcanzaba lo que tenía cerca. Se atribuye al embajador ruso Alexander Kurakin haber ofrecido en París, hacia 1810, cenas servidas plato por plato.\n\nLa atribución viene de un autor de 1893 que no citó fuente, así que conviene tomarla con cautela. Lo seguro es que el cambio tardó décadas. El chef Urbain Dubois lo defendió en *La Cuisine classique* (1856), y hacia fines del siglo XIX ya era lo normal. El menú por tiempos que hoy te parece «francés» es, en su origen, ruso.",
-    "fecha": "2026-11-21",
-    "fuente": {
-     "nombre": "Hertzmann: Service à la française vs. service à la russe (artículo de historia de la gastronomía)",
-     "url": "https://www.hertzmann.com/articles/2004/service/"
-    },
-    "imagen": {
-     "alt": "Grabado de una mesa de banquete llena de fuentes dispuestas con simetría",
-     "credito": "Wikimedia Commons",
-     "pie": "Una mesa servida a la francesa: todos los platos a la vez.",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Table_dress%C3%A9e_service_%C3%A0_la_fran%C3%A7aise.jpg?width=900"
-    },
-    "materia": "Etiqueta y protocolo",
-    "pilar": "gusto",
-    "repaso": {
-     "pregunta": "¿Qué es el servicio a la rusa?",
-     "respuesta": "Servir los platos uno tras otro, ya porcionados, en lugar de ponerlos todos juntos en la mesa. Se volvió la norma en Francia a fines del siglo XIX."
-    },
-    "titulo": "Servir plato por plato es una moda rusa",
-    "wiki": "Servicio a la rusa"
    }
   ],
   "Filosofía para vivir": [
    {
-    "materia": "Filosofía para vivir",
-    "pilar": "mente",
-    "epoca": "1739",
-    "titulo": "La obra maestra de Hume «nació muerta», según él mismo",
-    "dato": "David Hume publicó su *Tratado de la naturaleza humana* a los 28 años. Casi nadie lo leyó. Él escribió después que «nació muerto de la imprenta».",
-    "explicacion": "Hume lo escribió en Francia, primero en Reims y sobre todo en La Flèche, un pueblo de Anjou. Salió en 1739 y 1740. En su breve autobiografía de 1776 recordó que no causó ni un murmullo entre los fanáticos. No se rindió: reescribió sus ideas en ensayos más cortos y claros.\n\nEn vida, la fama le llegó por otro lado: su *Historia de Inglaterra*, publicada entre 1754 y 1762. Hoy el *Tratado* se considera una de las grandes obras de la filosofía. La lección es incómoda y útil: un fracaso inicial puede ser un problema de forma, no de fondo.",
-    "fuente": {
-     "nombre": "Hume Texts Online: My Own Life (1776)",
-     "url": "https://davidhume.org/texts/mol/"
-    },
-    "wiki": "David Hume",
     "claves": [
      {
       "nombre": "Tratado de la naturaleza humana",
@@ -1556,11 +1534,22 @@
       "wiki": "Empirismo"
      }
     ],
+    "dato": "David Hume publicó su *Tratado de la naturaleza humana* a los 28 años. Casi nadie lo leyó. Él escribió después que «nació muerto de la imprenta».",
+    "epoca": "1739",
+    "explicacion": "Hume lo escribió en Francia, primero en Reims y sobre todo en La Flèche, un pueblo de Anjou. Salió en 1739 y 1740. En su breve autobiografía de 1776 recordó que no causó ni un murmullo entre los fanáticos. No se rindió: reescribió sus ideas en ensayos más cortos y claros.\n\nEn vida, la fama le llegó por otro lado: su *Historia de Inglaterra*, publicada entre 1754 y 1762. Hoy el *Tratado* se considera una de las grandes obras de la filosofía. La lección es incómoda y útil: un fracaso inicial puede ser un problema de forma, no de fondo.",
+    "fecha": "2026-12-03",
+    "fuente": {
+     "nombre": "Hume Texts Online: My Own Life (1776)",
+     "url": "https://davidhume.org/texts/mol/"
+    },
+    "materia": "Filosofía para vivir",
+    "pilar": "mente",
     "repaso": {
      "pregunta": "¿Qué dijo Hume del destino de su *Tratado de la naturaleza humana*?",
      "respuesta": "Que «nació muerto de la imprenta»: casi nadie lo leyó."
     },
-    "fecha": "2026-12-03"
+    "titulo": "La obra maestra de Hume «nació muerta», según él mismo",
+    "wiki": "David Hume"
    },
    {
     "claves": [
@@ -1811,23 +1800,6 @@
   ],
   "Historia y geopolítica": [
    {
-    "materia": "Historia y geopolítica",
-    "pilar": "mundo",
-    "epoca": "2026",
-    "titulo": "Bulgaria entró al euro con el tipo de cambio del marco alemán",
-    "dato": "El 1 de enero de 2026, Bulgaria se volvió el miembro 21 de la eurozona. Su tipo de cambio, 1.95583 leva por euro, es idéntico al del marco alemán.",
-    "explicacion": "En 1997, tras una crisis con hiperinflación, Bulgaria creó una [[caja de conversión|Régimen en el que cada billete emitido está respaldado por reservas en una moneda extranjera, a un tipo fijo.]] y ató su moneda al marco alemán. Desde la redenominación de 1999, un lev valía un marco. Cuando el marco se convirtió en euro, a 1.95583, el lev heredó esa misma cifra.\n\nLa leva circuló junto al euro hasta el 31 de enero de 2026. Bulgaria llevaba casi 30 años usando, en la práctica, la política monetaria alemana y luego la europea. El cambio final fue más simbólico que económico: pasó a tener voto en el Banco Central Europeo.",
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bulgaria_1_Stotinka_2000.jpg?width=900",
-     "alt": "Moneda búlgara de una stotinka",
-     "pie": "Una stotinka búlgara de 2000, la centésima parte de un lev.",
-     "credito": "Wikimedia Commons"
-    },
-    "fuente": {
-     "nombre": "Banco Central Europeo: Bulgaria adopta el euro (1 ene 2026)",
-     "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260101~c830245e42.en.html"
-    },
-    "wiki": "Leva búlgara",
     "claves": [
      {
       "nombre": "Marco alemán",
@@ -1845,11 +1817,28 @@
       "wiki": "Caja de conversión"
      }
     ],
+    "dato": "El 1 de enero de 2026, Bulgaria se volvió el miembro 21 de la eurozona. Su tipo de cambio, 1.95583 leva por euro, es idéntico al del marco alemán.",
+    "epoca": "2026",
+    "explicacion": "En 1997, tras una crisis con hiperinflación, Bulgaria creó una [[caja de conversión|Régimen en el que cada billete emitido está respaldado por reservas en una moneda extranjera, a un tipo fijo.]] y ató su moneda al marco alemán. Desde la redenominación de 1999, un lev valía un marco. Cuando el marco se convirtió en euro, a 1.95583, el lev heredó esa misma cifra.\n\nLa leva circuló junto al euro hasta el 31 de enero de 2026. Bulgaria llevaba casi 30 años usando, en la práctica, la política monetaria alemana y luego la europea. El cambio final fue más simbólico que económico: pasó a tener voto en el Banco Central Europeo.",
+    "fecha": "2026-12-03",
+    "fuente": {
+     "nombre": "Banco Central Europeo: Bulgaria adopta el euro (1 ene 2026)",
+     "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260101~c830245e42.en.html"
+    },
+    "imagen": {
+     "alt": "Moneda búlgara de una stotinka",
+     "credito": "Wikimedia Commons",
+     "pie": "Una stotinka búlgara de 2000, la centésima parte de un lev.",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bulgaria_1_Stotinka_2000.jpg?width=900"
+    },
+    "materia": "Historia y geopolítica",
+    "pilar": "mundo",
     "repaso": {
      "pregunta": "¿Por qué el euro búlgaro se cambió a 1.95583 leva?",
      "respuesta": "Porque desde 1999 un lev valía un marco alemán, y esa era la tasa de conversión del marco al euro."
     },
-    "fecha": "2026-12-03"
+    "titulo": "Bulgaria entró al euro con el tipo de cambio del marco alemán",
+    "wiki": "Leva búlgara"
    },
    {
     "claves": [
@@ -1950,23 +1939,6 @@
   ],
   "IA y el futuro": [
    {
-    "materia": "IA y el futuro",
-    "pilar": "futuro",
-    "epoca": "1997",
-    "titulo": "La jugada de Deep Blue que inquietó a Kaspárov pudo ser un error de programa",
-    "dato": "En la primera partida de 1997, Deep Blue hizo una jugada extraña que hizo pensar en una inteligencia profunda. Uno de sus creadores dijo años después que fue un error: el programa eligió una jugada al azar.",
-    "explicacion": "Kaspárov ganó esa partida, pero la máquina tenía la partida perdida y jugó algo que nadie esperaba. Murray Campbell, del equipo de IBM, le contó a Nate Silver en 2012 que un fallo hizo que Deep Blue moviera sin cálculo. Su hipótesis: Kaspárov sobrevaloró a la máquina por esa jugada.\n\nEl entorno de Kaspárov lo niega: dicen que el golpe psicológico llegó en la segunda partida. El propio Campbell admitió que solo Kaspárov podría saberlo. La lección vale hoy: ante una IA, solemos ver genio donde a veces solo hay ruido.",
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Deep_Blue.jpg?width=900",
-     "alt": "Gabinete negro de una supercomputadora en un museo",
-     "pie": "Uno de los gabinetes de Deep Blue, la computadora de IBM.",
-     "credito": "Wikimedia Commons"
-    },
-    "fuente": {
-     "nombre": "NBC News: Glitch may have helped supercomputer beat chess champ",
-     "url": "https://www.nbcnews.com/tech/tech-news/glitch-may-have-helped-supercomputer-beat-chess-champ-historic-match-flna6206532"
-    },
-    "wiki": "Deep Blue (computadora)",
     "claves": [
      {
       "nombre": "Garri Kaspárov",
@@ -1979,11 +1951,28 @@
       "wiki": "Torneos de ajedrez entre hombres y computadoras"
      }
     ],
+    "dato": "En la primera partida de 1997, Deep Blue hizo una jugada extraña que hizo pensar en una inteligencia profunda. Uno de sus creadores dijo años después que fue un error: el programa eligió una jugada al azar.",
+    "epoca": "1997",
+    "explicacion": "Kaspárov ganó esa partida, pero la máquina tenía la partida perdida y jugó algo que nadie esperaba. Murray Campbell, del equipo de IBM, le contó a Nate Silver en 2012 que un fallo hizo que Deep Blue moviera sin cálculo. Su hipótesis: Kaspárov sobrevaloró a la máquina por esa jugada.\n\nEl entorno de Kaspárov lo niega: dicen que el golpe psicológico llegó en la segunda partida. El propio Campbell admitió que solo Kaspárov podría saberlo. La lección vale hoy: ante una IA, solemos ver genio donde a veces solo hay ruido.",
+    "fecha": "2026-12-03",
+    "fuente": {
+     "nombre": "NBC News: Glitch may have helped supercomputer beat chess champ",
+     "url": "https://www.nbcnews.com/tech/tech-news/glitch-may-have-helped-supercomputer-beat-chess-champ-historic-match-flna6206532"
+    },
+    "imagen": {
+     "alt": "Gabinete negro de una supercomputadora en un museo",
+     "credito": "Wikimedia Commons",
+     "pie": "Uno de los gabinetes de Deep Blue, la computadora de IBM.",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Deep_Blue.jpg?width=900"
+    },
+    "materia": "IA y el futuro",
+    "pilar": "futuro",
     "repaso": {
      "pregunta": "Según Murray Campbell, ¿qué causó la jugada extraña de Deep Blue en la primera partida de 1997?",
      "respuesta": "Un error del programa que le hizo elegir una jugada al azar (Kaspárov lo discute)."
     },
-    "fecha": "2026-12-03"
+    "titulo": "La jugada de Deep Blue que inquietó a Kaspárov pudo ser un error de programa",
+    "wiki": "Deep Blue (computadora)"
    },
    {
     "claves": [
@@ -2238,6 +2227,36 @@
   ],
   "Liderazgo e influencia": [
    {
+    "materia": "Liderazgo e influencia",
+    "pilar": "caracter",
+    "epoca": "2015",
+    "titulo": "Google buscó al equipo perfecto y encontró que importa más el cómo que el quién",
+    "dato": "Google estudió más de 180 equipos durante dos años. Lo que más pesaba no era juntar a los más brillantes, sino la seguridad psicológica: poder arriesgarse sin miedo a ser juzgado.",
+    "explicacion": "El proyecto, llamado Aristóteles, arrancó en 2013. Esperaban encontrar la mezcla ideal de perfiles. No la hubo. Su conclusión: quién está en el equipo importa menos que cómo interactúan, cómo organizan el trabajo y cómo ven sus aportes.\n\nLa [[seguridad psicológica|Creencia compartida de que en un grupo se puede preguntar, admitir errores o proponer sin castigo social.]] resultó, por mucho, la dinámica más importante. Para un líder, el dato es práctico: cómo reacciona la primera vez que alguien trae una mala noticia define si volverá a traerla.",
+    "fuente": {
+     "nombre": "Foro Económico Mundial: Google's surprising discovery about effective teams (2015)",
+     "url": "https://www.weforum.org/stories/2015/12/googles-surprising-discovery-about-effective-teams"
+    },
+    "wiki": "Trabajo en equipo",
+    "claves": [
+     {
+      "nombre": "Google",
+      "quien": "La empresa que estudió a sus propios equipos.",
+      "wiki": "Google"
+     },
+     {
+      "nombre": "Dinámica de grupo",
+      "quien": "El estudio de cómo se comportan las personas dentro de un grupo.",
+      "wiki": "Dinámica de grupo"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Qué dinámica encontró Google como la más importante en sus equipos?",
+     "respuesta": "La seguridad psicológica: poder arriesgarse sin miedo a ser juzgado."
+    },
+    "fecha": "2026-12-04"
+   },
+   {
     "claves": [
      {
       "nombre": "César Ritz",
@@ -2337,63 +2356,10 @@
     },
     "titulo": "Mandela se puso el número 6 del capitán blanco",
     "wiki": "Final de la Copa Mundial de Rugby de 1995"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Sistema de producción Toyota",
-      "quien": "El método de fabricación que inspiró la «manufactura esbelta» en todo el mundo.",
-      "wiki": "Sistema de producción Toyota"
-     },
-     {
-      "nombre": "Toyota",
-      "quien": "La automotriz japonesa que nació del negocio de telares de la familia Toyoda.",
-      "wiki": "Toyota"
-     }
-    ],
-    "dato": "Desde 1950, cualquier trabajador de una planta Toyota puede jalar una cuerda para frenar la producción si ve un problema.",
-    "epoca": "1950",
-    "explicacion": "La cuerda se llama [[andon|Sistema de aviso de Toyota: una cuerda o botón que alerta de un problema y puede detener la línea.]]. Si el problema se resuelve dentro del tiempo de esa estación, la línea sigue; si no, se detiene entera. La idea viene de Sakichi Toyoda, fundador del grupo, cuyo telar de 1896 ya se paraba solo cuando se rompía un hilo.\n\nToyota lo llama [[jidoka|«Automatización con toque humano»: la máquina o la persona se detiene en cuanto aparece una falla.]]. Parece ineficiente parar una fábrica. Pero sale más caro seguir produciendo piezas defectuosas. El liderazgo aquí consiste en dar poder al que ve el problema primero, no al que tiene el cargo más alto.",
-    "fecha": "2026-11-21",
-    "fuente": {
-     "nombre": "Toyota: Toyota Production System",
-     "url": "https://global.toyota/en/company/vision-and-philosophy/production-system/"
-    },
-    "imagen": {
-     "alt": "Telar mecánico antiguo de hierro y madera en un museo",
-     "credito": "Wikimedia Commons",
-     "pie": "El telar automático Toyoda Tipo G, de 1924.",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1924_Non-Stop_Shuttle_Change_Toyoda_Automatic_Loom%2C_Type_G_1.jpg?width=900"
-    },
-    "materia": "Liderazgo e influencia",
-    "pilar": "caracter",
-    "repaso": {
-     "pregunta": "¿Qué es el andon en Toyota?",
-     "respuesta": "Una cuerda que cualquier trabajador puede jalar ante un problema; si no se resuelve a tiempo, detiene la línea."
-    },
-    "titulo": "En Toyota, cualquier obrero puede detener la línea",
-    "wiki": "Jidōka"
    }
   ],
   "Literatura y mitología": [
    {
-    "materia": "Literatura y mitología",
-    "pilar": "cultura",
-    "epoca": "1926",
-    "titulo": "Un 3 de diciembre, Agatha Christie desapareció 11 días",
-    "dato": "La noche del 3 de diciembre de 1926, Agatha Christie salió de su casa y no volvió. La encontraron 11 días después en un hotel de Harrogate, registrada con el apellido de la amante de su esposo.",
-    "explicacion": "Su coche apareció al día siguiente en Newlands Corner, junto a una cantera. Cientos de policías y miles de voluntarios la buscaron. Ella estaba en el Swan Hydropathic Hotel, firmada como «Teresa Neele». Nancy Neele era la amante de su esposo, Archie Christie, que luego se casó con ella.\n\nChristie nunca explicó qué pasó. Se habló de amnesia, de una crisis nerviosa, de venganza contra su esposo y hasta de un truco publicitario. La autora que resolvía todos los misterios dejó uno sin resolver: el suyo.",
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dame_Agatha_Christie_(cropped).jpg?width=900",
-     "alt": "Retrato de una mujer mayor con collar de perlas",
-     "pie": "Agatha Christie (1890–1976).",
-     "credito": "Wikimedia Commons"
-    },
-    "fuente": {
-     "nombre": "National Geographic: por qué desapareció Agatha Christie",
-     "url": "https://www.nationalgeographicla.com/historia/2025/01/por-que-desaparecio-agatha-christie-desde-la-amnesia-hasta-el-truco-publicitario-las-4-teorias-que-buscan-resolver-el-misterio"
-    },
-    "wiki": "Agatha Christie",
     "claves": [
      {
       "nombre": "Harrogate",
@@ -2406,11 +2372,28 @@
       "wiki": "Agatha (película)"
      }
     ],
+    "dato": "La noche del 3 de diciembre de 1926, Agatha Christie salió de su casa y no volvió. La encontraron 11 días después en un hotel de Harrogate, registrada con el apellido de la amante de su esposo.",
+    "epoca": "1926",
+    "explicacion": "Su coche apareció al día siguiente en Newlands Corner, junto a una cantera. Cientos de policías y miles de voluntarios la buscaron. Ella estaba en el Swan Hydropathic Hotel, firmada como «Teresa Neele». Nancy Neele era la amante de su esposo, Archie Christie, que luego se casó con ella.\n\nChristie nunca explicó qué pasó. Se habló de amnesia, de una crisis nerviosa, de venganza contra su esposo y hasta de un truco publicitario. La autora que resolvía todos los misterios dejó uno sin resolver: el suyo.",
+    "fecha": "2026-12-03",
+    "fuente": {
+     "nombre": "National Geographic: por qué desapareció Agatha Christie",
+     "url": "https://www.nationalgeographicla.com/historia/2025/01/por-que-desaparecio-agatha-christie-desde-la-amnesia-hasta-el-truco-publicitario-las-4-teorias-que-buscan-resolver-el-misterio"
+    },
+    "imagen": {
+     "alt": "Retrato de una mujer mayor con collar de perlas",
+     "credito": "Wikimedia Commons",
+     "pie": "Agatha Christie (1890–1976).",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dame_Agatha_Christie_(cropped).jpg?width=900"
+    },
+    "materia": "Literatura y mitología",
+    "pilar": "cultura",
     "repaso": {
      "pregunta": "¿Con qué nombre se registró Agatha Christie en el hotel de Harrogate?",
      "respuesta": "«Teresa Neele», el apellido de la amante de su esposo."
     },
-    "fecha": "2026-12-03"
+    "titulo": "Un 3 de diciembre, Agatha Christie desapareció 11 días",
+    "wiki": "Agatha Christie"
    },
    {
     "claves": [
@@ -2804,17 +2787,6 @@
   ],
   "Negocios y estrategia": [
    {
-    "materia": "Negocios y estrategia",
-    "pilar": "patrimonio",
-    "epoca": "1983",
-    "titulo": "Un reloj de plástico de 51 piezas rescató a la relojería suiza",
-    "dato": "Los relojes de cuarzo baratos de Asia casi acabaron con la industria suiza: sus empleos cayeron de 90,000 en 1970 a 28,000 en 1978. La respuesta fue el Swatch, lanzado en Zúrich el 1 de marzo de 1983.",
-    "explicacion": "Un reloj convencional tenía unas 100 piezas. El Swatch bajó a 51 y se armaba en una línea automática. Así, Suiza pudo competir en precio: los 12 primeros modelos costaban de 39 a 50 francos. Y lo vendió como moda, no como instrumento: colores, colecciones, un reloj para cada ocasión.\n\nEse mismo año, Nicolas Hayek recomendó fusionar a los dos grandes grupos relojeros suizos, ASUAG y SSIH, ambos al borde de la liquidación. Nació la SMH, y en 1989 ya era el mayor fabricante de relojes del mundo. Lo barato financió lo caro: el grupo después sostuvo marcas como Omega.",
-    "fuente": {
-     "nombre": "Swissinfo: The Swatch celebrates its 20th birthday",
-     "url": "https://www.swissinfo.ch/eng/the-swatch-celebrates-its-20th-birthday/3183378"
-    },
-    "wiki": "Swatch",
     "claves": [
      {
       "nombre": "Crisis del cuarzo",
@@ -2827,11 +2799,22 @@
       "wiki": "Nicolas Hayek"
      }
     ],
+    "dato": "Los relojes de cuarzo baratos de Asia casi acabaron con la industria suiza: sus empleos cayeron de 90,000 en 1970 a 28,000 en 1978. La respuesta fue el Swatch, lanzado en Zúrich el 1 de marzo de 1983.",
+    "epoca": "1983",
+    "explicacion": "Un reloj convencional tenía unas 100 piezas. El Swatch bajó a 51 y se armaba en una línea automática. Así, Suiza pudo competir en precio: los 12 primeros modelos costaban de 39 a 50 francos. Y lo vendió como moda, no como instrumento: colores, colecciones, un reloj para cada ocasión.\n\nEse mismo año, Nicolas Hayek recomendó fusionar a los dos grandes grupos relojeros suizos, ASUAG y SSIH, ambos al borde de la liquidación. Nació la SMH, y en 1989 ya era el mayor fabricante de relojes del mundo. Lo barato financió lo caro: el grupo después sostuvo marcas como Omega.",
+    "fecha": "2026-12-03",
+    "fuente": {
+     "nombre": "Swissinfo: The Swatch celebrates its 20th birthday",
+     "url": "https://www.swissinfo.ch/eng/the-swatch-celebrates-its-20th-birthday/3183378"
+    },
+    "materia": "Negocios y estrategia",
+    "pilar": "patrimonio",
     "repaso": {
      "pregunta": "¿Cuántas piezas tenía el Swatch frente a un reloj convencional?",
      "respuesta": "51 piezas frente a unas 100."
     },
-    "fecha": "2026-12-03"
+    "titulo": "Un reloj de plástico de 51 piezas rescató a la relojería suiza",
+    "wiki": "Swatch"
    },
    {
     "claves": [
@@ -2941,17 +2924,6 @@
   ],
   "Oficios del lujo y estilo": [
    {
-    "materia": "Oficios del lujo y estilo",
-    "pilar": "gusto",
-    "epoca": "1879",
-    "titulo": "La gabardina viajó al Polo Sur antes de llegar a las pasarelas",
-    "dato": "Thomas Burberry inventó la gabardina en 1879, una tela que repelía la lluvia y dejaba respirar. Amundsen llegó al Polo Sur en 1911 con ropa y tienda de gabardina Burberry.",
-    "explicacion": "Las telas impermeables de la época, engomadas, no dejaban salir el sudor. Burberry, un pañero de Basingstoke, impermeabilizó el hilo antes de tejerlo, en una trama muy cerrada. Lo inventó en 1879 y lo patentó en 1888. Shackleton también vistió gabardina en sus expediciones a la Antártida.\n\nEn la Primera Guerra Mundial, la versión militar del abrigo Tielocken se volvió el abrigo de los oficiales, que debían comprarlo ellos mismos. De ahí el nombre en inglés: *trench coat*, abrigo de trinchera. Una prenda de lujo nació como equipo técnico: la calidad se probó en el hielo antes que en la calle.",
-    "fuente": {
-     "nombre": "Burberry plc: Company history",
-     "url": "https://www.burberryplc.com/company/history"
-    },
-    "wiki": "Burberry",
     "claves": [
      {
       "nombre": "Roald Amundsen",
@@ -2964,11 +2936,22 @@
       "wiki": "Ernest Shackleton"
      }
     ],
+    "dato": "Thomas Burberry inventó la gabardina en 1879, una tela que repelía la lluvia y dejaba respirar. Amundsen llegó al Polo Sur en 1911 con ropa y tienda de gabardina Burberry.",
+    "epoca": "1879",
+    "explicacion": "Las telas impermeables de la época, engomadas, no dejaban salir el sudor. Burberry, un pañero de Basingstoke, impermeabilizó el hilo antes de tejerlo, en una trama muy cerrada. Lo inventó en 1879 y lo patentó en 1888. Shackleton también vistió gabardina en sus expediciones a la Antártida.\n\nEn la Primera Guerra Mundial, la versión militar del abrigo Tielocken se volvió el abrigo de los oficiales, que debían comprarlo ellos mismos. De ahí el nombre en inglés: *trench coat*, abrigo de trinchera. Una prenda de lujo nació como equipo técnico: la calidad se probó en el hielo antes que en la calle.",
+    "fecha": "2026-12-03",
+    "fuente": {
+     "nombre": "Burberry plc: Company history",
+     "url": "https://www.burberryplc.com/company/history"
+    },
+    "materia": "Oficios del lujo y estilo",
+    "pilar": "gusto",
     "repaso": {
      "pregunta": "¿Qué expedición llevó gabardina Burberry al Polo Sur en 1911?",
      "respuesta": "La de Roald Amundsen."
     },
-    "fecha": "2026-12-03"
+    "titulo": "La gabardina viajó al Polo Sur antes de llegar a las pasarelas",
+    "wiki": "Burberry"
    },
    {
     "claves": [
@@ -3204,17 +3187,6 @@
   ],
   "Relaciones y vida social": [
    {
-    "materia": "Relaciones y vida social",
-    "pilar": "caracter",
-    "epoca": "1812",
-    "titulo": "Dos presidentes dejaron de hablarse 11 años; un amigo los reconcilió",
-    "dato": "John Adams y Thomas Jefferson rompieron por política y dejaron de escribirse. En 1812, el médico Benjamin Rush los convenció de retomar. Murieron el mismo día: el 4 de julio de 1826.",
-    "explicacion": "Fueron aliados en 1776 y rivales feroces después. La elección de 1800, que Jefferson le ganó a Adams, terminó de romperlos. Rush, amigo de ambos, insistió durante años. El 1 de enero de 1812 Adams escribió primero, y la correspondencia duró hasta su muerte.\n\nMurieron con horas de diferencia, a los 50 años exactos de la Declaración de Independencia. Según el diario de su hijo, Adams dijo al final: «Thomas Jefferson sobrevive». No sabía que Jefferson había muerto unas horas antes. A veces una amistad rota no necesita una disculpa, sino a alguien que dé el primer paso de por medio.",
-    "fuente": {
-     "nombre": "Monticello: Jefferson and Adams",
-     "url": "https://www.monticello.org/jefferson-day/drudging/jefferson-and-adams"
-    },
-    "wiki": "John Adams",
     "claves": [
      {
       "nombre": "Thomas Jefferson",
@@ -3227,11 +3199,22 @@
       "wiki": "Declaración de Independencia de los Estados Unidos"
      }
     ],
+    "dato": "John Adams y Thomas Jefferson rompieron por política y dejaron de escribirse. En 1812, el médico Benjamin Rush los convenció de retomar. Murieron el mismo día: el 4 de julio de 1826.",
+    "epoca": "1812",
+    "explicacion": "Fueron aliados en 1776 y rivales feroces después. La elección de 1800, que Jefferson le ganó a Adams, terminó de romperlos. Rush, amigo de ambos, insistió durante años. El 1 de enero de 1812 Adams escribió primero, y la correspondencia duró hasta su muerte.\n\nMurieron con horas de diferencia, a los 50 años exactos de la Declaración de Independencia. Según el diario de su hijo, Adams dijo al final: «Thomas Jefferson sobrevive». No sabía que Jefferson había muerto unas horas antes. A veces una amistad rota no necesita una disculpa, sino a alguien que dé el primer paso de por medio.",
+    "fecha": "2026-12-03",
+    "fuente": {
+     "nombre": "Monticello: Jefferson and Adams",
+     "url": "https://www.monticello.org/jefferson-day/drudging/jefferson-and-adams"
+    },
+    "materia": "Relaciones y vida social",
+    "pilar": "caracter",
     "repaso": {
      "pregunta": "¿Quién reconcilió a Adams y Jefferson en 1812?",
      "respuesta": "El médico Benjamin Rush, amigo de ambos."
     },
-    "fecha": "2026-12-03"
+    "titulo": "Dos presidentes dejaron de hablarse 11 años; un amigo los reconcilió",
+    "wiki": "John Adams"
    },
    {
     "claves": [
@@ -3476,6 +3459,36 @@
   ],
   "Retórica y oratoria": [
    {
+    "materia": "Retórica y oratoria",
+    "pilar": "mente",
+    "epoca": "1967",
+    "titulo": "«El 93% de la comunicación no son palabras» es un mal uso de un estudio",
+    "dato": "La famosa regla 7-38-55 (7% palabras, 38% tono, 55% cara) viene de dos estudios de 1967. Su autor, Albert Mehrabian, advierte que no aplica a la comunicación en general.",
+    "explicacion": "Mehrabian estudió algo muy concreto: cómo juzgamos si alguien nos tiene simpatía cuando escuchamos palabras sueltas, como «querido» o «terrible», dichas con un tono que las contradice. En ese caso, el tono y la cara pesaron más que la palabra.\n\nÉl mismo aclara que, a menos que alguien hable de sus sentimientos o actitudes, esas ecuaciones no sirven. En un discurso, una junta o una negociación, el contenido sí importa, y mucho. Lo que sí deja el estudio: si tu tono contradice tus palabras, la gente le cree al tono.",
+    "fuente": {
+     "nombre": "ChangingMinds: Mehrabian's communication research",
+     "url": "https://www.changingminds.org/explanations/behaviors/body_language/mehrabian.htm"
+    },
+    "wiki": "Comunicación no verbal",
+    "claves": [
+     {
+      "nombre": "Albert Mehrabian",
+      "quien": "Psicólogo de UCLA, autor de los estudios de 1967.",
+      "wiki": "Albert Mehrabian"
+     },
+     {
+      "nombre": "Paralenguaje",
+      "quien": "Lo que comunica la voz más allá de las palabras: tono, ritmo, volumen.",
+      "wiki": "Paralenguaje"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Cuándo aplica, según Mehrabian, su regla 7-38-55?",
+     "respuesta": "Solo cuando alguien habla de sentimientos o actitudes y su tono contradice sus palabras."
+    },
+    "fecha": "2026-12-04"
+   },
+   {
     "claves": [
      {
       "nombre": "Investidura presidencial de Estados Unidos",
@@ -3576,45 +3589,45 @@
     },
     "titulo": "«Veni, vidi, vici» no fue un discurso: fue un cartel",
     "wiki": "Batalla de Zela (47 a. C.)"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Martín Lutero",
-      "quien": "Fraile alemán que inició la Reforma protestante en 1517.",
-      "wiki": "Martín Lutero"
-     },
-     {
-      "nombre": "Carlos V",
-      "quien": "Emperador y rey de España que presidió la Dieta y luego proscribió a Lutero.",
-      "wiki": "Carlos I de España"
-     }
-    ],
-    "dato": "La frase más famosa de la Reforma probablemente se agregó en las versiones impresas. Lo que está documentado es el cierre: «Que Dios me ayude. Amén».",
-    "epoca": "1521",
-    "explicacion": "El 18 de abril de 1521, ante el emperador Carlos V en la [[Dieta de Worms|Asamblea del Sacro Imperio Romano Germánico reunida en 1521 en la ciudad de Worms.]], Martín Lutero se negó a retractarse. Dijo que su conciencia estaba «cautiva de la Palabra de Dios». Habló primero en alemán y luego en latín.\n\nEl «Hier stehe ich» solo aparece en publicaciones posteriores, favorables a Lutero. Desde hace unos 50 años, la mayoría de los historiadores cree que no lo dijo. Algunos autores luteranos opinan que pudo murmurarlo. Es una lección de retórica: a veces la frase memorable la escribe el editor, no el orador.",
-    "fecha": "2026-11-21",
-    "fuente": {
-     "nombre": "Crossway: Luther at the Diet of Worms",
-     "url": "https://www.crossway.org/articles/luther-at-the-diet-of-worms/"
-    },
-    "imagen": {
-     "alt": "Pintura de un monje de pie ante una asamblea de nobles y un emperador",
-     "credito": "Wikimedia Commons",
-     "pie": "Lutero ante la Dieta de Worms, en una pintura del siglo XIX.",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Luther_at_the_Diet_of_Worms.jpg?width=900"
-    },
-    "materia": "Retórica y oratoria",
-    "pilar": "mente",
-    "repaso": {
-     "pregunta": "¿Qué frase de Lutero en Worms sí está documentada?",
-     "respuesta": "El cierre «Que Dios me ayude. Amén». El «Aquí estoy, no puedo hacer otra cosa» probablemente se añadió en versiones impresas."
-    },
-    "titulo": "Lutero quizá nunca dijo «Aquí estoy, no puedo hacer otra cosa»",
-    "wiki": "Dieta de Worms"
    }
   ],
   "Salud y longevidad": [
+   {
+    "materia": "Salud y longevidad",
+    "pilar": "cuerpo",
+    "epoca": "1667",
+    "titulo": "La primera transfusión a un humano usó sangre de oveja",
+    "dato": "En 1667, el médico francés Jean-Baptiste Denys pasó sangre de oveja a un muchacho de 15 años. Sobrevivió, quizá porque recibió muy poca.",
+    "explicacion": "Denys repitió el experimento con sangre de ternero en Antoine Mauroy, un hombre con un trastorno mental. Mauroy murió. La historiadora Holly Tucker sostiene que lo envenenaron con arsénico cirujanos rivales. Denys fue absuelto, pero un tribunal francés prohibió las transfusiones de todos modos.\n\nLa técnica quedó dormida más de un siglo. Faltaba entender por qué la sangre de otro podía matar: en 1901, Karl Landsteiner describió los grupos sanguíneos. Una idea correcta puede fracasar si llega antes que el conocimiento que la hace segura.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Baptiste-Denys.jpg?width=900",
+     "alt": "Retrato antiguo de un hombre con peluca larga",
+     "pie": "Jean-Baptiste Denys, médico francés del siglo XVII.",
+     "credito": "Wikimedia Commons"
+    },
+    "fuente": {
+     "nombre": "Smithsonian: 350 years ago, a doctor performed the first human blood transfusion",
+     "url": "https://www.smithsonianmag.com/smart-news/350-years-ago-doctor-performed-first-human-blood-transfusion-sheep-was-involved-180963631/"
+    },
+    "wiki": "Transfusión de sangre",
+    "claves": [
+     {
+      "nombre": "Karl Landsteiner",
+      "quien": "Médico austriaco que describió los grupos sanguíneos en 1901.",
+      "wiki": "Karl Landsteiner"
+     },
+     {
+      "nombre": "Grupo sanguíneo",
+      "quien": "La clasificación que hace segura una transfusión.",
+      "wiki": "Grupo sanguíneo"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿De qué animal fue la sangre de la primera transfusión a un humano, en 1667?",
+     "respuesta": "De oveja; la hizo Jean-Baptiste Denys a un muchacho de 15 años."
+    },
+    "fecha": "2026-12-04"
+   },
    {
     "claves": [
      {
@@ -3722,36 +3735,6 @@
     },
     "titulo": "Florence Nightingale salvó vidas con una gráfica",
     "wiki": "Florence Nightingale"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Prueba controlada aleatorizada",
-      "quien": "El tipo de estudio que se usó: sortear quién recibe qué.",
-      "wiki": "Prueba controlada aleatorizada"
-     },
-     {
-      "nombre": "Grupo de control",
-      "quien": "Los pacientes que no reciben el tratamiento, para comparar.",
-      "wiki": "Grupo de control"
-     }
-    ],
-    "dato": "En un ensayo de Harvard de 2010, pacientes con colon irritable recibieron pastillas en un frasco que decía «placebo». A las tres semanas, 59% reportó alivio adecuado, contra 35% del grupo sin tratamiento.",
-    "epoca": "2010",
-    "explicacion": "El estudio de Ted Kaptchuk y su equipo, publicado en *PLoS ONE*, incluyó a 80 pacientes. A 37 se les dijo claramente que las cápsulas no tenían ningún fármaco, pero que el [[efecto placebo|Mejoría que se produce por la expectativa y el ritual del tratamiento, no por una sustancia activa.]] puede ser poderoso. Tomaban dos, dos veces al día. Los otros 43 no recibieron nada.\n\nHay límites claros: fue pequeño, corto y midió síntomas que el paciente reporta. Un placebo no cura una infección ni un tumor. Lo que sugiere es que el ritual del cuidado, la atención y la expectativa también son parte del tratamiento, incluso sin engaño.",
-    "fecha": "2026-11-26",
-    "fuente": {
-     "nombre": "Kaptchuk et al. (2010), PLoS ONE: Placebos without Deception",
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3008733"
-    },
-    "materia": "Salud y longevidad",
-    "pilar": "cuerpo",
-    "repaso": {
-     "pregunta": "¿Qué mostró el estudio de placebo abierto de 2010?",
-     "respuesta": "Que pacientes con colon irritable mejoraron más con pastillas que sabían que eran placebo (59% vs 35% con alivio adecuado)."
-    },
-    "titulo": "Un placebo funcionó aunque los pacientes sabían que era placebo",
-    "wiki": "Sustancia placebo"
    }
   ]
  }

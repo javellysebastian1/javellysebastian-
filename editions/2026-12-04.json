@@ -1,0 +1,836 @@
+{
+ "schemaVersion": 6,
+ "id": "auxo-2026-12-04",
+ "numero": 43,
+ "fecha": "2026-12-04",
+ "disponibleDesde": "2026-12-04T08:00:00-06:00",
+ "titulo": "1938: La guerra de los mundos y el pánico que fue menor de lo que se contó",
+ "temporada": {
+  "id": "t09",
+  "numero": 9,
+  "titulo": "Cómo te manipulan",
+  "episodio": 2,
+  "totalEpisodios": 6
+ },
+ "portada": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Orson_Welles_War_of_the_Worlds_1938.jpg?width=900",
+  "alt": "Orson Welles en 1938 rodeado de periodistas",
+  "pie": "Orson Welles en 1938, el año de *La guerra de los mundos*.",
+  "credito": "Wikimedia Commons"
+ },
+ "calentamiento": [
+  {
+   "pregunta": "¿Quién le dio a Bernays la idea de llamar al cigarro «antorcha de la libertad»?",
+   "respuesta": "El psicoanalista A. A. Brill, alumno de Freud.",
+   "origen": "Edición #42"
+  },
+  {
+   "pregunta": "¿Cómo levantó Brunelleschi la cúpula de Florencia sin cimbra?",
+   "respuesta": "Con ladrillos en espina de pez que trababan cada anillo y una doble cáscara más ligera.",
+   "origen": "Edición #42"
+  },
+  {
+   "pregunta": "¿Qué dijo Hume de su *Tratado de la naturaleza humana*?",
+   "respuesta": "Que «nació muerto de la imprenta»: casi nadie lo leyó.",
+   "origen": "Edición #42"
+  }
+ ],
+ "noticias": [
+  {
+   "id": "n1",
+   "ambito": "jalisco",
+   "ambitoTexto": "Guadalajara",
+   "fecha": "2026-12-03",
+   "historiaEnCurso": {
+    "id": "agua-gdl",
+    "titulo": "Crisis del agua en Guadalajara",
+    "capitulo": 22,
+    "dondeIbamos": "El Congreso condonó los primeros 25 m³ de noviembre y diciembre, y el gobierno anunció 80% de descuento en los recibos de octubre. Faltaba confirmar el tercer bombeo de Las Pintas y la fecha para bajar los tandeos."
+   },
+   "titular": "Lemus garantiza que los tandeos empezarán a reducirse el 15 de diciembre",
+   "quePaso": "El 3 de diciembre, el gobernador Pablo Lemus reiteró que desde el 15 de diciembre empezará una «reducción paulatina» de los tandeos en el Área Metropolitana de Guadalajara, «hasta su eliminación». Dijo: «lo voy hacia el 15, se los garantizo».\n\nAntes, el 25 de noviembre, la Junta de Gobierno del SIAPA amplió el descuento de 80% de 342 a 678 colonias: 271 en Guadalajara, 211 en Zapopan, 135 en Tlaquepaque y 61 en Tonalá. Aplica a casas, pequeños comercios y condominios con consumo promedio de hasta 25 m³ al mes, y vale hasta el 15 de diciembre.",
+   "aMiQue": "Hecho: el descuento incluye pequeños comercios, pero tener tandeo no da derecho automático; hay que estar en la lista que publicará el SIAPA.\n\nInterpretación: es una promesa con fecha, no un regreso inmediato al servicio normal. Si un negocio en Zapopan depende del agua (cocina, limpieza, producción), conviene seguir con cisterna y horarios de tandeo al menos hasta fin de año.",
+   "contexto": "La crisis empezó el 15 de octubre, cuando se cerró el Sistema Antiguo Chapala-Guadalajara por contaminación. Lemus dijo que la calidad del agua ya mejoró y que el reto ahora es la cantidad. El tercer bombeo de Las Pintas estaba previsto para los primeros días de diciembre; no hay confirmación pública de que ya opere.",
+   "queVigilar": "Si el 15 de diciembre se publica un calendario concreto de reducción por colonia, y si el SIAPA publica la lista oficial de las 678 colonias con descuento.",
+   "fuentes": [
+    {
+     "nombre": "Quadratín Jalisco (3 dic 2026)",
+     "url": "https://jalisco.quadratin.com.mx/principal/reitera-lemus-que-tandeos-de-agua-comenzarian-a-reducirse-el-15-de-diciembre/"
+    },
+    {
+     "nombre": "Guadalajara Secreta: descuento ampliado a 678 colonias (26 nov 2026)",
+     "url": "https://guadalajarasecreta.com/siapa-descuento-agua-678-colonias-guadalajara-2026/"
+    }
+   ]
+  },
+  {
+   "id": "n2",
+   "ambito": "mexico",
+   "ambitoTexto": "México",
+   "fecha": "2026-12-04",
+   "titular": "La OCDE prevé que México crezca 2% al año de 2026 a 2028",
+   "quePaso": "En sus Perspectivas Económicas de diciembre, la OCDE estima que la economía mexicana crecerá 2% en 2026, 2027 y 2028. Prevé inflación de 3.5% en 2027 y 3.1% en 2028, por encima de la meta de 3% del Banco de México.\n\nEl motor sería el consumo de los hogares, por el bajo desempleo. La inversión pública ayudaría, sobre todo en 2027. La inversión privada iría más lenta por la incertidumbre de la revisión del T-MEC. Las exportaciones de electrónica crecen por la demanda de equipo para IA en EE. UU.; las de autos siguen débiles.",
+   "aMiQue": "Hecho: la inflación de servicios estaba en 4.3% en octubre, y Banxico bajó su tasa a 6.25% en noviembre. La OCDE recomienda no relajarla más hasta que la inflación baje.\n\nInterpretación: consumo estable es buena noticia para marcas de consumo premium, pero con crédito todavía caro y costos de servicios al alza. Es un entorno para crecer con margen, no para endeudarse con optimismo.",
+   "contexto": "La inflación general subió de 3.1% en julio a 3.8% en octubre, sobre todo por productos agrícolas. El gobierno busca bajar el déficit de 3.6% del PIB en 2026 a 3.4% en 2027 y 3.2% en 2028. En julio, cerca de 85% de las exportaciones mexicanas entraba a EE. UU. sin arancel.",
+   "queVigilar": "La decisión de Banxico de diciembre y cualquier avance del acuerdo comercial provisional con EE. UU. que se negocia para mediados de mes.",
+   "fuentes": [
+    {
+     "nombre": "Infobae México (4 dic 2026)",
+     "url": "https://www.infobae.com/mexico/2026/12/04/ocde-preve-crecimiento-de-2-para-mexico-durante-2026-2027-y-2028/"
+    }
+   ]
+  },
+  {
+   "id": "n3",
+   "ambito": "mundo",
+   "ambitoTexto": "Mundo",
+   "fecha": "2026-12-03",
+   "historiaEnCurso": {
+    "id": "golfo-petroleo",
+    "titulo": "Tensión en el Golfo y precio del petróleo",
+    "capitulo": 37,
+    "dondeIbamos": "La Guardia Revolucionaria reportó petroleros dañados por minas en Ormuz, y el Brent rebotó a casi 99 dólares el 2 de diciembre antes de empezar a bajar."
+   },
+   "titular": "El petróleo baja 2.5% pese a los ataques en Ormuz: EE. UU. produce como nunca",
+   "quePaso": "El 3 de diciembre, el Brent cerró en 92.94 dólares por barril, 2.51% menos (−2.39 dólares). El WTI cayó 3%, a 84.36.\n\nLa causa principal: Estados Unidos produjo 14.09 millones de barriles diarios, récord por sexta semana seguida, y sus inventarios comerciales subieron 3.3 millones, a 422.2 millones. La Agencia Internacional de Energía espera más oferta que demanda en el cuarto trimestre.",
+   "aMiQue": "Hecho: los ataques a barcos en Ormuz siguen cerca de niveles récord, y aun así el precio baja. La reserva estratégica de EE. UU. está en 270.5 millones de barriles, su nivel más bajo desde agosto de 1982.\n\nInterpretación: el mercado pesa más el exceso de oferta que el miedo. Para un negocio que paga fletes o envases plásticos, el alivio puede llegar, pero con mucha volatilidad: un incidente grave en Ormuz puede revertirlo en un día.",
+   "contexto": "La Guardia Revolucionaria dijo que el 3 de diciembre un petrolero chocó con una mina y se incendió en Ormuz; no hay confirmación independiente. Las exportaciones del Golfo se mantuvieron arriba de 80% de su nivel previo a la guerra en noviembre. Un analista de Mizuho cree que el excedente podría durar hasta 2027.",
+   "queVigilar": "El próximo reporte semanal de inventarios de EE. UU. y si se confirman los incidentes en Ormuz.",
+   "fuentes": [
+    {
+     "nombre": "Infobae / EFE (3 dic 2026)",
+     "url": "https://www.infobae.com/america/agencias/2026/12/03/el-crudo-brent-cae-251-hasta-9294-dolares-entre-perspectivas-de-superavit-de-oferta/"
+    },
+    {
+     "nombre": "The Nation Thailand (4 dic 2026)",
+     "url": "https://www.nationthailand.com/news/world/40074244"
+    }
+   ]
+  }
+ ],
+ "historia": {
+  "tarjetas": [
+   {
+    "tipo": "adivina",
+    "gancho": "En 1938, una radionovela sobre marcianos habría desatado el pánico en Estados Unidos. ¿Cuánta gente la estaba oyendo?",
+    "contexto": "Domingo 30 de octubre de 1938, víspera de Halloween. A las ocho de la noche, la cadena CBS transmite *La guerra de los mundos*, una adaptación de la novela de H. G. Wells. La dirige y la narra Orson Welles, de 23 años.\n\nAl día siguiente, los periódicos cuentan que miles de personas huyeron de sus casas, convencidas de que los marcianos invadían Nueva Jersey. Esa historia se repite hasta hoy en clases de comunicación.\n\nPero esa misma noche, una empresa de medición de audiencias llamó por teléfono a 5,000 hogares para preguntar qué escuchaban.",
+    "pregunta": "¿Qué porcentaje de esos hogares dijo que escuchaba el programa de Welles?",
+    "opciones": [
+     "Cerca de 2%",
+     "Cerca de 30%",
+     "Más de 60%"
+    ]
+   },
+   {
+    "tipo": "historia",
+    "titulo": "Una noche de boletines falsos",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mercury-Theatre-Radio-Rehearsal-1938.jpg?width=900",
+     "alt": "Actores ensayando frente a micrófonos de radio en 1938",
+     "pie": "Ensayo del Mercury Theatre para la radio, en 1938.",
+     "credito": "Wikimedia Commons"
+    },
+    "texto": "El [[Mercury Theatre on the Air|Programa semanal de radioteatro de Orson Welles y John Houseman en la CBS, en 1938.]] tenía un problema: poca audiencia. Competía a la misma hora con el programa más popular del domingo, el del ventrílocuo Edgar Bergen en la cadena NBC.\n\nPara Halloween eligieron *La guerra de los mundos*, la novela de H. G. Wells de 1898. El guionista Howard Koch la encontró «terriblemente aburrida y anticuada». Así que cambió la forma: en lugar de contarla, la disfrazó de transmisión en vivo.\n\nEl programa empezaba como música de baile. Luego llegaban boletines de última hora: explosiones en Marte, un objeto caído en una granja de Nueva Jersey, reporteros en el lugar, militares, un secretario de gobierno. Todo sonaba como la radio de noticias de la época.\n\nAl inicio se anunció que era una adaptación de la novela. Aun así, al día siguiente el *Daily News* de Nueva York abrió con el supuesto pánico. El *New York Times* publicó un editorial titulado «Terror por radio».\n\nEsa mañana, Welles dio una conferencia de prensa improvisada en el edificio de la CBS. Repitió que nunca quiso engañar a nadie. Y soltó una frase que se volvió célebre: «Si hubiera planeado arruinar mi carrera, no lo habría hecho mejor»."
+   },
+   {
+    "tipo": "giro",
+    "titulo": "El pánico lo fabricaron los periódicos",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Orson_Welles_War_of_the_Worlds_1938.jpg?width=900",
+     "alt": "Orson Welles con traje oscuro rodeado de periodistas en 1938",
+     "pie": "Orson Welles en 1938, el año de la transmisión.",
+     "credito": "Wikimedia Commons"
+    },
+    "texto": "La respuesta es la primera: **cerca de 2%**. La empresa C. E. Hooper llamó a 5,000 hogares esa noche. Solo 2% dijo que escuchaba una obra de radio o «el programa de Orson Welles». Nadie dijo que oía un noticiero. La mayoría estaba con Edgar Bergen.\n\nLos investigadores Jefferson Pooley y Michael J. Socolow lo contaron en 2013. Su explicación es incómoda: durante la Gran Depresión, la radio les había quitado a los periódicos mucho dinero de publicidad. Una historia sobre oyentes enloquecidos servía para presentar a la radio como un medio irresponsable.\n\nEl historiador W. Joseph Campbell revisó la cobertura y encontró que el tema desapareció pronto de las portadas. Los reportes de estampidas y suicidios nunca se confirmaron.\n\nEntonces, ¿de dónde sale la cifra de un millón de asustados? De *La invasión desde Marte* (1940), un estudio de [[Hadley Cantril|Psicólogo social de Princeton (1906–1969), pionero de las encuestas de opinión.]]. Estimó que alrededor de un millón de personas se asustaron. Pero usó una encuesta hecha semanas después, con datos que Pooley y Socolow consideran sesgados.\n\nAlgunas personas sí se asustaron; eso no está en duda. Lo falso es la escala. El mito sobrevivió porque convenía a todos: a los periódicos, a la teoría de que los medios inyectan ideas en una masa pasiva (la llamada [[teoría hipodérmica|Idea de que los mensajes de los medios entran en el público como una inyección, sin filtro ni crítica.]]) y a la leyenda del propio Welles."
+   },
+   {
+    "tipo": "herramienta",
+    "nombre": "Cuenta a la multitud",
+    "texto": "Cuando alguien te diga que «todo el mundo» reaccionó de cierta forma, haz dos preguntas antes de creerlo.\n\n**1. ¿Cuántos de cuántos?** Busca el [[denominador|En una fracción, el número de abajo: el total contra el que se compara algo.]]. «Miles huyeron» no significa nada sin saber de cuántos oyentes. Con el denominador, el pánico de 1938 se encoge a un puñado de anécdotas.\n\n**2. ¿A quién le conviene que lo creas?** Los periódicos querían desprestigiar a la radio. Hoy, un competidor, un partido o una cuenta que vive de clics pueden tener el mismo incentivo. Que alguien gane con una historia no la vuelve falsa, pero sí te dice dónde buscar el sesgo.\n\nLa trampa más fina de esta temporada: a veces la manipulación no está en el mensaje original, sino en el relato que se cuenta después sobre él."
+   },
+   {
+    "tipo": "dondeMas",
+    "titulo": "Quito, 1949, y tu próxima crisis de reputación",
+    "texto": "**Quito, 12 de febrero de 1949.** Radio Quito transmitió su propia versión, con lugares de la ciudad. Esta vez sí hubo pánico, y después furia. Cuando la gente supo que era ficción, una multitud incendió el edificio del diario *El Comercio*, donde estaba la emisora. Murieron al menos seis personas; algunas fuentes dan cifras mayores. El contraste enseña algo: el pánico real existe, pero no se mide con titulares, sino con datos.\n\n**En una marca.** Un video viral dice que «todos» se quejan de tu producto. Antes de cambiar la fórmula o de responder en caliente, cuenta: cuántas quejas reales, de cuántas ventas, y quién está empujando el tema. A veces la crisis es real. A veces es un 2% muy ruidoso, amplificado por quien gana con el escándalo."
+   },
+   {
+    "tipo": "llevaloATuVida",
+    "pregunta": "Esta semana, cuando leas «todo el mundo está» o «miles de personas», ¿te detendrás a buscar el denominador?",
+    "texto": "No hace falta investigar a fondo. Basta con notar cuándo una frase grande no trae número, o cuando trae número pero no total."
+   },
+   {
+    "tipo": "paraRecordar",
+    "frase": "Antes de temerle a la multitud, cuenta a la multitud."
+   }
+  ],
+  "paraProfundizar": {
+   "titulo": "Slate: The Myth of the War of the Worlds Panic (Pooley y Socolow, en inglés)",
+   "url": "https://slate.com/culture/2013/10/orson-welles-war-of-the-worlds-panic-myth-the-infamous-radio-broadcast-did-not-cause-a-nationwide-hysteria.html",
+   "minutos": 10
+  },
+  "repaso": [
+   {
+    "pregunta": "Según la encuesta de Hooper de esa noche, ¿qué porcentaje de hogares oía a Welles?",
+    "respuesta": "Cerca de 2% de 5,000 hogares; nadie dijo que oía un noticiero."
+   },
+   {
+    "pregunta": "¿Por qué los periódicos tenían interés en exagerar el pánico?",
+    "respuesta": "Porque la radio les había quitado publicidad durante la Depresión y querían presentarla como irresponsable."
+   }
+  ],
+  "fuentes": [
+   {
+    "nombre": "Slate (2013): The Myth of the War of the Worlds Panic",
+    "url": "https://slate.com/culture/2013/10/orson-welles-war-of-the-worlds-panic-myth-the-infamous-radio-broadcast-did-not-cause-a-nationwide-hysteria.html"
+   },
+   {
+    "nombre": "Smithsonian: The Infamous War of the Worlds Radio Broadcast Was a Magnificent Fluke",
+    "url": "https://www.smithsonianmag.com/history/infamous-war-worlds-radio-broadcast-was-magnificent-fluke-180955180/"
+   },
+   {
+    "nombre": "Library of Congress: Page from the Past, War of the Worlds",
+    "url": "https://blogs.loc.gov/loc/2016/10/lcm-page-from-the-past-war-of-the-worlds/"
+   },
+   {
+    "nombre": "Poynter: Threatened by radio, newspapers exaggerated War of the Worlds panic",
+    "url": "https://www.poynter.org/reporting-editing/2013/threatened-by-radio-newspapers-exaggerated-war-of-the-worlds-panic/"
+   },
+   {
+    "nombre": "Skepticality: War of the Worlds in Quito (1949)",
+    "url": "https://www.skepticality.com/assets/war_worlds_quito.htm"
+   }
+  ]
+ },
+ "materias": [
+  {
+   "materia": "Arte y pintura",
+   "pilar": "cultura",
+   "formato": "miraEscucha",
+   "titulo": "Los embajadores, 1533: la calavera que solo aparece si te mueves",
+   "contexto": "En la National Gallery de Londres hay un cuadro de más de dos metros por lado. Lo pintó Hans Holbein el Joven en 1533. A la izquierda está Jean de Dinteville, embajador de Francia en Inglaterra. A la derecha, su amigo Georges de Selve, obispo de Lavaur.\n\nEntre ellos hay una repisa llena de objetos: globos, relojes de sol, un laúd con una cuerda rota, un libro de himnos luteranos. Arriba a la izquierda, casi escondido tras la cortina verde, un crucifijo. Y en el piso, cruzando el cuadro en diagonal, una mancha alargada y gris que no se parece a nada.",
+   "pregunta": "¿Qué es esa mancha del piso?",
+   "opciones": [
+    "Una calavera pintada para verse solo desde un costado",
+    "Una pluma de avestruz caída de un sombrero",
+    "Un daño de una restauración del siglo XIX"
+   ],
+   "correcta": 0,
+   "revelacion": "Es una calavera. Holbein la pintó en [[anamorfosis|Imagen deformada a propósito que solo se ve bien desde un ángulo o con un espejo especial.]]: estirada para que, vista de frente, parezca una mancha. La National Gallery explica que se ve bien si miras el cuadro desde abajo y desde la esquina derecha, muy cerca del lienzo.\n\nLa calavera es un [[memento mori|«Recuerda que morirás»: motivo artístico que recuerda la muerte en medio de la riqueza o el poder.]]. Frente a dos hombres jóvenes, poderosos y cultos, rodeados de ciencia y música, aparece la muerte. Y el laúd con la cuerda rota sugiere armonía quebrada, en una Europa dividida por la Reforma.\n\nLa lección de mirada: no todo cuadro se entiende parado al centro. Holbein obliga al espectador a moverse para ver lo esencial. De frente ves el poder; de lado, su límite.",
+   "idea": "Lo que ves depende de dónde te paras.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hans_Holbein_the_Younger_-_The_Ambassadors_-_Google_Art_Project.jpg?width=900",
+    "alt": "Dos hombres elegantes de pie junto a una repisa con objetos científicos, con una forma alargada en el piso",
+    "pie": "Los embajadores (1533), de Hans Holbein el Joven. National Gallery, Londres.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "National Gallery: Hans Holbein the Younger, The Ambassadors",
+    "url": "https://www.nationalgallery.org.uk/paintings/hans-holbein-the-younger-the-ambassadors"
+   },
+   "wiki": "Los embajadores",
+   "claves": [
+    {
+     "nombre": "Hans Holbein el Joven",
+     "quien": "Pintor alemán (c. 1497–1543), retratista de la corte de Enrique VIII.",
+     "wiki": "Hans Holbein el Joven"
+    },
+    {
+     "nombre": "Anamorfosis",
+     "quien": "La técnica de deformar una imagen para que solo se vea desde un punto.",
+     "wiki": "Anamorfosis"
+    },
+    {
+     "nombre": "Vanitas",
+     "quien": "Género que recuerda lo pasajero de la vida con calaveras, velas o relojes.",
+     "wiki": "Vanitas"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Desde dónde se ve bien la calavera de *Los embajadores*?",
+    "respuesta": "Desde abajo y a la derecha del cuadro, muy cerca: está pintada en anamorfosis."
+   }
+  },
+  {
+   "materia": "Etiqueta y protocolo",
+   "pilar": "gusto",
+   "formato": "comoFunciona",
+   "titulo": "La cena de diciembre: dónde sientas a tu invitado más importante",
+   "contexto": "Diciembre es temporada de cenas: con clientes, socios, familia política. Casi nadie piensa en dónde sienta a cada quien. Pero el lugar comunica jerarquía, cercanía y atención, aunque nadie lo diga.\n\nEl [[protocolo|Conjunto de reglas para ordenar a las personas en actos oficiales o sociales.]] distingue dos formas de presidir una mesa. En la *presidencia a la inglesa*, los anfitriones ocupan los extremos, frente a frente. En la *presidencia a la francesa*, se sientan al centro de los lados largos, también frente a frente.",
+   "pregunta": "Organizas una cena de negocios para 10 personas y quieres que todos puedan conversar con los anfitriones. ¿Qué presidencia eliges?",
+   "opciones": [
+    "A la inglesa: anfitriones en las cabeceras",
+    "A la francesa: anfitriones al centro, frente a frente",
+    "Da igual: lo importante es el menú"
+   ],
+   "correcta": 1,
+   "revelacion": "La francesa. Con los anfitriones al centro, los invitados importantes quedan cerca de ellos y nadie queda en una punta olvidada. Por eso es la más usada en reuniones de negocios, según la revista *Emprendedores*. La inglesa funciona mejor en mesas cortas o cuando se quiere marcar mucha solemnidad.\n\nLa regla de oro es la derecha: es el lugar de honor. El invitado de mayor rango va a la derecha de la anfitriona, y la invitada de mayor rango, a la derecha del anfitrión. Después se intercala, de más a menos importancia. La infografía de protocolo de la Universitat Oberta de Catalunya lo resume así: en el centro la presidencia y, a su derecha, el invitado de mayor rango.\n\nHay un gesto mayor: ceder la presidencia. El anfitrión le da su lugar al invitado y se sienta a su izquierda. Algunos expertos lo desaconsejan en casa propia; otros lo reservan para honrar a alguien muy especial. Lo esencial es que el orden se piense antes, no al llegar.",
+   "idea": "Sentar bien a la gente es una forma silenciosa de decir quién te importa.",
+   "fuente": {
+    "nombre": "UOC: Infografía de protocolo (Maria Teresa Otero Alvarado)",
+    "url": "https://blogs.uoc.edu/comunicacio/wp-content/uploads/sites/143/2021/12/Infografia-Protocolo-UOC_ES.pdf"
+   },
+   "wiki": "Protocolo (sociedad)",
+   "claves": [
+    {
+     "nombre": "Etiqueta sobre la mesa",
+     "quien": "Las normas de comportamiento al comer en compañía.",
+     "wiki": "Etiqueta sobre la mesa"
+    },
+    {
+     "nombre": "Anfitrión",
+     "quien": "Quien recibe e invita; en protocolo, quien preside.",
+     "wiki": "Anfitrión"
+    }
+   ],
+   "repaso": {
+    "pregunta": "En una presidencia a la francesa, ¿dónde se sientan los anfitriones?",
+    "respuesta": "Al centro de los lados largos de la mesa, frente a frente; el invitado de honor, a su derecha."
+   }
+  },
+  {
+   "materia": "IA y el futuro",
+   "pilar": "futuro",
+   "formato": "mitoRealidad",
+   "titulo": "¿Un detector puede saber si un texto lo escribió una IA?",
+   "contexto": "Escuelas, editoriales y empresas usan programas que prometen decir si un texto lo escribió una persona o una IA. Un resultado de «90% IA» puede costarle a alguien una calificación o un empleo.\n\nEn enero de 2023, la propia OpenAI, la empresa de ChatGPT, lanzó su detector. Nadie conocía mejor cómo escribe su modelo.",
+   "pregunta": "¿Mito o realidad: los detectores de texto escrito por IA son confiables?",
+   "opciones": [
+    "Realidad: si el detector es de la empresa que hizo la IA, acierta casi siempre",
+    "Mito: hasta el detector de OpenAI fallaba la mayoría de las veces",
+    "Solo fallan en textos largos"
+   ],
+   "correcta": 1,
+   "revelacion": "Es un mito. OpenAI publicó sus propios números el 31 de enero de 2023: su clasificador identificaba como «probablemente escrito por IA» solo 26% de los textos que sí eran de IA. Y marcaba como IA 9% de los textos escritos por personas: un [[falso positivo|Error en el que una prueba dice «sí» cuando la respuesta correcta es «no».]] grave si se trata de acusar a alguien.\n\nAdemás advertía que era muy poco confiable en textos de menos de 1,000 caracteres y que funcionaba mucho peor fuera del inglés. El 20 de julio de 2023 lo retiró con una nota breve: ya no estaba disponible «debido a su baja tasa de precisión».\n\nLa consecuencia práctica: un porcentaje de un detector es un indicio débil, no una prueba. Si necesitas saber cómo se hizo un trabajo, pregunta por el proceso: borradores, fuentes, decisiones. Eso dice más que cualquier medidor.",
+   "idea": "Un detector que se equivoca con seguridad es más peligroso que no tener detector.",
+   "fuente": {
+    "nombre": "OpenAI: New AI classifier for indicating AI-written text",
+    "url": "https://openai.com/index/new-ai-classifier-for-indicating-ai-written-text"
+   },
+   "wiki": "OpenAI",
+   "claves": [
+    {
+     "nombre": "ChatGPT",
+     "quien": "El asistente de OpenAI cuyo éxito en 2022 disparó la demanda de detectores.",
+     "wiki": "ChatGPT"
+    },
+    {
+     "nombre": "Modelo extenso de lenguaje",
+     "quien": "El tipo de sistema que genera texto prediciendo palabra por palabra.",
+     "wiki": "Modelo extenso de lenguaje"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué porcentaje de textos de IA detectaba el clasificador de OpenAI de 2023?",
+    "respuesta": "Solo 26%, y marcaba como IA 9% de los textos humanos. Lo retiró en julio de 2023."
+   }
+  },
+  {
+   "materia": "Productos digitales escalables",
+   "pilar": "patrimonio",
+   "formato": "sigueDinero",
+   "titulo": "MasterClass: cursos de casi un millón de dólares que se venden por suscripción",
+   "contexto": "En 2015, un estudiante de Stanford llamado David Rogier lanzó MasterClass: cursos en video impartidos por celebridades. El primero en aceptar fue el actor Dustin Hoffman. Al principio, cada curso costaba unos 90 dólares.\n\nLa diferencia con un curso común está en la producción: iluminación de cine, varios días de rodaje y una estrella frente a la cámara. Según reportes que recoge Contrary Research, en su mejor momento un curso costaba en promedio casi un millón de dólares, incluido el pago al instructor.",
+   "pregunta": "Si cada curso cuesta casi un millón de dólares, ¿qué hace que el modelo tenga sentido?",
+   "opciones": [
+    "Cobrar mil dólares por cada curso",
+    "Repartir ese costo fijo entre muchos suscriptores que pagan por todo el catálogo",
+    "Vender los videos a cadenas de televisión"
+   ],
+   "correcta": 1,
+   "revelacion": "Producir el curso es carísimo, pero que lo vea una persona más cuesta casi nada: es un [[costo fijo|Gasto que no cambia con las unidades vendidas, como filmar un curso.]] alto con un [[costo marginal|Lo que cuesta producir o entregar una unidad más.]] cercano a cero. Por eso MasterClass pasó de vender cursos sueltos a una suscripción anual a todo el catálogo. En 2024 cobraba entre 120 y 240 dólares al año.\n\nLos números siguen ese dinero. Un reporte de 2017 decía que los instructores recibían 100,000 dólares más 30% de los ingresos de sus cursos. En mayo de 2021, una ronda de 225 millones la valuó en unos 2,750 millones. PitchBook estimó ingresos recurrentes de 100 millones en 2022, frente a 27 millones en 2021.\n\nEl riesgo es el reverso: con costos fijos tan altos, si las suscripciones dejan de crecer, el golpe es fuerte. En 2023 la plantilla pasó de más de 600 a unas 300 personas, y la producción externa recortó costos en un tercio. Escalar no es solo vender más: es que el costo fijo no crezca más rápido que los clientes.",
+   "idea": "Un producto digital escala cuando el costo de hacerlo se reparte entre muchos, no cuando cuesta poco hacerlo.",
+   "fuente": {
+    "nombre": "Contrary Research: MasterClass",
+    "url": "https://research.contrary.com/company/masterclass"
+   },
+   "wiki": "Coste marginal",
+   "claves": [
+    {
+     "nombre": "Dustin Hoffman",
+     "quien": "Actor estadounidense; fue el primer instructor que aceptó dar un curso.",
+     "wiki": "Dustin Hoffman"
+    },
+    {
+     "nombre": "Economía creativa",
+     "quien": "Los negocios que viven de crear y vender ideas, contenido o talento.",
+     "wiki": "Economía creativa"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Por qué MasterClass pasó de cursos sueltos a suscripción anual?",
+    "respuesta": "Para repartir el enorme costo fijo de cada curso entre muchos suscriptores que pagan por todo el catálogo."
+   }
+  }
+ ],
+ "hechos": [
+  {
+   "materia": "Retórica y oratoria",
+   "pilar": "mente",
+   "epoca": "1967",
+   "titulo": "«El 93% de la comunicación no son palabras» es un mal uso de un estudio",
+   "dato": "La famosa regla 7-38-55 (7% palabras, 38% tono, 55% cara) viene de dos estudios de 1967. Su autor, Albert Mehrabian, advierte que no aplica a la comunicación en general.",
+   "explicacion": "Mehrabian estudió algo muy concreto: cómo juzgamos si alguien nos tiene simpatía cuando escuchamos palabras sueltas, como «querido» o «terrible», dichas con un tono que las contradice. En ese caso, el tono y la cara pesaron más que la palabra.\n\nÉl mismo aclara que, a menos que alguien hable de sus sentimientos o actitudes, esas ecuaciones no sirven. En un discurso, una junta o una negociación, el contenido sí importa, y mucho. Lo que sí deja el estudio: si tu tono contradice tus palabras, la gente le cree al tono.",
+   "fuente": {
+    "nombre": "ChangingMinds: Mehrabian's communication research",
+    "url": "https://www.changingminds.org/explanations/behaviors/body_language/mehrabian.htm"
+   },
+   "wiki": "Comunicación no verbal",
+   "claves": [
+    {
+     "nombre": "Albert Mehrabian",
+     "quien": "Psicólogo de UCLA, autor de los estudios de 1967.",
+     "wiki": "Albert Mehrabian"
+    },
+    {
+     "nombre": "Paralenguaje",
+     "quien": "Lo que comunica la voz más allá de las palabras: tono, ritmo, volumen.",
+     "wiki": "Paralenguaje"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Cuándo aplica, según Mehrabian, su regla 7-38-55?",
+    "respuesta": "Solo cuando alguien habla de sentimientos o actitudes y su tono contradice sus palabras."
+   }
+  },
+  {
+   "materia": "Liderazgo e influencia",
+   "pilar": "caracter",
+   "epoca": "2015",
+   "titulo": "Google buscó al equipo perfecto y encontró que importa más el cómo que el quién",
+   "dato": "Google estudió más de 180 equipos durante dos años. Lo que más pesaba no era juntar a los más brillantes, sino la seguridad psicológica: poder arriesgarse sin miedo a ser juzgado.",
+   "explicacion": "El proyecto, llamado Aristóteles, arrancó en 2013. Esperaban encontrar la mezcla ideal de perfiles. No la hubo. Su conclusión: quién está en el equipo importa menos que cómo interactúan, cómo organizan el trabajo y cómo ven sus aportes.\n\nLa [[seguridad psicológica|Creencia compartida de que en un grupo se puede preguntar, admitir errores o proponer sin castigo social.]] resultó, por mucho, la dinámica más importante. Para un líder, el dato es práctico: cómo reacciona la primera vez que alguien trae una mala noticia define si volverá a traerla.",
+   "fuente": {
+    "nombre": "Foro Económico Mundial: Google's surprising discovery about effective teams (2015)",
+    "url": "https://www.weforum.org/stories/2015/12/googles-surprising-discovery-about-effective-teams"
+   },
+   "wiki": "Trabajo en equipo",
+   "claves": [
+    {
+     "nombre": "Google",
+     "quien": "La empresa que estudió a sus propios equipos.",
+     "wiki": "Google"
+    },
+    {
+     "nombre": "Dinámica de grupo",
+     "quien": "El estudio de cómo se comportan las personas dentro de un grupo.",
+     "wiki": "Dinámica de grupo"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué dinámica encontró Google como la más importante en sus equipos?",
+    "respuesta": "La seguridad psicológica: poder arriesgarse sin miedo a ser juzgado."
+   }
+  },
+  {
+   "materia": "Salud y longevidad",
+   "pilar": "cuerpo",
+   "epoca": "1667",
+   "titulo": "La primera transfusión a un humano usó sangre de oveja",
+   "dato": "En 1667, el médico francés Jean-Baptiste Denys pasó sangre de oveja a un muchacho de 15 años. Sobrevivió, quizá porque recibió muy poca.",
+   "explicacion": "Denys repitió el experimento con sangre de ternero en Antoine Mauroy, un hombre con un trastorno mental. Mauroy murió. La historiadora Holly Tucker sostiene que lo envenenaron con arsénico cirujanos rivales. Denys fue absuelto, pero un tribunal francés prohibió las transfusiones de todos modos.\n\nLa técnica quedó dormida más de un siglo. Faltaba entender por qué la sangre de otro podía matar: en 1901, Karl Landsteiner describió los grupos sanguíneos. Una idea correcta puede fracasar si llega antes que el conocimiento que la hace segura.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Baptiste-Denys.jpg?width=900",
+    "alt": "Retrato antiguo de un hombre con peluca larga",
+    "pie": "Jean-Baptiste Denys, médico francés del siglo XVII.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Smithsonian: 350 years ago, a doctor performed the first human blood transfusion",
+    "url": "https://www.smithsonianmag.com/smart-news/350-years-ago-doctor-performed-first-human-blood-transfusion-sheep-was-involved-180963631/"
+   },
+   "wiki": "Transfusión de sangre",
+   "claves": [
+    {
+     "nombre": "Karl Landsteiner",
+     "quien": "Médico austriaco que describió los grupos sanguíneos en 1901.",
+     "wiki": "Karl Landsteiner"
+    },
+    {
+     "nombre": "Grupo sanguíneo",
+     "quien": "La clasificación que hace segura una transfusión.",
+     "wiki": "Grupo sanguíneo"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿De qué animal fue la sangre de la primera transfusión a un humano, en 1667?",
+    "respuesta": "De oveja; la hizo Jean-Baptiste Denys a un muchacho de 15 años."
+   }
+  },
+  {
+   "materia": "Cine y fotografía",
+   "pilar": "cultura",
+   "epoca": "2029",
+   "titulo": "Desde 2029, los Óscar dejarán la televisión abierta: se verán en YouTube",
+   "dato": "La Academia anunció en diciembre de 2025 que, a partir de 2029, la ceremonia se transmitirá en YouTube, gratis y en todo el mundo. ABC la tendrá hasta 2028, la edición número 100.",
+   "explicacion": "ABC transmite los Óscar desde 1961, salvo de 1971 a 1975, cuando volvieron a NBC. En 2025, la ceremonia tuvo 19.7 millones de espectadores en ABC. YouTube tendrá los derechos globales hasta 2033, con audio en varios idiomas y subtítulos; no se revelaron las cifras del contrato.\n\nEl cambio dice mucho del cine: su gran noche se muda a la plataforma donde hoy se ven más videos, no a la que tiene más historia. Para una marca, es la misma lección: el prestigio va a donde está la atención.",
+   "fuente": {
+    "nombre": "PBS NewsHour / AP (17 dic 2025)",
+    "url": "https://www.pbs.org/newshour/arts/the-oscars-will-move-to-youtube-in-2029-leaving-longtime-broadcasting-home-abc"
+   },
+   "wiki": "Premios Óscar",
+   "claves": [
+    {
+     "nombre": "YouTube",
+     "quien": "La plataforma de video de Google que transmitirá la ceremonia.",
+     "wiki": "YouTube"
+    },
+    {
+     "nombre": "American Broadcasting Company",
+     "quien": "ABC, la cadena que transmitió los Óscar por más de medio siglo.",
+     "wiki": "American Broadcasting Company"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Desde qué año se transmitirán los Óscar en YouTube?",
+    "respuesta": "Desde 2029; ABC conserva la ceremonia hasta 2028."
+   }
+  },
+  {
+   "materia": "Ciudades del mundo",
+   "pilar": "mundo",
+   "epoca": "Década de 1980",
+   "titulo": "35,000 personas vivían en 2.6 hectáreas de Hong Kong",
+   "dato": "A finales de los años ochenta, la Ciudad amurallada de Kowloon tenía unos 35,000 habitantes en 2.6 hectáreas: más de un millón de personas por kilómetro cuadrado.",
+   "explicacion": "Era una rareza legal. Cuando Gran Bretaña arrendó los Nuevos Territorios en 1898, ese pequeño fuerte quedó como un [[enclave|Territorio rodeado por otro, con un estatus político distinto.]] cuya soberanía ninguno de los dos gobiernos ejercía del todo. Sin reglas de construcción, los edificios crecieron pegados unos a otros hasta formar un solo bloque.\n\nSe demolió entre marzo de 1993 y abril de 1994, y en diciembre de 1995 abrió un parque en su lugar. Para un urbanista es un experimento extremo: muestra lo que la gente construye cuando nadie gobierna el espacio.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kowloon_Walled_City_-_1989_Aerial.jpg?width=900",
+    "alt": "Vista aérea de un bloque compacto de edificios altos y desiguales",
+    "pie": "La Ciudad amurallada de Kowloon vista desde el aire en 1989.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Wikipedia (en): Kowloon Walled City",
+    "url": "https://en.wikipedia.org/wiki/Kowloon_Walled_City"
+   },
+   "wiki": "Ciudad amurallada de Kowloon",
+   "claves": [
+    {
+     "nombre": "Hong Kong",
+     "quien": "La colonia británica, hoy región china, donde estaba el enclave.",
+     "wiki": "Hong Kong"
+    },
+    {
+     "nombre": "Densidad de población",
+     "quien": "Habitantes por unidad de superficie; aquí llegó a un extremo.",
+     "wiki": "Densidad de población"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Cuántas personas vivían en la Ciudad amurallada de Kowloon y en cuánto espacio?",
+    "respuesta": "Unas 35,000 en 2.6 hectáreas, a finales de los años ochenta."
+   }
+  },
+  {
+   "materia": "Economía y mercados",
+   "pilar": "patrimonio",
+   "epoca": "2025",
+   "titulo": "Estados Unidos dejó de fabricar el centavo porque costaba casi 4 centavos",
+   "dato": "El 12 de noviembre de 2025, la Casa de Moneda acuñó en Filadelfia el último centavo para circulación, tras 232 años. Fabricar cada uno costaba 3.69 centavos.",
+   "explicacion": "Hace una década costaba 1.42 centavos; los metales y la producción encarecieron la moneda hasta que valía menos que su propia fabricación. Es [[señoreaje|Ganancia del gobierno al emitir dinero: la diferencia entre su valor y su costo de producción.]] negativo: el Estado perdía dinero con cada centavo.\n\nLos cerca de 300,000 millones de centavos en circulación siguen siendo moneda legal, y los comercios redondean los pagos en efectivo. La lección: el dinero también es un producto, y cuando cuesta más que lo que vale, desaparece.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/US_One_Cent_Obv.png?width=900",
+    "alt": "Moneda de cobre con el perfil de Abraham Lincoln",
+    "pie": "El anverso del centavo de Estados Unidos, con Abraham Lincoln.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "U.S. Mint (12 nov 2025)",
+    "url": "https://www.usmint.gov/news/press-releases/united-states-mint-hosts-historic-ceremonial-strike-for-final-production-of-the-circulating-one-cent-coin"
+   },
+   "wiki": "Moneda de 1 centavo de Estados Unidos",
+   "claves": [
+    {
+     "nombre": "Señoreaje",
+     "quien": "La ganancia o pérdida de un Estado al fabricar dinero.",
+     "wiki": "Señoreaje"
+    },
+    {
+     "nombre": "Centavo Lincoln",
+     "quien": "El diseño con Lincoln que se acuñó desde 1909.",
+     "wiki": "Centavo Lincoln"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Cuánto costaba fabricar un centavo de dólar en 2025?",
+    "respuesta": "3.69 centavos; por eso se dejó de acuñar en noviembre de 2025."
+   }
+  },
+  {
+   "materia": "Ciencia y tecnología",
+   "pilar": "futuro",
+   "epoca": "2027",
+   "titulo": "Desde febrero de 2027, en Europa podrás cambiar tú mismo la batería del celular",
+   "dato": "Un reglamento europeo exige que, desde el 18 de febrero de 2027, las baterías portátiles de los aparatos puedan ser retiradas y reemplazadas por el usuario, con herramientas comunes.",
+   "explicacion": "Lo dice el artículo 11 del Reglamento de baterías de la UE (2023/1542): la batería debe ser «fácilmente extraíble y reemplazable por el usuario final» durante toda la vida del producto, sin dañarlo. Hay excepciones estrechas, por ejemplo para aparatos hechos para usarse bajo el agua, y la Comisión propuso en 2026 nuevas excepciones.\n\nEs un golpe a la [[obsolescencia programada|Diseñar productos para que duren menos o sean difíciles de reparar.]] por diseño: hoy, una batería gastada suele ser la razón para cambiar de teléfono. Como pasó con el USB-C, una regla europea puede cambiar los productos que se venden en todo el mundo.",
+   "fuente": {
+    "nombre": "Cooley: guía de la Comisión sobre extracción de baterías (13 feb 2025)",
+    "url": "https://products.cooley.com/2025/02/13/european-commission-publishes-guidance-on-eu-batteries-regulation-removability-requirements/"
+   },
+   "wiki": "Obsolescencia programada",
+   "claves": [
+    {
+     "nombre": "Unión Europea",
+     "quien": "El bloque cuyo reglamento obliga el cambio.",
+     "wiki": "Unión Europea"
+    },
+    {
+     "nombre": "Batería de ion de litio",
+     "quien": "El tipo de batería de casi todos los celulares.",
+     "wiki": "Batería de ion de litio"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Desde qué fecha exige la UE baterías reemplazables por el usuario?",
+    "respuesta": "Desde el 18 de febrero de 2027 (artículo 11 del Reglamento 2023/1542)."
+   }
+  },
+  {
+   "materia": "Etiqueta y protocolo",
+   "pilar": "gusto",
+   "epoca": "Hoy",
+   "titulo": "En Rusia, un ramo con número par de flores es para un funeral",
+   "dato": "En Rusia y en buena parte de Europa del Este, las flores para una persona viva se regalan en número impar. Los ramos pares se llevan a las tumbas.",
+   "explicacion": "Una guía del *Moscow Times* lo dice sin rodeos: nunca le des a una persona viva un número par de flores, porque simboliza la muerte y se reserva para funerales. El origen de la costumbre no está claro; se repite como superstición, pero la gente la respeta.\n\nPara alguien que viaja o negocia fuera, el dato es útil por lo que enseña: un regalo bien intencionado puede decir lo contrario de lo que quieres. Antes de regalar en otra cultura, pregunta qué significan el número, el color y la ocasión.",
+   "fuente": {
+    "nombre": "The Moscow Times: Giving flowers? Beware of some thorny issues",
+    "url": "https://www.themoscowtimes.com/archive/giving-flowers-beware-of-some-thorny-issues"
+   },
+   "wiki": "Cultura de Rusia",
+   "claves": [
+    {
+     "nombre": "Superstición",
+     "quien": "Creencia sin base comprobada que aun así guía costumbres.",
+     "wiki": "Superstición"
+    },
+    {
+     "nombre": "Lenguaje de las flores",
+     "quien": "La tradición de dar significado a cada flor y color.",
+     "wiki": "Lenguaje de las flores"
+    }
+   ],
+   "repaso": {
+    "pregunta": "En Rusia, ¿cuándo se regala un número par de flores?",
+    "respuesta": "Solo en funerales; a una persona viva se le da un número impar."
+   }
+  }
+ ],
+ "lectura": {
+  "libro": "El banquete",
+  "autor": "Platón",
+  "capitulo": {
+   "numero": 1,
+   "total": 6,
+   "titulo": "Una cena sin borrachera y el primer elogio del amor"
+  },
+  "minutos": 9,
+  "imagen": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Anselm_Feuerbach_-_Das_Gastmahl._Nach_Platon_(zweite_Fassung)_-_Google_Art_Project.jpg?width=900",
+   "alt": "Pintura de un banquete griego con hombres recostados",
+   "pie": "*El banquete*, de Anselm Feuerbach (1873). Alte Nationalgalerie, Berlín.",
+   "credito": "Wikimedia Commons"
+  },
+  "secciones": [
+   {
+    "tipo": "texto",
+    "texto": "¿Qué pasa si invitas a cenar a los hombres más brillantes de tu ciudad y les prohíbes emborracharse?\n\nEso ocurre en *El banquete*, uno de los diálogos más bellos de [[Platón|Filósofo ateniense (c. 427–347 a. C.), discípulo de Sócrates y fundador de la Academia.]]. Es una cena en Atenas donde, en lugar de beber hasta caer, cada invitado pronuncia un discurso en honor del amor. Durante seis capítulos vamos a escucharlos uno por uno. Hoy entramos a la casa, conocemos a los invitados y oímos el primer elogio."
+   },
+   {
+    "tipo": "imagen",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Anselm_Feuerbach_-_Das_Gastmahl._Nach_Platon_(zweite_Fassung)_-_Google_Art_Project.jpg?width=900",
+    "alt": "Pintura de un banquete griego con hombres recostados y un joven coronado de flores que entra",
+    "pie": "*El banquete*, de Anselm Feuerbach (1873). Alcibíades, a la izquierda, llega al final de la noche: lo veremos en el último capítulo.",
+    "credito": "Wikimedia Commons"
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Una historia contada de segunda mano"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Platón no nos sienta a la mesa. Nos cuenta la cena a través de varias capas, como un rumor bien cuidado. Un hombre llamado Apolodoro le narra a un amigo lo que pasó. Pero Apolodoro tampoco estuvo ahí. Se lo contó [[Aristodemo|Discípulo y admirador de Sócrates; Platón lo describe pequeño y siempre descalzo.]], un seguidor de Sócrates «pequeño, que nunca usaba zapatos».\n\nLa cena había ocurrido años atrás, cuando Apolodoro y su amigo eran niños. La ofreció el poeta [[Agatón|Poeta trágico ateniense (c. 448–400 a. C.); ganó su primer certamen en el 416 a. C.]] para celebrar que su primera tragedia había ganado el concurso de teatro de Atenas.\n\n¿Por qué tanta distancia? Una lectura posible: Platón nos avisa que lo que vamos a oír es memoria reconstruida, no una grabación. Ayer vimos cómo una historia contada después puede inflar la realidad. Platón, en cambio, lo confiesa desde la primera página."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Sócrates se queda pensando en la puerta"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Aristodemo se encuentra a Sócrates en la calle. Va bañado y con sandalias, algo raro en él, que solía andar descalzo. Se arregló porque va a cenar con Agatón, y le pide a Aristodemo que lo acompañe aunque no esté invitado.\n\nEn el camino, Sócrates se queda atrás, absorto en una idea. Aristodemo llega solo a la casa. Agatón lo recibe con amabilidad y pregunta por Sócrates. Un esclavo regresa con la noticia: el filósofo está parado en el pórtico de la casa vecina y no quiere moverse."
+   },
+   {
+    "tipo": "cita",
+    "texto": "Déjenlo en paz. Tiene la costumbre de detenerse en cualquier parte y perderse en sí mismo, sin razón alguna.",
+    "fuente": "Aristodemo, en *El banquete*"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Agatón ordena empezar a cenar sin él. Sócrates llega cuando la comida va a la mitad. El anfitrión le pide que se siente a su lado, para «tocar» la sabiduría que encontró en el pórtico. Sócrates responde con ironía: ojalá la sabiduría pasara por contacto, del más lleno al más vacío, como el agua que corre por un hilo de lana de una copa a otra. Si fuera así, él saldría ganando, porque su sabiduría es «como un sueño» junto a la de Agatón, que brilló ante más de treinta mil griegos en el teatro.\n\nAgatón entiende la burla y le responde que ya discutirán quién sabe más, con [[Dioniso|Dios griego del vino y del teatro; los concursos de tragedia se celebraban en su honor.]] como juez."
+   },
+   {
+    "tipo": "pregunta",
+    "pregunta": "¿Por qué Sócrates llega tarde a la cena?",
+    "opciones": [
+     "Porque no lo habían invitado y dudó en ir",
+     "Porque se quedó parado, absorto en una idea, en el pórtico de la casa vecina",
+     "Porque se detuvo a discutir con un sofista en el mercado"
+    ],
+    "correcta": 1,
+    "explicacion": "Sócrates se quedó inmóvil en el pórtico vecino, perdido en sus pensamientos. Aristodemo dice que es una costumbre suya."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Una cena sin borrachera"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Terminada la comida, llega el momento de beber: el *symposion*, que en griego significa «beber juntos». Pero esa noche hay un problema práctico. Casi todos siguen crudos por la celebración del día anterior.\n\n[[Pausanias|Ateniense, amante de Agatón; dará el segundo discurso.]] propone beber con moderación. El comediógrafo [[Aristófanes|El gran autor de comedias de Atenas (c. 446–386 a. C.); en *Las nubes* se burló de Sócrates.]] está de acuerdo: dice que ayer quedó «ahogado en vino». El médico [[Erixímaco|Médico ateniense; propone el tema de la noche y dará el tercer discurso.]] aprovecha para dar su opinión profesional: beber en exceso hace daño. Proponen que cada quien beba lo que quiera, sin brindis obligatorios. De Sócrates se dice que da igual: puede beber mucho o nada, y nunca se le ve borracho.\n\nLuego Erixímaco hace algo audaz para la época: pide que despidan a la flautista. Que toque para ella sola o para las mujeres de la casa. Los hombres de esta mesa se entretendrán conversando."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "El tema de la noche: el amor"
+   },
+   {
+    "tipo": "texto",
+    "texto": "¿De qué hablar? Erixímaco cuenta una queja de su amigo [[Fedro|Joven ateniense aficionado a los discursos; también da nombre a otro diálogo de Platón.]]. Los poetas han escrito himnos a casi todos los dioses. Los sofistas han escrito elogios de Heracles y hasta de la sal. Pero nadie ha cantado como se merece a [[Eros|Dios griego del amor y del deseo.]], el amor."
+   },
+   {
+    "tipo": "cita",
+    "texto": "Que hasta hoy nadie se haya atrevido a cantar dignamente las alabanzas del Amor.",
+    "fuente": "Erixímaco, citando a Fedro"
+   },
+   {
+    "tipo": "texto",
+    "texto": "La propuesta: cada invitado, de izquierda a derecha, hará un discurso en elogio del amor. Empieza Fedro, que es «el padre de la idea» y está sentado en el primer lugar. Sócrates acepta de inmediato. Dice que el amor es lo único de lo que sabe algo. Es una frase rara en boca de alguien que siempre dice no saber nada. Habrá que esperar a su turno para entenderla."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "El discurso de Fedro: el amor nos vuelve valientes"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Fedro empieza por la antigüedad. El amor, dice, es uno de los dioses más viejos: no tiene padres conocidos. Cita al poeta [[Hesíodo|Poeta griego (c. 700 a. C.), autor de la *Teogonía*, sobre el origen de los dioses.]]: primero fue el Caos, luego la Tierra, y luego el Amor.\n\nPero su argumento central es práctico. El amor produce lo que ninguna ley logra: vergüenza ante lo bajo y deseo de lo noble. Nadie quiere que la persona amada lo vea huir o portarse como cobarde. Por eso, dice Fedro, el amor es el mejor maestro de virtud."
+   },
+   {
+    "tipo": "cita",
+    "texto": "Si de algún modo una ciudad o un ejército pudiera formarse solo de amantes y sus amados, serían invencibles: hasta el más cobarde se volvería un héroe inspirado.",
+    "fuente": "Fedro, en *El banquete*"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Después da tres ejemplos de la mitología. [[Alcestis|Reina mítica que aceptó morir en lugar de su esposo Admeto.]] dio la vida por su esposo, y los dioses, admirados, le permitieron volver de entre los muertos. Orfeo, en cambio, bajó al inframundo por su esposa sin estar dispuesto a morir. Los dioses le mostraron solo una aparición de ella y lo castigaron. Y Aquiles vengó a su amado Patroclo sabiendo que eso le costaría la vida; por eso fue enviado a las Islas de los Bienaventurados."
+   },
+   {
+    "tipo": "cita",
+    "texto": "No era más que un tañedor de lira, y no se atrevió, como Alcestis, a morir por amor.",
+    "fuente": "Fedro, sobre Orfeo"
+   },
+   {
+    "tipo": "pregunta",
+    "pregunta": "Según Fedro, ¿por qué un ejército de amantes sería invencible?",
+    "opciones": [
+     "Porque los amantes entrenan juntos más horas",
+     "Porque nadie quiere parecer cobarde frente a la persona que ama",
+     "Porque los dioses protegen siempre a los enamorados"
+    ],
+    "correcta": 1,
+    "explicacion": "Para Fedro, el amor produce vergüenza ante lo bajo y deseo de lo noble: nadie quiere que su amado lo vea huir."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Lo que deja el primer discurso"
+   },
+   {
+    "tipo": "texto",
+    "texto": "El elogio de Fedro es hermoso, pero sencillo. Ve el amor como una fuerza que nos empuja a quedar bien ante quien nos importa. Es el amor como espejo: somos mejores porque alguien nos mira.\n\nEs una idea útil. Explica por qué un equipo rinde más cuando sus miembros se respetan, o por qué alguien se esfuerza más cuando sabe que su mentor verá el resultado. Pero deja preguntas abiertas: ¿todo amor nos hace mejores? ¿O hay amores que nos rebajan?\n\nEso es justo lo que le reprochará el siguiente orador. Pausanias dirá que Fedro habló como si existiera un solo amor, cuando hay dos: uno noble y otro vulgar. Y Erixímaco, el médico, llevará el amor del corazón al cuerpo y al cosmos."
+   },
+   {
+    "tipo": "nota",
+    "titulo": "Cómo leer *El banquete*",
+    "texto": "Cada discurso sube un escalón. Los primeros son ingeniosos pero parciales; Sócrates vendrá al final a corregirlos a todos. Lee cada uno preguntándote: ¿qué parte del amor ve este orador y cuál se le escapa?"
+   }
+  ],
+  "paraLlevar": [
+   "Una buena conversación necesita reglas: Erixímaco cambió el vino por discursos.",
+   "Fedro ve el amor como un espejo: somos mejores porque alguien nos mira.",
+   "Platón avisa desde el inicio que su relato es memoria reconstruida, no grabación."
+  ],
+  "repaso": [
+   {
+    "pregunta": "¿Qué celebraba la cena de *El banquete*?",
+    "respuesta": "Que la primera tragedia del poeta Agatón había ganado el concurso de teatro de Atenas."
+   },
+   {
+    "pregunta": "¿Qué propuso Erixímaco en lugar de beber mucho?",
+    "respuesta": "Despedir a la flautista y que cada invitado hiciera un discurso en elogio del amor."
+   }
+  ],
+  "proximo": "El banquete (Platón) · Capítulo 2: Pausanias y Erixímaco, los dos amores y el amor como medicina",
+  "fuentes": [
+   {
+    "nombre": "Proyecto Gutenberg: Symposium, de Platón, trad. de Benjamin Jowett",
+    "url": "https://gutenberg.org/files/1600/1600-h/1600-h.htm"
+   }
+  ],
+  "nota": "Citas traducidas por AUXO a partir de la traducción inglesa de Benjamin Jowett (dominio público, Proyecto Gutenberg #1600)."
+ },
+ "palabra": {
+  "palabra": "Pábulo",
+  "categoria": "Sustantivo",
+  "pronunciacion": "PÁ-bu-lo",
+  "definicion": "Alimento o sustento; en sentido figurado, lo que mantiene viva una actividad, un rumor o una pasión. Se usa sobre todo en «dar pábulo»: alimentar algo, casi siempre algo indeseable.",
+  "origen": "Del latín *pabulum*, «pasto, forraje», de la misma raíz que *pascere*, «pacer».",
+  "ejemplo": "Los periódicos de 1938 dieron pábulo a un pánico que casi no existió.",
+  "repaso": {
+   "pregunta": "¿Qué significa «dar pábulo» a un rumor?",
+   "respuesta": "Alimentarlo, darle motivos para que crezca."
+  }
+ },
+ "frances": {
+  "frase": "Il n'y a pas de fumée sans feu.",
+  "traduccion": "«No hay humo sin fuego.»",
+  "pronunciacion": "il nia PA de fu-MÉ san FÖ",
+  "uso": "Cultura y conversación. Se dice cuando un rumor insistente parece tener algo de verdad. Úsalo con cuidado: como muestra *La guerra de los mundos*, a veces hay mucho humo y muy poco fuego.",
+  "variante": "Para responder con escepticismo: « Ce n'est qu'une rumeur. » («Es solo un rumor.»)",
+  "repaso": {
+   "pregunta": "¿Cómo dices en francés «no hay humo sin fuego»?",
+   "respuesta": "« Il n'y a pas de fumée sans feu. »"
+  }
+ },
+ "microexamen": [
+  {
+   "origen": "Historia",
+   "pregunta": "Esa noche de 1938, la encuesta de Hooper preguntó a 5,000 hogares qué escuchaban. ¿Cuántos oían a Welles?",
+   "opciones": [
+    "Más de la mitad",
+    "Cerca de 30%",
+    "Cerca de 2%"
+   ],
+   "correcta": 2,
+   "explicacion": "Solo cerca de 2% dijo que oía el programa, y nadie dijo que oía un noticiero."
+  },
+  {
+   "origen": "Noticias",
+   "pregunta": "¿Cuánto prevé la OCDE que crezca México en 2027?",
+   "opciones": [
+    "2%",
+    "0.8%",
+    "3.5%"
+   ],
+   "correcta": 0,
+   "explicacion": "La OCDE prevé 2% anual en 2026, 2027 y 2028; 3.5% es su previsión de inflación para 2027."
+  },
+  {
+   "origen": "IA y el futuro",
+   "pregunta": "¿Por qué retiró OpenAI su detector de textos escritos por IA en 2023?",
+   "opciones": [
+    "Por una demanda de las universidades",
+    "Por su baja tasa de precisión: detectaba solo 26% de los textos de IA",
+    "Porque ChatGPT dejó de existir"
+   ],
+   "correcta": 1,
+   "explicacion": "OpenAI lo retiró el 20 de julio de 2023 «debido a su baja tasa de precisión»."
+  }
+ ],
+ "libro": null,
+ "proximo": "1961: Milgram y la obediencia a la autoridad"
+}
