@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04",
+ "actualizado": "2026-12-05",
  "materias": {
   "Arquitectura y diseño": [
    {
@@ -147,6 +147,41 @@
   ],
   "Arte y pintura": [
    {
+    "materia": "Arte y pintura",
+    "pilar": "cultura",
+    "epoca": "1939–1981",
+    "titulo": "Picasso prohibió que el Guernica entrara a España sin libertades",
+    "dato": "En 1939, Picasso dejó el *Guernica* en préstamo al MoMA de Nueva York con una condición: no debía ir a España hasta que se restablecieran las libertades. Llegó a Madrid el 10 de septiembre de 1981, ocho años después de su muerte.",
+    "explicacion": "Picasso pintó el cuadro en 1937 tras el [[bombardeo de Guernica|Ataque aéreo de la aviación alemana e italiana sobre la villa vasca, el 26 de abril de 1937, durante la guerra civil española.]], para el pabellón de la República en la Exposición de París. Con Franco en el poder, el cuadro se volvió un exiliado más.\n\nTras la muerte de Franco y la nueva Constitución, el cuadro volvió con fuerte vigilancia. Se mostró desde el 25 de octubre de 1981, día del centenario de Picasso, en un anexo del Prado detrás de un vidrio blindado. En 1992 pasó al Museo Reina Sofía, donde sigue. El daño de tantos viajes hace improbable que vuelva a salir.",
+    "fuente": {
+     "nombre": "History.com: Guernica returned to Spain",
+     "url": "https://www.history.com/this-day-in-history/september-10/guernica-returned-to-spain"
+    },
+    "wiki": "Guernica (cuadro)",
+    "claves": [
+     {
+      "nombre": "Pablo Picasso",
+      "quien": "Pintor malagueño (1881–1973), cofundador del cubismo.",
+      "wiki": "Pablo Picasso"
+     },
+     {
+      "nombre": "Bombardeo de Guernica",
+      "quien": "El ataque de 1937 que inspiró el cuadro.",
+      "wiki": "Bombardeo de Guernica"
+     },
+     {
+      "nombre": "Pabellón de la República Española",
+      "quien": "El edificio de la Exposición de París de 1937 para el que se pintó.",
+      "wiki": "Pabellón de la República Española"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Qué condición puso Picasso para que el Guernica fuera a España?",
+     "respuesta": "Que se restablecieran las libertades democráticas."
+    },
+    "fecha": "2026-12-05"
+   },
+   {
     "claves": [
      {
       "nombre": "Johannes Vermeer",
@@ -253,57 +288,10 @@
     },
     "titulo": "La Mona Lisa se volvió icono cuando desapareció",
     "wiki": "La Gioconda"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Vincent van Gogh",
-      "quien": "Pintor neerlandés (1853–1890); su fama llegó después de su muerte.",
-      "wiki": "Vincent van Gogh"
-     },
-     {
-      "nombre": "Postimpresionismo",
-      "quien": "El movimiento en el que se suele ubicar su obra, junto a Cézanne y Gauguin.",
-      "wiki": "Postimpresionismo"
-     }
-    ],
-    "dato": "Se repite que Van Gogh vendió un solo cuadro en vida. Lo cierto es que es el único que sabemos con seguridad que se vendió en una exposición: *El viñedo rojo*, por 400 francos, en 1890.",
-    "epoca": "1890",
-    "explicacion": "Lo compró la pintora belga Anna Boch en la exposición del grupo Les XX, en Bruselas, unos meses antes de la muerte de Vincent. Pero hubo más: en 1882 su tío Cornelis le encargó y le pagó dibujos de La Haya, y hay registros de intercambios y ventas pequeñas a través de su hermano Theo, marchante de arte.\n\nEl mito sirve a una historia: el genio que nadie entendió. La verdad es menos dramática y más útil: vendía poco, a precios bajos, y su fama vino después, sobre todo por el trabajo de Johanna, la viuda de Theo.",
-    "fecha": "2026-11-10",
-    "fuente": {
-     "nombre": "Artnet News: The story of the only known painting Van Gogh sold",
-     "url": "https://news.artnet.com/art-world/story-only-known-painting-van-gogh-sold-2432275"
-    },
-    "imagen": {
-     "alt": "Pintura de un viñedo rojo al atardecer con campesinos trabajando",
-     "credito": "Wikimedia Commons",
-     "pie": "*El viñedo rojo* (1888), hoy en el Museo Pushkin de Moscú",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Red_vineyards.jpg?width=900"
-    },
-    "materia": "Arte y pintura",
-    "pilar": "cultura",
-    "repaso": {
-     "pregunta": "¿Qué cuadro de Van Gogh se sabe con seguridad que se vendió en vida, y a quién?",
-     "respuesta": "*El viñedo rojo*, en 1890, a Anna Boch por 400 francos. No fue su única venta: hubo encargos y ventas pequeñas."
-    },
-    "titulo": "Van Gogh no vendió solo un cuadro",
-    "wiki": "El viñedo rojo"
    }
   ],
   "Ciencia y tecnología": [
    {
-    "materia": "Ciencia y tecnología",
-    "pilar": "futuro",
-    "epoca": "2027",
-    "titulo": "Desde febrero de 2027, en Europa podrás cambiar tú mismo la batería del celular",
-    "dato": "Un reglamento europeo exige que, desde el 18 de febrero de 2027, las baterías portátiles de los aparatos puedan ser retiradas y reemplazadas por el usuario, con herramientas comunes.",
-    "explicacion": "Lo dice el artículo 11 del Reglamento de baterías de la UE (2023/1542): la batería debe ser «fácilmente extraíble y reemplazable por el usuario final» durante toda la vida del producto, sin dañarlo. Hay excepciones estrechas, por ejemplo para aparatos hechos para usarse bajo el agua, y la Comisión propuso en 2026 nuevas excepciones.\n\nEs un golpe a la [[obsolescencia programada|Diseñar productos para que duren menos o sean difíciles de reparar.]] por diseño: hoy, una batería gastada suele ser la razón para cambiar de teléfono. Como pasó con el USB-C, una regla europea puede cambiar los productos que se venden en todo el mundo.",
-    "fuente": {
-     "nombre": "Cooley: guía de la Comisión sobre extracción de baterías (13 feb 2025)",
-     "url": "https://products.cooley.com/2025/02/13/european-commission-publishes-guidance-on-eu-batteries-regulation-removability-requirements/"
-    },
-    "wiki": "Obsolescencia programada",
     "claves": [
      {
       "nombre": "Unión Europea",
@@ -316,11 +304,22 @@
       "wiki": "Batería de ion de litio"
      }
     ],
+    "dato": "Un reglamento europeo exige que, desde el 18 de febrero de 2027, las baterías portátiles de los aparatos puedan ser retiradas y reemplazadas por el usuario, con herramientas comunes.",
+    "epoca": "2027",
+    "explicacion": "Lo dice el artículo 11 del Reglamento de baterías de la UE (2023/1542): la batería debe ser «fácilmente extraíble y reemplazable por el usuario final» durante toda la vida del producto, sin dañarlo. Hay excepciones estrechas, por ejemplo para aparatos hechos para usarse bajo el agua, y la Comisión propuso en 2026 nuevas excepciones.\n\nEs un golpe a la [[obsolescencia programada|Diseñar productos para que duren menos o sean difíciles de reparar.]] por diseño: hoy, una batería gastada suele ser la razón para cambiar de teléfono. Como pasó con el USB-C, una regla europea puede cambiar los productos que se venden en todo el mundo.",
+    "fecha": "2026-12-04",
+    "fuente": {
+     "nombre": "Cooley: guía de la Comisión sobre extracción de baterías (13 feb 2025)",
+     "url": "https://products.cooley.com/2025/02/13/european-commission-publishes-guidance-on-eu-batteries-regulation-removability-requirements/"
+    },
+    "materia": "Ciencia y tecnología",
+    "pilar": "futuro",
     "repaso": {
      "pregunta": "¿Desde qué fecha exige la UE baterías reemplazables por el usuario?",
      "respuesta": "Desde el 18 de febrero de 2027 (artículo 11 del Reglamento 2023/1542)."
     },
-    "fecha": "2026-12-04"
+    "titulo": "Desde febrero de 2027, en Europa podrás cambiar tú mismo la batería del celular",
+    "wiki": "Obsolescencia programada"
    },
    {
     "claves": [
@@ -427,17 +426,6 @@
   ],
   "Cine y fotografía": [
    {
-    "materia": "Cine y fotografía",
-    "pilar": "cultura",
-    "epoca": "2029",
-    "titulo": "Desde 2029, los Óscar dejarán la televisión abierta: se verán en YouTube",
-    "dato": "La Academia anunció en diciembre de 2025 que, a partir de 2029, la ceremonia se transmitirá en YouTube, gratis y en todo el mundo. ABC la tendrá hasta 2028, la edición número 100.",
-    "explicacion": "ABC transmite los Óscar desde 1961, salvo de 1971 a 1975, cuando volvieron a NBC. En 2025, la ceremonia tuvo 19.7 millones de espectadores en ABC. YouTube tendrá los derechos globales hasta 2033, con audio en varios idiomas y subtítulos; no se revelaron las cifras del contrato.\n\nEl cambio dice mucho del cine: su gran noche se muda a la plataforma donde hoy se ven más videos, no a la que tiene más historia. Para una marca, es la misma lección: el prestigio va a donde está la atención.",
-    "fuente": {
-     "nombre": "PBS NewsHour / AP (17 dic 2025)",
-     "url": "https://www.pbs.org/newshour/arts/the-oscars-will-move-to-youtube-in-2029-leaving-longtime-broadcasting-home-abc"
-    },
-    "wiki": "Premios Óscar",
     "claves": [
      {
       "nombre": "YouTube",
@@ -450,11 +438,22 @@
       "wiki": "American Broadcasting Company"
      }
     ],
+    "dato": "La Academia anunció en diciembre de 2025 que, a partir de 2029, la ceremonia se transmitirá en YouTube, gratis y en todo el mundo. ABC la tendrá hasta 2028, la edición número 100.",
+    "epoca": "2029",
+    "explicacion": "ABC transmite los Óscar desde 1961, salvo de 1971 a 1975, cuando volvieron a NBC. En 2025, la ceremonia tuvo 19.7 millones de espectadores en ABC. YouTube tendrá los derechos globales hasta 2033, con audio en varios idiomas y subtítulos; no se revelaron las cifras del contrato.\n\nEl cambio dice mucho del cine: su gran noche se muda a la plataforma donde hoy se ven más videos, no a la que tiene más historia. Para una marca, es la misma lección: el prestigio va a donde está la atención.",
+    "fecha": "2026-12-04",
+    "fuente": {
+     "nombre": "PBS NewsHour / AP (17 dic 2025)",
+     "url": "https://www.pbs.org/newshour/arts/the-oscars-will-move-to-youtube-in-2029-leaving-longtime-broadcasting-home-abc"
+    },
+    "materia": "Cine y fotografía",
+    "pilar": "cultura",
     "repaso": {
      "pregunta": "¿Desde qué año se transmitirán los Óscar en YouTube?",
      "respuesta": "Desde 2029; ABC conserva la ceremonia hasta 2028."
     },
-    "fecha": "2026-12-04"
+    "titulo": "Desde 2029, los Óscar dejarán la televisión abierta: se verán en YouTube",
+    "wiki": "Premios Óscar"
    },
    {
     "claves": [
@@ -567,23 +566,6 @@
   ],
   "Ciudades del mundo": [
    {
-    "materia": "Ciudades del mundo",
-    "pilar": "mundo",
-    "epoca": "Década de 1980",
-    "titulo": "35,000 personas vivían en 2.6 hectáreas de Hong Kong",
-    "dato": "A finales de los años ochenta, la Ciudad amurallada de Kowloon tenía unos 35,000 habitantes en 2.6 hectáreas: más de un millón de personas por kilómetro cuadrado.",
-    "explicacion": "Era una rareza legal. Cuando Gran Bretaña arrendó los Nuevos Territorios en 1898, ese pequeño fuerte quedó como un [[enclave|Territorio rodeado por otro, con un estatus político distinto.]] cuya soberanía ninguno de los dos gobiernos ejercía del todo. Sin reglas de construcción, los edificios crecieron pegados unos a otros hasta formar un solo bloque.\n\nSe demolió entre marzo de 1993 y abril de 1994, y en diciembre de 1995 abrió un parque en su lugar. Para un urbanista es un experimento extremo: muestra lo que la gente construye cuando nadie gobierna el espacio.",
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kowloon_Walled_City_-_1989_Aerial.jpg?width=900",
-     "alt": "Vista aérea de un bloque compacto de edificios altos y desiguales",
-     "pie": "La Ciudad amurallada de Kowloon vista desde el aire en 1989.",
-     "credito": "Wikimedia Commons"
-    },
-    "fuente": {
-     "nombre": "Wikipedia (en): Kowloon Walled City",
-     "url": "https://en.wikipedia.org/wiki/Kowloon_Walled_City"
-    },
-    "wiki": "Ciudad amurallada de Kowloon",
     "claves": [
      {
       "nombre": "Hong Kong",
@@ -596,11 +578,28 @@
       "wiki": "Densidad de población"
      }
     ],
+    "dato": "A finales de los años ochenta, la Ciudad amurallada de Kowloon tenía unos 35,000 habitantes en 2.6 hectáreas: más de un millón de personas por kilómetro cuadrado.",
+    "epoca": "Década de 1980",
+    "explicacion": "Era una rareza legal. Cuando Gran Bretaña arrendó los Nuevos Territorios en 1898, ese pequeño fuerte quedó como un [[enclave|Territorio rodeado por otro, con un estatus político distinto.]] cuya soberanía ninguno de los dos gobiernos ejercía del todo. Sin reglas de construcción, los edificios crecieron pegados unos a otros hasta formar un solo bloque.\n\nSe demolió entre marzo de 1993 y abril de 1994, y en diciembre de 1995 abrió un parque en su lugar. Para un urbanista es un experimento extremo: muestra lo que la gente construye cuando nadie gobierna el espacio.",
+    "fecha": "2026-12-04",
+    "fuente": {
+     "nombre": "Wikipedia (en): Kowloon Walled City",
+     "url": "https://en.wikipedia.org/wiki/Kowloon_Walled_City"
+    },
+    "imagen": {
+     "alt": "Vista aérea de un bloque compacto de edificios altos y desiguales",
+     "credito": "Wikimedia Commons",
+     "pie": "La Ciudad amurallada de Kowloon vista desde el aire en 1989.",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kowloon_Walled_City_-_1989_Aerial.jpg?width=900"
+    },
+    "materia": "Ciudades del mundo",
+    "pilar": "mundo",
     "repaso": {
      "pregunta": "¿Cuántas personas vivían en la Ciudad amurallada de Kowloon y en cuánto espacio?",
      "respuesta": "Unas 35,000 en 2.6 hectáreas, a finales de los años ochenta."
     },
-    "fecha": "2026-12-04"
+    "titulo": "35,000 personas vivían en 2.6 hectáreas de Hong Kong",
+    "wiki": "Ciudad amurallada de Kowloon"
    },
    {
     "claves": [
@@ -707,6 +706,36 @@
   ],
   "Deporte y aire libre": [
    {
+    "materia": "Deporte y aire libre",
+    "pilar": "cuerpo",
+    "epoca": "2026",
+    "titulo": "El deporte olímpico más nuevo se gana subiendo, con esquís y por una escalera",
+    "dato": "El 19 de febrero de 2026, en Bormio, debutó en los Juegos Olímpicos el esquí de montaña. Cada carrera dura poco más de tres minutos: se sube, se escala una escalera a pie y se baja.",
+    "explicacion": "En el sprint, los atletas suben 60 metros de desnivel con [[pieles|Tiras adhesivas bajo los esquís que agarran la nieve y permiten subir sin resbalar.]], suben una escalera de 10 metros en botas con los esquís a la espalda, se quitan las pieles y bajan en eslalon. La transición rápida vale tanto como la fuerza.\n\nLa suiza Marianne Fatton ganó el primer oro femenino en 2:59.77. El español Oriol Cardona Coll ganó el masculino: el primer oro de invierno para España en 54 años, desde Francisco Fernández Ochoa en Sapporo 1972. Su compatriota Ana Alonso ganó bronce con un ligamento cruzado roto.",
+    "fuente": {
+     "nombre": "Reuters vía The Star (19 feb 2026)",
+     "url": "https://www.thestar.com.my/sport/others/2026/02/19/olympics-skimo-spain039s-cardona-coll-wins-inaugural-men039s-sprint-gold"
+    },
+    "wiki": "Esquí de montaña en los Juegos Olímpicos de Milán-Cortina d'Ampezzo 2026",
+    "claves": [
+     {
+      "nombre": "Juegos de Milán-Cortina 2026",
+      "quien": "Los Juegos Olímpicos de invierno de febrero de 2026, en Italia.",
+      "wiki": "Juegos Olímpicos de Milán-Cortina d'Ampezzo 2026"
+     },
+     {
+      "nombre": "Esquí de montaña olímpico",
+      "quien": "La historia del deporte en los Juegos, aprobado por el COI en 2021.",
+      "wiki": "Esquí de montaña en los Juegos Olímpicos"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Qué hacen los atletas a mitad del sprint de esquí de montaña?",
+     "respuesta": "Suben una escalera de 10 metros a pie, con los esquís en la espalda."
+    },
+    "fecha": "2026-12-05"
+   },
+   {
     "claves": [
      {
       "nombre": "FIFA",
@@ -795,44 +824,45 @@
     },
     "titulo": "Filípides no corrió de Maratón a Atenas, sino a Esparta",
     "wiki": "Filípides"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Copa Mundial de Fútbol de 2026",
-      "quien": "El primer Mundial con 48 selecciones y tres países anfitriones.",
-      "wiki": "Copa Mundial de Fútbol de 2026"
-     },
-     {
-      "nombre": "Copa Mundial de Fútbol de 1986",
-      "quien": "El Mundial que México organizó tras la renuncia de Colombia.",
-      "wiki": "Copa Mundial de Fútbol de 1986"
-     },
-     {
-      "nombre": "Estadio Akron",
-      "quien": "El estadio de Zapopan que fue sede en 2026.",
-      "wiki": "Estadio Akron"
-     }
-    ],
-    "dato": "El 11 de junio de 2026, el estadio de la Ciudad de México abrió su tercera Copa del Mundo, después de 1970 y 1986. Ningún otro estadio lo ha hecho.",
-    "epoca": "2026",
-    "explicacion": "El récord es posible por una coincidencia de historia y de tamaño. México organizó el Mundial de 1970 y, en 1986, lo rescató cuando Colombia renunció a ser sede. En ambos casos el Azteca, inaugurado en 1966, era el estadio más grande del país. En 2026, el primer Mundial con tres anfitriones (México, Estados Unidos y Canadá) y con 48 selecciones, la FIFA volvió a darle el partido inaugural.\n\nGuadalajara también fue sede: el Estadio Akron, en Zapopan, recibió partidos de la fase de grupos. Para una ciudad, un Mundial es una prueba de infraestructura y de marca. El Azteca demuestra que un edificio puede acumular prestigio durante 60 años si se mantiene vigente.",
-    "fecha": "2026-11-27",
-    "fuente": {
-     "nombre": "TUDN: Estadio Banorte, el primero en recibir la inauguración de tres Mundiales",
-     "url": "https://www.tudn.com/mundial-2026/estadio-banorte-hara-historia-en-el-mundial-2026-con-su-tercera-inauguracion"
-    },
-    "materia": "Deporte y aire libre",
-    "pilar": "cuerpo",
-    "repaso": {
-     "pregunta": "¿Qué récord tiene el Estadio Azteca?",
-     "respuesta": "Es el único estadio que ha inaugurado tres Mundiales: 1970, 1986 y 2026."
-    },
-    "titulo": "El Estadio Azteca es el único que ha inaugurado tres Mundiales",
-    "wiki": "Estadio Azteca"
    }
   ],
   "Derecho y poder": [
+   {
+    "materia": "Derecho y poder",
+    "pilar": "mundo",
+    "epoca": "1880",
+    "titulo": "«Boicot» era el apellido de un administrador inglés en Irlanda",
+    "dato": "Charles Boycott administraba tierras en el condado de Mayo, Irlanda. En 1880 sus vecinos dejaron de trabajarle, venderle y hablarle. Su apellido se volvió verbo en pocos meses.",
+    "explicacion": "El 19 de septiembre de 1880, el líder irlandés Charles Parnell propuso en Ennis no usar la violencia contra quien desalojara campesinos, sino aislarlo: «debes evitarlo en las calles del pueblo». Los peones, los comerciantes y hasta el cartero le dieron la espalda a Boycott, administrador de Lord Erne.\n\nPara salvar su cosecha llegaron 50 trabajadores protestantes del norte, protegidos por un regimiento de caballería y más de mil policías. El gobierno gastó unas 10,000 libras para recoger cosechas que valían unas 500. Fue una lección de poder sin armas: aislar a alguien puede costar más que atacarlo.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles_Cunningham_Boycott_(Vanity_Fair)_crop.jpg?width=900",
+     "alt": "Caricatura de un hombre con barba y sombrero de copa",
+     "pie": "Charles Cunningham Boycott en *Vanity Fair* (1881).",
+     "credito": "Wikimedia Commons"
+    },
+    "fuente": {
+     "nombre": "Wikipedia: Charles Boycott",
+     "url": "https://en.wikipedia.org/wiki/Charles_Boycott"
+    },
+    "wiki": "Charles Cunningham Boycott",
+    "claves": [
+     {
+      "nombre": "Boicot",
+      "quien": "La palabra que nació de su apellido: negarse en grupo a tratar con alguien.",
+      "wiki": "Boicot"
+     },
+     {
+      "nombre": "Historia de Irlanda",
+      "quien": "El contexto: la lucha por la tierra contra los grandes propietarios a fines del siglo XIX.",
+      "wiki": "Historia de Irlanda"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Cuánto gastó el gobierno para salvar la cosecha de Boycott y cuánto valía?",
+     "respuesta": "Unas 10,000 libras, para una cosecha de unas 500."
+    },
+    "fecha": "2026-12-05"
+   },
    {
     "claves": [
      {
@@ -937,50 +967,43 @@
     },
     "titulo": "Una ley de emergencias de 1977 no alcanzaba para cobrar aranceles",
     "wiki": "Corte Suprema de los Estados Unidos"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Raphael Lemkin",
-      "quien": "Jurista polaco (1900–1959) que creó el término y empujó la convención de la ONU.",
-      "wiki": "Raphael Lemkin"
-     },
-     {
-      "nombre": "Genocidio",
-      "quien": "El delito que nombró: destruir total o parcialmente a un grupo nacional, étnico, racial o religioso.",
-      "wiki": "Genocidio"
-     },
-     {
-      "nombre": "Holocausto",
-      "quien": "El crimen nazi que motivó su trabajo; Lemkin perdió a gran parte de su familia.",
-      "wiki": "Holocausto"
-     }
-    ],
-    "dato": "Antes de 1944 el crimen de destruir a un pueblo no tenía nombre. Raphael Lemkin, abogado judío polaco, lo bautizó.",
-    "epoca": "1944",
-    "explicacion": "Lemkin la usó por escrito en 1944 en su libro *Axis Rule in Occupied Europe*, sobre la ocupación nazi. Unió el griego *genos* (pueblo, raza) con el latín *-cidio* (matar). El Museo del Holocausto de Estados Unidos dice que la acuñó en 1942 y la publicó en 1944.\n\nUn nombre preciso permite una ley precisa. Lemkin dedicó el resto de su vida a que el mundo lo convirtiera en delito. Lo logró en 1948, cuando la ONU adoptó la [[Convención contra el Genocidio|Tratado de 1948 que define el genocidio como delito internacional y obliga a los Estados a prevenirlo y castigarlo.]].",
-    "fecha": "2026-11-23",
-    "fuente": {
-     "nombre": "United States Holocaust Memorial Museum: What is genocide?",
-     "url": "https://www.ushmm.org/genocide-prevention/learn-about-genocide-and-other-mass-atrocities/what-is-genocide"
-    },
-    "imagen": {
-     "alt": "Fotografía en blanco y negro de un hombre de traje con gafas",
-     "credito": "Wikimedia Commons",
-     "pie": "Raphael Lemkin, el abogado que dio nombre al genocidio.",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Raphael_Lemkin,_Photograph_6_(cropped).jpg?width=900"
-    },
-    "materia": "Derecho y poder",
-    "pilar": "mundo",
-    "repaso": {
-     "pregunta": "¿Quién inventó la palabra «genocidio» y de qué raíces viene?",
-     "respuesta": "Raphael Lemkin, en un libro de 1944; une el griego genos (pueblo) y el latín -cidio (matar)."
-    },
-    "titulo": "La palabra «genocidio» la inventó un abogado en un libro de 1944",
-    "wiki": "Convención para la Prevención y la Sanción del Delito de Genocidio"
    }
   ],
   "Disciplina y hábitos": [
+   {
+    "materia": "Disciplina y hábitos",
+    "pilar": "caracter",
+    "epoca": "2004",
+    "titulo": "Murakami se levanta a las 4 y corre 10 km: la repetición es su método",
+    "dato": "Cuando escribe una novela, Haruki Murakami se levanta a las cuatro de la mañana, escribe cinco o seis horas y por la tarde corre 10 kilómetros o nada 1,500 metros. Se acuesta a las nueve.",
+    "explicacion": "Lo contó en 2004 a *The Paris Review*. Dijo que repite esa rutina todos los días, sin variación, y que «la repetición misma se vuelve lo importante»: una especie de [[hipnosis|Estado de atención concentrada; Murakami usa la palabra «mesmerismo» para describir el efecto de su rutina.]] que lo lleva a un estado mental más profundo.\n\nLa idea de fondo: para él, escribir una novela larga es una prueba de resistencia, como un maratón. El cuerpo en forma sostiene la mente durante meses. No es que la rutina sea mágica; es que elimina decisiones diarias y deja la energía para el trabajo.",
+    "fuente": {
+     "nombre": "Open Culture: Haruki Murakami's daily routine",
+     "url": "https://www.openculture.com/2021/07/haruki-murakamis-daily-routine-up-at-400-a-m-5-6-hours-of-writing-then-a-10k-run.html"
+    },
+    "profundizar": {
+     "titulo": "The Paris Review: The Runner Trying to Disappear",
+     "url": "https://www.theparisreview.org/blog/2021/08/03/redux-the-runner-trying-to-disappear/"
+    },
+    "wiki": "Haruki Murakami",
+    "claves": [
+     {
+      "nombre": "Haruki Murakami",
+      "quien": "Novelista japonés (1949), autor de *Tokio blues* y *Kafka en la orilla*; también maratonista.",
+      "wiki": "Haruki Murakami"
+     },
+     {
+      "nombre": "Maratón",
+      "quien": "Carrera de 42.195 km; Murakami compara escribir una novela con correr una.",
+      "wiki": "Maratón"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Qué dijo Murakami que se vuelve «lo importante» en su rutina?",
+     "respuesta": "La repetición misma."
+    },
+    "fecha": "2026-12-05"
+   },
    {
     "claves": [
      {
@@ -1080,57 +1103,10 @@
     },
     "titulo": "Los 60 granos de café de Beethoven los contó un falsificador",
     "wiki": "Anton Felix Schindler"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Malcolm Gladwell",
-      "quien": "Periodista canadiense que popularizó la «regla de las 10,000 horas» en 2008.",
-      "wiki": "Malcolm Gladwell"
-     },
-     {
-      "nombre": "The Beatles",
-      "quien": "El ejemplo famoso de Gladwell; sus horas en Hamburgo fueron muchas menos.",
-      "wiki": "The Beatles"
-     }
-    ],
-    "dato": "Los mejores violinistas del estudio de 1993 promediaban unas 10,000 horas de práctica a los 20 años. La mitad de ellos no llegaba a esa cifra.",
-    "epoca": "1993",
-    "explicacion": "Anders Ericsson estudió violinistas de una academia de música de Berlín. Malcolm Gladwell convirtió el resultado en una regla en su libro *Fuera de serie*. Ericsson respondió en 2016: el número «era solo un promedio», no tiene nada de mágico, y a los 18 años los mejores llevaban unas 7,400 horas. Gladwell, dice, afirmó por error que todos habían llegado a 10,000.\n\nLo importante era otra cosa: la [[práctica deliberada|Práctica con metas concretas, retroalimentación inmediata y ejercicios diseñados para mejorar puntos débiles.]]. No cualquier hora cuenta. Incluso los Beatles, el ejemplo de Gladwell, tocaron unas 1,100 horas en Hamburgo, según el historiador Mark Lewisohn, no 10,000.",
-    "fecha": "2026-11-23",
-    "fuente": {
-     "nombre": "Salon: Anders Ericsson, «Malcolm Gladwell got us wrong» (2016)",
-     "url": "https://www.salon.com/2016/04/10/malcolm_gladwell_got_us_wrong_our_research_was_key_to_the_10000_hour_rule_but_heres_what_got_oversimplified/"
-    },
-    "materia": "Disciplina y hábitos",
-    "pilar": "caracter",
-    "repaso": {
-     "pregunta": "¿Qué dijo Ericsson sobre la regla de las 10,000 horas?",
-     "respuesta": "Que era solo un promedio de los mejores violinistas a los 20 años, que la mitad no llegaba y que lo decisivo es la práctica deliberada, no las horas."
-    },
-    "titulo": "La «regla de las 10,000 horas» era un promedio, y su autor la desmintió",
-    "wiki": "Práctica deliberada"
    }
   ],
   "Economía y mercados": [
    {
-    "materia": "Economía y mercados",
-    "pilar": "patrimonio",
-    "epoca": "2025",
-    "titulo": "Estados Unidos dejó de fabricar el centavo porque costaba casi 4 centavos",
-    "dato": "El 12 de noviembre de 2025, la Casa de Moneda acuñó en Filadelfia el último centavo para circulación, tras 232 años. Fabricar cada uno costaba 3.69 centavos.",
-    "explicacion": "Hace una década costaba 1.42 centavos; los metales y la producción encarecieron la moneda hasta que valía menos que su propia fabricación. Es [[señoreaje|Ganancia del gobierno al emitir dinero: la diferencia entre su valor y su costo de producción.]] negativo: el Estado perdía dinero con cada centavo.\n\nLos cerca de 300,000 millones de centavos en circulación siguen siendo moneda legal, y los comercios redondean los pagos en efectivo. La lección: el dinero también es un producto, y cuando cuesta más que lo que vale, desaparece.",
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/US_One_Cent_Obv.png?width=900",
-     "alt": "Moneda de cobre con el perfil de Abraham Lincoln",
-     "pie": "El anverso del centavo de Estados Unidos, con Abraham Lincoln.",
-     "credito": "Wikimedia Commons"
-    },
-    "fuente": {
-     "nombre": "U.S. Mint (12 nov 2025)",
-     "url": "https://www.usmint.gov/news/press-releases/united-states-mint-hosts-historic-ceremonial-strike-for-final-production-of-the-circulating-one-cent-coin"
-    },
-    "wiki": "Moneda de 1 centavo de Estados Unidos",
     "claves": [
      {
       "nombre": "Señoreaje",
@@ -1143,11 +1119,28 @@
       "wiki": "Centavo Lincoln"
      }
     ],
+    "dato": "El 12 de noviembre de 2025, la Casa de Moneda acuñó en Filadelfia el último centavo para circulación, tras 232 años. Fabricar cada uno costaba 3.69 centavos.",
+    "epoca": "2025",
+    "explicacion": "Hace una década costaba 1.42 centavos; los metales y la producción encarecieron la moneda hasta que valía menos que su propia fabricación. Es [[señoreaje|Ganancia del gobierno al emitir dinero: la diferencia entre su valor y su costo de producción.]] negativo: el Estado perdía dinero con cada centavo.\n\nLos cerca de 300,000 millones de centavos en circulación siguen siendo moneda legal, y los comercios redondean los pagos en efectivo. La lección: el dinero también es un producto, y cuando cuesta más que lo que vale, desaparece.",
+    "fecha": "2026-12-04",
+    "fuente": {
+     "nombre": "U.S. Mint (12 nov 2025)",
+     "url": "https://www.usmint.gov/news/press-releases/united-states-mint-hosts-historic-ceremonial-strike-for-final-production-of-the-circulating-one-cent-coin"
+    },
+    "imagen": {
+     "alt": "Moneda de cobre con el perfil de Abraham Lincoln",
+     "credito": "Wikimedia Commons",
+     "pie": "El anverso del centavo de Estados Unidos, con Abraham Lincoln.",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/US_One_Cent_Obv.png?width=900"
+    },
+    "materia": "Economía y mercados",
+    "pilar": "patrimonio",
     "repaso": {
      "pregunta": "¿Cuánto costaba fabricar un centavo de dólar en 2025?",
      "respuesta": "3.69 centavos; por eso se dejó de acuñar en noviembre de 2025."
     },
-    "fecha": "2026-12-04"
+    "titulo": "Estados Unidos dejó de fabricar el centavo porque costaba casi 4 centavos",
+    "wiki": "Moneda de 1 centavo de Estados Unidos"
    },
    {
     "claves": [
@@ -1247,6 +1240,42 @@
    }
   ],
   "El cosmos": [
+   {
+    "materia": "El cosmos",
+    "pilar": "futuro",
+    "epoca": "2026",
+    "titulo": "BepiColombo llegó a Mercurio en una órbita que nadie planeó",
+    "dato": "El 21 de noviembre de 2026, tras despegar en octubre de 2018, la sonda europeo-japonesa BepiColombo quedó en órbita de Mercurio. Una falla de software cortó antes de tiempo su encendido, y ahora da una vuelta cada 75 horas en lugar de 58.",
+    "explicacion": "Llegar a Mercurio es más difícil que llegar a Júpiter en un sentido: hay que frenar contra la gravedad del Sol, que acelera todo lo que cae hacia él. Por eso el viaje tomó ocho años y varios sobrevuelos para frenar. La ESA dice que fue la primera vez que se usó una «captura de estabilidad débil» para entrar en órbita de otro planeta.\n\nLa buena noticia: la órbita imprevista es estable y no requiere encendidos extra. Las dos sondas, la europea MPO y la japonesa Mio, se separan el 9 y 10 de diciembre. La ciencia empieza en abril de 2027.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/BepiColombo_stack.jpg?width=900",
+     "alt": "La sonda BepiColombo armada en sus módulos apilados",
+     "pie": "BepiColombo, con sus módulos apilados antes del lanzamiento.",
+     "credito": "Wikimedia Commons"
+    },
+    "fuente": {
+     "nombre": "ESA: Latest updates, BepiColombo's arrival at Mercury",
+     "url": "https://www.esa.int/Science_Exploration/Space_Science/BepiColombo/Latest_updates_BepiColombo_s_arrival_at_Mercury"
+    },
+    "wiki": "Mercurio (planeta)",
+    "claves": [
+     {
+      "nombre": "Agencia Espacial Europea",
+      "quien": "La ESA, socia de la misión con Japón.",
+      "wiki": "Agencia Espacial Europea"
+     },
+     {
+      "nombre": "Mercurio",
+      "quien": "El planeta más cercano al Sol y el menos explorado de los rocosos.",
+      "wiki": "Mercurio (planeta)"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Por qué es tan difícil llegar a Mercurio?",
+     "respuesta": "Porque hay que frenar contra la gravedad del Sol, que acelera a la nave."
+    },
+    "fecha": "2026-12-05"
+   },
    {
     "claves": [
      {
@@ -1348,57 +1377,10 @@
     },
     "titulo": "En abril de 2026, cuatro personas viajaron más lejos que nadie",
     "wiki": "Artemis II"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Europa (satélite)",
-      "quien": "Luna de Júpiter descubierta por Galileo en 1610; probable océano bajo su corteza de hielo.",
-      "wiki": "Europa (satélite)"
-     },
-     {
-      "nombre": "Júpiter",
-      "quien": "El planeta más grande del sistema solar, con decenas de lunas.",
-      "wiki": "Júpiter (planeta)"
-     }
-    ],
-    "dato": "Con sus paneles abiertos, Europa Clipper mide más de 30.5 metros de punta a punta: más que una cancha de basquetbol.",
-    "epoca": "2030",
-    "explicacion": "Su destino es Europa, una luna de Júpiter que esconde un océano bajo el hielo. Está unas cinco veces más lejos del Sol que la Tierra, así que llega poca luz. Por eso cada panel solar mide 14.2 metros de largo y 4.1 de alto: los más grandes que la NASA ha hecho para una misión planetaria.\n\nLa nave despegó en octubre de 2024 y llegará a Júpiter en 2030. No aterrizará: hará decenas de sobrevuelos para medir el hielo y el océano. La pregunta de fondo es si allí hay condiciones para la vida.",
-    "fecha": "2026-11-23",
-    "fuente": {
-     "nombre": "NASA JPL: NASA's Europa Clipper gets set of super-size solar arrays (27 ago 2024)",
-     "url": "https://www.jpl.nasa.gov/news/nasas-europa-clipper-gets-set-of-super-size-solar-arrays/"
-    },
-    "imagen": {
-     "alt": "Técnicos con trajes blancos junto a un enorme panel solar de una nave espacial en una sala limpia",
-     "credito": "Wikimedia Commons",
-     "pie": "Instalación de los paneles solares de Europa Clipper en el Centro Espacial Kennedy, agosto de 2024.",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Europa_Clipper_Solar_Array_Alignment,_Installation_and_Integrati_(KSC-20240807-PH-KLS01_0043).jpg?width=900"
-    },
-    "materia": "El cosmos",
-    "pilar": "futuro",
-    "repaso": {
-     "pregunta": "¿Por qué Europa Clipper necesita paneles solares tan grandes?",
-     "respuesta": "Porque Europa está unas cinco veces más lejos del Sol que la Tierra y llega muy poca luz; cada panel mide 14.2 m de largo."
-    },
-    "titulo": "La nave más grande que la NASA ha mandado a otro planeta llega a Júpiter en 2030",
-    "wiki": "Europa Clipper"
    }
   ],
   "Etiqueta y protocolo": [
    {
-    "materia": "Etiqueta y protocolo",
-    "pilar": "gusto",
-    "epoca": "Hoy",
-    "titulo": "En Rusia, un ramo con número par de flores es para un funeral",
-    "dato": "En Rusia y en buena parte de Europa del Este, las flores para una persona viva se regalan en número impar. Los ramos pares se llevan a las tumbas.",
-    "explicacion": "Una guía del *Moscow Times* lo dice sin rodeos: nunca le des a una persona viva un número par de flores, porque simboliza la muerte y se reserva para funerales. El origen de la costumbre no está claro; se repite como superstición, pero la gente la respeta.\n\nPara alguien que viaja o negocia fuera, el dato es útil por lo que enseña: un regalo bien intencionado puede decir lo contrario de lo que quieres. Antes de regalar en otra cultura, pregunta qué significan el número, el color y la ocasión.",
-    "fuente": {
-     "nombre": "The Moscow Times: Giving flowers? Beware of some thorny issues",
-     "url": "https://www.themoscowtimes.com/archive/giving-flowers-beware-of-some-thorny-issues"
-    },
-    "wiki": "Cultura de Rusia",
     "claves": [
      {
       "nombre": "Superstición",
@@ -1411,11 +1393,22 @@
       "wiki": "Lenguaje de las flores"
      }
     ],
+    "dato": "En Rusia y en buena parte de Europa del Este, las flores para una persona viva se regalan en número impar. Los ramos pares se llevan a las tumbas.",
+    "epoca": "Hoy",
+    "explicacion": "Una guía del *Moscow Times* lo dice sin rodeos: nunca le des a una persona viva un número par de flores, porque simboliza la muerte y se reserva para funerales. El origen de la costumbre no está claro; se repite como superstición, pero la gente la respeta.\n\nPara alguien que viaja o negocia fuera, el dato es útil por lo que enseña: un regalo bien intencionado puede decir lo contrario de lo que quieres. Antes de regalar en otra cultura, pregunta qué significan el número, el color y la ocasión.",
+    "fecha": "2026-12-04",
+    "fuente": {
+     "nombre": "The Moscow Times: Giving flowers? Beware of some thorny issues",
+     "url": "https://www.themoscowtimes.com/archive/giving-flowers-beware-of-some-thorny-issues"
+    },
+    "materia": "Etiqueta y protocolo",
+    "pilar": "gusto",
     "repaso": {
      "pregunta": "En Rusia, ¿cuándo se regala un número par de flores?",
      "respuesta": "Solo en funerales; a una persona viva se le da un número impar."
     },
-    "fecha": "2026-12-04"
+    "titulo": "En Rusia, un ramo con número par de flores es para un funeral",
+    "wiki": "Cultura de Rusia"
    },
    {
     "claves": [
@@ -1656,6 +1649,40 @@
   ],
   "Gastronomía, vino y destilados": [
    {
+    "materia": "Gastronomía, vino y destilados",
+    "pilar": "gusto",
+    "epoca": "1924",
+    "titulo": "La ensalada César nació en Tijuana, no en Roma",
+    "dato": "La ensalada César no se llama así por Julio César. Nació en el restaurante de Caesar Cardini, un inmigrante italiano en la avenida Revolución de Tijuana, en los años de la Ley Seca.",
+    "explicacion": "En los años veinte, los estadounidenses cruzaban a Tijuana para beber legalmente. Según la historia más contada, un 4 de julio de 1924 el restaurante se quedó sin comida y alguien, quizá Cardini o su hermano, improvisó con lechuga, aceite de oliva, parmesano, huevo y salsa inglesa. La fecha descansa en esa anécdota, no en un documento.\n\nLas anchoas, que hoy casi todos asocian con la César, se atribuyen a la variante de su hermano Alex. La receta original usaba salsa inglesa. En los sesenta, Julia Child la llamó una sensación «de costa a costa». El restaurante sigue abierto en Tijuana.",
+    "fuente": {
+     "nombre": "NPR (2024): The Caesar salad turns 100",
+     "url": "https://npr.org/2024/07/03/nx-s1-4993520/caesar-salad-100-years"
+    },
+    "profundizar": {
+     "titulo": "National Geographic: The story behind Caesar salad",
+     "url": "https://www.nationalgeographic.com/travel/article/story-behind-caesar-salad"
+    },
+    "wiki": "Ensalada César",
+    "claves": [
+     {
+      "nombre": "Tijuana",
+      "quien": "La ciudad fronteriza de Baja California donde nació la receta.",
+      "wiki": "Tijuana"
+     },
+     {
+      "nombre": "Ley seca en Estados Unidos",
+      "quien": "La prohibición del alcohol (1920–1933) que llevó turistas a Tijuana.",
+      "wiki": "Ley seca"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Qué ingrediente de la ensalada César original fue reemplazado después por anchoas?",
+     "respuesta": "La salsa inglesa (Worcestershire)."
+    },
+    "fecha": "2026-12-05"
+   },
+   {
     "claves": [
      {
       "nombre": "Gastronomía de México",
@@ -1760,42 +1787,6 @@
     },
     "titulo": "La vainilla mexicana conquistó el mundo gracias a un niño de 12 años",
     "wiki": "Vanilla planifolia"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Gruyer",
-      "quien": "Uno de los quesos suizos clásicos de la fondue.",
-      "wiki": "Gruyer"
-     },
-     {
-      "nombre": "Raclette",
-      "quien": "El otro gran plato suizo de queso fundido.",
-      "wiki": "Raclette (comida)"
-     }
-    ],
-    "dato": "La Unión Suiza del Queso, fundada en 1914 y disuelta en 1999, hizo de la fondue el «plato nacional» con campañas de mercadotecnia.",
-    "epoca": "Siglo XX",
-    "explicacion": "La fondue existía en algunas regiones alpinas, pero no era el símbolo del país. La Unión, que controlaba la producción y los precios del queso suizo, necesitaba vender más. Entre guerras y en la posguerra promovió la fondue como plato de todos. Uno de sus lemas fue «FIGUGEGL»: *Fondue isch guet und git e gueti Luune*, «la fondue es buena y pone de buen humor».\n\nSwissinfo lo resume así: se volvió plato nacional «como resultado de una campaña de mercadotecnia». La tradición no siempre nace sola: a veces la fabrica alguien con un excedente de queso. Pasa también con otros alimentos «de siempre».",
-    "fecha": "2026-11-23",
-    "fuente": {
-     "nombre": "Swissinfo: How fondue and «cheese fever» conquered the world",
-     "url": "https://www.swissinfo.ch/eng/business/how-fondue-and-cheese-fever-conquered-the-world/47601148"
-    },
-    "imagen": {
-     "alt": "Olla de fondue con queso fundido y trozos de pan pinchados en tenedores largos",
-     "credito": "Wikimedia Commons",
-     "pie": "Fondue de queso: tradición alpina convertida en símbolo nacional.",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Swiss_fondue.jpg?width=900"
-    },
-    "materia": "Gastronomía, vino y destilados",
-    "pilar": "gusto",
-    "repaso": {
-     "pregunta": "¿Quién convirtió la fondue en plato nacional suizo?",
-     "respuesta": "La Unión Suiza del Queso (1914–1999), con campañas de mercadotecnia como el lema FIGUGEGL."
-    },
-    "titulo": "La fondue se volvió plato nacional suizo gracias a un cártel del queso",
-    "wiki": "Gastronomía de Suiza"
    }
   ],
   "Historia y geopolítica": [
@@ -2227,17 +2218,6 @@
   ],
   "Liderazgo e influencia": [
    {
-    "materia": "Liderazgo e influencia",
-    "pilar": "caracter",
-    "epoca": "2015",
-    "titulo": "Google buscó al equipo perfecto y encontró que importa más el cómo que el quién",
-    "dato": "Google estudió más de 180 equipos durante dos años. Lo que más pesaba no era juntar a los más brillantes, sino la seguridad psicológica: poder arriesgarse sin miedo a ser juzgado.",
-    "explicacion": "El proyecto, llamado Aristóteles, arrancó en 2013. Esperaban encontrar la mezcla ideal de perfiles. No la hubo. Su conclusión: quién está en el equipo importa menos que cómo interactúan, cómo organizan el trabajo y cómo ven sus aportes.\n\nLa [[seguridad psicológica|Creencia compartida de que en un grupo se puede preguntar, admitir errores o proponer sin castigo social.]] resultó, por mucho, la dinámica más importante. Para un líder, el dato es práctico: cómo reacciona la primera vez que alguien trae una mala noticia define si volverá a traerla.",
-    "fuente": {
-     "nombre": "Foro Económico Mundial: Google's surprising discovery about effective teams (2015)",
-     "url": "https://www.weforum.org/stories/2015/12/googles-surprising-discovery-about-effective-teams"
-    },
-    "wiki": "Trabajo en equipo",
     "claves": [
      {
       "nombre": "Google",
@@ -2250,11 +2230,22 @@
       "wiki": "Dinámica de grupo"
      }
     ],
+    "dato": "Google estudió más de 180 equipos durante dos años. Lo que más pesaba no era juntar a los más brillantes, sino la seguridad psicológica: poder arriesgarse sin miedo a ser juzgado.",
+    "epoca": "2015",
+    "explicacion": "El proyecto, llamado Aristóteles, arrancó en 2013. Esperaban encontrar la mezcla ideal de perfiles. No la hubo. Su conclusión: quién está en el equipo importa menos que cómo interactúan, cómo organizan el trabajo y cómo ven sus aportes.\n\nLa [[seguridad psicológica|Creencia compartida de que en un grupo se puede preguntar, admitir errores o proponer sin castigo social.]] resultó, por mucho, la dinámica más importante. Para un líder, el dato es práctico: cómo reacciona la primera vez que alguien trae una mala noticia define si volverá a traerla.",
+    "fecha": "2026-12-04",
+    "fuente": {
+     "nombre": "Foro Económico Mundial: Google's surprising discovery about effective teams (2015)",
+     "url": "https://www.weforum.org/stories/2015/12/googles-surprising-discovery-about-effective-teams"
+    },
+    "materia": "Liderazgo e influencia",
+    "pilar": "caracter",
     "repaso": {
      "pregunta": "¿Qué dinámica encontró Google como la más importante en sus equipos?",
      "respuesta": "La seguridad psicológica: poder arriesgarse sin miedo a ser juzgado."
     },
-    "fecha": "2026-12-04"
+    "titulo": "Google buscó al equipo perfecto y encontró que importa más el cómo que el quién",
+    "wiki": "Trabajo en equipo"
    },
    {
     "claves": [
@@ -2515,6 +2506,36 @@
   ],
   "Mente y decisiones": [
    {
+    "materia": "Mente y decisiones",
+    "pilar": "mente",
+    "epoca": "1984–2015",
+    "titulo": "El chimpancé con dardos no ganó: los «zorros» sí predicen mejor",
+    "dato": "Philip Tetlock comparó durante décadas los pronósticos de expertos con un chimpancé lanzando dardos. Muchos expertos no lo superaron, pero un tipo de pensador sí.",
+    "explicacion": "Tetlock empezó en 1984. Su chimpancé era una metáfora del puro azar. La frase se volvió «los expertos no sirven», y él la corrige: hay límites, pero no todos fallan igual. Los «zorros», que saben un poco de muchas cosas y cambian de opinión con datos, superaron a los «erizos», que lo explican todo con una gran idea.\n\nEntre 2011 y 2015 su equipo compitió en un torneo de pronósticos del gobierno de Estados Unidos. Sus mejores participantes, el 2% más acertado, superaron a analistas que tenían información clasificada. Un límite: más allá de unos diez años, casi nadie predice mejor que el azar.",
+    "fuente": {
+     "nombre": "Knowledge at Wharton (2015): Why an open mind is key to making better predictions",
+     "url": "https://knowledge.wharton.upenn.edu/article/why-an-open-mind-is-key-to-making-better-predictions/"
+    },
+    "wiki": "Superforecasting: El arte y ciencia de la predicción",
+    "claves": [
+     {
+      "nombre": "Superforecasting",
+      "quien": "Libro de Tetlock y Dan Gardner (2015) sobre quienes predicen mejor y por qué.",
+      "wiki": "Superforecasting: El arte y ciencia de la predicción"
+     },
+     {
+      "nombre": "Sesgo de confirmación",
+      "quien": "Tendencia a buscar solo lo que confirma lo que ya crees; el defecto típico del «erizo».",
+      "wiki": "Sesgo de confirmación"
+     }
+    ],
+    "repaso": {
+     "pregunta": "Según Tetlock, ¿qué tipo de pensador predice mejor?",
+     "respuesta": "El «zorro»: sabe de muchas cosas y ajusta su opinión con datos."
+    },
+    "fecha": "2026-12-05"
+   },
+   {
     "claves": [
      {
       "nombre": "Psicología de la Gestalt",
@@ -2613,42 +2634,6 @@
     },
     "titulo": "Con 23 personas en una sala, ya es probable que dos cumplan años el mismo día",
     "wiki": "Paradoja del cumpleaños"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Abraham Wald",
-      "quien": "Matemático nacido en 1902 en Cluj; pionero del análisis secuencial. Murió en 1950 en un accidente aéreo en la India.",
-      "wiki": "Abraham Wald"
-     },
-     {
-      "nombre": "Segunda Guerra Mundial",
-      "quien": "El contexto: los estadísticos ayudaron a decidir cómo proteger aviones y convoyes.",
-      "wiki": "Segunda Guerra Mundial"
-     }
-    ],
-    "dato": "La historia dice que un matemático salvó bombarderos blindando donde no había balas. Puede ser cierta, pero el dibujo que circula es moderno y casi todo el relato es una reconstrucción.",
-    "epoca": "1943",
-    "explicacion": "Abraham Wald trabajó desde 1942 en el Grupo de Investigación Estadística de la Universidad de Columbia. Sus memorias de 1943 calculaban la probabilidad de que un avión sobreviviera según dónde lo impactaban. La idea es real: los aviones que regresan no muestran los golpes que derribaron a los que no volvieron. Eso es el [[sesgo del superviviente|Error de sacar conclusiones solo de los casos que sobrevivieron a un filtro, ignorando a los que no.]].\n\nPero la American Mathematical Society revisó los documentos: no aparece la frase sobre los motores ni los diagramas de aviones con puntos rojos. La historia «bien podría ser cierta», dice, pero es una reconstrucción plausible. La lección sirve doble: también las anécdotas sobre sesgos sobreviven por ser buenas, no por estar probadas.",
-    "fecha": "2026-11-23",
-    "fuente": {
-     "nombre": "American Mathematical Society: The Legend of Abraham Wald (2016)",
-     "url": "https://www.ams.org/samplings/feature-column/fc-2016-06"
-    },
-    "imagen": {
-     "alt": "Silueta de un avión de la Segunda Guerra Mundial cubierta de puntos rojos en alas y cola",
-     "credito": "Wikimedia Commons",
-     "pie": "La ilustración moderna que suele acompañar la historia de Wald; no viene de sus documentos.",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Survivorship-bias.png?width=900"
-    },
-    "materia": "Mente y decisiones",
-    "pilar": "mente",
-    "repaso": {
-     "pregunta": "¿Qué parte de la historia de Wald y los aviones está documentada?",
-     "respuesta": "Sus cálculos de 1943 sobre supervivencia según el impacto; el diagrama de puntos rojos y la frase de los motores no aparecen en sus documentos."
-    },
-    "titulo": "El famoso avión lleno de agujeros no lo dibujó Abraham Wald",
-    "wiki": "Sesgo del superviviente"
    }
   ],
   "Música": [
@@ -3056,6 +3041,36 @@
   ],
   "Productos digitales escalables": [
    {
+    "materia": "Productos digitales escalables",
+    "pilar": "patrimonio",
+    "epoca": "1994",
+    "titulo": "El primer banner de internet recibió 44% de clics, según quien lo vendió",
+    "dato": "El 27 de octubre de 1994, la revista HotWired publicó un anuncio de AT&T: «¿Alguna vez has hecho clic con tu ratón aquí? Lo harás». Su promotor recuerda que 44% de quienes lo vieron le dieron clic.",
+    "explicacion": "Ese día HotWired estrenó 14 anuncios de 468 × 60 píxeles, de marcas como Volvo, Club Med y AT&T. AT&T pagó 30,000 dólares por tres meses. El clic no llevaba a vender nada: abría una página con museos en línea. La novedad era tal que la gente daba clic por curiosidad.\n\nEl 44% es un recuerdo de un fundador de la agencia, contado a mano porque no existían servidores de anuncios: tómalo como dato atribuido, no como medición. Y no fue del todo «el primero»: Prodigy ya mostraba anuncios parecidos. Lo que sí deja: la atención es escasa y se gasta. Lo nuevo atrae; lo repetido se vuelve invisible.",
+    "fuente": {
+     "nombre": "Digiday (2013): How the banner ad was born",
+     "url": "https://digiday.com/marketing/how-the-banner-ad-was-born"
+    },
+    "wiki": "Banner",
+    "claves": [
+     {
+      "nombre": "Publicidad en internet",
+      "quien": "El negocio que nació con estos anuncios y hoy financia buena parte de la web.",
+      "wiki": "Publicidad en Internet"
+     },
+     {
+      "nombre": "AT&T",
+      "quien": "La telefónica estadounidense que compró el anuncio.",
+      "wiki": "AT&T"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿A dónde llevaba el clic del primer banner de AT&T?",
+     "respuesta": "A una página con museos en línea, no a vender un producto."
+    },
+    "fecha": "2026-12-05"
+   },
+   {
     "claves": [
      {
       "nombre": "Sting",
@@ -3148,41 +3163,6 @@
     },
     "titulo": "Flappy Bird dejaba miles de dólares al día y su creador lo borró",
     "wiki": "Clon de videojuego"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Proyecto Gutenberg",
-      "quien": "La biblioteca digital de libros de dominio público que nació del texto de Hart.",
-      "wiki": "Proyecto Gutenberg"
-     },
-     {
-      "nombre": "Declaración de Independencia de los Estados Unidos",
-      "quien": "El documento de 1776 que Hart eligió como primer libro electrónico.",
-      "wiki": "Declaración de Independencia de los Estados Unidos"
-     },
-     {
-      "nombre": "Libro electrónico",
-      "quien": "El formato que Hart inventó casi por accidente, décadas antes de los lectores digitales.",
-      "wiki": "Libro electrónico"
-     }
-    ],
-    "dato": "El 4 de julio de 1971, un estudiante de la Universidad de Illinois tecleó la Declaración de Independencia de Estados Unidos en una computadora y la puso al alcance de otros usuarios. Fue el primer libro electrónico.",
-    "epoca": "1971",
-    "explicacion": "Michael Hart tenía acceso a una computadora central Xerox Sigma V. Pensó que lo más valioso que podía hacer con ella era guardar textos que cualquiera pudiera copiar. Escribió todo en mayúsculas y lo compartió por la red ARPANET, antecesora de internet.\n\nDespués agregó la Biblia, obras de Shakespeare y *Alicia en el país de las maravillas*. Así nació el Proyecto Gutenberg, que hoy ofrece decenas de miles de libros de dominio público. Hart descubrió la economía de los productos digitales: una copia más no cuesta nada, así que el valor está en que exista la primera.",
-    "fecha": "2026-11-18",
-    "fuente": {
-     "nombre": "Guinness World Records: First ebook",
-     "url": "https://www.guinnessworldrecords.com/world-records/684329-first-ebook"
-    },
-    "materia": "Productos digitales escalables",
-    "pilar": "patrimonio",
-    "repaso": {
-     "pregunta": "¿Cuál fue el primer libro electrónico y quién lo hizo?",
-     "respuesta": "La Declaración de Independencia de Estados Unidos, tecleada por Michael Hart el 4 de julio de 1971. Fue el origen del Proyecto Gutenberg."
-    },
-    "titulo": "El primer libro electrónico fue la Declaración de Independencia",
-    "wiki": "Michael Hart (filántropo)"
    }
   ],
   "Relaciones y vida social": [
@@ -3459,17 +3439,6 @@
   ],
   "Retórica y oratoria": [
    {
-    "materia": "Retórica y oratoria",
-    "pilar": "mente",
-    "epoca": "1967",
-    "titulo": "«El 93% de la comunicación no son palabras» es un mal uso de un estudio",
-    "dato": "La famosa regla 7-38-55 (7% palabras, 38% tono, 55% cara) viene de dos estudios de 1967. Su autor, Albert Mehrabian, advierte que no aplica a la comunicación en general.",
-    "explicacion": "Mehrabian estudió algo muy concreto: cómo juzgamos si alguien nos tiene simpatía cuando escuchamos palabras sueltas, como «querido» o «terrible», dichas con un tono que las contradice. En ese caso, el tono y la cara pesaron más que la palabra.\n\nÉl mismo aclara que, a menos que alguien hable de sus sentimientos o actitudes, esas ecuaciones no sirven. En un discurso, una junta o una negociación, el contenido sí importa, y mucho. Lo que sí deja el estudio: si tu tono contradice tus palabras, la gente le cree al tono.",
-    "fuente": {
-     "nombre": "ChangingMinds: Mehrabian's communication research",
-     "url": "https://www.changingminds.org/explanations/behaviors/body_language/mehrabian.htm"
-    },
-    "wiki": "Comunicación no verbal",
     "claves": [
      {
       "nombre": "Albert Mehrabian",
@@ -3482,11 +3451,22 @@
       "wiki": "Paralenguaje"
      }
     ],
+    "dato": "La famosa regla 7-38-55 (7% palabras, 38% tono, 55% cara) viene de dos estudios de 1967. Su autor, Albert Mehrabian, advierte que no aplica a la comunicación en general.",
+    "epoca": "1967",
+    "explicacion": "Mehrabian estudió algo muy concreto: cómo juzgamos si alguien nos tiene simpatía cuando escuchamos palabras sueltas, como «querido» o «terrible», dichas con un tono que las contradice. En ese caso, el tono y la cara pesaron más que la palabra.\n\nÉl mismo aclara que, a menos que alguien hable de sus sentimientos o actitudes, esas ecuaciones no sirven. En un discurso, una junta o una negociación, el contenido sí importa, y mucho. Lo que sí deja el estudio: si tu tono contradice tus palabras, la gente le cree al tono.",
+    "fecha": "2026-12-04",
+    "fuente": {
+     "nombre": "ChangingMinds: Mehrabian's communication research",
+     "url": "https://www.changingminds.org/explanations/behaviors/body_language/mehrabian.htm"
+    },
+    "materia": "Retórica y oratoria",
+    "pilar": "mente",
     "repaso": {
      "pregunta": "¿Cuándo aplica, según Mehrabian, su regla 7-38-55?",
      "respuesta": "Solo cuando alguien habla de sentimientos o actitudes y su tono contradice sus palabras."
     },
-    "fecha": "2026-12-04"
+    "titulo": "«El 93% de la comunicación no son palabras» es un mal uso de un estudio",
+    "wiki": "Comunicación no verbal"
    },
    {
     "claves": [
@@ -3593,23 +3573,6 @@
   ],
   "Salud y longevidad": [
    {
-    "materia": "Salud y longevidad",
-    "pilar": "cuerpo",
-    "epoca": "1667",
-    "titulo": "La primera transfusión a un humano usó sangre de oveja",
-    "dato": "En 1667, el médico francés Jean-Baptiste Denys pasó sangre de oveja a un muchacho de 15 años. Sobrevivió, quizá porque recibió muy poca.",
-    "explicacion": "Denys repitió el experimento con sangre de ternero en Antoine Mauroy, un hombre con un trastorno mental. Mauroy murió. La historiadora Holly Tucker sostiene que lo envenenaron con arsénico cirujanos rivales. Denys fue absuelto, pero un tribunal francés prohibió las transfusiones de todos modos.\n\nLa técnica quedó dormida más de un siglo. Faltaba entender por qué la sangre de otro podía matar: en 1901, Karl Landsteiner describió los grupos sanguíneos. Una idea correcta puede fracasar si llega antes que el conocimiento que la hace segura.",
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Baptiste-Denys.jpg?width=900",
-     "alt": "Retrato antiguo de un hombre con peluca larga",
-     "pie": "Jean-Baptiste Denys, médico francés del siglo XVII.",
-     "credito": "Wikimedia Commons"
-    },
-    "fuente": {
-     "nombre": "Smithsonian: 350 years ago, a doctor performed the first human blood transfusion",
-     "url": "https://www.smithsonianmag.com/smart-news/350-years-ago-doctor-performed-first-human-blood-transfusion-sheep-was-involved-180963631/"
-    },
-    "wiki": "Transfusión de sangre",
     "claves": [
      {
       "nombre": "Karl Landsteiner",
@@ -3622,11 +3585,28 @@
       "wiki": "Grupo sanguíneo"
      }
     ],
+    "dato": "En 1667, el médico francés Jean-Baptiste Denys pasó sangre de oveja a un muchacho de 15 años. Sobrevivió, quizá porque recibió muy poca.",
+    "epoca": "1667",
+    "explicacion": "Denys repitió el experimento con sangre de ternero en Antoine Mauroy, un hombre con un trastorno mental. Mauroy murió. La historiadora Holly Tucker sostiene que lo envenenaron con arsénico cirujanos rivales. Denys fue absuelto, pero un tribunal francés prohibió las transfusiones de todos modos.\n\nLa técnica quedó dormida más de un siglo. Faltaba entender por qué la sangre de otro podía matar: en 1901, Karl Landsteiner describió los grupos sanguíneos. Una idea correcta puede fracasar si llega antes que el conocimiento que la hace segura.",
+    "fecha": "2026-12-04",
+    "fuente": {
+     "nombre": "Smithsonian: 350 years ago, a doctor performed the first human blood transfusion",
+     "url": "https://www.smithsonianmag.com/smart-news/350-years-ago-doctor-performed-first-human-blood-transfusion-sheep-was-involved-180963631/"
+    },
+    "imagen": {
+     "alt": "Retrato antiguo de un hombre con peluca larga",
+     "credito": "Wikimedia Commons",
+     "pie": "Jean-Baptiste Denys, médico francés del siglo XVII.",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Baptiste-Denys.jpg?width=900"
+    },
+    "materia": "Salud y longevidad",
+    "pilar": "cuerpo",
     "repaso": {
      "pregunta": "¿De qué animal fue la sangre de la primera transfusión a un humano, en 1667?",
      "respuesta": "De oveja; la hizo Jean-Baptiste Denys a un muchacho de 15 años."
     },
-    "fecha": "2026-12-04"
+    "titulo": "La primera transfusión a un humano usó sangre de oveja",
+    "wiki": "Transfusión de sangre"
    },
    {
     "claves": [

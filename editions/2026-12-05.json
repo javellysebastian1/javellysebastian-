@@ -1,0 +1,840 @@
+{
+ "schemaVersion": 6,
+ "id": "auxo-2026-12-05",
+ "numero": 44,
+ "fecha": "2026-12-05",
+ "disponibleDesde": "2026-12-05T08:00:00-06:00",
+ "titulo": "1961: Milgram y la obediencia a la autoridad",
+ "temporada": {
+  "id": "t09",
+  "numero": 9,
+  "titulo": "Cómo te manipulan",
+  "episodio": 3,
+  "totalEpisodios": 6
+ },
+ "portada": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Milgram_Experiment_advertising.png?width=900",
+  "alt": "Anuncio de periódico de 1961 que pide voluntarios para un estudio de memoria en Yale",
+  "pie": "El anuncio con el que Milgram reclutó voluntarios en New Haven.",
+  "credito": "Wikimedia Commons"
+ },
+ "calentamiento": [
+  {
+   "origen": "Edición #43",
+   "pregunta": "Según la encuesta de Hooper de 1938, ¿cuántos hogares oían *La guerra de los mundos*?",
+   "respuesta": "Cerca de 2%, y nadie dijo que oía un noticiero."
+  },
+  {
+   "origen": "Edición #43",
+   "pregunta": "¿Desde dónde se ve bien la calavera de *Los embajadores* de Holbein?",
+   "respuesta": "Desde abajo y a la derecha del cuadro, muy cerca: está pintada en anamorfosis."
+  },
+  {
+   "origen": "Edición #42",
+   "pregunta": "¿Qué significa «sofisma»?",
+   "respuesta": "Un argumento falso con apariencia de verdadero, hecho para engañar."
+  }
+ ],
+ "noticias": [
+  {
+   "id": "n1",
+   "ambito": "jalisco",
+   "ambitoTexto": "Guadalajara",
+   "fecha": "2026-12-04",
+   "historiaEnCurso": {
+    "id": "agua-gdl",
+    "titulo": "Crisis del agua en Guadalajara",
+    "capitulo": 23,
+    "dondeIbamos": "Lemus garantizó que desde el 15 de diciembre empezaría la reducción de tandeos, y el SIAPA amplió el descuento de 80% a 678 colonias."
+   },
+   "titular": "Renuncia Alberto Esquer, jefe de Gabinete de Lemus; es el segundo relevo tras la crisis del agua",
+   "quePaso": "El 4 de diciembre, el gobierno de Jalisco informó que Alberto Esquer Gutiérrez deja la Jefatura de Gabinete. La renuncia surte efecto el 1 de enero de 2027. Mientras tanto, Fernando Martínez Guerrero queda como encargado del despacho.\n\nEl comunicado oficial dice que Esquer se dedicará a tareas de coordinación política y no lo liga a la crisis del agua. Lemus le agradeció «sus dos años de trabajo».",
+   "aMiQue": "Hecho: la crisis del agua ya costó dos piezas del primer círculo: el secretario general de Gobierno salió el 25 de octubre y ahora el jefe de Gabinete.\n\nInterpretación: con unos 15 funcionarios que, según Lemus, saldrán entre diciembre y enero rumbo a la elección de 2027, el gobierno estatal entra en un periodo de relevos. Para un negocio que depende de trámites o del calendario de tandeos, conviene confirmar fechas por escrito y no dar por hechas promesas verbales.",
+   "contexto": "Esquer coordinó la respuesta oficial a la protesta del 11 de octubre frente a Casa Jalisco, donde se usó agua a presión y gas lacrimógeno, con 39 detenidos. La CNDH investiga posible uso excesivo de la fuerza. La Silla Rota reporta que información preliminar liga esa protesta con su salida; el gobierno no lo confirma.",
+   "queVigilar": "Si el 15 de diciembre empieza de verdad la reducción de tandeos con calendario por colonia, y quién queda al frente del Gabinete en enero.",
+   "fuentes": [
+    {
+     "nombre": "La Silla Rota (4 dic 2026)",
+     "url": "https://lasillarota.com/estados/2026/12/4/renuncia-jefe-de-gabinete-de-lemus-tras-protestas-por-agua-en-jalisco-540401.html"
+    },
+    {
+     "nombre": "Siker (4 dic 2026)",
+     "url": "https://siker.com.mx/jalisco/renuncia-alberto-esquer-a-la-jefatura-de-gabinete-de-jalisco-segundo-relevo-tras-crisis-del-agua/"
+    }
+   ]
+  },
+  {
+   "id": "n2",
+   "ambito": "mexico",
+   "ambitoTexto": "México",
+   "fecha": "2026-12-04",
+   "titular": "El peso cae a 19.75 por dólar, su nivel más débil desde abril del año pasado",
+   "quePaso": "El viernes 4 de diciembre, el peso cotizaba en 19.7544 por dólar a media mañana, con una baja de 0.45%. Fue su segunda jornada seguida de pérdidas. Excélsior reporta que es su nivel más débil desde abril del año pasado.\n\nEn ventanilla, BBVA México vendía el dólar en 20.05 pesos y Banamex en 20.25.",
+   "aMiQue": "Hecho: con el dólar arriba de 20 pesos en los bancos, todo lo que se compra en dólares cuesta más: latas, botellas, ingredientes importados, publicidad en plataformas extranjeras.\n\nInterpretación: para una marca premium que importa insumos, es buen momento para revisar márgenes y fechas de pago a proveedores. Un movimiento de dos días no es tendencia; conviene ver cómo cierra el mes antes de cambiar precios.",
+   "contexto": "El mismo día, un reporte mostró que la economía de Estados Unidos perdió empleos en noviembre, algo que no se esperaba. En México, el INEGI informó que la inversión fija bruta creció 7.9% anual en septiembre.",
+   "queVigilar": "Si el peso se mantiene cerca de 20 por dólar la próxima semana y qué hace el Banco de México en su última decisión del año.",
+   "fuentes": [
+    {
+     "nombre": "Excélsior (4 dic 2026)",
+     "url": "https://www.excelsior.com.mx/finanzas/precio-dolar-hoy-tipo-cambio-bancos-mexico-4-diciembre-2026"
+    }
+   ]
+  },
+  {
+   "id": "n3",
+   "ambito": "mundo",
+   "ambitoTexto": "Mundo",
+   "fecha": "2026-12-04",
+   "historiaEnCurso": {
+    "id": "golfo-petroleo",
+    "titulo": "Tensión en el Golfo y precio del petróleo",
+    "capitulo": 38,
+    "dondeIbamos": "El Brent había cerrado el jueves en 92.94 dólares, con producción récord en Estados Unidos y reportes no confirmados de petroleros dañados por minas."
+   },
+   "titular": "El petróleo va a su segunda semana a la baja: hay más oferta de la que se teme perder en Ormuz",
+   "quePaso": "El viernes 4 de diciembre, el Brent bajó y se movió entre 90.5 y 92 dólares por barril durante la jornada, rumbo a una caída semanal de más de 3%. Los inventarios comerciales de crudo en Estados Unidos subieron 3.3 millones de barriles, a 422.2 millones.\n\nLa Agencia Internacional de Energía dijo que la oferta mundial superó a la demanda por primera vez desde que empezó el conflicto. Aun así, por Ormuz pasan cerca de 9 millones de barriles diarios, apenas 52% de los 17.1 millones de antes de la guerra, según la firma Kpler.",
+   "aMiQue": "Hecho: el mercado hoy pesa más el exceso de oferta que el riesgo en el Golfo.\n\nInterpretación: si la tendencia sigue, la presión sobre combustibles y fletes se alivia poco a poco. Pero la ruta de Ormuz sigue a la mitad y cualquier ataque confirmado puede revertir la caída en un día. Para quien planea costos logísticos de 2027, conviene un escenario con petróleo a 90 y otro más alto.",
+   "contexto": "La Guardia Revolucionaria de Irán dijo que un petrolero chocó con una mina naval el jueves; no hay confirmación independiente. Una analista de Emirates NBD resumió: los choques en Ormuz «compiten con expectativas de oferta amplia en 2027».",
+   "queVigilar": "Los inventarios semanales de Estados Unidos y si algún ataque en Ormuz se confirma de forma independiente.",
+   "fuentes": [
+    {
+     "nombre": "The National (4 dic 2026)",
+     "url": "https://www.thenationalnews.com/business/energy/2026/12/04/oil-prices-edge-lower-as-rising-us-supply-offsets-hormuz-disruption/"
+    }
+   ]
+  }
+ ],
+ "historia": {
+  "tarjetas": [
+   {
+    "tipo": "adivina",
+    "gancho": "En 1961, un anuncio pedía voluntarios para un estudio sobre la memoria en Yale. No era sobre la memoria.",
+    "contexto": "New Haven, Connecticut, 1961. Un anuncio en el periódico ofrece 4.50 dólares por una hora de tu tiempo en un estudio sobre memoria y aprendizaje en la Universidad de Yale.\n\nLlegan hombres comunes de entre 20 y 50 años: carteros, maestros, vendedores, ingenieros, obreros. A cada uno le toca el papel de «maestro». Debe castigar con descargas eléctricas a un «alumno» cada vez que se equivoque, y subir el voltaje en cada error.\n\nLa máquina tiene 30 interruptores, de 15 en 15 voltios, de 15 a 450. Las etiquetas van de «descarga leve» a «Peligro: descarga severa». Los dos últimos solo dicen «XXX».",
+    "pregunta": "De los primeros 40 hombres, ¿cuántos llegaron al último interruptor, el de 450 voltios?",
+    "opciones": [
+     "Casi ninguno: todos se negaron antes de los 150 voltios",
+     "Unos 4 de 40, los más agresivos",
+     "26 de 40"
+    ]
+   },
+   {
+    "tipo": "historia",
+    "titulo": "Un laboratorio, una bata gris y cuatro frases",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Milgram_experiment_v2.svg?width=900",
+     "alt": "Diagrama del experimento: el experimentador y el maestro en una sala, el alumno en otra",
+     "pie": "El esquema del experimento: el experimentador (E) da órdenes al maestro (T); el alumno (L) está en otra sala.",
+     "credito": "Wikimedia Commons"
+    },
+    "texto": "El psicólogo [[Stanley Milgram|Psicólogo social estadounidense (1933–1984), profesor en Yale y después en la Universidad de la Ciudad de Nueva York.]] empezó en agosto de 1961. Tres meses antes había comenzado en Jerusalén el juicio a [[Adolf Eichmann|Funcionario nazi que organizó la deportación de millones de judíos a los campos de exterminio; juzgado en Israel en 1961.]]. La pregunta flotaba en el aire: ¿cómo obedece una persona normal órdenes monstruosas?\n\nEl montaje era teatro. El «experimentador» era un maestro de biología de 31 años, con bata gris y voz seca. El «alumno», el señor Wallace, era un contador de 47 años, amable y algo nervioso. Era actor y no recibía ninguna descarga. El voluntario no lo sabía.\n\nEl alumno estaba en otra sala, atado a una silla con electrodos. Al subir el voltaje, protestaba. A los 300 voltios golpeaba la pared. Después, silencio.\n\nCuando el maestro dudaba, el experimentador usaba cuatro frases, en orden: «Por favor, continúe». «El experimento requiere que usted continúe». «Es absolutamente esencial que continúe». Y la última: «No tiene otra opción, debe seguir».\n\nMuchos sudaban, reían nerviosos, se mordían los labios. Algunos pedían parar. Y seguían apretando."
+   },
+   {
+    "tipo": "giro",
+    "titulo": "65%: y la letra pequeña que cambia la lección",
+    "texto": "La respuesta es la tercera: **26 de 40, el 65%**, llegaron a los 450 voltios. Todos pasaron de los 300. Milgram lo publicó en 1963 en el *Journal of Abnormal and Social Psychology*.\n\nNadie lo esperaba. Antes, 14 estudiantes de psicología de Yale calcularon que llegaría al final entre 0 y 3% de la gente; el promedio fue 1.2%. Según Milgram, 40 psiquiatras predijeron algo más de una décima parte del 1%.\n\nPero el resto de la historia importa. Milgram probó variantes y la obediencia cambiaba mucho. Si el experimentador daba las órdenes por teléfono, solo cerca de 21% llegaba al final. Si dos compañeros (actores) se negaban, solo 4 de 40.\n\nY hay críticas serias. La investigadora [[Gina Perry|Psicóloga australiana; revisó los archivos y grabaciones de Milgram para su libro *Behind the Shock Machine* (2012).]] concluyó que solo cerca de la mitad creyó del todo el montaje. Los psicólogos Alex Haslam y Stephen Reicher notaron otro detalle: la orden más directa, «no tiene otra opción», era la que menos funcionaba. La gente seguía cuando le hablaban de la ciencia, no cuando le daban órdenes.\n\nLa lección más fina no es «obedecemos como robots». Es que seguimos a una autoridad cuando creemos que colaboramos con algo valioso."
+   },
+   {
+    "tipo": "herramienta",
+    "nombre": "La prueba del aliado",
+    "texto": "Cuando una autoridad te pide algo que te incomoda, haz tres preguntas antes de obedecer.\n\n**1. ¿Lo haría si nadie me lo pidiera?** Si la respuesta es no, la autoridad está cargando con tu decisión. Nota esa transferencia.\n\n**2. ¿A qué causa me están apelando?** «Es por el proyecto», «es por la empresa», «es por la ciencia». Los voluntarios de Milgram seguían por una causa que les parecía noble. Revisa si la causa es real y si de verdad exige *eso*.\n\n**3. ¿Quién más duda?** En la variante con dos compañeros rebeldes, la obediencia se desplomó a 10%. Un solo [[disidente|Persona que se aparta de la opinión o la orden de la mayoría o de la autoridad.]] da permiso a los demás. Busca a ese aliado, o sé tú el primero.\n\nUn dato más: cuando la autoridad estaba lejos, por teléfono, la obediencia bajó a cerca de la tercera parte. La distancia te devuelve el criterio. Si puedes, toma la decisión fuera de la sala."
+   },
+   {
+    "tipo": "dondeMas",
+    "titulo": "En un hospital y en tu teléfono",
+    "texto": "**Un hospital de Estados Unidos, 1966.** El psiquiatra Charles Hofling hizo que un tal «doctor Smith», al que nadie conocía, llamara por teléfono a 22 enfermeras. Les pidió dar 20 mg de un medicamento llamado Astroten. La etiqueta decía que el máximo diario era 10 mg. **21 de 22** iban a darlo; las detuvieron en la puerta del paciente. Cuando antes se preguntó a otras enfermeras qué harían, casi todas dijeron que se negarían.\n\n**Tu teléfono, hoy.** Los fraudes que se hacen pasar por «el área de seguridad del banco» o por una autoridad usan la misma palanca: un tono oficial, urgencia y la idea de que «es el procedimiento». La defensa es la de Milgram al revés: cuelga, aléjate de la voz que da la orden y verifica por tu cuenta.\n\n**En una empresa.** «Así se hace aquí» o «lo pidió dirección» son frases que transfieren responsabilidad. Un buen líder deja espacio para que alguien diga «esto no me cuadra»."
+   },
+   {
+    "tipo": "llevaloATuVida",
+    "pregunta": "La próxima vez que alguien te diga «es el procedimiento» o «no hay otra opción», ¿harás la prueba del aliado antes de seguir?",
+    "texto": "No se trata de desobedecer todo. Se trata de notar el momento en que dejas de decidir tú."
+   },
+   {
+    "tipo": "paraRecordar",
+    "frase": "La obediencia rara vez parece obediencia: casi siempre parece colaborar con algo importante."
+   }
+  ],
+  "paraProfundizar": {
+   "titulo": "NPR: Taking a closer look at Milgram's shocking obedience study (en inglés)",
+   "url": "https://www.npr.org/2013/08/28/209559002/taking-a-closer-look-at-milgrams-shocking-obedience-study",
+   "minutos": 8
+  },
+  "repaso": [
+   {
+    "pregunta": "¿Cuántos de los 40 voluntarios del estudio de 1963 llegaron a los 450 voltios?",
+    "respuesta": "26 de 40, el 65%."
+   },
+   {
+    "pregunta": "¿Qué pasó cuando dos compañeros se negaban a seguir?",
+    "respuesta": "La obediencia cayó: solo 4 de 40 llegaron al final."
+   }
+  ],
+  "fuentes": [
+   {
+    "nombre": "Milgram (1963): Behavioral Study of Obedience (PDF)",
+    "url": "https://www.psy.miami.edu/_assets/pdf/rpo-articles/milgram-1963.pdf"
+   },
+   {
+    "nombre": "Wikipedia: Milgram experiment",
+    "url": "https://en.wikipedia.org/wiki/Milgram_experiment"
+   },
+   {
+    "nombre": "NPR (2013): Taking a closer look at Milgram's study",
+    "url": "https://www.npr.org/2013/08/28/209559002/taking-a-closer-look-at-milgrams-shocking-obedience-study"
+   },
+   {
+    "nombre": "Universidad de Queensland (2014): Haslam y Reicher",
+    "url": "https://news.uq.edu.au/2014-09-15-just-following-orders-obedient-zombies-spotlight"
+   },
+   {
+    "nombre": "Wikipedia: Hofling hospital experiment",
+    "url": "https://en.wikipedia.org/wiki/Hofling_hospital_experiment"
+   }
+  ]
+ },
+ "materias": [
+  {
+   "materia": "Relaciones y vida social",
+   "pilar": "caracter",
+   "formato": "diaQueCambio",
+   "titulo": "24 de diciembre de 1914: la tregua que nadie ordenó",
+   "contexto": "Frente Occidental, primera Navidad de la Primera Guerra Mundial. Las trincheras británicas y alemanas están a veces a unos cientos de metros, y en algunos tramos a 30.\n\nLa noche del 24, los británicos oyen a los alemanes cantar villancicos. Sobre los parapetos enemigos aparecen faroles y pequeños abetos. Empiezan los gritos de una trinchera a otra.",
+   "pregunta": "¿Qué pasó en muchos tramos del frente al día siguiente?",
+   "opciones": [
+    "Los soldados salieron a la tierra de nadie a intercambiar regalos y enterrar a sus muertos",
+    "Los generales de ambos bandos firmaron un alto el fuego de 48 horas",
+    "Los dos ejércitos aprovecharon para lanzar ataques sorpresa"
+   ],
+   "correcta": 0,
+   "revelacion": "El día de Navidad, hombres de ambos bandos se encontraron en la [[tierra de nadie|Franja entre dos trincheras enemigas que ningún ejército controla.]]. Intercambiaron regalos, se tomaron fotos y, en algunos lugares, jugaron partidos improvisados de futbol. También aprovecharon para recoger y enterrar a sus muertos y reparar trincheras. Nadie lo ordenó: lo hicieron los soldados.\n\nNo fue en todo el frente. En otros tramos se siguió peleando y hubo muertos ese mismo día. Los encuentros se apagaron después del 26. A varios oficiales no les gustó, y desde 1915 los altos mandos de ambos lados intentaron impedir algo parecido. Nunca volvió a pasar a esa escala.\n\nLo que enseña sobre las relaciones: la cercanía y los rituales compartidos, como un villancico, convierten a un enemigo abstracto en una persona. Por eso los mandos lo temían.",
+   "idea": "Es difícil odiar a quien ya oíste cantar.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Christmas_Truce_on_the_Western_Front,_1914_Q50721.jpg?width=900",
+    "alt": "Soldados británicos y alemanes juntos en la tierra de nadie en 1914",
+    "pie": "Soldados británicos y alemanes durante la tregua de Navidad de 1914.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Imperial War Museums: The real story of the Christmas Truce",
+    "url": "https://www.iwm.org.uk/history/the-real-story-of-the-christmas-truce"
+   },
+   "wiki": "Tregua de Navidad",
+   "claves": [
+    {
+     "nombre": "Primera Guerra Mundial",
+     "quien": "La guerra de 1914 a 1918; en el oeste se peleó desde trincheras casi inmóviles.",
+     "wiki": "Primera Guerra Mundial"
+    },
+    {
+     "nombre": "Nochebuena",
+     "quien": "La noche del 24 de diciembre, cuando empezaron los cantos de una trinchera a otra.",
+     "wiki": "Nochebuena"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Quién organizó la tregua de Navidad de 1914?",
+    "respuesta": "Nadie desde arriba: la iniciaron los propios soldados, y los mandos intentaron evitar que se repitiera."
+   }
+  },
+  {
+   "materia": "Cine y fotografía",
+   "pilar": "cultura",
+   "formato": "miraEscucha",
+   "titulo": "Almuerzo en lo alto de un rascacielos, 1932: real y armada a la vez",
+   "contexto": "Once obreros comen sentados en una viga de acero, con las piernas colgando sobre Nueva York. Uno enciende el cigarro de otro. Al fondo, Central Park.\n\nLa foto se tomó el 20 de septiembre de 1932 en el piso 69 del Edificio RCA, hoy 30 Rockefeller Plaza, en plena Gran Depresión. Mírala con calma: los once están en fila, casi simétricos, y nadie parece incómodo.",
+   "pregunta": "¿Qué es cierto de esta foto?",
+   "opciones": [
+    "Es un montaje de laboratorio hecho con dos negativos",
+    "Los hombres sí estaban a esa altura, pero la escena fue una sesión de publicidad",
+    "Se tomó a escondidas mientras los obreros comían"
+   ],
+   "correcta": 1,
+   "revelacion": "Los obreros y la altura eran reales: unos 260 metros sobre la calle. Pero la escena fue preparada para promover el Rockefeller Center. Ese día también los fotografiaron fingiendo dormir sobre la viga y lanzándose un balón.\n\nNadie sabe quién tomó la foto. Durante años se le atribuyó a Charles Ebbets, pero el archivo dueño de la imagen retiró el crédito. Ese día también había otros dos fotógrafos, Thomas Kelley y William Leftwich. De los once hombres, solo dos están identificados con seguridad: Joseph Eckner y Joe Curtis.\n\nCómo mirarla: busca la [[composición|Forma en que se ordenan los elementos dentro de una imagen.]]. La fila horizontal contra el vacío vertical es lo que la vuelve memorable. Una foto puede documentar algo verdadero y, al mismo tiempo, estar dirigida.",
+   "idea": "Una foto puede ser verdadera y estar armada a la vez.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lunch_atop_a_Skyscraper.jpg?width=900",
+    "alt": "Once obreros sentados en una viga de acero sobre Nueva York en 1932",
+    "pie": "Almuerzo en lo alto de un rascacielos (1932). Autor desconocido.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "History.com: Lunch Atop a Skyscraper",
+    "url": "https://www.history.com/articles/lunch-atop-a-skyscraper-photo-1932"
+   },
+   "wiki": "30 Rockefeller Plaza",
+   "claves": [
+    {
+     "nombre": "Rockefeller Center",
+     "quien": "El complejo de edificios en Manhattan que la foto ayudó a promover.",
+     "wiki": "Rockefeller Center"
+    },
+    {
+     "nombre": "Gran Depresión",
+     "quien": "La crisis económica de los años treinta; la foto vendía optimismo en plena crisis.",
+     "wiki": "Gran Depresión"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Para qué se hizo la foto de los obreros en la viga?",
+    "respuesta": "Para promover el Rockefeller Center; fue una sesión preparada con obreros reales a gran altura."
+   }
+  },
+  {
+   "materia": "Ciudades del mundo",
+   "pilar": "mundo",
+   "formato": "comoFunciona",
+   "titulo": "Curitiba, 1974: un autobús que funciona como metro",
+   "contexto": "Curitiba, en el sur de Brasil, crecía rápido y no podía pagar un metro subterráneo. Su alcalde desde 1971, el arquitecto Jaime Lerner, buscó otra salida.\n\nEn 1974 la ciudad inauguró 20 kilómetros de un sistema nuevo. En su primer año movió cerca de 54,000 pasajeros al día.",
+   "pregunta": "¿Qué hizo que un autobús se comportara casi como un metro?",
+   "opciones": [
+    "Carril exclusivo y estaciones donde pagas antes y subes al mismo nivel",
+    "Autobuses eléctricos con motores más potentes",
+    "Prohibir los coches en todo el centro"
+   ],
+   "correcta": 0,
+   "revelacion": "El truco no está en el autobús, sino en quitarle las esperas. Un carril solo para él evita el tráfico. Y las famosas [[estaciones tubo|Estaciones cilíndricas de Curitiba donde el pasajero paga al entrar y aborda al nivel del piso del autobús.]] resolvieron lo demás: pagas antes de subir y entras sin escalones, como en el metro. Así el autobús se detiene segundos, no minutos.\n\nCon autobuses biarticulados de hasta 270 pasajeros, la red llegó a 80 kilómetros, 34 terminales y más de 350 estaciones tubo. En 2014 movía unos 2.4 millones de viajes al día, contando 13 municipios vecinos. Cerca de 200 ciudades copiaron la idea, que hoy se llama [[BRT|*Bus Rapid Transit*: autobús de tránsito rápido con carril propio y estaciones de prepago.]].\n\nGuadalajara es una de ellas. El Macrobús abrió el 10 de marzo de 2009: 16.6 kilómetros por Calzada Independencia y 27 estaciones. Cuando lo uses, fíjate en lo mismo: carril propio y pago antes de subir.",
+   "idea": "Para ir más rápido, a veces no hace falta un vehículo mejor, sino quitar las esperas.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Estacao_Tubo_Central_(5622681610).jpg?width=900",
+    "alt": "Estación tubo de vidrio y metal en Curitiba",
+    "pie": "Una estación tubo en Curitiba: se paga al entrar y se sube al nivel del autobús.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Streetsblog (2024): Curitiba, 50 years of lessons from the world's first BRT",
+    "url": "https://usa.streetsblog.org/2024/10/17/curitiba-50-years-of-lessons-from-the-worlds-first-bus-rapid-transit"
+   },
+   "wiki": "Autobús de tránsito rápido",
+   "claves": [
+    {
+     "nombre": "Curitiba",
+     "quien": "Capital del estado de Paraná, en Brasil; laboratorio urbano de los años setenta.",
+     "wiki": "Curitiba"
+    },
+    {
+     "nombre": "Acupuntura urbana",
+     "quien": "Idea de Jaime Lerner: intervenciones pequeñas y precisas que cambian una ciudad entera.",
+     "wiki": "Acupuntura urbana"
+    },
+    {
+     "nombre": "Macrobús (Mi Macro Calzada)",
+     "quien": "El BRT de Guadalajara, abierto en 2009 sobre Calzada Independencia.",
+     "wiki": "Mi Macro Calzada"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué dos cosas de las estaciones tubo hacen que el autobús de Curitiba se detenga tan poco?",
+    "respuesta": "Se paga antes de subir y se aborda al mismo nivel del piso del autobús."
+   }
+  },
+  {
+   "materia": "Productos digitales escalables",
+   "pilar": "patrimonio",
+   "formato": "sigueDinero",
+   "titulo": "Splice: vender sonidos de batería por suscripción y repartir según descargas",
+   "contexto": "Un productor de música necesita una caja de ritmos, un coro, un golpe de bajo. Antes compraba paquetes completos de sonidos, aunque solo usara tres.\n\nEn 2013, Steve Martocci, cofundador de la app de mensajes GroupMe, y Matt Aimonetti fundaron Splice. En 2019 cobraba 7.99 dólares al mes por acceso a unos 3 millones de sonidos, con licencia [[libre de regalías|Licencia que permite usar una obra sin pagar cada vez que se usa o se vende el producto final.]].",
+   "pregunta": "¿Cómo se le paga al músico que crea esos sonidos?",
+   "opciones": [
+    "Con un pago único cuando sube su paquete",
+    "De una bolsa de suscripciones, según cuántas veces descargan sus sonidos",
+    "Con regalías cada vez que suena en la radio una canción que usa su sonido"
+   ],
+   "correcta": 1,
+   "revelacion": "Sigue el dinero. Las suscripciones van a una bolsa común y se reparten entre los creadores según qué sonidos se descargaron más. Para 2019, Splice había pagado más de 15 millones de dólares a creadores desde 2013 y tenía 2.5 millones de usuarios. Ese año levantó 57.5 millones en inversión; después Bloomberg la valuó en casi 500 millones.\n\nPor qué escala: un golpe de batería se graba una vez y se descarga miles de veces. Copiar el archivo cuesta casi nada. Y la licencia libre de regalías quita la fricción: el productor no tiene que pagar ni pedir permiso por cada canción que publique.\n\nEl lado difícil: el creador no fija su precio. Su ingreso depende del tamaño de la bolsa y de la popularidad de sus sonidos frente a millones de otros. Es un modelo que premia a pocos.",
+   "idea": "Una suscripción convierte un archivo pequeño en ingreso recurrente, pero el reparto decide quién gana.",
+   "fuente": {
+    "nombre": "TechCrunch (2019): Splice raises $57.5M to sell samples",
+    "url": "https://techcrunch.com/2019/03/20/splice-sample-marketplace/"
+   },
+   "wiki": "Libre de regalías",
+   "claves": [
+    {
+     "nombre": "Software como servicio",
+     "quien": "Modelo de cobrar por acceso mensual en lugar de vender una copia; Splice lo aplica a sonidos.",
+     "wiki": "Software como servicio"
+    },
+    {
+     "nombre": "Freemium",
+     "quien": "Modelo vecino: dar una parte gratis y cobrar por el resto; útil para comparar con la suscripción pura.",
+     "wiki": "Freemium"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿De qué depende lo que cobra un creador en Splice?",
+    "respuesta": "De cuántas veces se descargan sus sonidos dentro de la bolsa común de suscripciones."
+   }
+  }
+ ],
+ "hechos": [
+  {
+   "materia": "Mente y decisiones",
+   "pilar": "mente",
+   "epoca": "1984–2015",
+   "titulo": "El chimpancé con dardos no ganó: los «zorros» sí predicen mejor",
+   "dato": "Philip Tetlock comparó durante décadas los pronósticos de expertos con un chimpancé lanzando dardos. Muchos expertos no lo superaron, pero un tipo de pensador sí.",
+   "explicacion": "Tetlock empezó en 1984. Su chimpancé era una metáfora del puro azar. La frase se volvió «los expertos no sirven», y él la corrige: hay límites, pero no todos fallan igual. Los «zorros», que saben un poco de muchas cosas y cambian de opinión con datos, superaron a los «erizos», que lo explican todo con una gran idea.\n\nEntre 2011 y 2015 su equipo compitió en un torneo de pronósticos del gobierno de Estados Unidos. Sus mejores participantes, el 2% más acertado, superaron a analistas que tenían información clasificada. Un límite: más allá de unos diez años, casi nadie predice mejor que el azar.",
+   "fuente": {
+    "nombre": "Knowledge at Wharton (2015): Why an open mind is key to making better predictions",
+    "url": "https://knowledge.wharton.upenn.edu/article/why-an-open-mind-is-key-to-making-better-predictions/"
+   },
+   "wiki": "Superforecasting: El arte y ciencia de la predicción",
+   "claves": [
+    {
+     "nombre": "Superforecasting",
+     "quien": "Libro de Tetlock y Dan Gardner (2015) sobre quienes predicen mejor y por qué.",
+     "wiki": "Superforecasting: El arte y ciencia de la predicción"
+    },
+    {
+     "nombre": "Sesgo de confirmación",
+     "quien": "Tendencia a buscar solo lo que confirma lo que ya crees; el defecto típico del «erizo».",
+     "wiki": "Sesgo de confirmación"
+    }
+   ],
+   "repaso": {
+    "pregunta": "Según Tetlock, ¿qué tipo de pensador predice mejor?",
+    "respuesta": "El «zorro»: sabe de muchas cosas y ajusta su opinión con datos."
+   }
+  },
+  {
+   "materia": "Disciplina y hábitos",
+   "pilar": "caracter",
+   "epoca": "2004",
+   "titulo": "Murakami se levanta a las 4 y corre 10 km: la repetición es su método",
+   "dato": "Cuando escribe una novela, Haruki Murakami se levanta a las cuatro de la mañana, escribe cinco o seis horas y por la tarde corre 10 kilómetros o nada 1,500 metros. Se acuesta a las nueve.",
+   "explicacion": "Lo contó en 2004 a *The Paris Review*. Dijo que repite esa rutina todos los días, sin variación, y que «la repetición misma se vuelve lo importante»: una especie de [[hipnosis|Estado de atención concentrada; Murakami usa la palabra «mesmerismo» para describir el efecto de su rutina.]] que lo lleva a un estado mental más profundo.\n\nLa idea de fondo: para él, escribir una novela larga es una prueba de resistencia, como un maratón. El cuerpo en forma sostiene la mente durante meses. No es que la rutina sea mágica; es que elimina decisiones diarias y deja la energía para el trabajo.",
+   "fuente": {
+    "nombre": "Open Culture: Haruki Murakami's daily routine",
+    "url": "https://www.openculture.com/2021/07/haruki-murakamis-daily-routine-up-at-400-a-m-5-6-hours-of-writing-then-a-10k-run.html"
+   },
+   "profundizar": {
+    "titulo": "The Paris Review: The Runner Trying to Disappear",
+    "url": "https://www.theparisreview.org/blog/2021/08/03/redux-the-runner-trying-to-disappear/"
+   },
+   "wiki": "Haruki Murakami",
+   "claves": [
+    {
+     "nombre": "Haruki Murakami",
+     "quien": "Novelista japonés (1949), autor de *Tokio blues* y *Kafka en la orilla*; también maratonista.",
+     "wiki": "Haruki Murakami"
+    },
+    {
+     "nombre": "Maratón",
+     "quien": "Carrera de 42.195 km; Murakami compara escribir una novela con correr una.",
+     "wiki": "Maratón"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué dijo Murakami que se vuelve «lo importante» en su rutina?",
+    "respuesta": "La repetición misma."
+   }
+  },
+  {
+   "materia": "Deporte y aire libre",
+   "pilar": "cuerpo",
+   "epoca": "2026",
+   "titulo": "El deporte olímpico más nuevo se gana subiendo, con esquís y por una escalera",
+   "dato": "El 19 de febrero de 2026, en Bormio, debutó en los Juegos Olímpicos el esquí de montaña. Cada carrera dura poco más de tres minutos: se sube, se escala una escalera a pie y se baja.",
+   "explicacion": "En el sprint, los atletas suben 60 metros de desnivel con [[pieles|Tiras adhesivas bajo los esquís que agarran la nieve y permiten subir sin resbalar.]], suben una escalera de 10 metros en botas con los esquís a la espalda, se quitan las pieles y bajan en eslalon. La transición rápida vale tanto como la fuerza.\n\nLa suiza Marianne Fatton ganó el primer oro femenino en 2:59.77. El español Oriol Cardona Coll ganó el masculino: el primer oro de invierno para España en 54 años, desde Francisco Fernández Ochoa en Sapporo 1972. Su compatriota Ana Alonso ganó bronce con un ligamento cruzado roto.",
+   "fuente": {
+    "nombre": "Reuters vía The Star (19 feb 2026)",
+    "url": "https://www.thestar.com.my/sport/others/2026/02/19/olympics-skimo-spain039s-cardona-coll-wins-inaugural-men039s-sprint-gold"
+   },
+   "wiki": "Esquí de montaña en los Juegos Olímpicos de Milán-Cortina d'Ampezzo 2026",
+   "claves": [
+    {
+     "nombre": "Juegos de Milán-Cortina 2026",
+     "quien": "Los Juegos Olímpicos de invierno de febrero de 2026, en Italia.",
+     "wiki": "Juegos Olímpicos de Milán-Cortina d'Ampezzo 2026"
+    },
+    {
+     "nombre": "Esquí de montaña olímpico",
+     "quien": "La historia del deporte en los Juegos, aprobado por el COI en 2021.",
+     "wiki": "Esquí de montaña en los Juegos Olímpicos"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué hacen los atletas a mitad del sprint de esquí de montaña?",
+    "respuesta": "Suben una escalera de 10 metros a pie, con los esquís en la espalda."
+   }
+  },
+  {
+   "materia": "Arte y pintura",
+   "pilar": "cultura",
+   "epoca": "1939–1981",
+   "titulo": "Picasso prohibió que el Guernica entrara a España sin libertades",
+   "dato": "En 1939, Picasso dejó el *Guernica* en préstamo al MoMA de Nueva York con una condición: no debía ir a España hasta que se restablecieran las libertades. Llegó a Madrid el 10 de septiembre de 1981, ocho años después de su muerte.",
+   "explicacion": "Picasso pintó el cuadro en 1937 tras el [[bombardeo de Guernica|Ataque aéreo de la aviación alemana e italiana sobre la villa vasca, el 26 de abril de 1937, durante la guerra civil española.]], para el pabellón de la República en la Exposición de París. Con Franco en el poder, el cuadro se volvió un exiliado más.\n\nTras la muerte de Franco y la nueva Constitución, el cuadro volvió con fuerte vigilancia. Se mostró desde el 25 de octubre de 1981, día del centenario de Picasso, en un anexo del Prado detrás de un vidrio blindado. En 1992 pasó al Museo Reina Sofía, donde sigue. El daño de tantos viajes hace improbable que vuelva a salir.",
+   "fuente": {
+    "nombre": "History.com: Guernica returned to Spain",
+    "url": "https://www.history.com/this-day-in-history/september-10/guernica-returned-to-spain"
+   },
+   "wiki": "Guernica (cuadro)",
+   "claves": [
+    {
+     "nombre": "Pablo Picasso",
+     "quien": "Pintor malagueño (1881–1973), cofundador del cubismo.",
+     "wiki": "Pablo Picasso"
+    },
+    {
+     "nombre": "Bombardeo de Guernica",
+     "quien": "El ataque de 1937 que inspiró el cuadro.",
+     "wiki": "Bombardeo de Guernica"
+    },
+    {
+     "nombre": "Pabellón de la República Española",
+     "quien": "El edificio de la Exposición de París de 1937 para el que se pintó.",
+     "wiki": "Pabellón de la República Española"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué condición puso Picasso para que el Guernica fuera a España?",
+    "respuesta": "Que se restablecieran las libertades democráticas."
+   }
+  },
+  {
+   "materia": "Derecho y poder",
+   "pilar": "mundo",
+   "epoca": "1880",
+   "titulo": "«Boicot» era el apellido de un administrador inglés en Irlanda",
+   "dato": "Charles Boycott administraba tierras en el condado de Mayo, Irlanda. En 1880 sus vecinos dejaron de trabajarle, venderle y hablarle. Su apellido se volvió verbo en pocos meses.",
+   "explicacion": "El 19 de septiembre de 1880, el líder irlandés Charles Parnell propuso en Ennis no usar la violencia contra quien desalojara campesinos, sino aislarlo: «debes evitarlo en las calles del pueblo». Los peones, los comerciantes y hasta el cartero le dieron la espalda a Boycott, administrador de Lord Erne.\n\nPara salvar su cosecha llegaron 50 trabajadores protestantes del norte, protegidos por un regimiento de caballería y más de mil policías. El gobierno gastó unas 10,000 libras para recoger cosechas que valían unas 500. Fue una lección de poder sin armas: aislar a alguien puede costar más que atacarlo.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles_Cunningham_Boycott_(Vanity_Fair)_crop.jpg?width=900",
+    "alt": "Caricatura de un hombre con barba y sombrero de copa",
+    "pie": "Charles Cunningham Boycott en *Vanity Fair* (1881).",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Wikipedia: Charles Boycott",
+    "url": "https://en.wikipedia.org/wiki/Charles_Boycott"
+   },
+   "wiki": "Charles Cunningham Boycott",
+   "claves": [
+    {
+     "nombre": "Boicot",
+     "quien": "La palabra que nació de su apellido: negarse en grupo a tratar con alguien.",
+     "wiki": "Boicot"
+    },
+    {
+     "nombre": "Historia de Irlanda",
+     "quien": "El contexto: la lucha por la tierra contra los grandes propietarios a fines del siglo XIX.",
+     "wiki": "Historia de Irlanda"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Cuánto gastó el gobierno para salvar la cosecha de Boycott y cuánto valía?",
+    "respuesta": "Unas 10,000 libras, para una cosecha de unas 500."
+   }
+  },
+  {
+   "materia": "Productos digitales escalables",
+   "pilar": "patrimonio",
+   "epoca": "1994",
+   "titulo": "El primer banner de internet recibió 44% de clics, según quien lo vendió",
+   "dato": "El 27 de octubre de 1994, la revista HotWired publicó un anuncio de AT&T: «¿Alguna vez has hecho clic con tu ratón aquí? Lo harás». Su promotor recuerda que 44% de quienes lo vieron le dieron clic.",
+   "explicacion": "Ese día HotWired estrenó 14 anuncios de 468 × 60 píxeles, de marcas como Volvo, Club Med y AT&T. AT&T pagó 30,000 dólares por tres meses. El clic no llevaba a vender nada: abría una página con museos en línea. La novedad era tal que la gente daba clic por curiosidad.\n\nEl 44% es un recuerdo de un fundador de la agencia, contado a mano porque no existían servidores de anuncios: tómalo como dato atribuido, no como medición. Y no fue del todo «el primero»: Prodigy ya mostraba anuncios parecidos. Lo que sí deja: la atención es escasa y se gasta. Lo nuevo atrae; lo repetido se vuelve invisible.",
+   "fuente": {
+    "nombre": "Digiday (2013): How the banner ad was born",
+    "url": "https://digiday.com/marketing/how-the-banner-ad-was-born"
+   },
+   "wiki": "Banner",
+   "claves": [
+    {
+     "nombre": "Publicidad en internet",
+     "quien": "El negocio que nació con estos anuncios y hoy financia buena parte de la web.",
+     "wiki": "Publicidad en Internet"
+    },
+    {
+     "nombre": "AT&T",
+     "quien": "La telefónica estadounidense que compró el anuncio.",
+     "wiki": "AT&T"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿A dónde llevaba el clic del primer banner de AT&T?",
+    "respuesta": "A una página con museos en línea, no a vender un producto."
+   }
+  },
+  {
+   "materia": "El cosmos",
+   "pilar": "futuro",
+   "epoca": "2026",
+   "titulo": "BepiColombo llegó a Mercurio en una órbita que nadie planeó",
+   "dato": "El 21 de noviembre de 2026, tras despegar en octubre de 2018, la sonda europeo-japonesa BepiColombo quedó en órbita de Mercurio. Una falla de software cortó antes de tiempo su encendido, y ahora da una vuelta cada 75 horas en lugar de 58.",
+   "explicacion": "Llegar a Mercurio es más difícil que llegar a Júpiter en un sentido: hay que frenar contra la gravedad del Sol, que acelera todo lo que cae hacia él. Por eso el viaje tomó ocho años y varios sobrevuelos para frenar. La ESA dice que fue la primera vez que se usó una «captura de estabilidad débil» para entrar en órbita de otro planeta.\n\nLa buena noticia: la órbita imprevista es estable y no requiere encendidos extra. Las dos sondas, la europea MPO y la japonesa Mio, se separan el 9 y 10 de diciembre. La ciencia empieza en abril de 2027.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/BepiColombo_stack.jpg?width=900",
+    "alt": "La sonda BepiColombo armada en sus módulos apilados",
+    "pie": "BepiColombo, con sus módulos apilados antes del lanzamiento.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "ESA: Latest updates, BepiColombo's arrival at Mercury",
+    "url": "https://www.esa.int/Science_Exploration/Space_Science/BepiColombo/Latest_updates_BepiColombo_s_arrival_at_Mercury"
+   },
+   "wiki": "Mercurio (planeta)",
+   "claves": [
+    {
+     "nombre": "Agencia Espacial Europea",
+     "quien": "La ESA, socia de la misión con Japón.",
+     "wiki": "Agencia Espacial Europea"
+    },
+    {
+     "nombre": "Mercurio",
+     "quien": "El planeta más cercano al Sol y el menos explorado de los rocosos.",
+     "wiki": "Mercurio (planeta)"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Por qué es tan difícil llegar a Mercurio?",
+    "respuesta": "Porque hay que frenar contra la gravedad del Sol, que acelera a la nave."
+   }
+  },
+  {
+   "materia": "Gastronomía, vino y destilados",
+   "pilar": "gusto",
+   "epoca": "1924",
+   "titulo": "La ensalada César nació en Tijuana, no en Roma",
+   "dato": "La ensalada César no se llama así por Julio César. Nació en el restaurante de Caesar Cardini, un inmigrante italiano en la avenida Revolución de Tijuana, en los años de la Ley Seca.",
+   "explicacion": "En los años veinte, los estadounidenses cruzaban a Tijuana para beber legalmente. Según la historia más contada, un 4 de julio de 1924 el restaurante se quedó sin comida y alguien, quizá Cardini o su hermano, improvisó con lechuga, aceite de oliva, parmesano, huevo y salsa inglesa. La fecha descansa en esa anécdota, no en un documento.\n\nLas anchoas, que hoy casi todos asocian con la César, se atribuyen a la variante de su hermano Alex. La receta original usaba salsa inglesa. En los sesenta, Julia Child la llamó una sensación «de costa a costa». El restaurante sigue abierto en Tijuana.",
+   "fuente": {
+    "nombre": "NPR (2024): The Caesar salad turns 100",
+    "url": "https://npr.org/2024/07/03/nx-s1-4993520/caesar-salad-100-years"
+   },
+   "profundizar": {
+    "titulo": "National Geographic: The story behind Caesar salad",
+    "url": "https://www.nationalgeographic.com/travel/article/story-behind-caesar-salad"
+   },
+   "wiki": "Ensalada César",
+   "claves": [
+    {
+     "nombre": "Tijuana",
+     "quien": "La ciudad fronteriza de Baja California donde nació la receta.",
+     "wiki": "Tijuana"
+    },
+    {
+     "nombre": "Ley seca en Estados Unidos",
+     "quien": "La prohibición del alcohol (1920–1933) que llevó turistas a Tijuana.",
+     "wiki": "Ley seca"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué ingrediente de la ensalada César original fue reemplazado después por anchoas?",
+    "respuesta": "La salsa inglesa (Worcestershire)."
+   }
+  }
+ ],
+ "lectura": {
+  "libro": "El banquete",
+  "autor": "Platón",
+  "capitulo": {
+   "numero": 2,
+   "total": 6,
+   "titulo": "Pausanias y Erixímaco: los dos amores y el amor como medicina"
+  },
+  "minutos": 9,
+  "imagen": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Anselm_Feuerbach_-_Das_Gastmahl._Nach_Platon_(zweite_Fassung)_-_Google_Art_Project.jpg?width=900",
+   "alt": "Pintura de un banquete griego con hombres recostados",
+   "pie": "*El banquete*, de Anselm Feuerbach (1873). Alte Nationalgalerie, Berlín.",
+   "credito": "Wikimedia Commons"
+  },
+  "secciones": [
+   {
+    "tipo": "texto",
+    "texto": "¿Existe un amor bueno y uno malo, o el amor es siempre lo mismo y cambia según quién ama?\n\nAyer, Fedro abrió la noche con un elogio sencillo: el amor nos vuelve valientes porque nadie quiere quedar mal ante quien ama. Hoy hablan dos hombres que no están conformes con eso. Uno es [[Pausanias|Ateniense del siglo V a. C., compañero de Agatón; en *El banquete* da el segundo discurso.]], un hombre de mundo. El otro es [[Erixímaco|Médico ateniense, hijo de otro médico; en el diálogo es quien propuso cambiar el vino por discursos.]], el médico que propuso los discursos. Los dos van a hacer lo mismo: dividir el amor en dos."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Pausanias corrige a Fedro"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Pausanias empieza con una objeción. Fedro elogió «al Amor» como si fuera uno solo. Pero no lo es. Recuerda que en Grecia se veneraba a dos Afroditas, y que el amor acompaña siempre a Afrodita."
+   },
+   {
+    "tipo": "cita",
+    "texto": "Y como hay dos diosas, por fuerza tiene que haber dos Amores.",
+    "fuente": "Pausanias, en *El banquete*"
+   },
+   {
+    "tipo": "texto",
+    "texto": "La primera es la Afrodita **Urania**, la celeste. Es la mayor, hija del cielo, sin madre. La segunda es la Afrodita **Pandemos**, la «de todo el pueblo», más joven. Cada una tiene su Amor.\n\nEl amor popular, dice Pausanias, es el de la gente común. Ama al azar, busca el cuerpo más que el alma y le da igual si lo que hace está bien o mal: solo quiere conseguir lo que desea. El amor celeste, en cambio, busca la inteligencia y el carácter del otro. Quiere quedarse."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Aquí Pausanias dice algo que todavía suena moderno. Ningún acto, explica, es bello o feo por sí mismo. Beber, cantar o conversar no son buenos ni malos: depende de cómo se hagan. Si se hacen bien, son nobles; si se hacen mal, son vergonzosos. Con el amor pasa igual. La pregunta no es si amas, sino cómo y para qué."
+   },
+   {
+    "tipo": "imagen",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Plato_Silanion_Musei_Capitolini_MC1377.jpg?width=900",
+    "alt": "Busto de mármol de Platón con barba",
+    "pie": "Platón. Copia romana de un retrato griego, Museos Capitolinos.",
+    "credito": "Wikimedia Commons"
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Las costumbres de las ciudades"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Pausanias es un observador de costumbres. Compara cómo tratan el amor las distintas ciudades griegas. En algunas, como Élide o Beocia, la ley lo permite todo, dice, porque allí la gente no es hábil con las palabras y prefiere no tener que convencer a nadie. En Jonia y bajo el dominio persa, en cambio, lo condenan.\n\n¿Por qué lo condenaría un tirano? Pausanias da una respuesta política. A los tiranos no les conviene que sus súbditos tengan ideas grandes ni amistades fuertes. Recuerda a [[Harmodio y Aristogitón|Pareja de amantes atenienses que en 514 a. C. mataron a Hiparco, hermano del tirano Hipias; Atenas los honró como libertadores.]], cuyo amor, dice, acabó con el poder de los tiranos en Atenas.\n\nAtenas, según él, tiene una costumbre más fina y más complicada. Alaba al enamorado, pero los padres protegen a sus hijos de los pretendientes. Parece una contradicción. Para Pausanias es una prueba: la ciudad quiere que el tiempo distinga al amante noble del pasajero."
+   },
+   {
+    "tipo": "pregunta",
+    "pregunta": "Según Pausanias, ¿qué hace que un acto sea noble o vergonzoso?",
+    "opciones": [
+     "La ley de cada ciudad",
+     "La manera en que se hace",
+     "La edad de quien lo hace"
+    ],
+    "correcta": 1,
+    "explicacion": "Pausanias dice que ningún acto es bello o feo por sí mismo: depende de cómo y para qué se haga."
+   },
+   {
+    "tipo": "cita",
+    "texto": "Malo es el amante vulgar, que ama el cuerpo más que el alma; no es constante, porque ama algo que no dura. Cuando se marchita la flor de la juventud que deseaba, levanta el vuelo y se va.",
+    "fuente": "Pausanias, en *El banquete*"
+   },
+   {
+    "tipo": "texto",
+    "texto": "La conclusión de Pausanias es práctica. Un amor vale la pena cuando hace mejores a los dos: cuando uno enseña y el otro aprende, y ambos crecen en sabiduría y virtud. El amor que solo busca placer termina con el placer. El que busca la [[virtud|En la ética griega (*areté*), la excelencia del carácter: hacer bien lo que corresponde a un ser humano.]] puede durar toda la vida."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Un ataque de hipo"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Le toca hablar a [[Aristófanes|Comediógrafo ateniense (c. 446–386 a. C.), autor de *Las nubes*, donde se burla de Sócrates.]], el gran autor de comedias. Pero no puede: tiene hipo, quizá por la comida, quizá por el vino de la noche anterior. Es una escena cómica escrita a propósito. Platón pone al cómico en ridículo justo cuando le toca su turno.\n\nAristófanes le pide al médico que lo cure o que hable en su lugar. Erixímaco hace las dos cosas. Le receta aguantar la respiración. Si no funciona, hacer gárgaras con agua. Y si el hipo sigue, hacerse cosquillas en la nariz hasta estornudar. Unas cuantas veces, y el hipo se irá. Mientras Aristófanes lo intenta, Erixímaco habla."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Erixímaco: el amor está en todo"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Erixímaco acepta la idea de los dos amores. Pero dice que Pausanias se quedó corto: el doble amor no está solo en las almas humanas. Está en los cuerpos, en las plantas, en los animales, en todo lo que existe.\n\nLo explica como médico. En el cuerpo sano hay deseos buenos y en el enfermo deseos malos. La medicina, dice, es saber qué amores del cuerpo hay que alimentar y cuáles hay que calmar. El buen médico reconcilia lo que está enfrentado dentro del cuerpo: lo frío con lo caliente, lo amargo con lo dulce, lo seco con lo húmedo."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Luego cita al filósofo [[Heráclito|Filósofo de Éfeso (c. 540–480 a. C.), famoso por sostener que todo cambia y que la realidad nace de la tensión entre opuestos.]], el de las frases oscuras:"
+   },
+   {
+    "tipo": "cita",
+    "texto": "Lo uno, al separarse de sí mismo, se une consigo mismo, como la armonía del arco y de la lira.",
+    "fuente": "Heráclito, citado por Erixímaco"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Erixímaco lo corrige con cortesía. Dice que una armonía no puede estar hecha de cosas que siguen en desacuerdo. La música une lo agudo y lo grave *después* de que estaban en conflicto. El ritmo une lo rápido y lo lento. La armonía no es ausencia de tensión: es tensión resuelta.\n\nY lo extiende a todo. Las estaciones son sanas cuando el calor y el frío se mezclan con medida; cuando el amor desordenado domina, llegan las plagas y las heladas. Incluso la relación con los dioses, dice, es cuestión de cuidar el buen amor y vigilar el malo."
+   },
+   {
+    "tipo": "pregunta",
+    "pregunta": "¿Qué corrige Erixímaco de la frase de Heráclito?",
+    "opciones": [
+     "Que el arco y la lira no se parecen",
+     "Que la armonía surge cuando los opuestos dejan de estar en desacuerdo",
+     "Que la música no tiene nada que ver con el amor"
+    ],
+    "correcta": 1,
+    "explicacion": "Para Erixímaco, lo agudo y lo grave hacen armonía cuando se ponen de acuerdo, no mientras siguen en conflicto."
+   },
+   {
+    "tipo": "nota",
+    "titulo": "Para leer entre líneas",
+    "texto": "Muchos lectores ven a Erixímaco algo pedante: convierte el amor en un tratado de medicina y estaciones. Platón quizá lo hace a propósito. Cada orador ve el amor desde su oficio: el hombre de mundo, desde las costumbres; el médico, desde el cuerpo. Mañana el cómico lo verá desde un mito."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Lo que dejan estos dos discursos"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Al terminar, Aristófanes ya se curó. Bromea: le sorprende que el orden del cuerpo necesite ruidos y cosquillas como el estornudo para recuperarse. Es una burla amable al médico que acaba de hablar de armonía cósmica.\n\nHasta aquí, la noche sube un escalón. Fedro vio el amor como espejo. Pausanias le agregó una pregunta moral: ¿qué tipo de amor? Erixímaco lo volvió una ley de la naturaleza: el equilibrio entre opuestos. Ninguno ha preguntado todavía qué es el amor en sí mismo. Esa pregunta la guarda Platón para Sócrates."
+   }
+  ],
+  "paraLlevar": [
+   "Pausanias: ningún acto es noble o vergonzoso en sí; depende de cómo se haga.",
+   "El amor que solo busca lo que se marchita se va cuando eso se marchita.",
+   "Erixímaco: la armonía no es ausencia de tensión, sino tensión resuelta."
+  ],
+  "repaso": [
+   {
+    "pregunta": "¿Cuáles son las dos Afroditas de Pausanias?",
+    "respuesta": "La Urania, celeste y mayor, y la Pandemos, popular y más joven."
+   },
+   {
+    "pregunta": "¿Qué le recetó Erixímaco a Aristófanes contra el hipo?",
+    "respuesta": "Aguantar la respiración, hacer gárgaras y, si seguía, estornudar."
+   }
+  ],
+  "proximo": "El banquete (Platón) · Capítulo 3: Aristófanes y el mito de las mitades",
+  "fuentes": [
+   {
+    "nombre": "Proyecto Gutenberg: Symposium, de Platón, trad. de Benjamin Jowett",
+    "url": "https://gutenberg.org/files/1600/1600-h/1600-h.htm"
+   }
+  ],
+  "nota": "Citas traducidas por AUXO a partir de la traducción inglesa de Benjamin Jowett (dominio público, Proyecto Gutenberg #1600)."
+ },
+ "palabra": {
+  "palabra": "Obsecuente",
+  "categoria": "Adjetivo",
+  "pronunciacion": "ob-se-CUEN-te",
+  "definicion": "Que obedece o complace a otro con exceso y sin criterio propio, sobre todo a quien tiene poder.",
+  "origen": "Del latín *obsequens, -entis*, participio de *obsequi*, «condescender, complacer», de donde viene también «obsequio».",
+  "ejemplo": "Milgram mostró que hasta un hombre decente puede volverse obsecuente frente a una bata gris.",
+  "repaso": {
+   "pregunta": "¿Qué significa «obsecuente»?",
+   "respuesta": "Que obedece o complace en exceso, sin criterio propio."
+  }
+ },
+ "frances": {
+  "frase": "Qui ne dit mot consent.",
+  "traduccion": "«Quien calla, otorga.»",
+  "pronunciacion": "ki ne di MO con-SAN",
+  "uso": "Cultura y negocios. Se usa para recordar que el silencio se toma como aceptación: en una junta, quien no objeta queda de acuerdo. Es la versión francesa de nuestro «quien calla, otorga».",
+  "variante": "Para no callar con elegancia: « Permettez-moi d'exprimer une réserve. » («Permítame expresar una reserva.»)",
+  "repaso": {
+   "pregunta": "¿Cómo se dice en francés «quien calla, otorga»?",
+   "respuesta": "« Qui ne dit mot consent. »"
+  }
+ },
+ "microexamen": [
+  {
+   "origen": "Historia",
+   "pregunta": "En la variante de Milgram con dos compañeros que se negaban a seguir, ¿cuántos de 40 llegaron a los 450 voltios?",
+   "opciones": [
+    "26 de 40",
+    "4 de 40",
+    "Ninguno"
+   ],
+   "correcta": 1,
+   "explicacion": "Solo 4 de 40. Ver a otros desobedecer dio permiso para desobedecer."
+  },
+  {
+   "origen": "Noticias",
+   "pregunta": "¿Cuándo surte efecto la renuncia de Alberto Esquer como jefe de Gabinete de Jalisco?",
+   "opciones": [
+    "El 15 de diciembre de 2026",
+    "Ya surtió efecto el 4 de diciembre",
+    "El 1 de enero de 2027"
+   ],
+   "correcta": 2,
+   "explicacion": "Surte efecto el 1 de enero de 2027; mientras tanto, Fernando Martínez Guerrero es encargado del despacho."
+  },
+  {
+   "origen": "Materias",
+   "pregunta": "¿Qué hacen las estaciones tubo de Curitiba para que el autobús se detenga tan poco?",
+   "opciones": [
+    "Cobran antes de subir y permiten abordar al nivel del piso",
+    "Tienen torniquetes dentro del autobús",
+    "Solo dejan subir a quienes tienen abono mensual"
+   ],
+   "correcta": 0,
+   "explicacion": "Se paga al entrar a la estación y se sube sin escalones, como en el metro."
+  }
+ ],
+ "libro": null,
+ "proximo": "1984: Cialdini y las seis armas de la influencia"
+}
