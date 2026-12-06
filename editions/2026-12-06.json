@@ -1,0 +1,839 @@
+{
+ "schemaVersion": 6,
+ "id": "auxo-2026-12-06",
+ "numero": 45,
+ "fecha": "2026-12-06",
+ "disponibleDesde": "2026-12-06T08:00:00-06:00",
+ "titulo": "1984: Cialdini y las seis armas de la influencia",
+ "temporada": {
+  "id": "t09",
+  "numero": 9,
+  "titulo": "Cómo te manipulan",
+  "episodio": 4,
+  "totalEpisodios": 6
+ },
+ "portada": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert_Cialdini.jpg?width=900",
+  "alt": "Retrato del psicólogo Robert Cialdini",
+  "pie": "Robert Cialdini, autor de *Influence* (1984).",
+  "credito": "Wikimedia Commons"
+ },
+ "calentamiento": [
+  {
+   "pregunta": "En el estudio de Milgram de 1963, ¿cuántos de 40 voluntarios llegaron a los 450 voltios?",
+   "respuesta": "26 de 40, el 65%.",
+   "origen": "Edición #44"
+  },
+  {
+   "pregunta": "¿Dónde nació la ensalada César?",
+   "respuesta": "En Tijuana, en el restaurante de Caesar Cardini, no en Roma.",
+   "origen": "Edición #44"
+  },
+  {
+   "pregunta": "¿Qué significa «pábulo»?",
+   "respuesta": "Alimento o motivo que sostiene algo, como un rumor: «dar pábulo».",
+   "origen": "Edición #43"
+  }
+ ],
+ "noticias": [
+  {
+   "id": "n1",
+   "ambito": "jalisco",
+   "ambitoTexto": "Guadalajara",
+   "fecha": "2026-12-05",
+   "historiaEnCurso": {
+    "id": "agua-gdl",
+    "titulo": "Crisis del agua en Guadalajara",
+    "capitulo": 24,
+    "dondeIbamos": "Renunció el jefe de Gabinete, Alberto Esquer, y Lemus sostuvo que desde el 15 de diciembre empezará la reducción de tandeos."
+   },
+   "titular": "Los tandeos siguen este fin de semana y nadie confirma aún el tercer bombeo de Las Pintas",
+   "quePaso": "El 5 de diciembre, El Informador publicó que los tandeos siguen en 627 colonias del área metropolitana. El domingo 6 tocan las zonas 1, 2, 4, 6 y 7. Puede haber cortes o baja presión dos o tres veces por semana. Hay pipas gratis por SIAPABOT y por el 073.\n\nEl 3 de diciembre, NNC informó que el tercer sistema de bombeo de Las Pintas arrancaría el sábado 5. Con los tres sistemas se recuperarían unos 2,100 litros por segundo. Hasta la mañana del domingo no hay una nota que confirme que ya arrancó.",
+   "aMiQue": "Hecho: el calendario oficial sigue siendo una promesa: reducción gradual desde el 15 de diciembre y abasto «normal» entre el 10 y el 15, según dijo Lemus el 24 de noviembre.\n\nInterpretación: para un negocio en Zapopan o Guadalajara, diciembre todavía no es mes seguro. Si dependes del agua (producción, restaurante, oficina con mucho personal), conviene mantener cisterna llena y pipas apalabradas hasta ver el calendario por colonia.",
+   "contexto": "El cierre de Las Pintas y del sistema antiguo Chapala-Guadalajara quitó unos 2,500 litros por segundo, cerca del 30% del abasto. El director del SIAPA, Ismael Jáuregui, reportó avances: saneamiento de Las Pintas al 75% y primera etapa de la Potabilizadora 1 de Miravalle al 35%, lista hacia finales de marzo o abril de 2027. La inversión de Jalisco y la Federación suma 24,700 millones de pesos.\n\nSigue sin aclararse si la condonación aprobada por el Congreso cubre octubre, noviembre y diciembre o solo los dos últimos meses.",
+   "queVigilar": "Confirmación oficial del tercer bombeo y cuándo toma presión (se esperaba hacia el 10 de diciembre). El 15 de diciembre: inicio prometido de la reducción de tandeos y fin del descuento de 80% del SIAPA.",
+   "fuentes": [
+    {
+     "nombre": "El Informador (5 dic 2026)",
+     "url": "https://www.informador.mx/jalisco/siapa-lista-de-colonias-con-cortes-de-agua-este-sabado-5-y-domingo-6-de-diciembre-en-el-amg-por-los-tandeos-20261205-0042.html"
+    },
+    {
+     "nombre": "NNC (3 dic 2026)",
+     "url": "https://nnc.mx/articulo/tercer-bombeo-de-las-pintas-arrancara-el-5-de-diciembre"
+    },
+    {
+     "nombre": "Siker (24 nov 2026)",
+     "url": "https://siker.com.mx/jalisco/gobernador-preve-una-navidad-con-agua-en-las-casas-de-los-tapatios/"
+    }
+   ]
+  },
+  {
+   "id": "n2",
+   "ambito": "mexico",
+   "ambitoTexto": "México",
+   "fecha": "2026-12-04",
+   "historiaEnCurso": {
+    "id": "tasas-banxico",
+    "titulo": "Tasas de Banxico y el peso",
+    "capitulo": 15,
+    "dondeIbamos": "Seguíamos la relación entre las tasas de Banxico, las de la Fed y el tipo de cambio."
+   },
+   "titular": "El peso cierra en 19.81 por dólar, su peor nivel desde abril de 2025",
+   "quePaso": "El viernes 4 de diciembre, el tipo de cambio de Banxico cerró en 19.8098 pesos por dólar. El peso perdió 0.5% en el día y cerca de 0.7% en la semana. Es su tercera semana seguida de baja y su nivel más débil desde el 16 de abril de 2025.\n\nEn ventanilla bancaria el dólar se vendió entre 20.09 y 20.25 pesos.",
+   "aMiQue": "Hecho: un dólar más caro encarece lo que se importa y la deuda en dólares; a los exportadores les ayuda.\n\nInterpretación: si tu marca compra insumos, envases o equipo en dólares, el costo de reponer inventario ya subió. Antes de fijar precios para enero, conviene recalcular márgenes con un tipo de cambio cercano a 20, no al de hace un mes.",
+   "contexto": "Según la casa de bolsa Monex, la baja vino de la búsqueda de activos seguros, el temor a nuevas alzas de tasas de la Fed, la caída de acciones tecnológicas y de metales, y una diferencia de tasas entre México y Estados Unidos que se achica. El dato de empleo de Estados Unidos de noviembre, con una pérdida de 6,000 empleos, frenó un poco la caída.\n\nReuters ubicaba al dólar en su nivel más alto en 21 meses frente a otras monedas.",
+   "queVigilar": "Las decisiones de tasas de la Fed y de Banxico de diciembre, y si el peso cruza los 20 por dólar.",
+   "fuentes": [
+    {
+     "nombre": "El CEO (4 dic 2026)",
+     "url": "https://elceo.com/mercados/tipo-de-cambio-peso-dolar-hoy-4-de-diciembre-de-2026/"
+    },
+    {
+     "nombre": "El Imparcial (4 dic 2026)",
+     "url": "https://www.elimparcial.com/dinero/2026/12/04/peso-mexicano-vuelve-a-caer-ante-el-dolar-y-asi-cotiza-el-tipo-de-cambio-este-viernes-4-de-diciembre/"
+    }
+   ]
+  },
+  {
+   "id": "n3",
+   "ambito": "mundo",
+   "ambitoTexto": "Mundo",
+   "fecha": "2026-12-04",
+   "historiaEnCurso": {
+    "id": "golfo-petroleo",
+    "titulo": "Tensión en el Golfo y precio del petróleo",
+    "capitulo": 39,
+    "dondeIbamos": "El Brent rondaba 91–92 dólares y la AIE decía que la oferta ya supera a la demanda por primera vez desde el conflicto."
+   },
+   "titular": "Irán dice que tres petroleros chocaron con minas en Ormuz, y aun así el petróleo bajó",
+   "quePaso": "El viernes 4 de diciembre, el Brent cerró en 91.63 dólares (−1.41%) y el WTI en 83.15 (−1.43%). La caída vino de más inventarios de crudo en Estados Unidos y más actividad en refinerías.\n\nEse mismo día, la Guardia Revolucionaria de Irán dijo que desde la noche del jueves tres petroleros chocaron con minas cerca del puerto omaní de Khasab y frente a Musandam. No identificó los barcos y Reuters no pudo verificarlo.",
+   "aMiQue": "Hecho: un ataque anunciado en el estrecho más importante del mundo ya no sube el precio.\n\nInterpretación: el mercado pesa más el exceso de oferta que el riesgo. Para México, un petróleo estable alivia el precio de combustibles y fletes, aunque el peso débil compensa parte de ese alivio en lo que se importa.",
+   "contexto": "El centro marítimo británico UKMTO contó al menos 31 incidentes en noviembre en Ormuz, el golfo Pérsico y el golfo de Omán; 27 fueron ataques. Los analistas citados por la prensa dicen que los ataques «se vuelven rutina» y frenan menos el flujo.",
+   "queVigilar": "Confirmación independiente de los barcos dañados, la apertura del lunes 7 y los inventarios semanales de la EIA el miércoles 9.",
+   "fuentes": [
+    {
+     "nombre": "gCaptain / Reuters (4 dic 2026)",
+     "url": "https://gcaptain.com/irans-revolutionary-guards-say-three-oil-tankers-hit-naval-mines-in-strait-of-hormuz/"
+    },
+    {
+     "nombre": "Jornal do Comércio (4 dic 2026)",
+     "url": "https://www.jornaldocomercio.com/economia/2026/12/1272927-petroleo-fecha-em-queda-com-alivio-nas-preocupacoes-com-a-oferta-e-oriente-medio-no-radar.html"
+    }
+   ]
+  }
+ ],
+ "historia": {
+  "tarjetas": [
+   {
+    "tipo": "adivina",
+    "gancho": "Una sola palabra, «porque», hizo que casi todos dijeran que sí, aunque la razón no decía nada.",
+    "contexto": "Nueva York, 1978. La psicóloga [[Ellen Langer|Profesora de Harvard que estudia la atención y el «piloto automático» mental.]] manda a una persona a la fila de una fotocopiadora de biblioteca. Pide pasar antes que otros con tres frases distintas.\n\nPrimera: «Disculpa, tengo cinco páginas. ¿Puedo usar la copiadora?». Sin razón, aceptó el 60%.\n\nSegunda: «¿Puedo usarla, porque tengo prisa?». Una razón real.\n\nTercera: «¿Puedo usarla, porque tengo que sacar copias?». Una razón vacía: todos en la fila tienen que sacar copias.",
+    "pregunta": "Con la razón vacía, «porque tengo que sacar copias», ¿cuántos la dejaron pasar?",
+    "opciones": [
+     "Igual que sin razón: cerca de 60%",
+     "Casi todos: 93%",
+     "Menos que sin razón: cerca de 40%"
+    ]
+   },
+   {
+    "tipo": "historia",
+    "titulo": "Un hombre que no sabía decir que no",
+    "texto": "[[Robert Cialdini|Psicólogo social estadounidense, profesor de la Universidad Estatal de Arizona; autor de «Influence» (1984).]] se describía como un blanco fácil. Compraba lo que le ofrecían vendedores, recaudadores y desconocidos con una sonrisa. Como psicólogo, quiso saber por qué.\n\nPrimero estudió en el laboratorio. Después hizo algo menos común: durante unos tres años se infiltró en los lugares donde la gente vive de convencer. Tomó cursos de venta de autos usados, de organizaciones que piden donativos y de empresas de venta por teléfono. Escuchó qué se enseñaba en privado.\n\nVio que los trucos eran cientos, pero las palancas eran pocas. En 1984 publicó *Influence: The Psychology of Persuasion*. Agrupó todo en seis principios: [[reciprocidad|Sentir que debemos devolver lo que nos dieron, aunque no lo pidiéramos.]], compromiso y coherencia, [[prueba social|Hacer lo que vemos hacer a otros, sobre todo cuando dudamos.]], simpatía, autoridad y escasez.\n\nEl libro ha vendido más de cinco millones de ejemplares en unas 40 lenguas. Cialdini abre con una imagen de la naturaleza. Una pava cuida a sus crías si oyen su «chip-chip». Un experimento mostró que acepta incluso a un muñeco de su enemigo, el turón, si el muñeco emite ese sonido. Sin el sonido, lo ataca.\n\nEsa es su idea central: muchas decisiones funcionan como una grabadora. *Clic*, se activa una señal; *zum*, se reproduce la conducta. Casi siempre nos ahorra tiempo. El problema es que otros pueden apretar el botón.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/European_Polecat_(Mustela_putorius)-8.jpg?width=900",
+     "alt": "Un turón europeo",
+     "pie": "El turón, enemigo natural de la pava. Un muñeco de turón que emitía el «chip-chip» de los pollitos fue aceptado como cría.",
+     "credito": "Wikimedia Commons"
+    }
+   },
+   {
+    "tipo": "giro",
+    "titulo": "La razón no importaba; importaba la palabra",
+    "texto": "La respuesta es 93%. Con la razón real aceptó el 94%. Con la vacía, casi igual. La gente no evaluó la razón: oyó «porque» y su mente marcó «hay razón», sin revisar cuál.\n\nPero el experimento tenía otra mitad, la que casi nunca se cuenta. Cuando la persona pedía pasar con 20 páginas, la petición ya costaba algo. Ahí la razón vacía no sirvió: 24%, lo mismo que sin razón. La razón real subió a 42%.\n\nEso afina la lección de Cialdini. El piloto automático manda cuando lo que está en juego es poco. Cuando cuesta, despertamos y revisamos. Los persuasores profesionales lo saben, y por eso empiezan con peticiones pequeñas.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Xerox_photocopier_in_GlenOak_High_School_library_2004.jpg?width=900",
+     "alt": "Una fotocopiadora en una biblioteca escolar",
+     "pie": "El experimento de 1978 se hizo en la fila de una copiadora de biblioteca.",
+     "credito": "Wikimedia Commons"
+    }
+   },
+   {
+    "tipo": "herramienta",
+    "nombre": "La pausa del clic",
+    "texto": "Cuando sientas un sí automático, haz dos preguntas.\n\n1. **¿Qué palanca están moviendo?** Regalo (reciprocidad), «ya dijiste que sí a algo pequeño» (coherencia), «todos lo compran» (prueba social), «me caes bien» (simpatía), bata o título (autoridad), «últimas piezas» (escasez).\n\n2. **Si quito la palanca, ¿lo seguiría queriendo?** Imagina la misma oferta sin el regalo, sin el reloj de cuenta regresiva, sin el experto. Si la respuesta es sí, compra tranquilo. Si es no, era el botón, no tú.\n\nCialdini no pide desconfiar de todo. Pide notar cuando la señal es falsa: la escasez inventada o el experto que no sabe del tema."
+   },
+   {
+    "tipo": "dondeMas",
+    "titulo": "Las seis palancas en tu semana",
+    "texto": "**En la mesa.** En un estudio de 2002, Strohmetz y su equipo probaron dulces con la cuenta en un restaurante de Nueva York. Un dulce subió la propina cerca de 3%. Dos dulces, cerca de 14%. Un dulce y, al irse, volver con otro «para ustedes», cerca de 21%. Pesó la sensación de un regalo personal más que el dulce.\n\n**En tu celular.** «Quedan 2 en existencia», «12 personas están viendo esto», «la oferta termina en 03:14:22». Son escasez y prueba social. A veces son reales; muchas veces, no. En México, [[Profeco|Procuraduría Federal del Consumidor: vigila publicidad y precios.]] ha advertido sobre ofertas falsas en temporadas como el Buen Fin.\n\n**En tus marcas.** Una muestra gratis de un suplemento activa la reciprocidad. Un testimonio de un médico real activa la autoridad. Usarlas con verdad es legítimo; inventarlas destruye la confianza que una marca premium tarda años en ganar."
+   },
+   {
+    "tipo": "llevaloATuVida",
+    "pregunta": "¿Cuál de las seis palancas te mueve más a ti: el regalo, la coherencia, lo que hacen otros, la simpatía, la autoridad o la escasez?",
+    "texto": "Esta semana, cuando sientas prisa por decir que sí, nombra la palanca antes de decidir."
+   },
+   {
+    "tipo": "paraRecordar",
+    "frase": "Cuando sientas el clic, pregunta quién apretó el botón."
+   }
+  ],
+  "paraProfundizar": {
+   "titulo": "Langer, Blank y Chanowitz (1978): el estudio de la copiadora (PDF, en inglés)",
+   "url": "https://jamesclear.com/wp-content/uploads/2015/03/copy-machine-study-ellen-langer.pdf",
+   "minutos": 15
+  },
+  "repaso": [
+   {
+    "pregunta": "¿Cuáles son los seis principios de Cialdini (1984)?",
+    "respuesta": "Reciprocidad, compromiso y coherencia, prueba social, simpatía, autoridad y escasez."
+   },
+   {
+    "pregunta": "¿Qué pasó con la razón vacía cuando la petición era de 20 páginas?",
+    "respuesta": "Ya no funcionó: 24%, igual que sin razón. La razón real llegó a 42%."
+   }
+  ],
+  "fuentes": [
+   {
+    "nombre": "Langer, Blank y Chanowitz (1978), Journal of Personality and Social Psychology 36(6)",
+    "url": "https://jamesclear.com/wp-content/uploads/2015/03/copy-machine-study-ellen-langer.pdf"
+   },
+   {
+    "nombre": "Robert Cialdini (Wikipedia en inglés, vía Wikiwand)",
+    "url": "https://www.wikiwand.com/en/articles/Robert_Cialdini"
+   },
+   {
+    "nombre": "Strohmetz et al. (2002), registro en Cornell eCommons",
+    "url": "https://ecommons.cornell.edu/items/49ee9efd-b182-49af-8346-a3c63391a552"
+   },
+   {
+    "nombre": "ASU News: Science of Persuasion",
+    "url": "https://news.asu.edu/content/science-persuasion-goes-viral-youtube"
+   }
+  ]
+ },
+ "materias": [
+  {
+   "materia": "Deporte y aire libre",
+   "pilar": "cuerpo",
+   "formato": "comoFunciona",
+   "titulo": "Vivir arriba, entrenar abajo: el experimento que explicó la ventaja de la altura",
+   "contexto": "Guadalajara está a unos 1,560 metros sobre el nivel del mar. La Ciudad de México, a unos 2,240. En los Juegos de 1968, esa altura ayudó a los saltadores y castigó a los fondistas.\n\nDesde entonces, los corredores buscan la altura para entrenar. Pero había un problema: arriba el aire tiene menos oxígeno y no se puede entrenar igual de fuerte. En 1997, Benjamin Levine y James Stray-Gundersen pusieron a prueba tres formas de hacerlo con corredores universitarios.",
+   "pregunta": "¿Qué grupo mejoró su tiempo en 5,000 metros?",
+   "opciones": [
+    "El que vivía a unos 2,500 m y entrenaba a unos 1,250 m",
+    "El que vivía y entrenaba arriba",
+    "El que vivía y entrenaba al nivel del mar"
+   ],
+   "correcta": 0,
+   "revelacion": "Solo mejoró el grupo que vivía arriba y bajaba a entrenar: unos 13 segundos en 5,000 metros. Los que vivían y entrenaban arriba no mejoraron su marca, igual que los del nivel del mar.\n\nLa explicación tiene dos partes. Dormir con menos oxígeno estimula la [[eritropoyetina|Hormona de los riñones que ordena fabricar glóbulos rojos.]], y con más glóbulos rojos la sangre carga más oxígeno. Entrenar abajo permite correr a la velocidad de competencia, que arriba no se alcanza.\n\nNo todos responden igual: en estudios posteriores hay quien casi no cambia. Por eso hoy existen hoteles y cuartos «de altura» con aire de menos oxígeno.",
+   "idea": "La altura sirve para dormir; la velocidad se entrena abajo.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Estadio_olimpico_universitario.jpg?width=900",
+    "alt": "El Estadio Olímpico Universitario de la Ciudad de México",
+    "pie": "Estadio Olímpico Universitario, sede de los Juegos de 1968, a unos 2,240 metros de altura.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Levine y Stray-Gundersen (1997), Journal of Applied Physiology (PubMed)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/9216951/"
+   },
+   "wiki": "Entrenamiento en altitud",
+   "claves": [
+    {
+     "nombre": "Eritropoyetina",
+     "quien": "La hormona que se eleva al dormir en altura; su versión sintética (EPO) es dopaje.",
+     "wiki": "Eritropoyetina"
+    },
+    {
+     "nombre": "Hipoxia",
+     "quien": "Falta de oxígeno en los tejidos; la señal que dispara la adaptación.",
+     "wiki": "Hipoxia"
+    },
+    {
+     "nombre": "Juegos Olímpicos de México 1968",
+     "quien": "Los primeros Juegos en altura; abrieron el debate sobre su efecto.",
+     "wiki": "Juegos Olímpicos de México 1968"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué significa «vivir arriba, entrenar abajo»?",
+    "respuesta": "Dormir en altura para fabricar más glóbulos rojos y entrenar más abajo para correr rápido. En 1997 bajó unos 13 s el 5,000 m."
+   }
+  },
+  {
+   "materia": "Filosofía para vivir",
+   "pilar": "mente",
+   "formato": "dilema",
+   "titulo": "El problema de Gauguin: ¿la obra justifica el abandono?",
+   "contexto": "En 1976, el filósofo inglés Bernard Williams propuso un caso inspirado en [[Paul Gauguin|Pintor francés (1848–1903); dejó a su familia y se fue a la Polinesia, donde pintó sus obras más famosas.]]. Un pintor deja a su esposa y a sus hijos para irse a Tahití. Cree que solo allá podrá hacer una gran obra.\n\nEn el momento de irse, nadie sabe si triunfará. Si fracasa, fue un egoísta. Si triunfa, ¿cambia el juicio? Williams llamó a esto [[suerte moral|Cuando el juicio moral de un acto depende de cosas que no estaban en manos de quien lo hizo.]].",
+   "pregunta": "Si el pintor logra obras maestras, ¿su decisión fue correcta?",
+   "opciones": [
+    "Sí: el resultado justifica la apuesta, aunque nadie lo supiera al irse",
+    "No: el daño a su familia fue el mismo, con o sin éxito",
+    "Depende: solo se puede juzgar con lo que él sabía al decidir"
+   ],
+   "revelacion": "Williams no dio una respuesta cómoda. Dijo que el éxito no borra el daño, pero sí cambia cómo el propio pintor puede mirar su vida. Si fracasa, no tiene nada que oponer al reproche. Si triunfa, al menos tiene una razón.\n\nKant pensaba lo contrario: la moral juzga la intención, no la suerte. Thomas Nagel, contemporáneo de Williams, mostró el problema: casi todo lo que juzgamos depende en parte de la suerte. Dos conductores ebrios hacen lo mismo; solo a uno se le cruza un niño.\n\nPara un emprendedor el dilema es cotidiano. Toda gran apuesta cuesta algo a otros: tiempo, dinero, presencia. Nadie sabe antes si saldrá bien.",
+   "idea": "El éxito no borra el costo, pero cambia la historia que puedes contar de él.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gauguin_-_D'ou_venons-nous_Que_sommes-nous_Ou_allons-nous.jpg?width=900",
+    "alt": "Pintura de Gauguin con figuras tahitianas en un paisaje",
+    "pie": "*¿De dónde venimos? ¿Qué somos? ¿Adónde vamos?*, de Paul Gauguin (1897–1898). Museo de Bellas Artes de Boston.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Stanford Encyclopedia of Philosophy: Moral Luck",
+    "url": "https://plato.stanford.edu/entries/moral-luck/"
+   },
+   "wiki": "Problema de la suerte moral",
+   "claves": [
+    {
+     "nombre": "Paul Gauguin",
+     "quien": "El pintor real que inspiró el caso de Williams.",
+     "wiki": "Paul Gauguin"
+    },
+    {
+     "nombre": "Immanuel Kant",
+     "quien": "Para él, una buena voluntad vale por sí misma, sin importar el resultado.",
+     "wiki": "Immanuel Kant"
+    },
+    {
+     "nombre": "Thomas Nagel",
+     "quien": "Filósofo que en 1976 respondió a Williams y clasificó los tipos de suerte moral.",
+     "wiki": "Thomas Nagel"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué es la «suerte moral»?",
+    "respuesta": "Que juzguemos un acto según cosas que no controló quien lo hizo, como el resultado."
+   }
+  },
+  {
+   "materia": "Oficios del lujo y estilo",
+   "pilar": "gusto",
+   "formato": "mitoRealidad",
+   "titulo": "¿Un eau de parfum siempre dura más que un eau de toilette?",
+   "contexto": "En la perfumería ves los mismos nombres en distintas botellas: parfum, eau de parfum, eau de toilette, eau de cologne. El precio sube con la palabra. La idea común es simple: más concentración, más duración.\n\nLas proporciones de referencia son estas: el parfum o extrait lleva entre 20 y 30% de aceites aromáticos; el eau de parfum, entre 15 y 20%; el eau de toilette, entre 5 y 15%; y el eau de cologne, entre 2 y 4%.",
+   "pregunta": "¿Mito o realidad: un eau de parfum siempre dura más en la piel que un eau de toilette?",
+   "opciones": [
+    "Realidad: la concentración decide la duración",
+    "Mito: también importan los ingredientes y la piel"
+   ],
+   "correcta": 1,
+   "revelacion": "Es mito. La concentración influye, pero no decide sola. Las moléculas ligeras, como los cítricos, se evaporan en minutos. Las pesadas, como maderas, ámbar o almizcles, quedan horas. Un eau de toilette de fondo amaderado puede durar más que un eau de parfum cítrico.\n\nTambién cuentan la piel y la ropa: la piel seca retiene menos, y la tela guarda el olor más tiempo. Y las proporciones son convenciones del oficio, no una regla única: cada casa decide cuánto pone.\n\nCómo elegir: prueba en la piel, no en el papel, y huele a las dos horas. Ahí está el corazón del perfume, no en el primer golpe.",
+   "idea": "La duración la decide la fórmula entera, no la etiqueta.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Perfume_Organ,_Grasse.jpg?width=900",
+    "alt": "Órgano de perfumista con muchos frascos en gradas",
+    "pie": "Un órgano de perfumista en Grasse: los frascos se ordenan como los registros de un órgano.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "DermNet: Fragrances and perfumes",
+    "url": "https://www.dermnetnz.org/topics/fragrances-and-perfumes"
+   },
+   "wiki": "Perfume",
+   "claves": [
+    {
+     "nombre": "Agua de Colonia",
+     "quien": "La fórmula ligera de cítricos creada en Colonia en el siglo XVIII; dio nombre a toda una categoría.",
+     "wiki": "Agua de Colonia"
+    },
+    {
+     "nombre": "Grasse",
+     "quien": "Ciudad de Provenza, capital histórica del perfume por sus flores y sus fábricas.",
+     "wiki": "Grasse"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué rango de concentración tiene un eau de toilette?",
+    "respuesta": "Entre 5 y 15% de aceites aromáticos, como referencia; cada casa decide."
+   }
+  },
+  {
+   "materia": "Productos digitales escalables",
+   "pilar": "patrimonio",
+   "formato": "elCaso",
+   "titulo": "Pat Flynn, 2008: despedido, vendió una guía de estudio de 19.95 dólares",
+   "contexto": "California, 2008. Pat Flynn trabaja en un despacho de arquitectura. Para ascender había presentado el examen LEED, una certificación de construcción sustentable. Mientras estudiaba, publicó sus notas en un blog gratuito.\n\nCon la crisis financiera lo despiden. Su blog ya recibía visitas de otros que preparaban el mismo examen. El 2 de octubre de 2008 convierte sus notas en un libro electrónico: una guía de estudio en PDF a 19.95 dólares.",
+   "pregunta": "¿Cuánto ingresó por la guía en su primer mes, octubre de 2008?",
+   "opciones": [
+    "Unos 300 dólares",
+    "Unos 7,900 dólares",
+    "Unos 60,000 dólares"
+   ],
+   "correcta": 1,
+   "revelacion": "Según sus propios reportes, ingresó 7,906.55 dólares en octubre de 2008. Producir un ejemplar más le costaba casi nada: el PDF ya estaba hecho y el cobro era automático.\n\nLo que lo hizo funcionar no fue el PDF, sino lo que había antes: meses de notas gratis que atrajeron a un público con un problema urgente y una fecha de examen. Él ya era la persona que ayudaba; la guía fue cobrar por la versión ordenada.\n\nEl límite también es claro: el mercado dependía de un examen. Cuando la certificación cambia, la guía envejece. Flynn hizo de su caso un negocio de contenido sobre ingresos en línea; ese segundo negocio vive de contar el primero.",
+   "idea": "Primero resuelves gratis el problema; después cobras por la versión ordenada.",
+   "fuente": {
+    "nombre": "Archipreneur: Pat Flynn, de arquitecto despedido a emprendedor",
+    "url": "https://archipreneur.com/?p=635"
+   },
+   "wiki": "Libro electrónico",
+   "claves": [
+    {
+     "nombre": "LEED",
+     "quien": "Certificación de edificios sustentables; su examen creó el mercado de la guía.",
+     "wiki": "Liderazgo en Energía y Diseño Ambiental"
+    },
+    {
+     "nombre": "Edición de autor",
+     "quien": "Publicar sin editorial: el autor pone el precio y cobra directo.",
+     "wiki": "Edición de autor"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué hizo que la guía LEED de Pat Flynn se vendiera desde el primer mes?",
+    "respuesta": "Ya tenía público: meses de notas gratis en su blog para gente que preparaba el mismo examen."
+   }
+  }
+ ],
+ "hechos": [
+  {
+   "materia": "Filosofía para vivir",
+   "pilar": "mente",
+   "epoca": "1832",
+   "titulo": "Bentham pidió que lo disecaran, y sigue sentado en Londres",
+   "dato": "El filósofo Jeremy Bentham dejó en su testamento que preservaran su cuerpo, lo vistieran con su ropa y lo sentaran en una vitrina. Lleva casi dos siglos ahí, en el University College London.",
+   "explicacion": "Bentham, padre del [[utilitarismo|Doctrina que juzga los actos por la felicidad que producen al mayor número.]], quería que su cuerpo fuera útil: primero para una clase de anatomía y luego como «auto-icono», un recuerdo de sí mismo. Su esqueleto viste su ropa. La cabeza que se ve es de cera, porque la momificación de la verdadera salió mal. En 1975, unos estudiantes robaron la cabeza real y pidieron rescate para una beneficencia.\n\nCircula que lo llevan a las juntas del consejo y anotan «presente, pero sin voto». La propia UCL dice que es un mito. Lo que sí pasó: en 2013 asistió por sorpresa a la última junta de un rector que se despedía. Desde 2020 está a la entrada del Student Centre.",
+   "fuente": {
+    "nombre": "UCL Bentham Project: The Auto-Icon",
+    "url": "https://www.ucl.ac.uk/bentham-project/who/autoicon"
+   },
+   "wiki": "Jeremy Bentham",
+   "claves": [
+    {
+     "nombre": "Utilitarismo",
+     "quien": "La teoría que Bentham fundó: lo correcto es lo que da más felicidad.",
+     "wiki": "Utilitarismo"
+    },
+    {
+     "nombre": "Panóptico",
+     "quien": "La cárcel ideal que diseñó Bentham: un vigilante que ve a todos sin ser visto.",
+     "wiki": "Panóptico"
+    }
+   ],
+   "profundizar": {
+    "titulo": "UCL: 10 cosas que no sabías de Jeremy Bentham (en inglés)",
+    "url": "https://www.ucl.ac.uk/news/2020/feb/10-things-you-didnt-know-about-jeremy-bentham"
+   },
+   "repaso": {
+    "pregunta": "¿Es verdad que el cuerpo de Bentham vota en las juntas de UCL?",
+    "respuesta": "No: la UCL dice que es un mito. Solo asistió por sorpresa a una junta en 2013."
+   }
+  },
+  {
+   "materia": "Relaciones y vida social",
+   "pilar": "caracter",
+   "epoca": "Décadas de 1970–1990",
+   "titulo": "Las parejas que duran discuten, pero con cinco gestos buenos por cada malo",
+   "dato": "John Gottman observó a parejas discutir en su laboratorio y siguió su historia durante años. Las estables no peleaban menos: tenían al menos cinco interacciones positivas por cada negativa durante el conflicto.",
+   "explicacion": "Gottman y Robert Levenson pedían a parejas resolver un desacuerdo en 15 minutos mientras los grababan. Contaban gestos: interés, humor, una caricia o un «tienes razón» frente a críticas, desprecio o actitud defensiva. Nueve años después, el patrón predijo con mucha precisión qué parejas se habían separado. Cuando la proporción bajaba a uno a uno, el riesgo de divorcio era alto.\n\nLa lección no es evitar el conflicto. Es que lo negativo pesa más que lo positivo, y hay que compensarlo con creces. Vale también fuera de la pareja: en un equipo, una crítica necesita varios reconocimientos sinceros alrededor para no romper la relación.",
+   "fuente": {
+    "nombre": "The Gottman Institute: The Magic Relationship Ratio",
+    "url": "https://www.gottman.com/blog/the-magic-relationship-ratio/"
+   },
+   "wiki": "Divorcio",
+   "claves": [
+    {
+     "nombre": "Psicología social",
+     "quien": "La rama que estudia cómo nos afectan los demás; aquí se ubica el trabajo de Gottman.",
+     "wiki": "Psicología social"
+    },
+    {
+     "nombre": "Inteligencia emocional",
+     "quien": "Capacidad de reconocer y manejar emociones propias y ajenas, clave al discutir.",
+     "wiki": "Inteligencia emocional"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué proporción encontró Gottman en las parejas estables durante una discusión?",
+    "respuesta": "Al menos 5 interacciones positivas por cada negativa."
+   }
+  },
+  {
+   "materia": "Salud y longevidad",
+   "pilar": "cuerpo",
+   "epoca": "2024",
+   "titulo": "Muchos centenarios de las «zonas azules» quizá no tenían acta de nacimiento",
+   "dato": "El demógrafo Saul Justin Newman encontró que los récords de vida extrema se concentran donde faltan actas de nacimiento y hay pobreza. Su trabajo ganó el Ig Nobel de Demografía en 2024.",
+   "explicacion": "Las [[zonas azules|Regiones famosas por tener muchos centenarios, como Okinawa, Cerdeña o Icaria.]] se volvieron un éxito editorial. Newman revisó los datos y vio otra cosa: en esos lugares abundan registros mal llevados y fraudes de pensión. En Japón, en 2010, se descubrió que 234,354 centenarios registrados como vivos no podían ser localizados. Okinawa, además, tiene hoy el índice de masa corporal más alto de Japón.\n\nEso no quiere decir que dieta y ejercicio no importen: la evidencia sobre ellos viene de otros estudios. Quiere decir que una edad récord sin papeles es una afirmación, no un dato. Su artículo sobre supercentenarios es un preprint, aún sin revisión por pares.",
+   "fuente": {
+    "nombre": "UCL: Debunking blue zones wins Ig Nobel (sep 2024)",
+    "url": "https://www.ucl.ac.uk/ioe/news/2024/sep/ucl-demographers-work-debunking-blue-zone-regions-exceptional-lifespans-wins-ig-nobel-prize"
+   },
+   "wiki": "Zona azul (longevidad)",
+   "claves": [
+    {
+     "nombre": "Premio Ig Nobel",
+     "quien": "Premio a investigaciones que primero hacen reír y luego hacen pensar.",
+     "wiki": "Premio Ig Nobel"
+    },
+    {
+     "nombre": "Supercentenario",
+     "quien": "Persona de 110 años o más; la categoría más afectada por errores de registro.",
+     "wiki": "Supercentenario"
+    },
+    {
+     "nombre": "Okinawa",
+     "quien": "Isla japonesa célebre por su longevidad; hoy con problemas de sobrepeso.",
+     "wiki": "Okinawa"
+    }
+   ],
+   "profundizar": {
+    "titulo": "CBS News: más de 230,000 centenarios desaparecidos en Japón (2010)",
+    "url": "https://www.cbsnews.com/news/more-than-230000-centenarians-missing-in-japan"
+   },
+   "repaso": {
+    "pregunta": "¿Qué encontró Saul Newman sobre los récords de longevidad?",
+    "respuesta": "Que se concentran donde faltan actas de nacimiento y hay pobreza: muchos son errores o fraudes de registro."
+   }
+  },
+  {
+   "materia": "Religiones y grandes textos",
+   "pilar": "cultura",
+   "epoca": "525",
+   "titulo": "Un monje contó los años desde Jesús y probablemente se equivocó por unos años",
+   "dato": "El sistema «antes y después de Cristo» lo propuso un monje, Dionisio el Exiguo, en el año 525. Según la mayoría de los historiadores, Jesús nació entre el 6 y el 4 a. C.",
+   "explicacion": "Dionisio preparaba tablas para calcular la fecha de Pascua. Hasta entonces se contaba desde el emperador Diocleciano, que había perseguido a los cristianos. Dionisio prefirió contar desde la Encarnación. El sistema se difundió siglos después, cuando el monje inglés [[Beda|Beda el Venerable, historiador inglés del siglo VIII que popularizó el «año del Señor».]] lo usó en su historia.\n\nEl desfase sale de otra fuente: los Evangelios ponen el nacimiento en tiempos de Herodes el Grande, y la mayoría fecha su muerte en el 4 a. C. Además, no existe el año cero: del 1 a. C. se pasa al 1 d. C., porque en Europa aún no se usaba el cero.",
+   "fuente": {
+    "nombre": "Biblical Archaeology Society: When was Jesus born?",
+    "url": "https://www.biblicalarchaeology.org/daily/people-cultures-in-the-bible/jesus-historical-jesus/when-was-jesus-born-bc-or-ad/"
+   },
+   "wiki": "Dionisio el Exiguo",
+   "claves": [
+    {
+     "nombre": "Anno Domini",
+     "quien": "«Año del Señor»: la forma de contar los años que hoy usa casi todo el mundo.",
+     "wiki": "Anno Domini"
+    },
+    {
+     "nombre": "Fecha de nacimiento de Jesús",
+     "quien": "El debate histórico sobre cuándo nació; la mayoría lo ubica entre 6 y 4 a. C.",
+     "wiki": "Fecha de nacimiento de Jesús"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Quién propuso contar los años desde el nacimiento de Jesús y cuándo?",
+    "respuesta": "El monje Dionisio el Exiguo, en el año 525."
+   }
+  },
+  {
+   "materia": "Historia y geopolítica",
+   "pilar": "mundo",
+   "epoca": "2084",
+   "titulo": "La humanidad dejará de crecer en esta vida: la ONU calcula el techo en los 2080",
+   "dato": "Según la ONU, la población mundial llegará a su máximo de unos 10,300 millones a mediados de la década de 2080. Después empezará a bajar, hasta unos 10,200 millones en 2100.",
+   "explicacion": "La proyección viene del informe *World Population Prospects 2024*. La razón principal es que en muchos países ya nacen menos de 2.1 hijos por mujer, el nivel que mantiene estable a una población. En más de la mitad de los países la fecundidad ya está por debajo de ese nivel, y en algunos, como China o Corea del Sur, la población ya baja.\n\nPara el poder del mundo, el cambio es enorme: los países jóvenes tendrán la fuerza laboral y los viejos tendrán que pagar pensiones con menos trabajadores. México está en medio: su fecundidad ya bajó del nivel de reemplazo, así que envejecerá antes de lo que muchos creen.",
+   "fuente": {
+    "nombre": "ONU: World Population Prospects 2024, mensajes clave (PDF)",
+    "url": "https://population.un.org/WPP/Publications/Files/WPP2024_Key-Messages.pdf"
+   },
+   "wiki": "Población mundial",
+   "claves": [
+    {
+     "nombre": "Transición demográfica",
+     "quien": "El paso de mucha natalidad y mortalidad a poca de ambas; explica el techo.",
+     "wiki": "Transición demográfica"
+    },
+    {
+     "nombre": "Organización de las Naciones Unidas",
+     "quien": "Su División de Población hace las proyecciones que usan gobiernos y empresas.",
+     "wiki": "Organización de las Naciones Unidas"
+    }
+   ],
+   "profundizar": {
+    "titulo": "Noticias ONU: la población mundial tocará techo en este siglo (jul 2024, en inglés)",
+    "url": "https://news.un.org/en/story/2024/07/1151971"
+   },
+   "repaso": {
+    "pregunta": "¿Cuándo y en qué cifra calcula la ONU el máximo de población mundial?",
+    "respuesta": "A mediados de la década de 2080, en unos 10,300 millones."
+   }
+  },
+  {
+   "materia": "Inversión y finanzas personales",
+   "pilar": "patrimonio",
+   "epoca": "2020–2023",
+   "titulo": "Un bono «seguro» de Austria perdió más de tres cuartas partes de su precio",
+   "dato": "En 2020 Austria emitió un bono a 100 años con interés de 0.85%. Llegó a cotizar en unos 139 por cada 100 de valor y en octubre de 2023 cayó a unos 33.",
+   "explicacion": "No hubo quiebra: Austria siguió pagando. El golpe vino de las tasas de interés. Cuando subieron en 2022, un bono que paga 0.85% durante un siglo dejó de valer lo mismo, porque los nuevos pagaban mucho más. Entre más lejano el vencimiento, más sensible es el precio a las tasas. A eso se le llama [[duración|Medida de cuánto cambia el precio de un bono cuando cambian las tasas de interés.]].\n\nLa lección es contraintuitiva: «sin riesgo de impago» no quiere decir «sin riesgo». Un bono largo puede perder tanto como una acción si las tasas suben. Esto explica un concepto; no es una recomendación de comprar o vender nada.",
+   "fuente": {
+    "nombre": "Saxo: The most infamous bond trade (ene 2024)",
+    "url": "https://www.home.saxo/content/articles/bonds/the-most-infamous-bond-trade-18012024"
+   },
+   "wiki": "Bono",
+   "claves": [
+    {
+     "nombre": "Riesgo de tipo de interés",
+     "quien": "El riesgo de que suban las tasas y baje el precio de lo que ya tienes.",
+     "wiki": "Riesgo de tipo de interés"
+    },
+    {
+     "nombre": "Duración de Macaulay",
+     "quien": "La forma clásica de medir la sensibilidad de un bono a las tasas.",
+     "wiki": "Duración de Macaulay"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Por qué cayó el bono austriaco a 100 años si Austria siguió pagando?",
+    "respuesta": "Porque subieron las tasas: un bono largo con interés bajo pierde mucho valor cuando los nuevos pagan más."
+   }
+  },
+  {
+   "materia": "IA y el futuro",
+   "pilar": "futuro",
+   "epoca": "2010–2024",
+   "titulo": "El cómputo para entrenar las IA más grandes crece unas cinco veces cada año",
+   "dato": "Según Epoch AI, el cómputo usado para entrenar los modelos de IA de frontera creció unas 5 veces por año entre 2010 y 2024. Eso equivale a duplicarse cada cinco o seis meses.",
+   "explicacion": "La [[ley de Moore|Observación de 1965: el número de transistores en un chip se duplica cada dos años, aproximadamente.]] duplicaba la potencia de los chips cada dos años. El cómputo de la IA crece mucho más rápido porque no depende solo de chips mejores: las empresas compran muchos más y entrenan durante más tiempo. Para modelos de lenguaje desde 2017, el ritmo fue todavía mayor.\n\nEso explica dos noticias que parecen separadas: el costo de entrenar un modelo líder ya se mide en cientos de millones de dólares, y la demanda de electricidad de los centros de datos se volvió tema de política energética. La pregunta abierta es cuánto puede durar ese ritmo.",
+   "fuente": {
+    "nombre": "Epoch AI: Training compute of frontier AI models grows by 4-5x per year",
+    "url": "https://epoch.ai/blog/training-compute-of-frontier-ai-models-grows-by-4-5x-per-year"
+   },
+   "wiki": "Historia de la inteligencia artificial",
+   "claves": [
+    {
+     "nombre": "Ley de Moore",
+     "quien": "El ritmo clásico de mejora de los chips, más lento que el del cómputo para IA.",
+     "wiki": "Ley de Moore"
+    },
+    {
+     "nombre": "Red neuronal artificial",
+     "quien": "El tipo de modelo que se entrena con ese cómputo.",
+     "wiki": "Red neuronal artificial"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿A qué ritmo creció el cómputo para entrenar las IA de frontera, según Epoch AI?",
+    "respuesta": "Unas 5 veces por año entre 2010 y 2024; se duplica cada cinco o seis meses."
+   }
+  },
+  {
+   "materia": "Oficios del lujo y estilo",
+   "pilar": "gusto",
+   "epoca": "Desde los años 50",
+   "titulo": "Los relojes de los anuncios marcan las 10:10 porque «sonríen»",
+   "dato": "Casi todos los relojes en publicidad muestran las 10:10. No recuerda ningún asesinato: es una decisión de diseño que un estudio de 2017 midió.",
+   "explicacion": "Las manecillas en 10:10 enmarcan el logotipo, que suele estar bajo el 12, dejan ver los indicadores y forman una figura simétrica, parecida a una sonrisa. En los años 20 y 30 se usaba más 8:20, que parece una cara triste. Un estudio publicado en *Frontiers in Psychology* en 2017 mostró que los relojes a las 10:10 generan más agrado que a las 11:30 o a las 8:20.\n\nEl mito dice que es la hora en que murió Lincoln o Kennedy. Falso: a Lincoln le dispararon cerca de las 10:13 de la noche y a Kennedy a las 12:30. Además, los relojes de exhibición ya marcaban esa hora antes de 1865.",
+   "fuente": {
+    "nombre": "Karim et al. (2017), Frontiers in Psychology 8:1410",
+    "url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2017.01410/full"
+   },
+   "wiki": "Historia de la relojería",
+   "claves": [
+    {
+     "nombre": "Abraham Lincoln",
+     "quien": "Presidente de EE. UU. asesinado en 1865; protagonista del mito falso.",
+     "wiki": "Abraham Lincoln"
+    },
+    {
+     "nombre": "Reloj de pulsera",
+     "quien": "El objeto cuya publicidad fijó el 10:10 como convención.",
+     "wiki": "Reloj de pulsera"
+    }
+   ],
+   "profundizar": {
+    "titulo": "Snopes: The Ten-Ten Tenet (en inglés)",
+    "url": "https://www.snopes.com/fact-check/the-ten-ten-tenet/"
+   },
+   "repaso": {
+    "pregunta": "¿Por qué los relojes de los anuncios marcan las 10:10?",
+    "respuesta": "Enmarcan el logo, son simétricos y parecen sonreír; un estudio de 2017 confirmó que agradan más."
+   }
+  }
+ ],
+ "lectura": {
+  "libro": "El banquete",
+  "autor": "Platón",
+  "capitulo": {
+   "numero": 3,
+   "total": 6,
+   "titulo": "Aristófanes y el mito de las mitades"
+  },
+  "minutos": 9,
+  "imagen": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bust_of_Aristophanes.jpg?width=900",
+   "alt": "Busto de mármol de un hombre barbado",
+   "pie": "Busto de Aristófanes, el comediógrafo de Atenas.",
+   "credito": "Wikimedia Commons"
+  },
+  "secciones": [
+   {
+    "tipo": "texto",
+    "texto": "¿Por qué alguien puede sentir que le falta una persona que todavía no conoce?\n\nEsa noche en casa de [[Agatón|Poeta trágico ateniense; el banquete celebra su primer triunfo en el teatro, en el 416 a. C.]] ya hablaron Fedro, Pausanias y el médico Erixímaco. Cada uno elogió al amor desde su oficio: el valor, la ley, la medicina. Ahora le toca a alguien que no es filósofo ni médico. Es el autor de comedias más famoso de Atenas: [[Aristófanes|Comediógrafo ateniense (c. 446–386 a. C.); se burló de Sócrates en «Las nubes».]].\n\nPlatón lo hace entrar con una broma. A Aristófanes le dio hipo y no pudo hablar en su turno. Erixímaco le recetó aguantar la respiración, hacer gárgaras y, si no se le quitaba, estornudar. Ahora, curado, el cómico se ríe del médico: el cuerpo ordenado, dice, necesitó un estornudo para recobrar su armonía."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Los humanos redondos"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Aristófanes anuncia que hablará distinto. Los demás no han entendido el poder del amor, dice; si lo hubieran entendido, le levantarían los templos más grandes. Para explicarlo, cuenta una historia.\n\nAl principio, los seres humanos no eran como ahora. Eran redondos, con la espalda y los costados formando un círculo. Tenían cuatro brazos, cuatro piernas y dos caras iguales que miraban en direcciones opuestas sobre un solo cuello. Tenían cuatro orejas y dos órganos sexuales. Caminaban derechos, en cualquier dirección. Cuando querían ir rápido, rodaban sobre sus ocho miembros, como los acróbatas que dan vueltas de carro.\n\nY no había dos sexos, sino tres. Los hombres-hombre descendían del Sol. Las mujeres-mujer, de la Tierra. Y los que eran mitad hombre y mitad mujer, a quienes llamaban [[andróginos|Del griego «andros», hombre, y «gyné», mujer: los que eran ambas cosas.]], descendían de la Luna, que participa de los dos."
+   },
+   {
+    "tipo": "imagen",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tomb_of_the_Diver_symposium.jpg?width=900",
+    "alt": "Fresco antiguo con hombres recostados en un banquete",
+    "pie": "Escena de banquete en la Tumba del Nadador, Paestum (c. 470 a. C.). Así se reunían los invitados de Agatón.",
+    "credito": "Wikimedia Commons"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Estos seres eran terribles por su fuerza y su orgullo. Intentaron subir al cielo para atacar a los dioses. [[Zeus|Rey de los dioses griegos.]] y los demás no sabían qué hacer. Si los mataban con rayos, como a los gigantes, se quedaban sin quien les ofreciera sacrificios. Si los dejaban, la insolencia seguiría.\n\nZeus encontró una salida. Los iba a cortar por la mitad. Así serían más débiles y, de paso, más numerosos, lo que daría más ofrendas. Y si seguían siendo insolentes, los volvería a cortar, y tendrían que andar saltando en una sola pierna."
+   },
+   {
+    "tipo": "cita",
+    "texto": "Los cortó en dos, como quien parte serbas para ponerlas en conserva, o como quien divide un huevo con un cabello.",
+    "fuente": "Platón, *El banquete*, 190d–e"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Después encargó a [[Apolo|Dios griego de la luz, la medicina y las artes.]] que les volteara la cara hacia el lado del corte, para que al ver su herida aprendieran humildad. Apolo estiró la piel sobre el vientre, como quien cierra una bolsa con un cordón, y la ató en el centro. Ese nudo es el ombligo. Dejó unas pocas arrugas alrededor, como recuerdo del castigo.\n\nPero el corte trajo una desgracia. Cada mitad anhelaba a la otra. Se buscaban, se abrazaban y no querían hacer nada separadas. Morían de hambre y de inactividad. Zeus, compadecido, movió los órganos sexuales al frente, para que del abrazo pudiera nacer descendencia o, al menos, saciedad y descanso para volver a la vida."
+   },
+   {
+    "tipo": "pregunta",
+    "pregunta": "Según Aristófanes, ¿por qué Zeus cortó a los humanos en dos?",
+    "opciones": [
+     "Para castigar su orgullo y debilitarlos sin destruirlos",
+     "Porque Apolo le pidió que hubiera más hombres",
+     "Para que pudieran caminar más rápido"
+    ],
+    "correcta": 0,
+    "explicacion": "Matarlos lo dejaba sin sacrificios. Cortarlos los volvía más débiles y, además, más numerosos."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "El deseo del todo"
+   },
+   {
+    "tipo": "texto",
+    "texto": "De aquí, dice Aristófanes, viene el amor. Es tan antiguo como esa herida.\n\nCada uno de nosotros es solo la mitad de un ser humano, cortado como un lenguado, que tiene un solo lado. Por eso cada quien busca siempre su otra mitad. Los que vienen del antiguo andrógino buscan al otro sexo. Los que vienen del todo-mujer o del todo-hombre buscan a alguien de su mismo sexo. Aristófanes no juzga a ninguno: cada uno sigue el corte del que proviene."
+   },
+   {
+    "tipo": "cita",
+    "texto": "El amor nace en todo ser humano; reúne las mitades de nuestra naturaleza original, intenta hacer uno de dos y sanar la condición humana.",
+    "fuente": "Platón, *El banquete*, 191d"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Luego viene la escena más conmovedora del discurso. Cuando dos mitades se encuentran, se pierden en asombro, amistad y amor. No quieren separarse ni un momento. Y, sin embargo, no saben decir qué quieren uno del otro. No es solo el placer: el alma de cada uno desea otra cosa, algo que no puede nombrar y que solo adivina.\n\nAristófanes imagina a [[Hefesto|Dios griego de la fragua y los metales.]], el herrero de los dioses, de pie junto a ellos con sus herramientas. Les pregunta: ¿quieren que los funda en uno solo, para vivir juntos y morir juntos y seguir siendo uno en el Hades? Ninguno diría que no. Eso, dice el cómico, es lo que siempre habían deseado."
+   },
+   {
+    "tipo": "cita",
+    "texto": "El deseo y la búsqueda del todo se llama amor.",
+    "fuente": "Platón, *El banquete*, 192e–193a"
+   },
+   {
+    "tipo": "nota",
+    "titulo": "De aquí viene «media naranja»",
+    "texto": "La idea de la «otra mitad» o la «media naranja» nace en este discurso. Pero ojo: Platón la pone en boca de un cómico. Más adelante, Sócrates la va a corregir: según él, no amamos a nuestra mitad, sino a lo bueno."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Conviene notar cómo está construido el discurso. Fedro, Pausanias y Erixímaco hablaron con argumentos. Aristófanes cuenta un [[mito|Relato tradicional que explica el origen de algo con dioses o héroes.]], y un mito se recuerda mejor que un argumento. Veinticuatro siglos después, casi nadie recuerda a Pausanias, pero todo el mundo ha oído de la «media naranja».\n\nTambién conviene notar su tono. Los humanos que ruedan como acróbatas, el ombligo como nudo de bolsa, la amenaza de andar saltando en una pierna: son imágenes de comedia. Aristófanes hace reír para que la idea entre sin resistencia. Cuando el público ya bajó la guardia, dice lo serio: estamos incompletos y lo sabemos.\n\nEsa es una técnica que sirve fuera de la filosofía. Una historia con una imagen absurda y precisa convence más que tres razones bien ordenadas. Lo sabía Aristófanes y, como vimos hoy en la historia, lo saben también los vendedores."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "La advertencia y la risa"
+   },
+   {
+    "tipo": "texto",
+    "texto": "El discurso termina con una advertencia. Si no somos respetuosos con los dioses, Zeus puede cortarnos otra vez. Andaríamos de perfil, como las figuras en los relieves de las tumbas, partidos por la nariz. Por eso hay que honrar al amor: es él quien nos guía hacia lo que nos pertenece y nos da la esperanza de volver a estar completos.\n\nAristófanes le pide a Erixímaco que no se burle de su discurso. Sabe que hizo reír y también que dijo algo serio. Esa mezcla es su oficio.\n\n¿Por qué Platón, que admiraba a Sócrates, le dio el discurso más memorable a un hombre que se había burlado de su maestro en *Las nubes*? Una lectura posible: Platón reconoce que el mito explica algo verdadero, el sentimiento de incompletitud. Lo que discutirá es la conclusión. Aristófanes dice que buscamos lo que nos falta de nosotros mismos. Sócrates dirá que buscamos lo que nos falta de bueno.\n\nPor ahora, el que habla es Agatón, el anfitrión. Es joven, guapo y acaba de ganar un premio de tragedia. Su discurso será el más elegante de la noche. Y, justo después, Sócrates empezará a hacer preguntas."
+   },
+   {
+    "tipo": "pregunta",
+    "pregunta": "¿Qué le ofrece Hefesto a las dos mitades enamoradas?",
+    "opciones": [
+     "Darles alas para subir al Olimpo",
+     "Fundirlas en un solo ser para vivir y morir juntas",
+     "Devolverles su forma redonda solo por una noche"
+    ],
+    "correcta": 1,
+    "explicacion": "Hefesto, el herrero, ofrece soldarlas en uno. Según Aristófanes, ninguna pareja lo rechazaría: eso es lo que siempre quisieron."
+   }
+  ],
+  "paraLlevar": [
+   "El amor, según Aristófanes, es el deseo de recuperar un todo perdido.",
+   "Dos personas que se aman no saben decir qué buscan; el alma solo lo adivina.",
+   "Platón da el mito más bello a un cómico; luego Sócrates discutirá su conclusión."
+  ],
+  "repaso": [
+   {
+    "pregunta": "¿Cuáles eran los tres sexos originales y de qué astro venía cada uno?",
+    "respuesta": "Hombre-hombre del Sol, mujer-mujer de la Tierra y andrógino de la Luna."
+   },
+   {
+    "pregunta": "¿Qué recuerdo del corte dejó Apolo en el cuerpo humano?",
+    "respuesta": "El ombligo, el nudo donde ató la piel."
+   }
+  ],
+  "proximo": "El banquete (Platón) · Capítulo 4: Agatón y las preguntas de Sócrates",
+  "fuentes": [
+   {
+    "nombre": "Proyecto Gutenberg: Symposium, de Platón, trad. de Benjamin Jowett",
+    "url": "https://gutenberg.org/files/1600/1600-h/1600-h.htm"
+   }
+  ],
+  "nota": "Citas traducidas por AUXO a partir de la traducción inglesa de Benjamin Jowett (dominio público, Proyecto Gutenberg #1600)."
+ },
+ "palabra": {
+  "palabra": "Lisonja",
+  "categoria": "Sustantivo femenino",
+  "pronunciacion": "li-SON-ja",
+  "definicion": "Alabanza exagerada o interesada que se dice para ganar la voluntad de alguien.",
+  "origen": "Del provenzal *lauzenja*, derivado del latín *laus*, «alabanza».",
+  "ejemplo": "Cialdini advierte que la lisonja funciona aunque sepamos que es lisonja: nos cae bien quien nos elogia.",
+  "repaso": {
+   "pregunta": "¿Qué es una «lisonja»?",
+   "respuesta": "Una alabanza exagerada o interesada para ganar la voluntad de alguien."
+  }
+ },
+ "frances": {
+  "frase": "Un tiens vaut mieux que deux tu l'auras.",
+  "traduccion": "«Más vale un ‘toma’ que dos ‘lo tendrás’»: más vale pájaro en mano que cien volando.",
+  "pronunciacion": "an TIAN vo MIÉ que dé tu lo-RA",
+  "uso": "Cultura y negocios. Viene de una fábula de La Fontaine (1668), *El pececito y el pescador*. Se usa para preferir un trato seguro hoy a una promesa mejor mañana, y también para desconfiar de la escasez inventada: «oferta solo hoy».",
+  "variante": "Para negociar con calma: « Je préfère un accord solide aujourd'hui. » (Prefiero un acuerdo sólido hoy.)",
+  "repaso": {
+   "pregunta": "¿Cómo se dice en francés «más vale pájaro en mano que cien volando»?",
+   "respuesta": "« Un tiens vaut mieux que deux tu l'auras. »"
+  }
+ },
+ "microexamen": [
+  {
+   "origen": "Historia",
+   "pregunta": "En el estudio de la copiadora de 1978, ¿qué pasó con la razón vacía cuando la petición era de 20 páginas?",
+   "opciones": [
+    "Funcionó igual que con 5 páginas: 93%",
+    "Ya no sirvió: 24%, igual que sin razón",
+    "Funcionó mejor que la razón real"
+   ],
+   "correcta": 1,
+   "explicacion": "Cuando la petición cuesta, la gente sí revisa la razón. La razón real llegó a 42%."
+  },
+  {
+   "origen": "Noticias",
+   "pregunta": "¿En cuánto cerró el tipo de cambio de Banxico el viernes 4 de diciembre?",
+   "opciones": [
+    "17.95 pesos por dólar",
+    "21.30 pesos por dólar",
+    "19.81 pesos por dólar"
+   ],
+   "correcta": 2,
+   "explicacion": "19.8098, su nivel más débil desde el 16 de abril de 2025."
+  },
+  {
+   "origen": "Facts",
+   "pregunta": "¿Por qué los relojes de los anuncios marcan las 10:10?",
+   "opciones": [
+    "Porque enmarcan el logo y parecen sonreír",
+    "Porque es la hora de la muerte de Lincoln",
+    "Porque así lo exige la norma suiza"
+   ],
+   "correcta": 0,
+   "explicacion": "Lo de Lincoln es mito: le dispararon cerca de las 10:13 de la noche. Un estudio de 2017 confirmó que 10:10 agrada más."
+  }
+ ],
+ "libro": null,
+ "proximo": "2018: Cambridge Analytica y los datos de 87 millones de perfiles"
+}
