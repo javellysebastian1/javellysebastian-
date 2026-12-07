@@ -1,0 +1,895 @@
+{
+ "schemaVersion": 6,
+ "id": "auxo-2026-12-07",
+ "numero": 46,
+ "fecha": "2026-12-07",
+ "disponibleDesde": "2026-12-07T08:00:00-06:00",
+ "titulo": "2018: Cambridge Analytica y los datos de 87 millones de perfiles",
+ "temporada": {
+  "id": "t09",
+  "numero": 9,
+  "titulo": "Cómo te manipulan",
+  "episodio": 5,
+  "totalEpisodios": 6
+ },
+ "portada": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Facebook_testify_zuckerberg_(41347883051).jpg?width=900",
+  "alt": "Mark Zuckerberg declara ante el Congreso de Estados Unidos en abril de 2018",
+  "pie": "Abril de 2018: Mark Zuckerberg responde durante dos días ante el Congreso por el caso Cambridge Analytica.",
+  "credito": "Wikimedia Commons"
+ },
+ "calentamiento": [
+  {
+   "pregunta": "¿Dónde está hoy el cuerpo de Jeremy Bentham?",
+   "respuesta": "Sentado en una vitrina del University College London, como «auto-icono»; la cabeza que se ve es de cera.",
+   "origen": "Edición #45"
+  },
+  {
+   "pregunta": "¿Cuáles son los seis principios de influencia de Cialdini?",
+   "respuesta": "Reciprocidad, compromiso y coherencia, prueba social, simpatía, autoridad y escasez.",
+   "origen": "Edición #45"
+  },
+  {
+   "pregunta": "¿Qué significa «obsecuente»?",
+   "respuesta": "Que obedece o complace en exceso, sin criterio propio.",
+   "origen": "Edición #44"
+  }
+ ],
+ "noticias": [
+  {
+   "id": "n1",
+   "ambito": "jalisco",
+   "ambitoTexto": "Guadalajara",
+   "fecha": "2026-12-06",
+   "historiaEnCurso": {
+    "id": "agua-gdl",
+    "titulo": "Crisis del agua en Guadalajara",
+    "capitulo": 25,
+    "dondeIbamos": "El tercer bombeo de Las Pintas debía arrancar el sábado 5 y Lemus prometió reducir los tandeos desde el 15 de diciembre."
+   },
+   "titular": "Sin confirmar el tercer bombeo de Las Pintas; el tandeo siguió el fin de semana y hubo protesta en la FIL",
+   "quePaso": "El 5 de diciembre, El Informador publicó que sigue suspendida la extracción de Las Pintas y del sistema antiguo Chapala-Guadalajara. El sábado hubo cortes en las zonas 4, 6 y 7; el domingo, en las 1, 2, 4, 6 y 7. El esquema abarca 627 colonias, con cortes o baja presión dos o tres veces por semana.\n\nEl tercer sistema de bombeo de Las Pintas debía arrancar el sábado 5 y sumar unos 680 litros por segundo. Hasta este lunes no hay un reporte oficial publicado que confirme que ya opera. El domingo 6, colectivos de «Agua Limpia y Justicia» protestaron en la FIL Guadalajara.",
+   "aMiQue": "Hecho: la reducción de tandeos sigue prometida para el 15 de diciembre, y el abasto completo de Las Pintas, para febrero de 2027, según Lemus.\n\nInterpretación: si tu negocio depende del agua en Zapopan o Guadalajara, planea diciembre como mes de tandeo. Cisterna llena y pipa apalabrada cuestan menos que cerrar un día de ventas navideñas.",
+   "contexto": "El sistema entrega hoy unos 6,000 litros por segundo, con un déficit de más de 1,500, dijo Lemus el 3 de diciembre. Con los tres bombeos de Las Pintas se recuperarían unos 2,100 de los 2,500 litros por segundo perdidos. La primera etapa de la Potabilizadora 1 de Miravalle va al 35% y estaría lista a finales de marzo de 2027.\n\nLa fecha del tercer bombeo ya se movió una vez: a mediados de noviembre se hablaba del 2 o 3 de diciembre. El Informador también citó que «se evaluarán las condiciones para ponerlo en marcha». Que no haya confirmación es un vacío de información, no prueba de que falló.",
+   "queVigilar": "Un aviso oficial del SIAPA o de la CEA sobre el tercer bombeo esta semana. El 15 de diciembre: arranque prometido de la reducción y fin del descuento de 80%. Febrero de 2027: Las Pintas al 100%.",
+   "fuentes": [
+    {
+     "nombre": "El Informador (5 dic 2026)",
+     "url": "https://www.informador.mx/jalisco/siapa-lista-de-colonias-con-cortes-de-agua-este-sabado-5-y-domingo-6-de-diciembre-en-el-amg-por-los-tandeos-20261205-0042.html"
+    },
+    {
+     "nombre": "El Informador (3 dic 2026)",
+     "url": "https://www.informador.mx/jalisco/mejora-de-calidad-del-agua-es-gracias-a-decisiones-tomadas-tandeos-se-reduciran-a-partir-del-15-de-diciembre-lemus-20261203-0126.html"
+    },
+    {
+     "nombre": "Infobae (6 dic 2026): protesta en la FIL",
+     "url": "https://www.infobae.com/mexico/2026/12/06/protestan-en-la-fil-guadalajara-2026-por-agua-limpia-y-justicia-colectivos-denuncian-39-detenidos/"
+    }
+   ]
+  },
+  {
+   "id": "n2",
+   "ambito": "mexico",
+   "ambitoTexto": "México",
+   "fecha": "2026-12-07",
+   "historiaEnCurso": {
+    "id": "tasas-banxico",
+    "titulo": "Tasas de Banxico y el peso",
+    "capitulo": 16,
+    "dondeIbamos": "El viernes 4, el peso cerró en su nivel más débil desde abril de 2025."
+   },
+   "titular": "El peso arranca una semana cargada: inflación y Fed el miércoles 9, Banxico el jueves 17",
+   "quePaso": "El viernes 4 de diciembre, el peso cerró en 19.8077 por dólar: perdió 0.72% en el día y su nivel más débil desde abril de 2025, según N+. El lunes 7 abrió cerca de 19.79. En ventanilla bancaria el dólar ya se vende arriba de 20 pesos.\n\nEl miércoles 9 llegan dos datos clave. A las 6:00, el INEGI publica la inflación de noviembre. A las 13:00, la Reserva Federal anuncia su decisión. Banxico decide el jueves 17, su último anuncio del año, con la tasa en 6.25%.",
+   "aMiQue": "Hecho: un dólar más caro encarece insumos, empaques y maquinaria importados.\n\nInterpretación: si tus marcas compran en dólares (envases, ingredientes, equipo), esta es la semana de revisar cotizaciones y plazos de pago antes del 17. Si vendes en pesos, no cambies precios de diciembre por un movimiento de días.",
+   "contexto": "El consenso de analistas espera inflación anual cercana a 3.9% en noviembre (octubre fue 3.8%). Son estimaciones, no datos oficiales. El mercado espera que la Fed suba su tasa 25 puntos base. Banxico, en cambio, recortó 25 puntos en noviembre. Si una sube y la otra baja, se reduce el premio por tener pesos: esa es la lectura que pesa sobre la moneda.",
+   "queVigilar": "9 de diciembre: inflación de noviembre y Fed. 10 de diciembre: inflación de Estados Unidos. 17 de diciembre: Banxico.",
+   "fuentes": [
+    {
+     "nombre": "N+: tipo de cambio, lunes 7 de diciembre",
+     "url": "https://www.nmas.com.mx/economia/dolar/precio-del-dolar-hoy-lunes-7-de-diciembre-de-2026-como-esta-el-tipo-de-cambio/"
+    },
+    {
+     "nombre": "Maya Comunicación: agenda económica de la semana",
+     "url": "https://mayacomunicacion.com.mx/agenda-economica-semana-7-diciembre/"
+    }
+   ]
+  },
+  {
+   "id": "n3",
+   "ambito": "mundo",
+   "ambitoTexto": "Mundo",
+   "fecha": "2026-12-07",
+   "historiaEnCurso": {
+    "id": "golfo-petroleo",
+    "titulo": "Tensión en el Golfo y precio del petróleo",
+    "capitulo": 40,
+    "dondeIbamos": "El Brent cerró el viernes 4 en 91.63 dólares, con una caída semanal cercana a 4%."
+   },
+   "titular": "El petróleo rebota cerca de 93 dólares tras nuevos ataques a buques y un dron sobre Riad",
+   "quePaso": "El lunes 7, en las primeras operaciones, el Brent subía 1.3% a 92.86 dólares y el WTI 1.2% a 84.18, según 24 News HD.\n\nEl fin de semana hubo tres incidentes. El sábado 5, la Guardia Revolucionaria de Irán dijo que tres petroleros ardían tras chocar con minas en Ormuz; no hay confirmación independiente. La agencia británica UKMTO reportó tres petroleros alcanzados por un proyectil en puertos de Emiratos. El domingo 6, un dron hutí dañó levemente la torre Al Faisaliah, en Riad, sin heridos.",
+   "aMiQue": "Hecho: el petróleo es costo de transporte y de empaque plástico para cualquier marca de consumo.\n\nInterpretación: el rebote es pequeño frente a los más de 105 dólares del otoño. Para presupuestar 2027, usa un rango y no un solo precio: el Golfo sigue produciendo sustos semanales.",
+   "contexto": "La Agencia Internacional de Energía calcula que las exportaciones del Golfo ya están en cerca de 80% del nivel previo a la guerra, por rutas alternas. Por eso el mercado reacciona menos a cada incidente que en primavera. Que «ya está descontado» es una interpretación de analistas, no un hecho.",
+   "queVigilar": "Si el Brent se sostiene arriba de 93 dólares. La Fed del miércoles 9, que mueve el dólar. Confirmación independiente de los incidentes con minas.",
+   "fuentes": [
+    {
+     "nombre": "24 News HD (7 dic 2026)",
+     "url": "https://www.24newshd.tv/07-Dec-2026/oil-prices-rise-middle-east-supply-concerns"
+    },
+    {
+     "nombre": "PolyesterTime: Brent cerca de 93",
+     "url": "https://www.polyestertime.com/us-iran-war-oil-prices-brent-93/"
+    },
+    {
+     "nombre": "World in Summary (6 dic 2026)",
+     "url": "https://www.worldinsummary.com/editions/2026-12-06/"
+    }
+   ]
+  }
+ ],
+ "historia": {
+  "tarjetas": [
+   {
+    "tipo": "adivina",
+    "gancho": "Un test de personalidad en Facebook terminó con los datos de hasta 87 millones de personas. ¿Cuántas lo contestaron?",
+    "contexto": "Cambridge, Reino Unido, 2014. El psicólogo [[Aleksandr Kogan|Investigador de la Universidad de Cambridge; creó la app del test a través de su empresa, Global Science Research.]] lanza una app en Facebook llamada *thisisyourdigitallife*. Es un test de personalidad. A quien lo contesta le pagan uno o dos dólares.\n\nPara entrar, el usuario acepta compartir sus datos de Facebook. Pero en esa época Facebook dejaba que una app viera también datos de los **amigos** del usuario: lo que les gustaba, dónde vivían, sus cumpleaños.\n\nLos datos acabaron en manos de [[Cambridge Analytica|Consultora política británica, filial de SCL Group, que vendía campañas basadas en perfiles de personalidad.]].",
+    "pregunta": "Facebook calculó que se afectó a hasta 87 millones de personas. ¿Cuántas contestaron el test?",
+    "opciones": [
+     "Unas 270,000",
+     "Unos 5 millones",
+     "Los 87 millones"
+    ]
+   },
+   {
+    "tipo": "historia",
+    "titulo": "El hombre del cabello rosa",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Facebook_Headquarters_1_Hacker_Way_Menlo_Park.jpg?width=900",
+     "alt": "Letrero de la sede de Facebook en Menlo Park",
+     "pie": "La sede de Facebook en Menlo Park, California. En 2018 tuvo que explicar qué había dejado salir.",
+     "credito": "Wikimedia Commons"
+    },
+    "texto": "El 17 de marzo de 2018, *The Observer* (del grupo *The Guardian*) y *The New York Times* publicaron la misma historia. La periodista Carole Cadwalladr llevaba un año convenciendo a una fuente. Era Christopher Wylie, un canadiense de 28 años con el cabello teñido de rosa. Había ayudado a montar el sistema de Cambridge Analytica y ahora lo denunciaba.\n\nSu relato fue este. Unas 270,000 personas contestaron el test de Kogan. A través de sus amigos, la app reunió datos de más de 50 millones de perfiles. Cambridge Analytica los quería para un fin: clasificar a los votantes por personalidad y enviarles mensajes políticos a la medida. Esa técnica se llama [[microsegmentación|Dividir al público en grupos muy pequeños para mandarle a cada uno un mensaje distinto.]].\n\nLa empresa había trabajado para la campaña de Donald Trump en 2016. Su director, Alexander Nix, presumía ante clientes de tener miles de datos sobre cada votante estadounidense.\n\nLo que estaba en juego era enorme. Facebook tenía más de 2,000 millones de usuarios y vivía de la confianza de la gente. Si sus datos podían salir por un test de personalidad, ¿quién más los tenía?\n\nEl 4 de abril, el director de tecnología de Facebook, Mike Schroepfer, corrigió la cifra hacia arriba: hasta **87 millones** de personas, la mayoría en Estados Unidos. En México, Facebook estimó 789,880 afectados. El 10 y 11 de abril, Mark Zuckerberg pasó dos días declarando ante el Congreso. El 2 de mayo, Cambridge Analytica anunció que cerraba."
+   },
+   {
+    "tipo": "giro",
+    "titulo": "El robo fue real; la magia, no tanto",
+    "texto": "Respuesta: unas **270,000 personas**. Cada una abrió la puerta a cientos de amigos que nunca aceptaron nada. Por eso 270,000 se volvieron hasta 87 millones. El problema no fue un hackeo: fue una regla de Facebook que lo permitía.\n\nAhora la segunda sorpresa. Durante meses se contó que Cambridge Analytica tenía un arma capaz de mover elecciones leyendo la personalidad. La evidencia es mucho más modesta.\n\nEn octubre de 2020, la autoridad británica de datos, la [[ICO|Information Commissioner's Office: el regulador de protección de datos del Reino Unido.]], cerró su investigación. Concluyó que los métodos eran, en su mayoría, «procesos bien conocidos que usan tecnología común». Tampoco halló pruebas de que la empresa trabajara en el referéndum del Brexit, más allá de unas consultas iniciales.\n\nEl politólogo Eitan Hersh declaró ante el Congreso que esas técnicas se parecían a las de campañas anteriores. Los «me gusta» sí revelan rasgos: un estudio de 2013 en la revista *PNAS* acertó 85% al distinguir demócratas de republicanos. Pero adivinar quién eres no es lo mismo que cambiar tu voto.\n\nEl daño fue la fuga y el engaño. Las multas lo confirman: 500,000 libras de la ICO en 2018, el máximo de la ley anterior, y 5,000 millones de dólares de la FTC en julio de 2019. Es la paradoja del episodio: el manipulador también vendía un mito sobre sí mismo."
+   },
+   {
+    "tipo": "herramienta",
+    "nombre": "Las dos preguntas del consentimiento",
+    "texto": "Cuando algo gratis te pide permiso, haz dos preguntas.\n\n**Primera: ¿de quién son los datos que estoy entregando?** En 2014, quien aceptaba el test entregaba también los de sus amigos. Hoy pasa igual cuando subes tu agenda de contactos a una app o reenvías un grupo de WhatsApp a un sistema.\n\n**Segunda: ¿qué pueden hacer realmente con ellos?** No sobreestimes la magia. Separar la amenaza real (que te perfilen, te vendan o te filtren) del mito (que te controlen la mente) te protege dos veces: de la fuga y del miedo que también se usa para venderte algo.\n\nSi la respuesta a la primera es «datos de otros», no aceptes. Si la respuesta a la segunda suena a promesa de poder total, desconfía del que la vende."
+   },
+   {
+    "tipo": "dondeMas",
+    "titulo": "En México y en tu empresa",
+    "texto": "**La ley cambió.** El 20 de marzo de 2025 se publicó en el DOF una nueva [[Ley Federal de Protección de Datos Personales en Posesión de los Particulares|La ley que regula cómo las empresas privadas en México recaban y usan datos personales.]]. Entró en vigor al día siguiente. El INAI desapareció y sus funciones pasaron a la Secretaría Anticorrupción y Buen Gobierno.\n\n**Tu base de clientes es un activo y un riesgo.** Una marca de suplementos o de bebidas que guarda correos, teléfonos y compras debe tener aviso de privacidad y saber para qué usa cada dato. Comprar una «base de datos» a un proveedor es lo mismo que recibir los perfiles de los amigos: datos de gente que nunca te dio permiso.\n\n**La segmentación legítima existe.** Mandar una oferta de regalo de Navidad a quien ya compró en diciembre es buen marketing. Usar datos que la persona no sabe que diste es lo que tumbó a Cambridge Analytica."
+   },
+   {
+    "tipo": "llevaloATuVida",
+    "pregunta": "¿Cuántas apps de tu celular tienen permiso para ver tus contactos, y cuántas lo necesitan de verdad?",
+    "texto": "Revisa los permisos de contactos y ubicación esta semana. Cada permiso que quitas reduce lo que tus amigos te confiaron sin saberlo."
+   },
+   {
+    "tipo": "paraRecordar",
+    "frase": "Cuando aceptas por ti, a veces aceptas por todos tus contactos."
+   }
+  ],
+  "paraProfundizar": {
+   "titulo": "Carole Cadwalladr: «El papel de Facebook en el Brexit y la amenaza a la democracia» (TED, 2019)",
+   "url": "https://www.ted.com/talks/carole_cadwalladr_facebook_s_role_in_brexit_and_the_threat_to_democracy",
+   "minutos": 15
+  },
+  "repaso": [
+   {
+    "pregunta": "¿Cómo pasaron 270,000 personas a ser hasta 87 millones de afectados?",
+    "respuesta": "La app podía leer también datos de los amigos de quien contestaba el test, una regla que Facebook permitía entonces."
+   },
+   {
+    "pregunta": "¿Qué concluyó la ICO británica en 2020 sobre los métodos de Cambridge Analytica?",
+    "respuesta": "Que eran, en su mayoría, procesos bien conocidos con tecnología común; el daño fue la fuga, no un arma mágica."
+   }
+  ],
+  "fuentes": [
+   {
+    "nombre": "The Guardian/Observer (17 mar 2018), republicado en Portside",
+    "url": "https://portside.org/2018-03-18/50-million-facebook-profiles-harvested-cambridge-analytica-major-data-breach"
+   },
+   {
+    "nombre": "Meta: Mike Schroepfer, «An Update on Our Plans to Restrict Data Access» (4 abr 2018)",
+    "url": "https://about.fb.com/news/2018/04/restricting-data-access"
+   },
+   {
+    "nombre": "Expansión: casi un millón de mexicanos afectados (4 abr 2018)",
+    "url": "https://expansion.mx/tecnologia/2018/04/04/casi-un-millon-de-mexicanos-afectados-por-cambridge-analytica"
+   },
+   {
+    "nombre": "Fast Company: cómo se reclutó a los usuarios del test",
+    "url": "https://fastcompany.com/40548348/how-amazon-helped-cambridge-analytica-harvest-americans-facebook-data"
+   },
+   {
+    "nombre": "ICO: carta de Elizabeth Denham a Julian Knight (2 oct 2020)",
+    "url": "https://cy.ico.org.uk/media2/migrated/2618383/20201002_ico-o-ed-l-rtl-0181_to-julian-knight-mp.pdf"
+   },
+   {
+    "nombre": "FTC: multa de 5,000 millones de dólares (24 jul 2019)",
+    "url": "https://ftc.gov/news-events/press-releases/2019/07/ftc-imposes-5-billion-penalty-sweeping-new-privacy-restrictions"
+   },
+   {
+    "nombre": "Kosinski, Stillwell y Graepel (2013), PNAS (PubMed)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23479631/"
+   },
+   {
+    "nombre": "Garrigues: nueva LFPDPPP en México (2025)",
+    "url": "https://www.garrigues.com/es_ES/noticia/mexico-nueva-ley-federal-proteccion-datos-personales-posesion-particulares-introduce"
+   }
+  ]
+ },
+ "materias": [
+  {
+   "materia": "Mente y decisiones",
+   "pilar": "mente",
+   "formato": "adivinaNumero",
+   "titulo": "Las cuatro cartas de Wason: el acertijo que casi todos fallan",
+   "contexto": "Londres, años sesenta. El psicólogo inglés Peter Wason pone cuatro cartas sobre la mesa. Cada una tiene una letra de un lado y un número del otro. Se ven así: **A**, **K**, **4** y **7**.\n\nLa regla es: «Si una carta tiene una vocal de un lado, tiene un número par del otro». Tu tarea: voltear solo las cartas necesarias para saber si la regla se cumple. La respuesta correcta es la A y el 7. La mayoría voltea la A y el 4.",
+   "pregunta": "En los estudios de Wason, ¿qué parte de la gente acertó?",
+   "opciones": [
+    "Menos de 10%",
+    "Cerca de la mitad",
+    "Más de 80%"
+   ],
+   "correcta": 0,
+   "revelacion": "**Menos de 10%.** Más de 90% de los participantes de Wason se equivocó, y casi todos de la misma forma: voltearon el 4. Pero el 4 no sirve. Si detrás hay una consonante, la regla no se rompe: la regla no dice nada de las consonantes. La carta peligrosa es el 7: si detrás hay una vocal, la regla cae.\n\nEl error tiene nombre: [[sesgo de confirmación|Tendencia a buscar lo que confirma una idea y no lo que podría desmentirla.]]. Buscamos casos que *coinciden* con la regla, no casos que podrían *refutarla*. Es lo opuesto a lo que pedía el filósofo Karl Popper: para probar una idea, busca lo que la tumbaría.\n\nLo más curioso llegó en 1982. Griggs y Cox cambiaron el disfraz: «Si alguien bebe cerveza, debe tener más de 21 años». Cartas: cerveza, refresco, 25 años, 16 años. Con la misma lógica, 75% acertó: voltearon la cerveza y los 16 años. Cuando el problema parece una trampa social, lo vemos; cuando es abstracto, no. En un negocio, pregunta siempre: ¿qué dato me demostraría que estoy equivocado?",
+   "idea": "Para probar una idea, busca el caso que podría tumbarla, no el que la confirma.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wason_selection_task_cards.svg?width=900",
+    "alt": "Cuatro cartas: A, K, 4 y 7",
+    "pie": "Las cuatro cartas de la tarea de Wason.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Nautilus: el acertijo lógico que muestra lo ilógicos que somos",
+    "url": "https://nautil.us/the-simple-logical-puzzle-that-shows-how-illogical-people-are-235449/"
+   },
+   "wiki": "Tarea de selección de Wason",
+   "claves": [
+    {
+     "nombre": "Sesgo de confirmación",
+     "quien": "El atajo mental que explica el error más común.",
+     "wiki": "Sesgo de confirmación"
+    },
+    {
+     "nombre": "Razonamiento deductivo",
+     "quien": "Sacar conclusiones necesarias a partir de reglas; lo que exige el acertijo.",
+     "wiki": "Razonamiento deductivo"
+    },
+    {
+     "nombre": "Teoría del proceso dual",
+     "quien": "La idea de que pensamos con un sistema rápido y otro lento.",
+     "wiki": "Teoría del proceso dual"
+    }
+   ],
+   "repaso": {
+    "pregunta": "En la tarea de Wason (A, K, 4, 7), ¿qué cartas hay que voltear?",
+    "respuesta": "La A y el 7. El 4 no sirve: una consonante detrás no rompe la regla."
+   }
+  },
+  {
+   "materia": "Disciplina y hábitos",
+   "pilar": "caracter",
+   "formato": "elCaso",
+   "titulo": "Brailsford y el 1%: ganar el Tour con almohadas y manos limpias",
+   "contexto": "Reino Unido, 2003. [[Dave Brailsford|Entrenador británico; director de rendimiento de British Cycling de 2003 a 2014 y jefe del Team Sky.]] toma el ciclismo británico. Hasta entonces, el país casi no ganaba nada: dos oros olímpicos en toda su historia del ciclismo.\n\nSu método parecía menor. En lugar de buscar un gran cambio, buscaba mejorar un 1% en cada detalle: la almohada con la que dormía cada ciclista, cómo se lavaban las manos para no enfermarse, la comida, el diseño de la bici. Lo llamó la «suma de ganancias marginales».\n\nEn 2010 lanzó el Team Sky con una meta pública: un británico ganaría el Tour de Francia en cinco años.",
+   "pregunta": "¿Qué pasó?",
+   "opciones": [
+    "Bradley Wiggins ganó el Tour en 2012, a los dos años",
+    "Lo lograron hasta 2015, en el límite",
+    "Nunca ganaron un Tour"
+   ],
+   "correcta": 0,
+   "revelacion": "Bradley Wiggins ganó el Tour en 2012, tres años antes del plazo. Gran Bretaña ganó ocho oros de ciclismo en Pekín 2008 y otros ocho en Londres 2012. De 2012 a 2016, ciclistas británicos ganaron cuatro de cinco Tours.\n\nLa historia tiene una segunda parte que se cuenta menos. En 2018, un comité del Parlamento británico concluyó que el uso de un corticoide por Wiggins, permitido por exenciones médicas, cruzaba la «línea ética» que el propio Brailsford decía respetar. No hubo sanción, pero el «1%» perdió brillo. El mismo Wiggins llamó «tonterías» a las ganancias marginales en 2017.\n\nLa lección útil sobrevive con matices. Los detalles se suman cuando la base ya es sólida: talento, dinero y entrenamiento. Y cualquier método que mide todo también debe medir dónde está la línea.",
+   "idea": "Los detalles suman cuando la base es sólida, y la ética también es un detalle.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bradley_Wiggins_19_etape_du_Tour_de_France_2012_Chartres.jpg?width=900",
+    "alt": "Bradley Wiggins en la contrarreloj del Tour de Francia 2012",
+    "pie": "Bradley Wiggins en Chartres, etapa 19 del Tour de 2012, que ganó.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "World Economic Forum: el entrenador que mejoró todo un 1%",
+    "url": "https://www.weforum.org/stories/leadership/this-coach-improved-everything-by-1-this-is-the-remarkable-difference-it-s-made/"
+   },
+   "wiki": "Team Sky",
+   "claves": [
+    {
+     "nombre": "Bradley Wiggins",
+     "quien": "Primer británico en ganar el Tour de Francia (2012).",
+     "wiki": "Bradley Wiggins"
+    },
+    {
+     "nombre": "Ciclo de Deming",
+     "quien": "Planear, hacer, verificar, actuar: la mejora continua de la industria.",
+     "wiki": "Ciclo de Deming"
+    },
+    {
+     "nombre": "Sistema de producción Toyota",
+     "quien": "Otra escuela de mejoras pequeñas y constantes (kaizen).",
+     "wiki": "Sistema de producción Toyota"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué son las «ganancias marginales» de Brailsford?",
+    "respuesta": "Mejorar cerca de 1% en muchos detalles para que la suma pese. Wiggins ganó el Tour en 2012, aunque el método quedó tocado por la polémica ética de 2018."
+   }
+  },
+  {
+   "materia": "Negocios y estrategia",
+   "pilar": "patrimonio",
+   "formato": "sigueDinero",
+   "titulo": "Costco: el hot dog de 1.50 dólares y el negocio que no está en los anaqueles",
+   "contexto": "Desde mediados de los ochenta, el combo de hot dog y refresco de Costco cuesta 1.50 dólares en Estados Unidos. Su cofundador Jim Sinegal le advirtió a su sucesor: «Si subes el maldito hot dog, te mato».\n\nCostco vende con márgenes muy bajos: se reporta un tope de 14% sobre el costo para marcas externas y 15% para su marca propia. En el año fiscal 2025 vendió casi 270,000 millones de dólares en mercancía y ganó 8,099 millones netos.",
+   "pregunta": "Las cuotas de membresía sumaron 5,323 millones de dólares. ¿Qué parte de la ganancia neta equivalen?",
+   "opciones": [
+    "Cerca de dos tercios",
+    "Menos de 10%",
+    "Más de 300%"
+   ],
+   "correcta": 0,
+   "revelacion": "Cerca de **dos tercios**: 5,323 de 8,099 millones. Las cuotas son casi pura ganancia, porque no tienen costo de mercancía. Por eso Costco puede vender barato: la tienda es el gancho y la membresía es el negocio.\n\nEl modelo se alimenta solo. Precios bajos hacen que la gente renueve: 92.3% en Estados Unidos y Canadá al cierre de 2025. Más socios dan más poder para negociar con proveedores, y eso baja otra vez los precios. En septiembre de 2024 subió la cuota básica de 60 a 65 dólares, y casi nadie se fue.\n\nEl hot dog es la señal visible de esa promesa. Perder centavos en cada combo cuesta poco frente a lo que vale que el socio crea, cada año, que ahí nunca lo van a exprimir. Es el mismo principio que usan una suscripción o un club: cobra por pertenecer, no por cada compra.",
+   "idea": "A veces el producto es el gancho y el negocio está en la cuota de entrada.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Costco_SSF_interior.JPG?width=900",
+    "alt": "Interior de una tienda Costco con anaqueles altos",
+    "pie": "Interior de un Costco en San Francisco del Sur, California: la bodega es el gancho.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Costco: resultados del año fiscal 2025",
+    "url": "https://investor.costco.com/news/news-details/2025/Costco-Wholesale-Corporation-Reports-Fourth-Quarter-and-Fiscal-Year-2025-Operating-Results/default.aspx"
+   },
+   "wiki": "Costco",
+   "claves": [
+    {
+     "nombre": "Modelo de negocio",
+     "quien": "Cómo una empresa crea valor y de dónde sale de verdad su dinero.",
+     "wiki": "Modelo de negocio"
+    },
+    {
+     "nombre": "Economía conductual",
+     "quien": "Por qué una cuota pagada nos hace volver a la tienda.",
+     "wiki": "Economía conductual"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿De dónde sale la mayor parte de la ganancia de Costco?",
+    "respuesta": "De las cuotas de membresía: 5,323 millones de dólares frente a 8,099 de ganancia neta en 2025, cerca de dos tercios."
+   }
+  },
+  {
+   "materia": "Productos digitales escalables",
+   "pilar": "patrimonio",
+   "formato": "sigueDinero",
+   "titulo": "Codecademy: regalar lecciones de programación y vender en 525 millones",
+   "contexto": "Nueva York, 2011. Dos jóvenes, Zach Sims y Ryan Bubinski, lanzan una página para aprender a programar escribiendo código en el navegador, gratis. No hay que instalar nada.\n\nUna lección hecha una vez sirve para un alumno o para un millón. Producirla cuesta; repetirla, casi nada. Con los años sumaron cerca de 40 millones de usuarios registrados y una versión de pago, Pro, con rutas completas, proyectos y certificados.",
+   "pregunta": "En diciembre de 2021, Skillsoft anunció la compra de Codecademy. Esperaba que ese año facturara unos 42 millones de dólares. ¿Cuánto pagó?",
+   "opciones": [
+    "Unos 525 millones",
+    "Unos 42 millones",
+    "Unos 5,000 millones"
+   ],
+   "correcta": 0,
+   "revelacion": "Unos **525 millones de dólares**, cerca de 40% en efectivo y 60% en acciones. Es más de doce veces sus ventas anuales esperadas. La compra se cerró en abril de 2022.\n\n¿Por qué tanto? Por tres cosas. El contenido ya estaba hecho y casi no costaba servirlo de nuevo. Los ingresos eran suscripciones que se repiten, y crecían 31% al año. Y los 40 millones de registrados eran un embudo: unos pocos que pagan financian a muchos que aprenden gratis.\n\nEl modelo tiene un límite que Codecademy conoce bien: la mayoría nunca paga, y en programación hay mucha competencia gratuita. Lo que se vende no es la información, que abunda, sino el camino ordenado y la constancia. Esto describe un caso; no promete resultados para otro negocio.",
+   "idea": "Lo gratuito atrae; lo ordenado y acompañado es lo que alguien paga.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Codecademy.svg?width=900",
+    "alt": "Logotipo de Codecademy",
+    "pie": "Codecademy nació en 2011 en Nueva York.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Skillsoft: anuncio de compra de Codecademy (dic 2021, vía Nasdaq)",
+    "url": "https://www.nasdaq.com/press-release/skillsoft-to-acquire-codecademy-a-leading-platform-for-learning-high-demand-technical"
+   },
+   "wiki": "Tecnología educativa",
+   "claves": [
+    {
+     "nombre": "Freebie marketing",
+     "quien": "Regalar una parte para vender otra.",
+     "wiki": "Freebie marketing"
+    },
+    {
+     "nombre": "Modelo de negocio",
+     "quien": "De dónde sale el dinero de una empresa.",
+     "wiki": "Modelo de negocio"
+    },
+    {
+     "nombre": "Code.org",
+     "quien": "Otra organización que enseña a programar gratis, sin fines de lucro.",
+     "wiki": "Code.org"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Por cuánto se vendió Codecademy y por qué valía tanto?",
+    "respuesta": "Unos 525 millones de dólares (2021–2022): contenido que casi no cuesta repetir, suscripciones que crecían 31% y un embudo de 40 millones de registrados."
+   }
+  }
+ ],
+ "hechos": [
+  {
+   "materia": "Retórica y oratoria",
+   "pilar": "mente",
+   "epoca": "Siglo V a. C.",
+   "titulo": "En Atenas, los discursos se medían con agua",
+   "dato": "En los tribunales de Atenas, acusador y acusado hablaban mientras se vaciaba una vasija de barro. Una hallada en el Ágora tiene marcados dos *choes*: unos 6.4 litros, cerca de seis minutos.",
+   "explicacion": "Esa vasija es una [[clepsidra|Del griego «ladrón de agua»: reloj que mide el tiempo por el agua que escurre.]]. Se llenaba arriba, se quitaba el tapón y el agua salía por un tubito de bronce. Cuando se vaciaba, el orador callaba. El tiempo era igual para las dos partes: una forma de justicia procesal.\n\nEso cambió la oratoria. Con el tiempo medido, había que ir al punto y dejar fuera lo débil. Los grandes oradores aprendieron a ordenar el discurso para el reloj, igual que hoy se prepara una presentación de diez minutos.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AGMA_Klepsydra_-_Water_Clock_1.JPG?width=900",
+    "alt": "Clepsidra de barro del Museo del Ágora de Atenas",
+    "pie": "La clepsidra del Ágora, finales del siglo V a. C.: seis minutos de palabra.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Dickinson College Commentaries: clepsidra del Ágora",
+    "url": "https://dcc.dickinson.edu/node/31749"
+   },
+   "wiki": "Reloj de agua",
+   "claves": [
+    {
+     "nombre": "Ágora de Atenas",
+     "quien": "La plaza pública donde estaban los tribunales y donde se halló la vasija.",
+     "wiki": "Ágora de Atenas"
+    },
+    {
+     "nombre": "Democracia ateniense",
+     "quien": "El sistema en que los ciudadanos juzgaban en jurados enormes.",
+     "wiki": "Democracia ateniense"
+    }
+   ],
+   "profundizar": {
+    "titulo": "MacTutor (St Andrews): historia de los relojes de agua",
+    "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Water_clocks/"
+   },
+   "repaso": {
+    "pregunta": "¿Cuánto duraba la clepsidra hallada en el Ágora?",
+    "respuesta": "Unos seis minutos: dos choes, cerca de 6.4 litros."
+   }
+  },
+  {
+   "materia": "Liderazgo e influencia",
+   "pilar": "caracter",
+   "epoca": "2004",
+   "titulo": "En Amazon, las juntas empiezan en silencio",
+   "dato": "El 9 de junio de 2004, Jeff Bezos prohibió las presentaciones de PowerPoint en su equipo directivo. Desde entonces, las juntas empiezan con todos leyendo en silencio un memorando de seis páginas.",
+   "explicacion": "Bezos lo explicó en su carta a los accionistas de 2017: en Amazon se escriben «memorandos de seis páginas con estructura narrativa» y se leen en silencio al empezar, en una especie de «sala de estudio». La razón: las diapositivas permiten esconder ideas flojas detrás de viñetas; un texto completo obliga a pensar cómo se conectan.\n\nLeer juntos también iguala la junta. Nadie llega sin haber leído, nadie gana por hablar más fuerte. Escribir un buen memorando lleva días, y Bezos lo admite: la calidad del texto es el trabajo, no un trámite.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jeff_Bezos_2016.jpg?width=900",
+    "alt": "Retrato de Jeff Bezos en 2016",
+    "pie": "Jeff Bezos, fundador de Amazon, en 2016.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Amazon: carta a los accionistas de 2017",
+    "url": "https://www.aboutamazon.com/news/company-news/2017-letter-to-shareholders"
+   },
+   "wiki": "Amazon",
+   "claves": [
+    {
+     "nombre": "Jeff Bezos",
+     "quien": "Fundador de Amazon; escribió el correo de 2004.",
+     "wiki": "Jeff Bezos"
+    },
+    {
+     "nombre": "Microsoft PowerPoint",
+     "quien": "El programa de diapositivas que quedó fuera de sus juntas.",
+     "wiki": "Microsoft PowerPoint"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Con qué empiezan las juntas directivas de Amazon?",
+    "respuesta": "Con lectura en silencio de un memorando narrativo de seis páginas, en lugar de PowerPoint."
+   }
+  },
+  {
+   "materia": "Deporte y aire libre",
+   "pilar": "cuerpo",
+   "epoca": "1764",
+   "titulo": "El golf tiene 18 hoyos porque St Andrews juntó cuatro",
+   "dato": "Hasta 1764, la cancha más famosa del golf tenía 22 hoyos. Ese año, los golfistas de St Andrews fusionaron los cuatro primeros en dos, y la vuelta quedó en 18.",
+   "explicacion": "El campo se jugaba de ida y vuelta por los mismos *greens*: al quitar dos hoyos de ida, se quitaban dos de vuelta. El 4 de octubre de 1764, la sociedad de golfistas que hoy es el R&A aprobó el cambio. Quedaron 10 greens, ocho de ellos compartidos.\n\nEl 18 no se volvió estándar de inmediato. Lo hizo hacia mediados del siglo XIX, cuando otros clubes copiaron al campo de referencia. No hay nada mágico en el número: es una decisión práctica que se volvió tradición.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/R%26A_Clubhouse,_Old_Course,_Swilcan_Burn_bridge.jpg?width=900",
+    "alt": "Club del R&A y el puente sobre el arroyo Swilcan en St Andrews",
+    "pie": "El Old Course de St Andrews, Escocia, con el club del R&A al fondo.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Golf Business News: 250 años de los 18 hoyos del Old Course",
+    "url": "https://golfbusinessnews.com/news/management-topics/st-andrews-links-celebrates-250th-anniversary-of-18-holes-at-the-old-course/"
+   },
+   "wiki": "Old Course de St Andrews",
+   "claves": [
+    {
+     "nombre": "Historia del golf",
+     "quien": "De los campos escoceses del siglo XV al deporte moderno.",
+     "wiki": "Historia del golf"
+    },
+    {
+     "nombre": "Abierto Británico de Golf",
+     "quien": "El torneo más antiguo; St Andrews lo recibe con frecuencia.",
+     "wiki": "Abierto Británico de Golf"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Por qué el golf tiene 18 hoyos?",
+    "respuesta": "Porque en 1764 St Andrews fusionó sus cuatro primeros hoyos en dos y pasó de 22 a 18; otros clubes lo copiaron después."
+   }
+  },
+  {
+   "materia": "Arquitectura y diseño",
+   "pilar": "cultura",
+   "epoca": "1973",
+   "titulo": "La Ópera de Sídney costó 14 veces lo previsto",
+   "dato": "Se presupuestó en 7 millones de dólares australianos y debía tardar cuatro años. Costó 102 millones y tardó 14. Su arquitecto, Jørn Utzon, renunció en 1966 y nunca volvió a verla terminada.",
+   "explicacion": "Utzon ganó el concurso de 1957 con unas velas que nadie sabía cómo construir. Las obras empezaron antes de resolver la geometría de las cubiertas, y cada solución nueva rehacía lo anterior. Tras choques con el gobierno de Nueva Gales del Sur por costos y pagos, se fue de Australia en abril de 1966. Otros terminaron los interiores.\n\nEl edificio lo pagó en buena parte una lotería estatal y lo inauguró Isabel II el 20 de octubre de 1973. En 2007 entró a la lista de Patrimonio de la Humanidad, con Utzon aún vivo. Es el caso clásico de cómo un sobrecosto enorme puede terminar en un símbolo que vale mucho más.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sydney_Opera_House_-_Dec_2008.jpg?width=900",
+    "alt": "La Ópera de Sídney vista desde la bahía",
+    "pie": "La Ópera de Sídney, inaugurada en 1973 y Patrimonio de la Humanidad desde 2007.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Sydney Opera House: datos oficiales",
+    "url": "https://sydneyoperahouse.com/our-story/sydney-opera-house-facts.html"
+   },
+   "wiki": "Ópera de Sídney",
+   "claves": [
+    {
+     "nombre": "Jørn Utzon",
+     "quien": "Arquitecto danés que la diseñó; Premio Pritzker 2003.",
+     "wiki": "Jørn Utzon"
+    },
+    {
+     "nombre": "Arquitectura moderna",
+     "quien": "La corriente del siglo XX a la que pertenece el edificio.",
+     "wiki": "Arquitectura moderna"
+    }
+   ],
+   "profundizar": {
+    "titulo": "Sydney Opera House: la salida de Utzon (en inglés)",
+    "url": "https://www.sydneyoperahouse.com/our-story/utzon-departs-the-house"
+   },
+   "repaso": {
+    "pregunta": "¿Cuánto costó la Ópera de Sídney frente a lo presupuestado?",
+    "respuesta": "102 millones de dólares australianos contra 7 previstos; tardó 14 años en vez de cuatro."
+   }
+  },
+  {
+   "materia": "Ciudades del mundo",
+   "pilar": "mundo",
+   "epoca": "1899",
+   "titulo": "La capital de Bolivia no es La Paz",
+   "dato": "La Constitución boliviana de 2009 dice en su artículo 6: «Sucre es la Capital de Bolivia». La Paz es la sede del gobierno y del Congreso desde 1899.",
+   "explicacion": "Sucre fue la capital desde la independencia, y ahí sigue el poder judicial. En 1898 y 1899, la llamada Guerra Federal enfrentó a las élites de Sucre con las de La Paz, más rica por la minería de estaño y el comercio. Ganó La Paz, y el gobierno se quedó ahí sin cambiar el título de capital.\n\nPor eso muchas listas escolares ponen «La Paz» y otras «Sucre». Las dos son ciertas a medias. Bolivia no es caso único: en Países Bajos la capital es Ámsterdam, pero el gobierno está en La Haya.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Casa_de_la_Libertad_Sucre.jpg?width=900",
+    "alt": "Casa de la Libertad en Sucre",
+    "pie": "Casa de la Libertad, en Sucre, donde se firmó el acta de independencia de Bolivia en 1825.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Constitución de Bolivia (2009), Base de Datos Políticos de las Américas, Georgetown",
+    "url": "https://pdba.georgetown.edu/Constitutions/Bolivia/bolivia09.html"
+   },
+   "wiki": "Capital de Bolivia",
+   "claves": [
+    {
+     "nombre": "Sucre",
+     "quien": "La capital constitucional y sede del poder judicial.",
+     "wiki": "Sucre (ciudad)"
+    },
+    {
+     "nombre": "Guerra Federal",
+     "quien": "La guerra civil de 1898–1899 que llevó el gobierno a La Paz.",
+     "wiki": "Guerra civil boliviana"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Cuál es la capital de Bolivia según su Constitución?",
+    "respuesta": "Sucre (artículo 6). La Paz es sede del gobierno y del legislativo desde 1899."
+   }
+  },
+  {
+   "materia": "Economía y mercados",
+   "pilar": "patrimonio",
+   "epoca": "2029",
+   "titulo": "El euro digital podría llegar en 2029, y será dinero del banco central",
+   "dato": "El Banco Central Europeo se prepara para emitir, si se aprueba la ley, un euro digital hacia 2029. El 2 de diciembre de 2026 informó que su piloto empezará en la segunda mitad de 2027.",
+   "explicacion": "Hoy, el dinero en tu app bancaria no es dinero del banco central: es una deuda de tu banco contigo. El único dinero público que puede tocar la gente es el efectivo. Un euro digital sería [[moneda digital de banco central|Dinero electrónico emitido directamente por el banco central, no por un banco comercial.]]: efectivo, pero en el celular. El BCE habla de límites de saldo para que la gente no vacíe los bancos.\n\nEn el piloto de 2027 participarán el BCE, 19 bancos centrales y 36 proveedores de pagos y comercios, con un euro digital de prueba sin curso legal. La decisión final depende del Consejo y del Parlamento Europeo, que siguen negociando la ley. Es una proyección con condiciones, no un hecho cumplido.",
+   "fuente": {
+    "nombre": "Banco Central Europeo: informe de avance del euro digital (2 dic 2026)",
+    "url": "https://ecb.europa.eu/press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html"
+   },
+   "profundizar": {
+    "titulo": "BCE: el Eurosistema pasa a la siguiente fase del euro digital (30 oct 2025)",
+    "url": "https://ecb.europa.eu/press/pr/date/2025/html/ecb.pr251030~8c5b5beef0.en.html"
+   },
+   "wiki": "Moneda digital de Banco Central",
+   "claves": [
+    {
+     "nombre": "Banco Central Europeo",
+     "quien": "El banco central del euro, con sede en Fráncfort.",
+     "wiki": "Banco Central Europeo"
+    },
+    {
+     "nombre": "Moneda digital",
+     "quien": "Todo dinero que existe solo en forma electrónica.",
+     "wiki": "Moneda digital"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué diferencia al euro digital del dinero en tu app bancaria?",
+    "respuesta": "Sería dinero del banco central, como el efectivo; el saldo bancario es una deuda del banco contigo."
+   }
+  },
+  {
+   "materia": "Ciencia y tecnología",
+   "pilar": "futuro",
+   "epoca": "2038",
+   "titulo": "El 19 de enero de 2038, muchos relojes de computadora volverán a 1901",
+   "dato": "Muchos sistemas cuentan el tiempo en segundos desde 1970 con un número de 32 bits. Ese número se acaba a las 03:14:07 UTC del 19 de enero de 2038.",
+   "explicacion": "El número más grande que cabe es 2,147,483,647. Un segundo después, el contador se desborda y salta al negativo más grande: el sistema lee 13 de diciembre de 1901, o simplemente falla. Es el [[problema del año 2038|Desbordamiento de los contadores de tiempo Unix de 32 bits con signo.]], primo del famoso Y2K.\n\nLas computadoras modernas usan 64 bits, que alcanzan para miles de millones de años. El riesgo está en lo que dura décadas sin actualizarse: sistemas industriales, autos, medidores, archivos guardados con fechas de 32 bits. Ya hay programas que fallan al calcular hipotecas o vencimientos que pasan de 2038.",
+   "fuente": {
+    "nombre": "EpochConverter: el problema del año 2038",
+    "url": "https://www.epochconverter.com/year-2038-problem"
+   },
+   "wiki": "Problema del año 2038",
+   "claves": [
+    {
+     "nombre": "Tiempo Unix",
+     "quien": "La forma de contar segundos desde el 1 de enero de 1970.",
+     "wiki": "Tiempo Unix"
+    },
+    {
+     "nombre": "2147483647",
+     "quien": "El mayor número entero de 32 bits con signo.",
+     "wiki": "2147483647"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué pasa a las 03:14:07 UTC del 19 de enero de 2038?",
+    "respuesta": "Se desbordan los contadores de tiempo Unix de 32 bits; pueden leer 1901 o fallar."
+   }
+  },
+  {
+   "materia": "Etiqueta y protocolo",
+   "pilar": "gusto",
+   "epoca": "1840",
+   "titulo": "La reina Victoria no inventó el vestido de novia blanco",
+   "dato": "Victoria se casó de blanco el 10 de febrero de 1840 y puso la moda. Pero no fue la primera: Felipa de Inglaterra ya vistió de blanco en su boda de 1406.",
+   "explicacion": "Antes de Victoria, las novias ricas se casaban con su mejor vestido, de cualquier color; el rojo y el plateado eran comunes en la realeza. Victoria eligió seda blanca con [[encaje de Honiton|Encaje hecho a mano en Honiton, Devon; Victoria lo encargó para impulsar a los artesanos ingleses.]], cuando estaba de moda el de Bruselas. Varios historiadores creen que el blanco era el mejor fondo para lucir ese encaje.\n\nLa diferencia fue la difusión. Los grabados de la boda circularon por todo el imperio y la moda se volvió norma en unas décadas. Se cuenta que María Estuardo vistió de blanco en 1558; los relatos de la época hablan más bien de un vestido plateado con manto púrpura.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/George_Hayter_-_The_Marriage_of_Queen_Victoria,_10_February_1840_-_WGA11229.jpg?width=900",
+    "alt": "Pintura de la boda de la reina Victoria con el príncipe Alberto",
+    "pie": "George Hayter pintó la boda de Victoria y Alberto, el 10 de febrero de 1840.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Royal Collection Trust: el vestido de novia de la reina Victoria",
+    "url": "https://rct.uk/collection/stories/royal-weddings/queen-victorias-wedding-dress"
+   },
+   "wiki": "Vestido de novia de la reina Victoria",
+   "claves": [
+    {
+     "nombre": "Victoria del Reino Unido",
+     "quien": "Reina de 1837 a 1901; su boda fijó la moda del blanco.",
+     "wiki": "Victoria del Reino Unido"
+    },
+    {
+     "nombre": "Boda blanca",
+     "quien": "La boda tradicional con vestido blanco, de origen británico.",
+     "wiki": "Boda blanca"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Fue Victoria la primera novia real vestida de blanco?",
+    "respuesta": "No: Felipa de Inglaterra lo hizo en 1406. Victoria, en 1840, lo volvió moda."
+   }
+  }
+ ],
+ "lectura": {
+  "libro": "El banquete",
+  "autor": "Platón",
+  "capitulo": {
+   "numero": 4,
+   "total": 6,
+   "titulo": "Agatón y las preguntas de Sócrates"
+  },
+  "minutos": 9,
+  "imagen": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Anselm_Feuerbach_-_Das_Gastmahl_des_Plato_-_813_-_Staatliche_Kunsthalle_Karlsruhe.jpg?width=900",
+   "alt": "Pintura de un banquete griego con invitados recostados y la llegada de Alcibíades",
+   "pie": "*El banquete de Platón*, de Anselm Feuerbach (1869). Agatón, el anfitrión, está de pie al centro.",
+   "credito": "Wikimedia Commons"
+  },
+  "secciones": [
+   {
+    "tipo": "texto",
+    "texto": "¿Qué haces cuando alguien da un discurso precioso, todos aplauden y tú sabes que casi nada de lo que dijo es cierto?\n\nEsa es la escena de hoy. Ya hablaron Fedro, Pausanias, el médico Erixímaco y el cómico Aristófanes, con su mito de los humanos redondos partidos en dos. Le toca al anfitrión: [[Agatón|Poeta trágico ateniense; el banquete celebra su primer triunfo en un concurso de teatro, en el 416 a. C.]]. Es joven, guapo y el poeta de moda. Acaba de ganar ante unos 30,000 espectadores.\n\nAntes de que empiece, [[Sócrates|Filósofo ateniense (469–399 a. C.); no escribió nada. Lo conocemos sobre todo por los diálogos de su alumno Platón.]] le tiende una pequeña trampa. Le pregunta si le da más vergüenza equivocarse frente a una multitud o frente a unos pocos sabios. Agatón responde, halagado, que frente a los sabios. Fedro los interrumpe: si Sócrates empieza a preguntar, nadie más hablará. Que Agatón dé su discurso primero."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "El discurso más bonito de la noche"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Agatón empieza criticando a los demás. Todos, dice, felicitaron a los hombres por los regalos del Amor, pero nadie explicó cómo es el dios. Él lo hará con método: primero su naturaleza, luego sus dones.\n\nY lo que sigue es un retrato hecho a la medida de su autor. El Amor, dice Agatón, es el más joven de los dioses, no el más antiguo como sostuvo Fedro. Huye de la vejez y vive entre los jóvenes. Es delicado: no camina sobre la tierra ni sobre las cabezas, sino sobre lo más blando que existe, las almas. Es flexible, porque se mete en ellas sin que lo noten. Y es el más bello.\n\nLuego vienen las virtudes. El Amor es justo, porque nadie lo obliga ni él obliga a nadie. Es moderado, porque domina los placeres. Es valiente: ni Ares, el dios de la guerra, puede contra él, porque Ares se enamoró de Afrodita. Y es sabio, porque hace poetas a los demás."
+   },
+   {
+    "tipo": "cita",
+    "texto": "«Y al contacto con él, todo el mundo se vuelve poeta, aunque antes no tuviera música en el alma.»",
+    "fuente": "Agatón, *El banquete*, 196e"
+   },
+   {
+    "tipo": "texto",
+    "texto": "El final del discurso es una cascada. Agatón encadena frases de dos en dos, con el mismo ritmo y la misma terminación, como un estribillo. El Amor nos vacía de hostilidad y nos llena de amistad; es piloto, compañero y salvador; es guía de dioses y hombres. Cada frase suena mejor que la anterior.\n\nLos invitados estallan en aplausos. Platón dice que todos sintieron que el joven había hablado de forma digna de sí mismo y del dios. Fue el éxito de la noche."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Conviene mirar el discurso con ojos de su época. Agatón era famoso por su estilo, influido por el maestro de retórica [[Gorgias|Sofista siciliano (c. 485–380 a. C.), célebre por discursos llenos de rimas, antítesis y frases simétricas.]]. Ese estilo buscaba sonar bien antes que probar algo. El público griego lo adoraba: era como escuchar música.\n\nPlatón lo imita con malicia. Pone en boca de Agatón frases tan bien medidas que casi se pueden cantar, y deja que los aplausos lleguen. Solo después muestra lo que había debajo. No dice que Agatón mienta a propósito; muestra algo más incómodo. El poeta cree lo que dice porque suena hermoso.\n\nHay otro detalle. Agatón describe al Amor igual que a sí mismo: joven, delicado, bello y poeta. Su retrato del dios es casi un autorretrato. Es una tentación que no desapareció: elogiar algo atribuyéndole lo que admiramos de nosotros."
+   },
+   {
+    "tipo": "pregunta",
+    "pregunta": "Según Agatón, ¿por qué el Amor sería más valiente que Ares, el dios de la guerra?",
+    "opciones": [
+     "Porque Ares se enamoró de Afrodita y quedó dominado",
+     "Porque el Amor ganó una batalla contra Ares",
+     "Porque el Amor es más antiguo que Ares"
+    ],
+    "correcta": 0,
+    "explicacion": "Quien domina al más valiente es aún más valiente, razona Agatón: y a Ares lo dominó su amor por Afrodita. Es un argumento ingenioso, más poético que lógico."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "«Creí que había que decir la verdad»"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Sócrates toma la palabra con una ironía que todos entienden. Dice que está asustado. ¿Cómo hablar después de algo tan hermoso? El final, sobre todo, lo dejó helado, como si Agatón le hubiera mostrado la cabeza de la Gorgona, el monstruo que convierte en piedra.\n\nY entonces dispara. Él había entendido, dice, que un elogio consistía en decir la verdad sobre lo que se elogia y escoger, entre las verdades, las más bellas. Pero ya vio que no: el método de la noche fue atribuirle al dios todas las cualidades grandiosas, fueran ciertas o no. Así cualquiera parece sabio ante quien no sabe."
+   },
+   {
+    "tipo": "cita",
+    "texto": "«Porque, en mi simpleza, imaginé que lo que se elogia debía ser verdad.»",
+    "fuente": "Sócrates, *El banquete*, 198d"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Sócrates no se niega a hablar. Pone una condición: hablará a su manera, diciendo solo la verdad, con las palabras que le vengan, sin competir con nadie. Fedro y los demás aceptan. Pero antes pide permiso para hacerle unas preguntas a Agatón, para partir de un acuerdo.\n\nAquí empieza el corazón del capítulo. Es el método que hizo famoso a Sócrates: no da un discurso, pregunta. Y deja que el otro llegue solo a la conclusión, paso por paso. Ese arte de preguntar se llama [[mayéutica|Del griego «arte de partera»: Sócrates decía que ayudaba a «dar a luz» ideas que el otro ya llevaba dentro.]]."
+   },
+   {
+    "tipo": "cita",
+    "texto": "«Y ahora, dijo Sócrates, preguntaré sobre el Amor: ¿el Amor es amor de algo o de nada?»",
+    "fuente": "Sócrates, *El banquete*, 199e"
+   },
+   {
+    "tipo": "texto",
+    "texto": "La cadena es breve y muy firme. Primera pregunta: el Amor, ¿es amor *de algo*? Agatón acepta que sí: como un padre es padre de alguien, el amor es amor de algo. Segunda: quien ama algo, ¿lo desea? Sí. Tercera: ¿se desea lo que ya se tiene, o lo que no se tiene? Lo que no se tiene, admite Agatón.\n\nSócrates anticipa la objeción. ¿Y el hombre fuerte que desea ser fuerte, o el rico que desea ser rico? En realidad, explica, desea seguir teniéndolo *mañana*: desea lo que todavía no tiene, que es el futuro. La regla se mantiene. Todo el que desea, desea lo que le falta.\n\nAhora el golpe. Agatón dijo que el Amor es amor de la belleza. Si el amor desea lo que le falta, entonces al Amor *le falta* la belleza. No puede ser bello. Y si lo bueno es también bello, tampoco le sobra bondad. El retrato entero de Agatón, el dios joven, bello y perfecto, se cae con cuatro preguntas."
+   },
+   {
+    "tipo": "nota",
+    "titulo": "Por qué importa",
+    "texto": "El discurso de Agatón es el de un publicista: atribuye a su producto todas las virtudes posibles, con ritmo y belleza, y arranca aplausos. Sócrates hace la pregunta incómoda: ¿es verdad? Es la misma defensa que buscamos en esta temporada contra la persuasión. Un mensaje puede ser bellísimo y estar vacío."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Lo más fino de la escena es cómo trata Sócrates a su rival. No lo humilla. Agatón, derrotado, lo reconoce con elegancia: no puede refutarlo, que sea como Sócrates dice. Y Sócrates le responde con una frase que se volvió célebre."
+   },
+   {
+    "tipo": "cita",
+    "texto": "«Di más bien, querido Agatón, que no puedes refutar a la verdad; porque a Sócrates es fácil refutarlo.»",
+    "fuente": "Sócrates, *El banquete*, 201c"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Con eso, Sócrates saca la discusión del terreno personal. No ganó él; ganó el argumento. Y enseguida hace algo inesperado: confiesa que él cometía el mismo error que Agatón, y que alguien lo corrigió con las mismas preguntas. Esa persona fue una mujer de Mantinea, una sabia llamada [[Diotima|Sacerdotisa de Mantinea que, según Sócrates, le enseñó todo sobre el amor; quizá un personaje inventado por Platón.]].\n\nSi el Amor no es bello ni bueno, ¿entonces es feo y malo? Esa pregunta abre el próximo capítulo, el centro filosófico de todo el libro."
+   },
+   {
+    "tipo": "pregunta",
+    "pregunta": "¿Cuál es el paso clave con el que Sócrates derrumba el retrato de Agatón?",
+    "opciones": [
+     "Que el Amor es más antiguo de lo que dijo Agatón",
+     "Que se desea lo que falta; si el Amor desea la belleza, no la tiene",
+     "Que los poetas no deberían hablar de los dioses"
+    ],
+    "correcta": 1,
+    "explicacion": "Si todo deseo es deseo de lo que falta y el Amor desea la belleza, al Amor le falta la belleza. Agatón lo había descrito como el más bello: se contradice."
+   }
+  ],
+  "paraLlevar": [
+   "Un elogio bello no es lo mismo que un elogio verdadero.",
+   "Deseamos lo que nos falta; incluso el que tiene algo desea seguir teniéndolo mañana.",
+   "Cuando pierdas una discusión, recuerda a Sócrates: no pierdes tú, gana la verdad."
+  ],
+  "repaso": [
+   {
+    "pregunta": "¿Qué cualidades le atribuyó Agatón al Amor?",
+    "respuesta": "Que es el dios más joven, delicado, bello, justo, moderado, valiente y sabio, porque hace poetas a los demás."
+   },
+   {
+    "pregunta": "¿Qué respondió Sócrates cuando Agatón dijo que no podía refutarlo?",
+    "respuesta": "Que no podía refutar a la verdad, porque a Sócrates es fácil refutarlo."
+   }
+  ],
+  "proximo": "El banquete (Platón) · Capítulo 5: Diotima y el amor como intermediario",
+  "fuentes": [
+   {
+    "nombre": "Proyecto Gutenberg: Symposium, de Platón, trad. de Benjamin Jowett",
+    "url": "https://gutenberg.org/files/1600/1600-h/1600-h.htm"
+   },
+   {
+    "nombre": "Oklahoma State University Open Textbook: Symposium (trad. Jowett)",
+    "url": "https://open.library.okstate.edu/introphilosophy/?p=190"
+   }
+  ],
+  "nota": "Citas traducidas por AUXO a partir de la traducción inglesa de Benjamin Jowett (dominio público, Proyecto Gutenberg #1600)."
+ },
+ "palabra": {
+  "palabra": "Ardid",
+  "categoria": "Sustantivo masculino",
+  "pronunciacion": "ar-DID",
+  "definicion": "Artificio o medio hábil y a menudo engañoso para conseguir algo.",
+  "origen": "De *ardido*, «osado, valiente», en el castellano antiguo; palabra de origen germánico emparentada con «endurecer».",
+  "ejemplo": "Presentar un test de personalidad como un juego fue el ardid para entrar a los datos de millones de amigos.",
+  "repaso": {
+   "pregunta": "¿Qué es un «ardid»?",
+   "respuesta": "Un artificio o medio hábil, a menudo engañoso, para lograr algo."
+  }
+ },
+ "frances": {
+  "frase": "Avant de signer, je lis toujours les petits caractères.",
+  "traduccion": "Antes de firmar, siempre leo las letras chiquitas.",
+  "pronunciacion": "a-VAN de si-ÑÉ, ye li tu-YUR le pe-TI ca-rac-TÉR",
+  "uso": "Negocios. En francés, la «letra pequeña» de un contrato son *les petits caractères*. Sirve para pedir tiempo sin ofender: muestra cuidado, no desconfianza. Útil con proveedores, distribuidores o al aceptar los términos de una plataforma.",
+  "variante": "Más formal: « Je souhaiterais relire les conditions avant de m'engager. » (Quisiera releer las condiciones antes de comprometerme.)",
+  "repaso": {
+   "pregunta": "¿Cómo se dice «la letra chiquita» de un contrato en francés?",
+   "respuesta": "« Les petits caractères. »"
+  }
+ },
+ "microexamen": [
+  {
+   "origen": "Historia",
+   "pregunta": "¿Por qué un test que contestaron unas 270,000 personas afectó a hasta 87 millones?",
+   "opciones": [
+    "Porque un hacker entró a los servidores de Facebook",
+    "Porque los usuarios compartieron el test millones de veces",
+    "Porque la app podía leer datos de los amigos de cada usuario"
+   ],
+   "correcta": 2,
+   "explicacion": "Facebook permitía entonces que una app viera datos de los amigos. No fue un hackeo: fue una regla."
+  },
+  {
+   "origen": "Noticias",
+   "pregunta": "¿Cuándo anuncia Banxico su última decisión de tasas de 2026?",
+   "opciones": [
+    "El jueves 17 de diciembre",
+    "El miércoles 9 de diciembre",
+    "El 15 de enero de 2027"
+   ],
+   "correcta": 0,
+   "explicacion": "El 9 llegan la inflación de noviembre y la Fed; Banxico decide el jueves 17, con la tasa en 6.25%."
+  },
+  {
+   "origen": "Materias",
+   "pregunta": "Regla: «si una carta tiene vocal, tiene número par detrás». Cartas: A, K, 4, 7. ¿Cuáles volteas?",
+   "opciones": [
+    "A y 4",
+    "Solo la A",
+    "A y 7"
+   ],
+   "correcta": 2,
+   "explicacion": "El 7 podría esconder una vocal y romper la regla; el 4 no prueba nada. Más de 90% falla en la versión abstracta."
+  }
+ ],
+ "libro": null,
+ "proximo": "Síntesis: un manual de defensa contra la persuasión"
+}
