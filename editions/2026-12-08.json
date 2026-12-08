@@ -1,0 +1,831 @@
+{
+ "schemaVersion": 6,
+ "id": "auxo-2026-12-08",
+ "numero": 47,
+ "fecha": "2026-12-08",
+ "disponibleDesde": "2026-12-08T08:00:00-06:00",
+ "titulo": "Síntesis: un manual de defensa contra la persuasión",
+ "temporada": {
+  "id": "t09",
+  "numero": 9,
+  "titulo": "Cómo te manipulan",
+  "episodio": 6,
+  "totalEpisodios": 6
+ },
+ "portada": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Whitestone_Bridge_Drive-In_Theater,_1951.jpg?width=900",
+  "alt": "Autocinema en Nueva York en 1951, con autos frente a la pantalla",
+  "pie": "Nueva York, 1951. En esa época de cines llenos nació el miedo a los mensajes ocultos en la pantalla.",
+  "credito": "Wikimedia Commons"
+ },
+ "calentamiento": [
+  {
+   "pregunta": "En la tarea de Wason (A, K, 4, 7), ¿qué cartas hay que voltear para probar la regla?",
+   "respuesta": "La A y el 7. El 4 no sirve: detrás puede haber cualquier cosa sin romper la regla.",
+   "origen": "Edición #46"
+  },
+  {
+   "pregunta": "¿Cuál es la capital constitucional de Bolivia?",
+   "respuesta": "Sucre. La Paz es la sede del gobierno.",
+   "origen": "Edición #46"
+  },
+  {
+   "pregunta": "¿Cuántas personas contestaron el test de Cambridge Analytica y a cuántos perfiles llegó?",
+   "respuesta": "Unas 270,000 personas; por los permisos de amigos, hasta 87 millones de perfiles.",
+   "origen": "Edición #46"
+  }
+ ],
+ "noticias": [
+  {
+   "id": "n1",
+   "ambito": "mundo",
+   "ambitoTexto": "Mundo",
+   "fecha": "2026-12-07",
+   "historiaEnCurso": {
+    "id": "golfo-petroleo",
+    "titulo": "Tensión en el Golfo y precio del petróleo",
+    "capitulo": 41,
+    "dondeIbamos": "El viernes 4, el Brent cerró en 91.63 dólares. La AIE ya veía más oferta que demanda, aunque seguían los reportes de minas en Ormuz."
+   },
+   "titular": "El Brent baja de 90 dólares pese a nuevos ataques a petroleros",
+   "quePaso": "El lunes 7 de diciembre, el Brent cerró en **89.89 dólares**, una caída de 1.9%. El WTI bajó 1.88%, a 81.59. Fue la tercera sesión seguida a la baja, según Reuters.\n\nEl martes temprano siguió cayendo: a las 05:00 GMT el Brent estaba en 89.63, su nivel más bajo desde el 24 de noviembre.",
+   "aMiQue": "Hecho: el mercado ya pesa más el exceso de oferta que el riesgo de Ormuz. Arabia Saudita bajó un dólar el precio de su crudo para Asia en enero.\n\nInterpretación: si el petróleo sigue cediendo, la presión sobre gasolina, fletes y envases plásticos baja en 2027. Para una marca de bebidas, el costo de distribución es lo primero que lo notaría. Pero un solo ataque grave puede revertirlo en un día.",
+   "contexto": "Ormuz sigue casi cerrado. La Guardia Revolucionaria de Irán dijo que tres petroleros chocaron con minas, y la agencia británica UKMTO reportó un buque de gas alcanzado por un proyectil cerca de Khasab, Omán. Reuters no pudo verificar todo.\n\nAun así, la AIE espera más oferta que demanda en el cuarto trimestre. Las cargas del Golfo superaron en noviembre el 80% de su nivel previo a la guerra, según Vortexa. La reserva estratégica de EE. UU. bajó a 267.1 millones de barriles, el mínimo desde 1982.",
+   "queVigilar": "Si Irán y EE. UU. aceptan reabrir el estrecho, si siguen los ataques cerca de Emiratos y los datos semanales de inventarios de EE. UU.",
+   "fuentes": [
+    {
+     "nombre": "Nation Thailand (Reuters): el Brent baja de 90 dólares",
+     "url": "https://www.nationthailand.com/news/world/40074378"
+    },
+    {
+     "nombre": "Business Recorder (Reuters): el petróleo extiende su caída",
+     "url": "https://www.brecorder.com/news/40452589/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk"
+    }
+   ]
+  },
+  {
+   "id": "n2",
+   "ambito": "mexico",
+   "ambitoTexto": "México",
+   "fecha": "2026-12-07",
+   "titular": "Las remesas vuelven a crecer: 53,255 millones de dólares en diez meses",
+   "quePaso": "De enero a octubre de 2026 llegaron a México **53,255 millones de dólares** en remesas, 2.6% más que un año antes, según el Banco de México. Solo en octubre fueron 6,069 millones, un alza de 6.3%.\n\nEl 7 de diciembre, el Diálogo Interamericano estimó que las remesas a América Latina y el Caribe crecerán 4.7% en 2026, hasta 188,000 millones, en parte por el rebote de México.",
+   "aMiQue": "Hecho: se envían menos remesas, pero de más dinero cada una. El envío promedio subió a 412 dólares en el año; las operaciones bajaron 2.4%.\n\nInterpretación: el peso débil hace que cada dólar rinda más en México. Eso sostiene el consumo en regiones que viven de remesas, como Jalisco y Michoacán, justo en temporada navideña. Para una marca de consumo, diciembre en esas plazas puede ir mejor que el ánimo general.",
+   "contexto": "En 2025 las remesas cayeron 3.9%, a 62,472 millones, y rompieron 11 años de alzas. Gabriela Siller, de Banco Base, lo explica así: «La depreciación del peso y la buena creación de empleo en EE. UU. impulsaron el crecimiento de las remesas».",
+   "queVigilar": "La inflación de noviembre (INEGI, 9 de diciembre) y la decisión de Banxico del 17 de diciembre.",
+   "fuentes": [
+    {
+     "nombre": "López-Dóriga Digital (EFE, datos de Banxico): remesas enero–octubre",
+     "url": "https://lopezdoriga.com/economia-y-finanzas/remesas-crecieron-primeros-diez-meses-2026/"
+    },
+    {
+     "nombre": "Infobae: temas del día de EFE, 7 de diciembre",
+     "url": "https://www.infobae.com/america/agencias/2026/12/07/temas-del-dia-de-efe-news-latino-del-lunes-7-de-diciembre/"
+    }
+   ]
+  }
+ ],
+ "historia": {
+  "tarjetas": [
+   {
+    "tipo": "adivina",
+    "gancho": "El truco de manipulación más famoso del siglo XX tenía un problema: probablemente nunca ocurrió.",
+    "contexto": "Nueva York, 12 de septiembre de 1957. Un investigador de mercados, [[James Vicary|Publicista estadounidense que en 1957 anunció un experimento de publicidad subliminal en un cine.]], da una conferencia de prensa. Dice que en un cine de Fort Lee, Nueva Jersey, proyectó dos frases durante la película *Picnic*: «¿Hambre? Come palomitas» y «Bebe Coca-Cola».\n\nLas frases duraban 1/3,000 de segundo y aparecían cada cinco segundos. Nadie podía verlas conscientemente. Según Vicary, 45,699 personas pasaron por la sala en seis semanas.",
+    "pregunta": "¿Cuánto dijo Vicary que subieron las ventas de palomitas?",
+    "opciones": [
+     "Nada: no hubo efecto",
+     "Alrededor de 18%",
+     "57.5%"
+    ]
+   },
+   {
+    "tipo": "historia",
+    "titulo": "El miedo perfecto",
+    "texto": "La cifra de Vicary era enorme: las palomitas habrían subido **57.5%** y la Coca-Cola **18.1%**. Y llegó en el momento justo. Ese mismo año, Vance Packard había publicado *Las formas ocultas de la propaganda*, un libro que acusaba a los publicistas de jugar con el inconsciente.\n\nLa idea de un mensaje que entra al cerebro sin pasar por la conciencia asustó a todos. Si una frase invisible podía vender palomitas, ¿qué no podría vender un gobierno?\n\nLas reacciones fueron rápidas. Las cadenas de televisión de EE. UU. dejaron de aceptar este tipo de anuncios, y en varios países se discutió prohibirlos. La expresión [[publicidad subliminal|Mensajes que se presentan por debajo del umbral de la percepción consciente.]] entró al vocabulario de la calle y no ha salido.\n\nPero los psicólogos pidieron ver los datos. Y los datos nunca aparecieron.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Hoyts_Regent_Theatre_ca1955.jpg?width=900",
+     "alt": "Fachada de un cine de los años cincuenta",
+     "pie": "Un cine de mediados de los cincuenta. Vicary dijo haber hecho su prueba en una sala así, en Fort Lee.",
+     "credito": "Wikimedia Commons"
+    }
+   },
+   {
+    "tipo": "giro",
+    "titulo": "Lo que pasó de verdad",
+    "texto": "Respuesta: Vicary dijo **57.5%**. Pero en 1962, en una entrevista con Fred Danzig, de la revista *Advertising Age*, admitió que su estudio había sido «un truco» (*a gimmick*) y que sus datos eran «demasiado pocos para significar algo». Otros intentos de repetir la prueba no encontraron efecto. La Universidad de Washington lo resume sin rodeos: fue un engaño.\n\nAquí está la lección de toda la temporada. El arma secreta que todos temían era falsa. Las que sí funcionaron eran visibles: Bernays usando a mujeres que fumaban en un desfile, una radio con formato de noticiero, una bata blanca que da órdenes, la escasez de «últimas piezas», un test de personalidad gratis.\n\nLos estudios serios encontraron algo más modesto. En 2006, Karremans y su equipo mostraron la marca *Lipton Ice* durante 23 milisegundos. Subió un poco la elección de esa marca, pero **solo entre quienes ya tenían sed**. Un mensaje oculto, en el mejor caso, empuja una decisión que ya ibas a tomar. No te hace querer algo que no quieres."
+   },
+   {
+    "tipo": "herramienta",
+    "nombre": "El manual de bolsillo: cinco preguntas antes de decir que sí",
+    "texto": "Esta temporada vimos cinco formas reales de mover a la gente. Cada una deja una pregunta de defensa.\n\n**1. ¿Quién paga por esto?** (Bernays, 1929). Las «antorchas de la libertad» parecían una protesta y eran un encargo de la industria del tabaco. Antes de creer un movimiento, busca quién lo financia.\n\n**2. ¿Puedo verificarlo en otra fuente?** (*La guerra de los mundos*, 1938). El formato de noticiero da credibilidad. Y la historia del pánico también fue exagerada por los periódicos. Dos fuentes independientes antes de reenviar.\n\n**3. ¿Haría esto si nadie con autoridad me lo pidiera?** (Milgram, 1961). Una bata, un cargo o un logotipo apagan el juicio propio. Separa la orden de quién la da.\n\n**4. ¿Qué atajo me están activando?** (Cialdini, 1984). Reciprocidad, escasez, prueba social, autoridad, simpatía, compromiso. Si sientes prisa, nombra el atajo en voz alta.\n\n**5. ¿Qué estoy entregando sin darme cuenta?** (Cambridge Analytica, 2018). Lo gratis se paga con datos, a veces de otros.\n\nY una regla final, la de hoy: **desconfía también del miedo a la manipulación**. Quien te vende una amenaza invisible, como Vicary, también te está persuadiendo."
+   },
+   {
+    "tipo": "dondeMas",
+    "titulo": "Dónde la vas a usar esta semana",
+    "texto": "**En una negociación.** Si un proveedor dice «el precio solo vale hoy», aplica la pregunta 4: es escasez. Pide la oferta por escrito con fecha. Si es real, aguantará 48 horas.\n\n**En tu propia marca.** Las técnicas de Cialdini funcionan porque se basan en atajos honestos: la prueba social real, la autoridad real. En México, la [[Profeco|Procuraduría Federal del Consumidor; vigila la publicidad engañosa y las promociones.]] sanciona la publicidad engañosa. La línea entre persuadir y manipular es esta: ¿aguantaría tu mensaje si el cliente supiera exactamente cómo funciona?\n\n**En diciembre.** Las ofertas de temporada usan casi todos los atajos a la vez: urgencia, regalos «gratis» y contadores de tiempo. Las cinco preguntas caben en diez segundos."
+   },
+   {
+    "tipo": "llevaloATuVida",
+    "pregunta": "De las cinco preguntas, ¿cuál es la que menos te haces cuando tienes prisa?",
+    "texto": "Elige una y úsala esta semana en una sola decisión: una compra, un contrato o un reenvío en WhatsApp."
+   },
+   {
+    "tipo": "paraRecordar",
+    "frase": "La manipulación que funciona casi nunca es invisible: solo está donde no miras."
+   }
+  ],
+  "paraProfundizar": {
+   "titulo": "Santiago Bilinkis: «Cómo nos manipulan en las redes sociales» (TEDxRíodelaPlata)",
+   "url": "https://www.ted.com/talks/santiago_bilinkis_como_nos_manipulan_en_las_redes_sociales",
+   "minutos": 18
+  },
+  "repaso": [
+   {
+    "pregunta": "¿Qué admitió James Vicary en 1962 sobre su experimento de 1957?",
+    "respuesta": "Que fue «un truco» y que sus datos eran demasiado pocos para significar algo."
+   },
+   {
+    "pregunta": "¿Qué encontró el estudio de Lipton Ice (2006)?",
+    "respuesta": "Un efecto pequeño, y solo en personas que ya tenían sed."
+   }
+  ],
+  "fuentes": [
+   {
+    "nombre": "University of Washington: la publicidad subliminal y el engaño de Vicary",
+    "url": "https://www.washington.edu/news/?p=10647"
+   },
+   {
+    "nombre": "Scientific American: el poder sutil de los mensajes ocultos",
+    "url": "https://www.scientificamerican.com/article/the-subtle-power-of-hidden-messages/"
+   },
+   {
+    "nombre": "Fairleigh Dickinson University: el experimento de Fort Lee",
+    "url": "https://portal.fdu.edu/newspubs/magazine/07ws/subliminal1.html"
+   },
+   {
+    "nombre": "Discover: ¿qué pasó con la publicidad subliminal?",
+    "url": "https://discovermagazine.com/mind/whatever-happened-to-subliminal-advertising"
+   }
+  ]
+ },
+ "materias": [
+  {
+   "materia": "Historia y geopolítica",
+   "pilar": "mundo",
+   "formato": "diaQueCambio",
+   "titulo": "15 de noviembre de 1884: la conferencia que dio reglas para repartirse África",
+   "contexto": "Berlín, en la casa del canciller [[Otto von Bismarck|Canciller alemán; organizó la conferencia para arbitrar entre potencias rivales.]]. Del 15 de noviembre de 1884 al 26 de febrero de 1885, delegados de 14 Estados discuten el futuro de África. Están Gran Bretaña, Francia, Portugal, Bélgica, EE. UU. y el Imperio otomano, entre otros.\n\nSe habla de ríos, de comercio y de quién puede reclamar qué costa.",
+   "pregunta": "¿Cuántos representantes de pueblos o Estados africanos se sentaron en la mesa?",
+   "opciones": [
+    "Ninguno",
+    "Tres, como observadores",
+    "Doce, uno por región"
+   ],
+   "correcta": 0,
+   "revelacion": "**Ninguno.** El sultán de Zanzíbar pidió asistir y fue rechazado. El continente se discutió sin una sola voz africana.\n\nPero hay un mito que conviene corregir: la conferencia **no dibujó las fronteras de África**. El Acta General, de 35 artículos, fijó reglas. Libre comercio y navegación en el Congo y el Níger, prohibición de la trata y, sobre todo, la [[ocupación efectiva|Regla según la cual una potencia solo podía reclamar un territorio si lo controlaba de verdad y lo notificaba a las demás.]]. También reconoció el Estado Libre del Congo de Leopoldo II.\n\nEsa regla aceleró todo: para reclamar había que llegar primero y ocupar. Las fronteras se trazaron después, en tratados bilaterales y conquistas. En 1870 Europa controlaba cerca de 10% de África; en 1914, casi 90%. Solo Etiopía y Liberia quedaron independientes.",
+   "idea": "A veces lo decisivo no es el mapa que se dibuja, sino la regla que obliga a correr.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kongokonferenz.jpg?width=900",
+    "alt": "Grabado de la Conferencia de Berlín con delegados alrededor de una mesa y un mapa de África",
+    "pie": "La Conferencia de Berlín (1884), en un grabado de la época. El mapa de África cuelga al fondo.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "World History Encyclopedia: la Conferencia de Berlín",
+    "url": "https://www.worldhistory.org/Berlin_Conference_1884-5/"
+   },
+   "wiki": "Conferencia de Berlín",
+   "claves": [
+    {
+     "nombre": "Reparto de África",
+     "quien": "El proceso de conquista europea que la conferencia aceleró.",
+     "wiki": "Reparto de África"
+    },
+    {
+     "nombre": "Leopoldo II de Bélgica",
+     "quien": "Rey belga que obtuvo el Congo como propiedad personal.",
+     "wiki": "Leopoldo II de Bélgica"
+    },
+    {
+     "nombre": "Estado Libre del Congo",
+     "quien": "El territorio de Leopoldo, reconocido en Berlín; uno de los regímenes más brutales de la época.",
+     "wiki": "Estado Libre del Congo"
+    },
+    {
+     "nombre": "Otto von Bismarck",
+     "quien": "El anfitrión: canciller alemán que arbitró entre las potencias.",
+     "wiki": "Otto von Bismarck"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿La Conferencia de Berlín trazó las fronteras de África?",
+    "respuesta": "No. Fijó reglas, como la ocupación efectiva; las fronteras se trazaron después en tratados y conquistas."
+   }
+  },
+  {
+   "materia": "El cosmos",
+   "pilar": "futuro",
+   "formato": "mitoRealidad",
+   "titulo": "¿La cara oculta de la Luna está siempre a oscuras?",
+   "contexto": "Desde cualquier lugar de la Tierra vemos siempre la misma cara de la Luna. La otra mitad nunca se asoma. Por eso, en inglés y en español se le llama a veces «el lado oscuro de la Luna».\n\nPink Floyd tituló así un disco en 1973. La pregunta es si el nombre es correcto.",
+   "pregunta": "¿La cara que nunca vemos vive en la oscuridad?",
+   "opciones": [
+    "Mito",
+    "Realidad"
+   ],
+   "correcta": 0,
+   "revelacion": "**Mito.** La Luna gira sobre sí misma en el mismo tiempo que tarda en darle la vuelta a la Tierra. Es el [[acoplamiento de marea|Efecto por el que un cuerpo tarda lo mismo en rotar que en orbitar, y muestra siempre la misma cara.]]. Por eso nos da siempre la misma cara. Pero el Sol ilumina las dos mitades por turnos. Cuando aquí vemos luna nueva, la cara oculta está a pleno día.\n\nEs *oculta*, no *oscura*. Nadie la vio hasta el 7 de octubre de 1959, cuando la sonda soviética Luna 3 la fotografió. Sorpresa: casi no tiene «mares» oscuros; es mucho más montañosa y llena de cráteres.\n\nLa exploración llegó tarde. El 3 de enero de 2019, la china Chang'e 4 fue la primera nave en posarse ahí. Y el 25 de junio de 2024, Chang'e 6 trajo a la Tierra 1,935.3 gramos de suelo de la cara oculta: las primeras muestras de esa mitad en la historia.",
+   "idea": "Que no veas algo no significa que esté a oscuras: a veces solo estás mirando desde el lugar equivocado.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Luna_3_moon.jpg?width=900",
+    "alt": "Primera fotografía de la cara oculta de la Luna, borrosa y en blanco y negro",
+    "pie": "7 de octubre de 1959: la primera imagen de la cara oculta, tomada por la sonda Luna 3.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Academia China de Ciencias: Chang'e 6 trae 1,935.3 g de muestras",
+    "url": "https://english.cas.cn/newsroom/cas_media/202406/t20240628_666011.shtml"
+   },
+   "wiki": "Cara oculta de la Luna",
+   "claves": [
+    {
+     "nombre": "Acoplamiento de marea",
+     "quien": "La razón por la que vemos siempre la misma cara.",
+     "wiki": "Acoplamiento de marea"
+    },
+    {
+     "nombre": "Von Kármán (cráter)",
+     "quien": "Gran cráter de la cara oculta, en la cuenca más antigua de la Luna.",
+     "wiki": "Von Kármán (cráter)"
+    },
+    {
+     "nombre": "Programa Chino de Exploración Lunar",
+     "quien": "El programa Chang'e, que aterrizó y trajo muestras de la cara oculta.",
+     "wiki": "Programa Chino de Exploración Lunar"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Por qué el «lado oscuro de la Luna» es un mal nombre?",
+    "respuesta": "Porque recibe luz del Sol como la cara visible; solo está oculta a la Tierra por el acoplamiento de marea."
+   }
+  },
+  {
+   "materia": "Música",
+   "pilar": "cultura",
+   "formato": "diaQueCambio",
+   "titulo": "13 de abril de 1742: el Mesías se estrena en Dublín, a beneficio de los presos",
+   "contexto": "Dublín, Fishamble Street. Georg Friedrich Händel, alemán que triunfaba en Londres, lleva meses en Irlanda. Escribió su nuevo oratorio en unas tres semanas, a partir del 22 de agosto de 1741, con un libreto bíblico de Charles Jennens.\n\nEl estreno es a beneficio: lo recaudado irá a los presos por deudas de la ciudad, al Hospital Mercer y a la Enfermería Caritativa. Hay más interesados que asientos en la sala, pensada para unas 600 personas.",
+   "pregunta": "¿Qué pidieron los organizadores en el periódico para que cupiera más gente?",
+   "opciones": [
+    "Que los niños se quedaran en casa",
+    "Que las damas no llevaran miriñaque y los caballeros no llevaran espada",
+    "Que el público escuchara de pie"
+   ],
+   "correcta": 1,
+   "revelacion": "**Sin miriñaque y sin espada.** El *Dublin Journal* pidió a las damas venir sin los aros que inflaban sus faldas y a los caballeros sin espada, «para hacer lugar a más concurrencia». Así entraron unas 700 personas. Se recaudaron unas 400 libras para las tres obras de caridad.\n\nEse origen marcó la obra. El *Mesías* se volvió, en vida de Händel, una pieza de beneficencia: él mismo la dirigió cada año a favor del Hospital de Expósitos de Londres. Por eso se toca tanto en Navidad, aunque buena parte trata de la Pasión y la Pascua.\n\n**Cómo escucharlo:** busca el coro del *Aleluya*, al final de la segunda parte. Fíjate en el contraste: frases cantadas por todos a la vez, como un grito, y luego voces que entran una tras otra. La costumbre de ponerse de pie en el *Aleluya* se atribuye al rey Jorge II, pero no hay prueba de que lo hiciera.",
+   "idea": "Una obra pensada para ayudar a otros puede durar más que una pensada solo para lucirse.",
+   "fuente": {
+    "nombre": "BBC Music Magazine: la historia del Mesías de Händel",
+    "url": "https://www.classical-music.com/features/articles/hallelujah-story-handel-s-messiah/"
+   },
+   "wiki": "Georg Friedrich Händel",
+   "claves": [
+    {
+     "nombre": "Georg Friedrich Händel",
+     "quien": "Compositor alemán del Barroco, instalado en Londres; autor del Mesías.",
+     "wiki": "Georg Friedrich Händel"
+    },
+    {
+     "nombre": "Oratorio",
+     "quien": "Obra dramática para voces y orquesta, sin escenografía, que el Mesías llevó a la cima.",
+     "wiki": "Oratorio"
+    },
+    {
+     "nombre": "Dublín",
+     "quien": "La ciudad del estreno, en 1742.",
+     "wiki": "Dublín"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿A beneficio de quién se estrenó el Mesías de Händel en 1742?",
+    "respuesta": "De los presos por deudas de Dublín, el Hospital Mercer y la Enfermería Caritativa."
+   }
+  },
+  {
+   "materia": "Productos digitales escalables",
+   "pilar": "patrimonio",
+   "formato": "comoFunciona",
+   "titulo": "Stripe Atlas: convertir la constitución de una empresa en un producto de 500 dólares",
+   "contexto": "Constituir una empresa en Delaware, el estado favorito de los inversionistas de EE. UU., suele requerir abogados, formularios, un número fiscal y documentos para repartir acciones entre fundadores.\n\nEn febrero de 2016, la empresa de pagos Stripe lanzó *Atlas*: un formulario en línea que hace todo eso por un solo pago.",
+   "pregunta": "Según Stripe, ¿qué parte de las nuevas corporaciones de Delaware se forman hoy con Atlas?",
+   "opciones": [
+    "1 de cada 100",
+    "1 de cada 4",
+    "1 de cada 2"
+   ],
+   "correcta": 1,
+   "revelacion": "**1 de cada 4**, según la propia Stripe, que dice haber formado más de 120,000 empresas. El precio es de **500 dólares** en un solo pago. Incluye la presentación en Delaware con los derechos del estado, el número fiscal (EIN), la emisión de acciones a fundadores, la [[elección 83(b)|Aviso fiscal en EE. UU. con el que un fundador paga impuestos sobre sus acciones al valor de hoy y no al de mañana.]] y el primer año de agente registrado. Después, el agente cuesta 100 dólares al año.\n\n**Cómo escala:** el trabajo legal se hizo una vez. Abogados redactaron plantillas estándar; el software llena los datos y presenta los trámites. El cliente número 120,000 casi no cuesta más que el primero. Además, Atlas no es el negocio principal: cada empresa nueva suele quedarse con Stripe para cobrar. El documento legal es la puerta; los pagos son la casa.\n\n**Lo que no hace:** no da asesoría a la medida. Si tu caso es raro, necesitas un abogado. Para un despacho, la lección es doble: lo repetible se puede volver producto, y lo complejo sigue valiendo honorarios.",
+   "idea": "Un trámite que se repite igual mil veces está pidiendo convertirse en producto.",
+   "fuente": {
+    "nombre": "Stripe: página oficial de Atlas",
+    "url": "https://stripe.com/atlas"
+   },
+   "wiki": "Stripe",
+   "claves": [
+    {
+     "nombre": "Delaware",
+     "quien": "Estado de EE. UU. con el derecho corporativo preferido por inversionistas.",
+     "wiki": "Delaware"
+    },
+    {
+     "nombre": "Empresa emergente",
+     "quien": "El cliente típico de Atlas: startups que buscan inversión.",
+     "wiki": "Empresa emergente"
+    },
+    {
+     "nombre": "Capital riesgo",
+     "quien": "Los fondos que suelen pedir una corporación de Delaware para invertir.",
+     "wiki": "Capital riesgo"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Por qué Stripe puede cobrar solo 500 dólares por constituir una empresa?",
+    "respuesta": "Porque convirtió el trabajo legal repetible en plantillas y software, y gana después cuando la empresa cobra con Stripe."
+   }
+  }
+ ],
+ "hechos": [
+  {
+   "materia": "Mente y decisiones",
+   "pilar": "mente",
+   "epoca": "1968",
+   "titulo": "Te gusta más lo que ya viste, aunque no recuerdes haberlo visto",
+   "dato": "En 1968, Robert Zajonc mostró palabras sin sentido y caracteres chinos de 0 a 25 veces. Cuantas más veces los veía la gente, mejor los calificaba, aunque no supiera qué significaban.",
+   "explicacion": "Es el [[efecto de mera exposición|Tendencia a preferir algo solo porque ya nos es familiar.]]. Zajonc lo probó también con fotos de rostros: la mayoría resultó más agradable tras verse más veces. La familiaridad se siente como seguridad, y la seguridad, como agrado.\n\nPor eso la publicidad repite, y por eso los jingles funcionan aunque nos parezcan tontos. Es también la defensa más útil de la temporada: cuando algo te gusta «sin razón», pregúntate cuántas veces lo has visto.",
+   "fuente": {
+    "nombre": "Universidad de Michigan (ISR): informe técnico de Zajonc sobre la mera exposición",
+    "url": "https://cdn.isr.umich.edu/pubFiles/historicPublications/Theattitudinaleffects_2360_.PDF"
+   },
+   "wiki": "Efecto de mera exposición",
+   "claves": [
+    {
+     "nombre": "Sesgo cognitivo",
+     "quien": "La familia de atajos mentales a la que pertenece este efecto.",
+     "wiki": "Sesgo cognitivo"
+    },
+    {
+     "nombre": "Publicidad",
+     "quien": "La industria que más aprovecha la repetición.",
+     "wiki": "Publicidad"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué mostró Zajonc en 1968 con palabras sin sentido?",
+    "respuesta": "Que cuantas más veces las veía la gente, mejor las calificaba: el efecto de mera exposición."
+   }
+  },
+  {
+   "materia": "Disciplina y hábitos",
+   "pilar": "caracter",
+   "epoca": "2016",
+   "titulo": "La fuerza de voluntad como «músculo que se cansa» no pasó la prueba",
+   "dato": "En 1998, un estudio famoso dijo que resistirse a unas galletas agotaba la fuerza de voluntad. En 2016, 23 laboratorios con 2,141 personas lo repitieron y el efecto fue casi cero.",
+   "explicacion": "La idea se llamó [[agotamiento del ego|Teoría de que el autocontrol usa una reserva limitada que se gasta con el uso.]]. En el experimento de Baumeister, quienes comieron rábanos en vez de chocolate se rindieron antes en un acertijo imposible: 8 minutos contra casi 19. Se volvió una regla de autoayuda.\n\nLa réplica de 2016, coordinada por Martin Hagger, encontró un efecto de 0.04, prácticamente nada. El debate sigue, pero la lección práctica cambia: en vez de «ahorrar» voluntad, conviene diseñar el entorno para no necesitarla tanto.",
+   "fuente": {
+    "nombre": "Universidad de Utrecht: réplica multilaboratorio del agotamiento del ego (2016)",
+    "url": "https://research-portal.uu.nl/en/publications/a-multilab-preregistered-replication-of-the-ego-depletion-effect/"
+   },
+   "wiki": "Agotamiento del ego",
+   "claves": [
+    {
+     "nombre": "Crisis de replicación",
+     "quien": "El descubrimiento de que muchos resultados famosos de psicología no se repiten.",
+     "wiki": "Crisis de replicación"
+    },
+    {
+     "nombre": "Psicología social",
+     "quien": "La disciplina donde nació y se puso a prueba la teoría.",
+     "wiki": "Psicología social"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué encontró en 2016 la réplica de 23 laboratorios sobre el agotamiento del ego?",
+    "respuesta": "Un efecto prácticamente nulo (0.04)."
+   }
+  },
+  {
+   "materia": "Salud y longevidad",
+   "pilar": "cuerpo",
+   "epoca": "2025",
+   "titulo": "El fármaco para bajar de peso ya viene en pastilla",
+   "dato": "El 22 de diciembre de 2025, la FDA aprobó Wegovy oral, una pastilla diaria de semaglutida de 25 mg. Es el primer GLP-1 en pastilla aprobado para la obesidad.",
+   "explicacion": "Hasta entonces, estos fármacos eran inyecciones semanales. En el ensayo OASIS 4, la pastilla logró una pérdida de peso promedio de 13.6% en 64 semanas, contra 2.2% con placebo. Salió a la venta en EE. UU. el 5 de enero de 2026.\n\nEl reto técnico era que el estómago destruye los péptidos. La pastilla incluye un compuesto que ayuda a absorberlo, por eso se toma en ayunas y con poca agua. No es un consejo médico: es un ejemplo de cómo un cambio de formato puede abrir un mercado entero.",
+   "fuente": {
+    "nombre": "AJMC: la FDA aprueba la semaglutida oral para bajar de peso",
+    "url": "https://www.ajmc.com/view/fda-approves-oral-semaglutide-as-first-glp-1-pill-for-weight-loss"
+   },
+   "wiki": "Semaglutida",
+   "claves": [
+    {
+     "nombre": "Agonistas del GLP-1",
+     "quien": "La familia de fármacos que imita una hormona de la saciedad.",
+     "wiki": "Agonista del receptor del péptido 1 similar al glucagón"
+    },
+    {
+     "nombre": "Obesidad",
+     "quien": "La enfermedad para la que se aprobó la pastilla.",
+     "wiki": "Obesidad"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué aprobó la FDA el 22 de diciembre de 2025?",
+    "respuesta": "Wegovy oral: la primera pastilla GLP-1 (semaglutida 25 mg) para la obesidad."
+   }
+  },
+  {
+   "materia": "Música",
+   "pilar": "cultura",
+   "epoca": "1968",
+   "titulo": "El Canon de Pachelbel estuvo olvidado casi 250 años",
+   "dato": "La pieza más tocada en bodas fue escrita hacia 1680 y no se imprimió hasta 1918-1919. Se volvió famosa con una grabación de Jean-François Paillard en 1968.",
+   "explicacion": "Johann Pachelbel era famoso por su música de órgano, no por esta pieza. El canon sobrevivió en una copia del siglo XIX que hoy está en Berlín. El musicólogo Gustav Beckmann lo publicó en 1918 en una revista académica.\n\nLa primera grabación fue en 1938, pero la de Paillard, más lenta y romántica, llegó a la radio en 1970 y no se detuvo. Su secreto es un [[bajo ostinato|Línea grave que se repite sin cambios mientras arriba la música varía.]] de ocho notas que el pop ha copiado decenas de veces.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pachelbel%27s_Canon_-_Mus.MS_16481-8_Page_1.jpg?width=900",
+    "alt": "Primera página manuscrita del Canon de Pachelbel",
+    "pie": "La copia manuscrita que se conserva en Berlín: así sobrevivió la pieza.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Chamber Music Society of Lincoln Center: el Canon de Pachelbel",
+    "url": "https://www.chambermusicsociety.org/about-the-music/compositions/pachelbel-canon"
+   },
+   "wiki": "Canon en re mayor de Pachelbel",
+   "claves": [
+    {
+     "nombre": "Johann Pachelbel",
+     "quien": "Organista alemán del Barroco, maestro del hermano mayor de Bach.",
+     "wiki": "Johann Pachelbel"
+    },
+    {
+     "nombre": "Música del Barroco",
+     "quien": "La época en que se compuso el canon.",
+     "wiki": "Música del Barroco"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué grabación volvió famoso el Canon de Pachelbel?",
+    "respuesta": "La de Jean-François Paillard, de 1968, popular en la radio desde 1970."
+   }
+  },
+  {
+   "materia": "Derecho y poder",
+   "pilar": "mundo",
+   "epoca": "2025",
+   "titulo": "México eligió a sus jueces con 13% de participación",
+   "dato": "El 1 de junio de 2025, México fue el primer país en elegir por voto popular a todos sus jueces federales, incluida la Suprema Corte. Votó cerca de 13% del padrón.",
+   "explicacion": "Se eligieron 881 cargos federales: 9 ministros de la Corte, magistrados electorales y de disciplina, 464 magistrados de circuito y 386 jueces de distrito. Con los cargos locales de 19 estados, fueron 2,681. El conteo rápido del INE estimó entre 12.57% y 13.32% de participación.\n\nLos nuevos ministros, encabezados por Hugo Aguilar Ortiz, rindieron protesta el 1 de septiembre de 2025. Para un abogado, el cambio de fondo es quién decide los casos y con qué legitimidad: la del voto, aunque haya sido de pocos.",
+   "fuente": {
+    "nombre": "Expansión Política: el INE estima entre 12.57% y 13.32% de participación",
+    "url": "https://politica.expansion.mx/mexico/2025/06/01/ine-estima-entre-12-57-y-13-32-de-participacion-en-eleccion-judicial"
+   },
+   "wiki": "Elecciones federales judiciales extraordinarias de México de 2025",
+   "claves": [
+    {
+     "nombre": "Suprema Corte de Justicia de la Nación",
+     "quien": "El máximo tribunal, renovado por completo con la elección.",
+     "wiki": "Suprema Corte de Justicia de la Nación"
+    },
+    {
+     "nombre": "Instituto Nacional Electoral",
+     "quien": "El organismo que organizó la votación.",
+     "wiki": "Instituto Nacional Electoral"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué participación tuvo la elección judicial mexicana de 2025?",
+    "respuesta": "Cerca de 13% (conteo rápido del INE: 12.57%–13.32%)."
+   }
+  },
+  {
+   "materia": "Negocios y estrategia",
+   "pilar": "patrimonio",
+   "epoca": "1924",
+   "titulo": "Kleenex se vendía para desmaquillarse, no para la nariz",
+   "dato": "En 1924, Kimberly-Clark lanzó Kleenex como toallita para quitar crema facial. Los clientes la usaban para sonarse. En 1930 cambió de mensaje y sus ventas se duplicaron en un año.",
+   "explicacion": "El material nació en la Primera Guerra Mundial: el Cellucotton se usaba en vendajes y en filtros de máscaras antigás. Después de la guerra sobraba, y la empresa buscó un uso civil. Lo anunció con estrellas de cine como desmaquillante.\n\nLas cartas de los clientes contaban otra historia. En 1930 la empresa lo vendió como «el pañuelo que puedes tirar». La lección: el mercado te dice para qué sirve tu producto. Hoy «klínex» es una [[marca vulgarizada|Marca tan popular que el público la usa como nombre genérico del producto.]].",
+   "fuente": {
+    "nombre": "Kimberly-Clark: evolución del pañuelo facial (PDF)",
+    "url": "https://www.kimberly-clark.com/-/media/kimberly/pdf/innovation/ProductEvol_FacialTissue_umbracoFile.pdf?rev=-1"
+   },
+   "wiki": "Kimberly-Clark",
+   "claves": [
+    {
+     "nombre": "Marca vulgarizada",
+     "quien": "Lo que le pasó a Kleenex: su nombre se volvió genérico.",
+     "wiki": "Marca vulgarizada"
+    },
+    {
+     "nombre": "Pañuelo",
+     "quien": "El objeto de tela que Kleenex reemplazó en millones de bolsillos.",
+     "wiki": "Pañuelo"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Para qué se lanzó Kleenex en 1924?",
+    "respuesta": "Como toallita para quitar crema facial; en 1930 se reposicionó como pañuelo desechable."
+   }
+  },
+  {
+   "materia": "El cosmos",
+   "pilar": "futuro",
+   "epoca": "2035",
+   "titulo": "Un telescopio en Chile hará la película del cielo durante diez años",
+   "dato": "El Observatorio Vera C. Rubin mostró sus primeras imágenes el 23 de junio de 2025. Su plan es fotografiar todo el cielo del sur cada 3 o 4 noches durante diez años.",
+   "explicacion": "Desde el cerro Pachón, en Chile, su cámara, la más grande construida para astronomía, genera unos 20 terabytes de datos por noche. Al repetir las mismas zonas una y otra vez, el proyecto LSST no hará una foto del cielo, sino una película: verá asteroides moverse, estrellas que explotan y cosas que cambian.\n\nLleva el nombre de [[Vera Rubin|Astrónoma estadounidense cuyas mediciones de galaxias dieron pruebas fuertes de la materia oscura.]]. Uno de sus objetivos es entender esa materia oscura y la energía oscura, que juntas serían cerca de 95% del universo.",
+   "fuente": {
+    "nombre": "NOIRLab: primeras imágenes del Observatorio Vera C. Rubin",
+    "url": "https://noirlab.edu/public/news/noirlab2521"
+   },
+   "wiki": "Vera Rubin",
+   "claves": [
+    {
+     "nombre": "Materia oscura",
+     "quien": "La materia invisible que el observatorio ayudará a mapear.",
+     "wiki": "Materia oscura"
+    },
+    {
+     "nombre": "Vera Rubin",
+     "quien": "La astrónoma que da nombre al observatorio.",
+     "wiki": "Vera Rubin"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Cada cuánto fotografiará el Observatorio Rubin el cielo del sur?",
+    "respuesta": "Cada 3 o 4 noches, durante diez años (proyecto LSST)."
+   }
+  },
+  {
+   "materia": "Gastronomía, vino y destilados",
+   "pilar": "gusto",
+   "epoca": "1935",
+   "titulo": "Todos los aguacates Hass vienen de un solo árbol",
+   "dato": "Un cartero californiano, Rudolph Hass, plantó una semilla a finales de los años veinte y la patentó en 1935. Cada aguacate Hass del mundo viene de injertos de ese árbol.",
+   "explicacion": "Hass quería injertar otra variedad y no pudo; el árbol rebelde dio frutos de cáscara oscura y rugosa que sus hijos preferían. Las semillas no repiten la variedad, así que todos los árboles Hass son [[injertos|Técnica que une una rama de una planta al tronco de otra para copiar sus frutos.]]: clones del árbol madre de La Habra Heights, que murió en 2002.\n\nHoy México es el mayor productor del mundo, y Michoacán aporta cerca de tres cuartas partes de lo que cosecha el país. Un fruto mesoamericano conquistó el mundo gracias a una variedad nacida en California.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Avocado_Hass_-_single_and_halved.jpg?width=900",
+    "alt": "Aguacate Hass entero y partido a la mitad",
+    "pie": "Aguacate Hass: la cáscara oscura y rugosa que lo distingue.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "UC Riverside: breve historia del aguacate Hass",
+    "url": "https://avocado.ucr.edu/short-history-hass-avocado"
+   },
+   "wiki": "Hass (variedad de Persea americana)",
+   "claves": [
+    {
+     "nombre": "Persea americana",
+     "quien": "La especie del aguacate, nativa de Mesoamérica.",
+     "wiki": "Persea americana"
+    },
+    {
+     "nombre": "Michoacán",
+     "quien": "El estado que produce la mayor parte del aguacate mexicano.",
+     "wiki": "Michoacán"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Por qué todos los aguacates Hass son clones de un solo árbol?",
+    "respuesta": "Porque la variedad solo se reproduce por injerto, y todos vienen del árbol madre de Rudolph Hass."
+   }
+  }
+ ],
+ "palabra": {
+  "palabra": "Discernimiento",
+  "categoria": "Sustantivo masculino",
+  "pronunciacion": "dis-ser-ni-MIEN-to",
+  "definicion": "Capacidad de distinguir una cosa de otra y de juzgar con acierto, sobre todo entre lo verdadero y lo aparente.",
+  "origen": "Del latín *discernere*, «separar, distinguir», formado por *dis-* (aparte) y *cernere* (cribar, tamizar). Discernir es, literalmente, pasar las ideas por un cedazo.",
+  "ejemplo": "Las cinco preguntas no te vuelven desconfiado: te dan discernimiento para saber cuándo una oferta es real.",
+  "repaso": {
+   "pregunta": "¿Qué significa literalmente el latín *cernere*, raíz de «discernimiento»?",
+   "respuesta": "Cribar o tamizar: separar lo que sirve de lo que no."
+  }
+ },
+ "frances": {
+  "frase": "Laissez-moi y réfléchir.",
+  "traduccion": "Déjeme pensarlo.",
+  "pronunciacion": "le-SÉ mua i re-fle-SHIR",
+  "uso": "Negocios y vida diaria. Es la respuesta elegante ante la presión: no dice que no, pero gana tiempo. Usa *vous* implícito (*laissez*), así que sirve con clientes y proveedores.",
+  "variante": "Con alguien de confianza: « Laisse-moi y réfléchir. » Para algo más firme: « Je vous rappelle demain. » (Le llamo mañana.)",
+  "repaso": {
+   "pregunta": "¿Cómo le dices a un proveedor francés «déjeme pensarlo»?",
+   "respuesta": "« Laissez-moi y réfléchir. »"
+  }
+ },
+ "lectura": {
+  "libro": "El banquete",
+  "autor": "Platón",
+  "capitulo": {
+   "numero": 5,
+   "total": 6,
+   "titulo": "Diotima y la escalera del amor"
+  },
+  "minutos": 9,
+  "imagen": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Anselm_Feuerbach_-_Das_Gastmahl._Nach_Platon_(zweite_Fassung)_-_Google_Art_Project.jpg?width=900",
+   "alt": "Pintura del banquete de Platón",
+   "pie": "Anselm Feuerbach imaginó la noche del banquete en el siglo XIX.",
+   "credito": "Wikimedia Commons"
+  },
+  "secciones": [
+   {
+    "tipo": "texto",
+    "texto": "¿Y si el hombre más sabio de Atenas hubiera aprendido lo más importante de una mujer?\n\nEso es lo que cuenta Sócrates. Acaba de desarmar el discurso bello de Agatón con unas cuantas preguntas: el Amor desea lo que le falta, así que no puede ser bello ni bueno. Los invitados esperan que ahora él dé su propio elogio. Pero Sócrates hace algo raro: dice que no va a hablar por sí mismo. Va a repetir lo que le enseñó, años atrás, una sacerdotisa de Mantinea llamada [[Diotima|Personaje del Banquete; sacerdotisa de Mantinea que enseña a Sócrates sobre el amor. No se sabe si existió.]].\n\nEs un gesto de humildad y también una jugada. Sócrates se pone en el papel del alumno que se equivocaba. Así, cuando Diotima lo corrige, corrige también a todos los presentes sin ofender a nadie."
+   },
+   {
+    "tipo": "nota",
+    "titulo": "¿Existió Diotima?",
+    "texto": "No lo sabemos. Ningún texto antiguo independiente la menciona; solo aparece aquí. Algunos estudiosos creen que Platón la inventó, otros que se inspiró en una sacerdotisa real. Lo interesante es la elección: en una cena donde solo hablan hombres, la voz más alta sobre el amor es la de una mujer ausente. Y su ciudad, Mantinea, suena en griego parecido a *mantis*, «adivino»: quizá una pista de que su saber viene de otra parte."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Ni dios ni mortal"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Sócrates cuenta que él pensaba como Agatón: que el Amor era un gran dios, bello y bueno. Diotima le hizo ver la contradicción. Si el Amor desea lo bello, es porque no lo tiene. Entonces, ¿es feo y malo? No, responde ella. Entre lo sabio y lo ignorante hay un punto medio: la opinión correcta. Entre lo bello y lo feo, también.\n\nEl Amor, dice Diotima, no es dios ni mortal. Es un [[daimon|En griego, un ser intermedio entre dioses y humanos que lleva mensajes de un mundo al otro.]], un espíritu intermediario. Su trabajo es llevar las súplicas de los hombres a los dioses y las respuestas de los dioses a los hombres. Llena el espacio entre los dos para que el universo quede unido."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Hijo de la Pobreza y del Recurso"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Diotima cuenta entonces un mito. El día en que nació Afrodita, los dioses hicieron un banquete. Entre ellos estaba Poros, el Recurso, hijo de la Astucia. Al final llegó a pedir sobras Penía, la Pobreza. Poros, borracho de néctar, se durmió en el jardín de Zeus. Penía, pensando en su propia escasez, se acostó a su lado y concibió al Amor.\n\nPor eso, dice ella, el Amor sigue a Afrodita: nació en su cumpleaños. Y por eso tiene la naturaleza de sus dos padres."
+   },
+   {
+    "tipo": "cita",
+    "texto": "«Y como es su linaje, así es su suerte. En primer lugar, es siempre pobre, y nada delicado ni bello, como cree la mayoría; es rudo y desaliñado, no tiene zapatos ni casa donde vivir.»",
+    "fuente": "Diotima, *El banquete*, 203c–d"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Pero de su padre heredó lo otro: es cazador audaz, siempre tramando algo, deseoso de saber y lleno de recursos. Por eso el Amor es *filósofo*, que en griego significa «amigo de la sabiduría». Los dioses no filosofan, porque ya son sabios. Los ignorantes tampoco, porque creen que no les falta nada. Filosofa quien sabe que le falta algo y lo busca.\n\nAquí está la gran inversión de la noche. Todos elogiaron al Amor como si fuera perfecto. Diotima lo pinta como un buscador descalzo. El error de Agatón, explica, fue confundir al amado, que sí es bello, con el amante, que es el que desea."
+   },
+   {
+    "tipo": "pregunta",
+    "pregunta": "Según Diotima, ¿por qué el Amor es «filósofo»?",
+    "opciones": [
+     "Porque ya posee toda la sabiduría",
+     "Porque sabe que le falta la sabiduría y la busca",
+     "Porque es hijo de la Astucia"
+    ],
+    "correcta": 1,
+    "explicacion": "Ni los dioses (que ya son sabios) ni los ignorantes (que creen no necesitar nada) filosofan. Busca la sabiduría quien sabe que le falta, como el Amor."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Lo que de verdad queremos"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Diotima pasa del mito a la pregunta de fondo: ¿qué busca quien ama? Lo bueno, responde Sócrates. ¿Y qué gana con tenerlo? Ser feliz. Pero hay un detalle más. Nadie quiere ser feliz solo hoy."
+   },
+   {
+    "tipo": "cita",
+    "texto": "«Entonces, el amor puede describirse en general como el amor de poseer lo bueno para siempre.»",
+    "fuente": "Diotima, *El banquete*, 206a"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Ese «para siempre» lo cambia todo. Somos mortales, y lo único que tenemos de eternidad es dejar algo que nos sobreviva. Por eso, dice Diotima, el amor es deseo de [[engendrar en la belleza|Expresión de Diotima: crear algo, un hijo, una obra o una idea, en presencia de lo bello.]], tanto con el cuerpo como con el alma.\n\nAlgunos tienen hijos. Otros dejan obras: Homero, Hesíodo, los legisladores como Licurgo y Solón. Diotima dice que muchos hombres envidiarían a esos poetas más que a cualquier padre, porque sus «hijos» del alma les dieron una fama inmortal. Hasta la ambición, ese deseo de que nos recuerden, sería una forma de amor."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Diotima explica también por qué los animales arriesgan la vida por sus crías y por qué los hombres arriesgan su fortuna por la gloria. Todo lo mortal, dice, se renueva sin descanso. Nuestro cuerpo cambia: el pelo, la carne, la sangre. Hasta los conocimientos se van y hay que repasarlos para conservarlos. Lo mortal no dura siendo siempre igual, sino dejando algo nuevo en lugar de lo que se va.\n\nEs una idea muy moderna. Hoy sabemos que las células del cuerpo se reemplazan y que la memoria se refuerza recordando. Platón no tenía biología celular, pero vio el patrón: durar es renovarse."
+   },
+   {
+    "tipo": "nota",
+    "titulo": "Para un emprendedor",
+    "texto": "La idea de Diotima tiene una lectura práctica. Quien construye una marca, un despacho o una escuela también quiere «poseer lo bueno para siempre». Una marca que dura es, en sus términos, un hijo del alma: algo engendrado en la belleza que sobrevive a su autor."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "La escalera"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Y entonces Diotima advierte que viene lo más difícil, los «misterios mayores». No sabe si Sócrates podrá seguirla. Describe una subida en escalones, que la tradición llama la [[escalera del amor|El ascenso que describe Diotima: de un cuerpo bello a todos los cuerpos, a las almas, las leyes, el saber y la Belleza misma.]].\n\nSe empieza amando un cuerpo bello. Luego se entiende que la belleza de un cuerpo es hermana de la de los demás, y se aman todos. Después se descubre que la belleza del alma vale más que la del cuerpo. De ahí se pasa a la belleza de las leyes y las costumbres, luego a la de los conocimientos. Al final, quien ha subido bien ve de pronto algo distinto."
+   },
+   {
+    "tipo": "cita",
+    "texto": "«El orden verdadero para ir, o ser guiado por otro, hacia las cosas del amor es empezar por las bellezas de la tierra y subir siempre, por causa de aquella otra belleza.»",
+    "fuente": "Diotima, *El banquete*, 211c"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Esa otra belleza no está en un rostro ni en un libro. No nace ni muere, no crece ni mengua. No es bella en un aspecto y fea en otro. Es la Belleza misma, de la que todas las cosas bellas participan. Diotima dice que una vida vale la pena, si vale, cuando se contempla eso.\n\nEs la idea que Occidente leerá durante siglos: los neoplatónicos, los místicos, los poetas del Renacimiento. Cuando hoy decimos «amor platónico» pensamos en un amor sin contacto. Pero para Platón no era renuncia: era un ascenso que empieza en el cuerpo y no se detiene en él."
+   },
+   {
+    "tipo": "imagen",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Anselm_Feuerbach_-_Das_Gastmahl._Nach_Platon_(zweite_Fassung)_-_Google_Art_Project.jpg?width=900",
+    "alt": "Pintura de un banquete griego con invitados recostados",
+    "pie": "*El banquete*, de Anselm Feuerbach (segunda versión). Sócrates escucha entre los invitados.",
+    "credito": "Wikimedia Commons"
+   },
+   {
+    "tipo": "pregunta",
+    "pregunta": "¿Dónde termina la «escalera» de Diotima?",
+    "opciones": [
+     "En el amor a una sola persona bella",
+     "En la belleza de las leyes de la ciudad",
+     "En la Belleza misma, que no nace ni muere"
+    ],
+    "correcta": 2,
+    "explicacion": "Se sube de un cuerpo a todos los cuerpos, a las almas, a las leyes y a los saberes, y al final se contempla la Belleza en sí."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Sócrates se sienta"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Sócrates termina con una frase que lo resume todo:"
+   },
+   {
+    "tipo": "cita",
+    "texto": "«Estas, Fedro, y lo digo no solo a ti sino a todos, fueron las palabras de Diotima; y yo estoy persuadido de que son verdad.»",
+    "fuente": "Sócrates, *El banquete*, 212b"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Los invitados aplauden. Aristófanes quiere responder, porque Diotima rozó su mito de las mitades. Pero en ese momento se oyen golpes en la puerta, flautas y gritos de borrachos. Alguien llega tarde y llega ebrio. Es Alcibíades, el hombre más bello y más peligroso de Atenas. Y lo que va a decir de Sócrates cambiará el tono de la noche."
+   }
+  ],
+  "paraLlevar": [
+   "Desear algo es reconocer que te falta: por eso el que busca sabe más que el que se cree completo.",
+   "Amamos lo bueno, y lo queremos para siempre; por eso creamos cosas que nos sobrevivan.",
+   "La belleza se sube por escalones: del cuerpo al alma, de las leyes al saber."
+  ],
+  "repaso": [
+   {
+    "pregunta": "¿De quiénes es hijo el Amor en el mito de Diotima?",
+    "respuesta": "De Poros (el Recurso) y Penía (la Pobreza), concebido el día del nacimiento de Afrodita."
+   },
+   {
+    "pregunta": "¿Cómo define Diotima el amor en 206a?",
+    "respuesta": "Como el deseo de poseer lo bueno para siempre."
+   }
+  ],
+  "proximo": "El banquete (Platón) · Capítulo 6: Alcibíades llega borracho y elogia a Sócrates",
+  "fuentes": [
+   {
+    "nombre": "Proyecto Gutenberg: Symposium, de Platón, trad. de Benjamin Jowett",
+    "url": "https://www.gutenberg.org/files/1600/1600-h/1600-h.htm"
+   },
+   {
+    "nombre": "Wikipedia: Diotima",
+    "url": "https://es.wikipedia.org/wiki/Diotima_de_Mantinea"
+   }
+  ],
+  "nota": "Citas traducidas por AUXO a partir de la traducción inglesa de Benjamin Jowett (dominio público, Proyecto Gutenberg #1600)."
+ },
+ "microexamen": [
+  {
+   "origen": "Historia",
+   "pregunta": "¿Qué pasó con el famoso experimento subliminal de Vicary en 1957?",
+   "opciones": [
+    "Se repitió con éxito en varios cines",
+    "Su autor admitió en 1962 que fue un truco con datos insuficientes",
+    "Lo prohibió un juez antes de publicarse"
+   ],
+   "correcta": 1,
+   "explicacion": "Vicary le dijo a Advertising Age que fue «un truco» y que sus datos eran demasiado pocos. Las técnicas que sí funcionan son visibles."
+  },
+  {
+   "origen": "Noticias",
+   "pregunta": "¿Por qué bajó el Brent a menos de 90 dólares el 7 de diciembre, pese a nuevos ataques en Ormuz?",
+   "opciones": [
+    "Porque el mercado pesa más el excedente de oferta",
+    "Porque Ormuz reabrió por completo",
+    "Porque la OPEP+ subió sus cuotas"
+   ],
+   "correcta": 0,
+   "explicacion": "La AIE espera más oferta que demanda y las cargas del Golfo superan el 80% de lo normal. El riesgo de Ormuz sigue, pero pesa menos."
+  },
+  {
+   "origen": "Materias",
+   "pregunta": "¿Qué hizo realmente la Conferencia de Berlín de 1884–1885?",
+   "opciones": [
+    "Trazó con regla las fronteras actuales de África",
+    "Dio la independencia a Etiopía y Liberia",
+    "Fijó reglas, como la ocupación efectiva, que aceleraron la conquista"
+   ],
+   "correcta": 2,
+   "explicacion": "Las fronteras se trazaron después en tratados y conquistas; Berlín puso las reglas del reparto, sin ningún africano en la mesa."
+  }
+ ],
+ "libro": null,
+ "proximo": "1895: los Lumière y el tren que asustó menos de lo que se cuenta"
+}

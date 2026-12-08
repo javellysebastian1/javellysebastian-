@@ -1,25 +1,8 @@
 {
- "actualizado": "2026-12-07",
+ "actualizado": "2026-12-08",
  "materias": {
   "Arquitectura y diseño": [
    {
-    "materia": "Arquitectura y diseño",
-    "pilar": "cultura",
-    "epoca": "1973",
-    "titulo": "La Ópera de Sídney costó 14 veces lo previsto",
-    "dato": "Se presupuestó en 7 millones de dólares australianos y debía tardar cuatro años. Costó 102 millones y tardó 14. Su arquitecto, Jørn Utzon, renunció en 1966 y nunca volvió a verla terminada.",
-    "explicacion": "Utzon ganó el concurso de 1957 con unas velas que nadie sabía cómo construir. Las obras empezaron antes de resolver la geometría de las cubiertas, y cada solución nueva rehacía lo anterior. Tras choques con el gobierno de Nueva Gales del Sur por costos y pagos, se fue de Australia en abril de 1966. Otros terminaron los interiores.\n\nEl edificio lo pagó en buena parte una lotería estatal y lo inauguró Isabel II el 20 de octubre de 1973. En 2007 entró a la lista de Patrimonio de la Humanidad, con Utzon aún vivo. Es el caso clásico de cómo un sobrecosto enorme puede terminar en un símbolo que vale mucho más.",
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sydney_Opera_House_-_Dec_2008.jpg?width=900",
-     "alt": "La Ópera de Sídney vista desde la bahía",
-     "pie": "La Ópera de Sídney, inaugurada en 1973 y Patrimonio de la Humanidad desde 2007.",
-     "credito": "Wikimedia Commons"
-    },
-    "fuente": {
-     "nombre": "Sydney Opera House: datos oficiales",
-     "url": "https://sydneyoperahouse.com/our-story/sydney-opera-house-facts.html"
-    },
-    "wiki": "Ópera de Sídney",
     "claves": [
      {
       "nombre": "Jørn Utzon",
@@ -32,6 +15,22 @@
       "wiki": "Arquitectura moderna"
      }
     ],
+    "dato": "Se presupuestó en 7 millones de dólares australianos y debía tardar cuatro años. Costó 102 millones y tardó 14. Su arquitecto, Jørn Utzon, renunció en 1966 y nunca volvió a verla terminada.",
+    "epoca": "1973",
+    "explicacion": "Utzon ganó el concurso de 1957 con unas velas que nadie sabía cómo construir. Las obras empezaron antes de resolver la geometría de las cubiertas, y cada solución nueva rehacía lo anterior. Tras choques con el gobierno de Nueva Gales del Sur por costos y pagos, se fue de Australia en abril de 1966. Otros terminaron los interiores.\n\nEl edificio lo pagó en buena parte una lotería estatal y lo inauguró Isabel II el 20 de octubre de 1973. En 2007 entró a la lista de Patrimonio de la Humanidad, con Utzon aún vivo. Es el caso clásico de cómo un sobrecosto enorme puede terminar en un símbolo que vale mucho más.",
+    "fecha": "2026-12-07",
+    "fuente": {
+     "nombre": "Sydney Opera House: datos oficiales",
+     "url": "https://sydneyoperahouse.com/our-story/sydney-opera-house-facts.html"
+    },
+    "imagen": {
+     "alt": "La Ópera de Sídney vista desde la bahía",
+     "credito": "Wikimedia Commons",
+     "pie": "La Ópera de Sídney, inaugurada en 1973 y Patrimonio de la Humanidad desde 2007.",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sydney_Opera_House_-_Dec_2008.jpg?width=900"
+    },
+    "materia": "Arquitectura y diseño",
+    "pilar": "cultura",
     "profundizar": {
      "titulo": "Sydney Opera House: la salida de Utzon (en inglés)",
      "url": "https://www.sydneyoperahouse.com/our-story/utzon-departs-the-house"
@@ -40,7 +39,8 @@
      "pregunta": "¿Cuánto costó la Ópera de Sídney frente a lo presupuestado?",
      "respuesta": "102 millones de dólares australianos contra 7 previstos; tardó 14 años en vez de cuatro."
     },
-    "fecha": "2026-12-07"
+    "titulo": "La Ópera de Sídney costó 14 veces lo previsto",
+    "wiki": "Ópera de Sídney"
    },
    {
     "claves": [
@@ -296,17 +296,6 @@
   ],
   "Ciencia y tecnología": [
    {
-    "materia": "Ciencia y tecnología",
-    "pilar": "futuro",
-    "epoca": "2038",
-    "titulo": "El 19 de enero de 2038, muchos relojes de computadora volverán a 1901",
-    "dato": "Muchos sistemas cuentan el tiempo en segundos desde 1970 con un número de 32 bits. Ese número se acaba a las 03:14:07 UTC del 19 de enero de 2038.",
-    "explicacion": "El número más grande que cabe es 2,147,483,647. Un segundo después, el contador se desborda y salta al negativo más grande: el sistema lee 13 de diciembre de 1901, o simplemente falla. Es el [[problema del año 2038|Desbordamiento de los contadores de tiempo Unix de 32 bits con signo.]], primo del famoso Y2K.\n\nLas computadoras modernas usan 64 bits, que alcanzan para miles de millones de años. El riesgo está en lo que dura décadas sin actualizarse: sistemas industriales, autos, medidores, archivos guardados con fechas de 32 bits. Ya hay programas que fallan al calcular hipotecas o vencimientos que pasan de 2038.",
-    "fuente": {
-     "nombre": "EpochConverter: el problema del año 2038",
-     "url": "https://www.epochconverter.com/year-2038-problem"
-    },
-    "wiki": "Problema del año 2038",
     "claves": [
      {
       "nombre": "Tiempo Unix",
@@ -319,11 +308,22 @@
       "wiki": "2147483647"
      }
     ],
+    "dato": "Muchos sistemas cuentan el tiempo en segundos desde 1970 con un número de 32 bits. Ese número se acaba a las 03:14:07 UTC del 19 de enero de 2038.",
+    "epoca": "2038",
+    "explicacion": "El número más grande que cabe es 2,147,483,647. Un segundo después, el contador se desborda y salta al negativo más grande: el sistema lee 13 de diciembre de 1901, o simplemente falla. Es el [[problema del año 2038|Desbordamiento de los contadores de tiempo Unix de 32 bits con signo.]], primo del famoso Y2K.\n\nLas computadoras modernas usan 64 bits, que alcanzan para miles de millones de años. El riesgo está en lo que dura décadas sin actualizarse: sistemas industriales, autos, medidores, archivos guardados con fechas de 32 bits. Ya hay programas que fallan al calcular hipotecas o vencimientos que pasan de 2038.",
+    "fecha": "2026-12-07",
+    "fuente": {
+     "nombre": "EpochConverter: el problema del año 2038",
+     "url": "https://www.epochconverter.com/year-2038-problem"
+    },
+    "materia": "Ciencia y tecnología",
+    "pilar": "futuro",
     "repaso": {
      "pregunta": "¿Qué pasa a las 03:14:07 UTC del 19 de enero de 2038?",
      "respuesta": "Se desbordan los contadores de tiempo Unix de 32 bits; pueden leer 1901 o fallar."
     },
-    "fecha": "2026-12-07"
+    "titulo": "El 19 de enero de 2038, muchos relojes de computadora volverán a 1901",
+    "wiki": "Problema del año 2038"
    },
    {
     "claves": [
@@ -564,23 +564,6 @@
   ],
   "Ciudades del mundo": [
    {
-    "materia": "Ciudades del mundo",
-    "pilar": "mundo",
-    "epoca": "1899",
-    "titulo": "La capital de Bolivia no es La Paz",
-    "dato": "La Constitución boliviana de 2009 dice en su artículo 6: «Sucre es la Capital de Bolivia». La Paz es la sede del gobierno y del Congreso desde 1899.",
-    "explicacion": "Sucre fue la capital desde la independencia, y ahí sigue el poder judicial. En 1898 y 1899, la llamada Guerra Federal enfrentó a las élites de Sucre con las de La Paz, más rica por la minería de estaño y el comercio. Ganó La Paz, y el gobierno se quedó ahí sin cambiar el título de capital.\n\nPor eso muchas listas escolares ponen «La Paz» y otras «Sucre». Las dos son ciertas a medias. Bolivia no es caso único: en Países Bajos la capital es Ámsterdam, pero el gobierno está en La Haya.",
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Casa_de_la_Libertad_Sucre.jpg?width=900",
-     "alt": "Casa de la Libertad en Sucre",
-     "pie": "Casa de la Libertad, en Sucre, donde se firmó el acta de independencia de Bolivia en 1825.",
-     "credito": "Wikimedia Commons"
-    },
-    "fuente": {
-     "nombre": "Constitución de Bolivia (2009), Base de Datos Políticos de las Américas, Georgetown",
-     "url": "https://pdba.georgetown.edu/Constitutions/Bolivia/bolivia09.html"
-    },
-    "wiki": "Capital de Bolivia",
     "claves": [
      {
       "nombre": "Sucre",
@@ -593,11 +576,28 @@
       "wiki": "Guerra civil boliviana"
      }
     ],
+    "dato": "La Constitución boliviana de 2009 dice en su artículo 6: «Sucre es la Capital de Bolivia». La Paz es la sede del gobierno y del Congreso desde 1899.",
+    "epoca": "1899",
+    "explicacion": "Sucre fue la capital desde la independencia, y ahí sigue el poder judicial. En 1898 y 1899, la llamada Guerra Federal enfrentó a las élites de Sucre con las de La Paz, más rica por la minería de estaño y el comercio. Ganó La Paz, y el gobierno se quedó ahí sin cambiar el título de capital.\n\nPor eso muchas listas escolares ponen «La Paz» y otras «Sucre». Las dos son ciertas a medias. Bolivia no es caso único: en Países Bajos la capital es Ámsterdam, pero el gobierno está en La Haya.",
+    "fecha": "2026-12-07",
+    "fuente": {
+     "nombre": "Constitución de Bolivia (2009), Base de Datos Políticos de las Américas, Georgetown",
+     "url": "https://pdba.georgetown.edu/Constitutions/Bolivia/bolivia09.html"
+    },
+    "imagen": {
+     "alt": "Casa de la Libertad en Sucre",
+     "credito": "Wikimedia Commons",
+     "pie": "Casa de la Libertad, en Sucre, donde se firmó el acta de independencia de Bolivia en 1825.",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Casa_de_la_Libertad_Sucre.jpg?width=900"
+    },
+    "materia": "Ciudades del mundo",
+    "pilar": "mundo",
     "repaso": {
      "pregunta": "¿Cuál es la capital de Bolivia según su Constitución?",
      "respuesta": "Sucre (artículo 6). La Paz es sede del gobierno y del legislativo desde 1899."
     },
-    "fecha": "2026-12-07"
+    "titulo": "La capital de Bolivia no es La Paz",
+    "wiki": "Capital de Bolivia"
    },
    {
     "claves": [
@@ -710,23 +710,6 @@
   ],
   "Deporte y aire libre": [
    {
-    "materia": "Deporte y aire libre",
-    "pilar": "cuerpo",
-    "epoca": "1764",
-    "titulo": "El golf tiene 18 hoyos porque St Andrews juntó cuatro",
-    "dato": "Hasta 1764, la cancha más famosa del golf tenía 22 hoyos. Ese año, los golfistas de St Andrews fusionaron los cuatro primeros en dos, y la vuelta quedó en 18.",
-    "explicacion": "El campo se jugaba de ida y vuelta por los mismos *greens*: al quitar dos hoyos de ida, se quitaban dos de vuelta. El 4 de octubre de 1764, la sociedad de golfistas que hoy es el R&A aprobó el cambio. Quedaron 10 greens, ocho de ellos compartidos.\n\nEl 18 no se volvió estándar de inmediato. Lo hizo hacia mediados del siglo XIX, cuando otros clubes copiaron al campo de referencia. No hay nada mágico en el número: es una decisión práctica que se volvió tradición.",
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/R%26A_Clubhouse,_Old_Course,_Swilcan_Burn_bridge.jpg?width=900",
-     "alt": "Club del R&A y el puente sobre el arroyo Swilcan en St Andrews",
-     "pie": "El Old Course de St Andrews, Escocia, con el club del R&A al fondo.",
-     "credito": "Wikimedia Commons"
-    },
-    "fuente": {
-     "nombre": "Golf Business News: 250 años de los 18 hoyos del Old Course",
-     "url": "https://golfbusinessnews.com/news/management-topics/st-andrews-links-celebrates-250th-anniversary-of-18-holes-at-the-old-course/"
-    },
-    "wiki": "Old Course de St Andrews",
     "claves": [
      {
       "nombre": "Historia del golf",
@@ -739,11 +722,28 @@
       "wiki": "Abierto Británico de Golf"
      }
     ],
+    "dato": "Hasta 1764, la cancha más famosa del golf tenía 22 hoyos. Ese año, los golfistas de St Andrews fusionaron los cuatro primeros en dos, y la vuelta quedó en 18.",
+    "epoca": "1764",
+    "explicacion": "El campo se jugaba de ida y vuelta por los mismos *greens*: al quitar dos hoyos de ida, se quitaban dos de vuelta. El 4 de octubre de 1764, la sociedad de golfistas que hoy es el R&A aprobó el cambio. Quedaron 10 greens, ocho de ellos compartidos.\n\nEl 18 no se volvió estándar de inmediato. Lo hizo hacia mediados del siglo XIX, cuando otros clubes copiaron al campo de referencia. No hay nada mágico en el número: es una decisión práctica que se volvió tradición.",
+    "fecha": "2026-12-07",
+    "fuente": {
+     "nombre": "Golf Business News: 250 años de los 18 hoyos del Old Course",
+     "url": "https://golfbusinessnews.com/news/management-topics/st-andrews-links-celebrates-250th-anniversary-of-18-holes-at-the-old-course/"
+    },
+    "imagen": {
+     "alt": "Club del R&A y el puente sobre el arroyo Swilcan en St Andrews",
+     "credito": "Wikimedia Commons",
+     "pie": "El Old Course de St Andrews, Escocia, con el club del R&A al fondo.",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/R%26A_Clubhouse,_Old_Course,_Swilcan_Burn_bridge.jpg?width=900"
+    },
+    "materia": "Deporte y aire libre",
+    "pilar": "cuerpo",
     "repaso": {
      "pregunta": "¿Por qué el golf tiene 18 hoyos?",
      "respuesta": "Porque en 1764 St Andrews fusionó sus cuatro primeros hoyos en dos y pasó de 22 a 18; otros clubes lo copiaron después."
     },
-    "fecha": "2026-12-07"
+    "titulo": "El golf tiene 18 hoyos porque St Andrews juntó cuatro",
+    "wiki": "Old Course de St Andrews"
    },
    {
     "claves": [
@@ -837,6 +837,36 @@
    }
   ],
   "Derecho y poder": [
+   {
+    "materia": "Derecho y poder",
+    "pilar": "mundo",
+    "epoca": "2025",
+    "titulo": "México eligió a sus jueces con 13% de participación",
+    "dato": "El 1 de junio de 2025, México fue el primer país en elegir por voto popular a todos sus jueces federales, incluida la Suprema Corte. Votó cerca de 13% del padrón.",
+    "explicacion": "Se eligieron 881 cargos federales: 9 ministros de la Corte, magistrados electorales y de disciplina, 464 magistrados de circuito y 386 jueces de distrito. Con los cargos locales de 19 estados, fueron 2,681. El conteo rápido del INE estimó entre 12.57% y 13.32% de participación.\n\nLos nuevos ministros, encabezados por Hugo Aguilar Ortiz, rindieron protesta el 1 de septiembre de 2025. Para un abogado, el cambio de fondo es quién decide los casos y con qué legitimidad: la del voto, aunque haya sido de pocos.",
+    "fuente": {
+     "nombre": "Expansión Política: el INE estima entre 12.57% y 13.32% de participación",
+     "url": "https://politica.expansion.mx/mexico/2025/06/01/ine-estima-entre-12-57-y-13-32-de-participacion-en-eleccion-judicial"
+    },
+    "wiki": "Elecciones federales judiciales extraordinarias de México de 2025",
+    "claves": [
+     {
+      "nombre": "Suprema Corte de Justicia de la Nación",
+      "quien": "El máximo tribunal, renovado por completo con la elección.",
+      "wiki": "Suprema Corte de Justicia de la Nación"
+     },
+     {
+      "nombre": "Instituto Nacional Electoral",
+      "quien": "El organismo que organizó la votación.",
+      "wiki": "Instituto Nacional Electoral"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Qué participación tuvo la elección judicial mexicana de 2025?",
+     "respuesta": "Cerca de 13% (conteo rápido del INE: 12.57%–13.32%)."
+    },
+    "fecha": "2026-12-08"
+   },
    {
     "claves": [
      {
@@ -943,43 +973,39 @@
     },
     "titulo": "México baja de 48 a 40 horas por semana, dos horas por año",
     "wiki": "Reducción de la jornada de trabajo"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "John G. Roberts",
-      "quien": "Presidente de la Corte Suprema; redactó la opinión mayoritaria.",
-      "wiki": "John G. Roberts"
-     },
-     {
-      "nombre": "Ley de Poderes Económicos de Emergencia Internacional",
-      "quien": "La IEEPA, de 1977, pensada para sanciones y bloqueos.",
-      "wiki": "Ley de Poderes Económicos de Emergencia Internacional"
-     }
-    ],
-    "dato": "El 20 de febrero de 2026, la Corte Suprema de Estados Unidos resolvió 6 a 3 que la ley de emergencias económicas, la IEEPA, no permite al presidente imponer aranceles.",
-    "epoca": "2026",
-    "explicacion": "En *Learning Resources contra Trump*, el presidente de la Corte, John Roberts, escribió que la frase «regular la importación» no incluye el poder de cobrar impuestos. Ese poder, dice la Constitución, es del Congreso. Disintieron Kavanaugh, Thomas y Alito. El caso lo llevaron empresas pequeñas, entre ellas una de juguetes educativos.\n\nEl fallo no tocó los aranceles basados en otras leyes, como los de la [[Sección 232|Norma de 1962 que permite aranceles por razones de seguridad nacional; es la base de los aranceles al acero, el aluminio y los autos.]]. En marzo, un tribunal de comercio ordenó devolver cerca de 165,000 millones de dólares cobrados, pero la devolución exige reclamarla. Para un abogado, la lección es vieja: quién tiene el poder importa tanto como lo que se decide.",
-    "fecha": "2026-11-26",
-    "fuente": {
-     "nombre": "SCOTUSblog: Learning Resources, Inc. v. Trump (expediente)",
-     "url": "https://www.scotusblog.com/cases/case-files/learning-resources-inc-v-trump"
-    },
-    "materia": "Derecho y poder",
-    "pilar": "mundo",
-    "profundizar": {
-     "titulo": "Skadden: cómo funciona el mecanismo de reembolso de aranceles (2026, en inglés)",
-     "url": "https://www.skadden.com/insights/publications/2026/04/insights-april-2026/tariff-refund-mechanism-takes-shape"
-    },
-    "repaso": {
-     "pregunta": "¿Qué decidió la Corte Suprema de EE. UU. el 20 de febrero de 2026?",
-     "respuesta": "Que la IEEPA no autoriza al presidente a imponer aranceles (6 a 3); cobrar impuestos es poder del Congreso."
-    },
-    "titulo": "Una ley de emergencias de 1977 no alcanzaba para cobrar aranceles",
-    "wiki": "Corte Suprema de los Estados Unidos"
    }
   ],
   "Disciplina y hábitos": [
+   {
+    "materia": "Disciplina y hábitos",
+    "pilar": "caracter",
+    "epoca": "2016",
+    "titulo": "La fuerza de voluntad como «músculo que se cansa» no pasó la prueba",
+    "dato": "En 1998, un estudio famoso dijo que resistirse a unas galletas agotaba la fuerza de voluntad. En 2016, 23 laboratorios con 2,141 personas lo repitieron y el efecto fue casi cero.",
+    "explicacion": "La idea se llamó [[agotamiento del ego|Teoría de que el autocontrol usa una reserva limitada que se gasta con el uso.]]. En el experimento de Baumeister, quienes comieron rábanos en vez de chocolate se rindieron antes en un acertijo imposible: 8 minutos contra casi 19. Se volvió una regla de autoayuda.\n\nLa réplica de 2016, coordinada por Martin Hagger, encontró un efecto de 0.04, prácticamente nada. El debate sigue, pero la lección práctica cambia: en vez de «ahorrar» voluntad, conviene diseñar el entorno para no necesitarla tanto.",
+    "fuente": {
+     "nombre": "Universidad de Utrecht: réplica multilaboratorio del agotamiento del ego (2016)",
+     "url": "https://research-portal.uu.nl/en/publications/a-multilab-preregistered-replication-of-the-ego-depletion-effect/"
+    },
+    "wiki": "Agotamiento del ego",
+    "claves": [
+     {
+      "nombre": "Crisis de replicación",
+      "quien": "El descubrimiento de que muchos resultados famosos de psicología no se repiten.",
+      "wiki": "Crisis de replicación"
+     },
+     {
+      "nombre": "Psicología social",
+      "quien": "La disciplina donde nació y se puso a prueba la teoría.",
+      "wiki": "Psicología social"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Qué encontró en 2016 la réplica de 23 laboratorios sobre el agotamiento del ego?",
+     "respuesta": "Un efecto prácticamente nulo (0.04)."
+    },
+    "fecha": "2026-12-08"
+   },
    {
     "claves": [
      {
@@ -1079,59 +1105,10 @@
     },
     "titulo": "La técnica Pomodoro debe su nombre a un reloj de cocina",
     "wiki": "Técnica Pomodoro"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Ludwig van Beethoven",
-      "quien": "El compositor (1770–1827); perdió el oído y siguió componiendo.",
-      "wiki": "Ludwig van Beethoven"
-     },
-     {
-      "nombre": "Anton Felix Schindler",
-      "quien": "Su secretario y biógrafo; fuente valiosa y poco fiable a la vez.",
-      "wiki": "Anton Felix Schindler"
-     }
-    ],
-    "dato": "La famosa costumbre de Beethoven de contar 60 granos por taza viene casi solo de Anton Schindler, su secretario. Es el mismo hombre que alteró los cuadernos de conversación del compositor.",
-    "epoca": "Siglo XIX",
-    "explicacion": "Beethoven, ya sordo, conversaba por escrito en cuadernos. Schindler vendió 137 de ellos a la Biblioteca Real de Berlín en 1846, y tras la muerte del músico añadió frases que nunca se escribieron en vida. Lo demostró el musicólogo Peter Stadlen en 1977. La anécdota explícita de los «sesenta granos» aparece en la edición de 1860 de la biografía de Schindler.\n\nPuede que sea verdad: otros testigos describen su cafetera de vidrio y su gusto por el café. Pero nadie más contó los granos. Las rutinas de los genios nos llegan filtradas por quien las contó. Antes de copiar un hábito famoso, pregunta quién lo vio.",
-    "fecha": "2026-11-26",
-    "fuente": {
-     "nombre": "Beethoven-Haus Bonn: Konversationsheft (cuadernos de conversación)",
-     "url": "https://www.beethoven.de/en/glossar_archiv/view/5102229375680512/Konversationsheft"
-    },
-    "materia": "Disciplina y hábitos",
-    "pilar": "caracter",
-    "profundizar": {
-     "titulo": "Barista Hustle: Beating the beat on Beethoven's coffee habits (en inglés)",
-     "url": "https://www.baristahustle.com/research-papers/beating-the-beat-on-beethovens-coffee-habits-part-2/"
-    },
-    "repaso": {
-     "pregunta": "¿Por qué dudar de los 60 granos de café de Beethoven?",
-     "respuesta": "Porque la fuente casi única es Schindler, que falsificó entradas en los cuadernos de conversación del compositor."
-    },
-    "titulo": "Los 60 granos de café de Beethoven los contó un falsificador",
-    "wiki": "Anton Felix Schindler"
    }
   ],
   "Economía y mercados": [
    {
-    "materia": "Economía y mercados",
-    "pilar": "patrimonio",
-    "epoca": "2029",
-    "titulo": "El euro digital podría llegar en 2029, y será dinero del banco central",
-    "dato": "El Banco Central Europeo se prepara para emitir, si se aprueba la ley, un euro digital hacia 2029. El 2 de diciembre de 2026 informó que su piloto empezará en la segunda mitad de 2027.",
-    "explicacion": "Hoy, el dinero en tu app bancaria no es dinero del banco central: es una deuda de tu banco contigo. El único dinero público que puede tocar la gente es el efectivo. Un euro digital sería [[moneda digital de banco central|Dinero electrónico emitido directamente por el banco central, no por un banco comercial.]]: efectivo, pero en el celular. El BCE habla de límites de saldo para que la gente no vacíe los bancos.\n\nEn el piloto de 2027 participarán el BCE, 19 bancos centrales y 36 proveedores de pagos y comercios, con un euro digital de prueba sin curso legal. La decisión final depende del Consejo y del Parlamento Europeo, que siguen negociando la ley. Es una proyección con condiciones, no un hecho cumplido.",
-    "fuente": {
-     "nombre": "Banco Central Europeo: informe de avance del euro digital (2 dic 2026)",
-     "url": "https://ecb.europa.eu/press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html"
-    },
-    "profundizar": {
-     "titulo": "BCE: el Eurosistema pasa a la siguiente fase del euro digital (30 oct 2025)",
-     "url": "https://ecb.europa.eu/press/pr/date/2025/html/ecb.pr251030~8c5b5beef0.en.html"
-    },
-    "wiki": "Moneda digital de Banco Central",
     "claves": [
      {
       "nombre": "Banco Central Europeo",
@@ -1144,11 +1121,26 @@
       "wiki": "Moneda digital"
      }
     ],
+    "dato": "El Banco Central Europeo se prepara para emitir, si se aprueba la ley, un euro digital hacia 2029. El 2 de diciembre de 2026 informó que su piloto empezará en la segunda mitad de 2027.",
+    "epoca": "2029",
+    "explicacion": "Hoy, el dinero en tu app bancaria no es dinero del banco central: es una deuda de tu banco contigo. El único dinero público que puede tocar la gente es el efectivo. Un euro digital sería [[moneda digital de banco central|Dinero electrónico emitido directamente por el banco central, no por un banco comercial.]]: efectivo, pero en el celular. El BCE habla de límites de saldo para que la gente no vacíe los bancos.\n\nEn el piloto de 2027 participarán el BCE, 19 bancos centrales y 36 proveedores de pagos y comercios, con un euro digital de prueba sin curso legal. La decisión final depende del Consejo y del Parlamento Europeo, que siguen negociando la ley. Es una proyección con condiciones, no un hecho cumplido.",
+    "fecha": "2026-12-07",
+    "fuente": {
+     "nombre": "Banco Central Europeo: informe de avance del euro digital (2 dic 2026)",
+     "url": "https://ecb.europa.eu/press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html"
+    },
+    "materia": "Economía y mercados",
+    "pilar": "patrimonio",
+    "profundizar": {
+     "titulo": "BCE: el Eurosistema pasa a la siguiente fase del euro digital (30 oct 2025)",
+     "url": "https://ecb.europa.eu/press/pr/date/2025/html/ecb.pr251030~8c5b5beef0.en.html"
+    },
     "repaso": {
      "pregunta": "¿Qué diferencia al euro digital del dinero en tu app bancaria?",
      "respuesta": "Sería dinero del banco central, como el efectivo; el saldo bancario es una deuda del banco contigo."
     },
-    "fecha": "2026-12-07"
+    "titulo": "El euro digital podría llegar en 2029, y será dinero del banco central",
+    "wiki": "Moneda digital de Banco Central"
    },
    {
     "claves": [
@@ -1248,6 +1240,36 @@
    }
   ],
   "El cosmos": [
+   {
+    "materia": "El cosmos",
+    "pilar": "futuro",
+    "epoca": "2035",
+    "titulo": "Un telescopio en Chile hará la película del cielo durante diez años",
+    "dato": "El Observatorio Vera C. Rubin mostró sus primeras imágenes el 23 de junio de 2025. Su plan es fotografiar todo el cielo del sur cada 3 o 4 noches durante diez años.",
+    "explicacion": "Desde el cerro Pachón, en Chile, su cámara, la más grande construida para astronomía, genera unos 20 terabytes de datos por noche. Al repetir las mismas zonas una y otra vez, el proyecto LSST no hará una foto del cielo, sino una película: verá asteroides moverse, estrellas que explotan y cosas que cambian.\n\nLleva el nombre de [[Vera Rubin|Astrónoma estadounidense cuyas mediciones de galaxias dieron pruebas fuertes de la materia oscura.]]. Uno de sus objetivos es entender esa materia oscura y la energía oscura, que juntas serían cerca de 95% del universo.",
+    "fuente": {
+     "nombre": "NOIRLab: primeras imágenes del Observatorio Vera C. Rubin",
+     "url": "https://noirlab.edu/public/news/noirlab2521"
+    },
+    "wiki": "Vera Rubin",
+    "claves": [
+     {
+      "nombre": "Materia oscura",
+      "quien": "La materia invisible que el observatorio ayudará a mapear.",
+      "wiki": "Materia oscura"
+     },
+     {
+      "nombre": "Vera Rubin",
+      "quien": "La astrónoma que da nombre al observatorio.",
+      "wiki": "Vera Rubin"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Cada cuánto fotografiará el Observatorio Rubin el cielo del sur?",
+     "respuesta": "Cada 3 o 4 noches, durante diez años (proyecto LSST)."
+    },
+    "fecha": "2026-12-08"
+   },
    {
     "claves": [
      {
@@ -1355,57 +1377,10 @@
     },
     "titulo": "El 2 de agosto de 2027 habrá el eclipse total más largo visto desde tierra en 123 años",
     "wiki": "Eclipse solar"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Victor J. Glover",
-      "quien": "Piloto de Artemis II.",
-      "wiki": "Victor J. Glover"
-     },
-     {
-      "nombre": "Orión (nave espacial)",
-      "quien": "La cápsula de la NASA que llevó a la tripulación.",
-      "wiki": "Orión (nave espacial)"
-     }
-    ],
-    "dato": "El 6 de abril de 2026, la tripulación de Artemis II superó el récord de distancia del Apolo 13 y llegó a unos 406,770 kilómetros de la Tierra, rodeando la cara oculta de la Luna.",
-    "epoca": "2026",
-    "explicacion": "El récord anterior, de unos 400,171 km, lo había fijado el Apolo 13 el 14 de abril de 1970, también rodeando la Luna tras su accidente. Artemis II llevó a Reid Wiseman, Victor Glover, Christina Koch y el canadiense Jeremy Hansen en la nave Orión. Koch fue la primera mujer, Glover la primera persona de color y Hansen el primer no estadounidense en ir más allá de la [[órbita baja|La región del espacio a menos de unos 2,000 km de altura, donde está la Estación Espacial.]].\n\nNo alunizaron: la misión probaba la nave con personas a bordo. Según la NASA, la tripulación propuso nombrar dos cráteres «Integrity», como la nave, y «Carroll», por la esposa fallecida de Wiseman. Fue la primera vez en 54 años que humanos volvieron a ver de cerca la cara oculta.",
-    "fecha": "2026-11-26",
-    "fuente": {
-     "nombre": "NASA: Artemis II crew eclipses record for farthest human spaceflight",
-     "url": "https://www.nasa.gov/news-release/nasas-artemis-ii-crew-eclipses-record-for-farthest-human-spaceflight"
-    },
-    "materia": "El cosmos",
-    "pilar": "futuro",
-    "repaso": {
-     "pregunta": "¿Qué récord rompió Artemis II y qué misión lo tenía?",
-     "respuesta": "La mayor distancia de humanos a la Tierra (unos 406,770 km); lo tenía el Apolo 13 desde 1970."
-    },
-    "titulo": "En abril de 2026, cuatro personas viajaron más lejos que nadie",
-    "wiki": "Artemis II"
    }
   ],
   "Etiqueta y protocolo": [
    {
-    "materia": "Etiqueta y protocolo",
-    "pilar": "gusto",
-    "epoca": "1840",
-    "titulo": "La reina Victoria no inventó el vestido de novia blanco",
-    "dato": "Victoria se casó de blanco el 10 de febrero de 1840 y puso la moda. Pero no fue la primera: Felipa de Inglaterra ya vistió de blanco en su boda de 1406.",
-    "explicacion": "Antes de Victoria, las novias ricas se casaban con su mejor vestido, de cualquier color; el rojo y el plateado eran comunes en la realeza. Victoria eligió seda blanca con [[encaje de Honiton|Encaje hecho a mano en Honiton, Devon; Victoria lo encargó para impulsar a los artesanos ingleses.]], cuando estaba de moda el de Bruselas. Varios historiadores creen que el blanco era el mejor fondo para lucir ese encaje.\n\nLa diferencia fue la difusión. Los grabados de la boda circularon por todo el imperio y la moda se volvió norma en unas décadas. Se cuenta que María Estuardo vistió de blanco en 1558; los relatos de la época hablan más bien de un vestido plateado con manto púrpura.",
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/George_Hayter_-_The_Marriage_of_Queen_Victoria,_10_February_1840_-_WGA11229.jpg?width=900",
-     "alt": "Pintura de la boda de la reina Victoria con el príncipe Alberto",
-     "pie": "George Hayter pintó la boda de Victoria y Alberto, el 10 de febrero de 1840.",
-     "credito": "Wikimedia Commons"
-    },
-    "fuente": {
-     "nombre": "Royal Collection Trust: el vestido de novia de la reina Victoria",
-     "url": "https://rct.uk/collection/stories/royal-weddings/queen-victorias-wedding-dress"
-    },
-    "wiki": "Vestido de novia de la reina Victoria",
     "claves": [
      {
       "nombre": "Victoria del Reino Unido",
@@ -1418,11 +1393,28 @@
       "wiki": "Boda blanca"
      }
     ],
+    "dato": "Victoria se casó de blanco el 10 de febrero de 1840 y puso la moda. Pero no fue la primera: Felipa de Inglaterra ya vistió de blanco en su boda de 1406.",
+    "epoca": "1840",
+    "explicacion": "Antes de Victoria, las novias ricas se casaban con su mejor vestido, de cualquier color; el rojo y el plateado eran comunes en la realeza. Victoria eligió seda blanca con [[encaje de Honiton|Encaje hecho a mano en Honiton, Devon; Victoria lo encargó para impulsar a los artesanos ingleses.]], cuando estaba de moda el de Bruselas. Varios historiadores creen que el blanco era el mejor fondo para lucir ese encaje.\n\nLa diferencia fue la difusión. Los grabados de la boda circularon por todo el imperio y la moda se volvió norma en unas décadas. Se cuenta que María Estuardo vistió de blanco en 1558; los relatos de la época hablan más bien de un vestido plateado con manto púrpura.",
+    "fecha": "2026-12-07",
+    "fuente": {
+     "nombre": "Royal Collection Trust: el vestido de novia de la reina Victoria",
+     "url": "https://rct.uk/collection/stories/royal-weddings/queen-victorias-wedding-dress"
+    },
+    "imagen": {
+     "alt": "Pintura de la boda de la reina Victoria con el príncipe Alberto",
+     "credito": "Wikimedia Commons",
+     "pie": "George Hayter pintó la boda de Victoria y Alberto, el 10 de febrero de 1840.",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/George_Hayter_-_The_Marriage_of_Queen_Victoria,_10_February_1840_-_WGA11229.jpg?width=900"
+    },
+    "materia": "Etiqueta y protocolo",
+    "pilar": "gusto",
     "repaso": {
      "pregunta": "¿Fue Victoria la primera novia real vestida de blanco?",
      "respuesta": "No: Felipa de Inglaterra lo hizo en 1406. Victoria, en 1840, lo volvió moda."
     },
-    "fecha": "2026-12-07"
+    "titulo": "La reina Victoria no inventó el vestido de novia blanco",
+    "wiki": "Vestido de novia de la reina Victoria"
    },
    {
     "claves": [
@@ -1661,6 +1653,42 @@
   ],
   "Gastronomía, vino y destilados": [
    {
+    "materia": "Gastronomía, vino y destilados",
+    "pilar": "gusto",
+    "epoca": "1935",
+    "titulo": "Todos los aguacates Hass vienen de un solo árbol",
+    "dato": "Un cartero californiano, Rudolph Hass, plantó una semilla a finales de los años veinte y la patentó en 1935. Cada aguacate Hass del mundo viene de injertos de ese árbol.",
+    "explicacion": "Hass quería injertar otra variedad y no pudo; el árbol rebelde dio frutos de cáscara oscura y rugosa que sus hijos preferían. Las semillas no repiten la variedad, así que todos los árboles Hass son [[injertos|Técnica que une una rama de una planta al tronco de otra para copiar sus frutos.]]: clones del árbol madre de La Habra Heights, que murió en 2002.\n\nHoy México es el mayor productor del mundo, y Michoacán aporta cerca de tres cuartas partes de lo que cosecha el país. Un fruto mesoamericano conquistó el mundo gracias a una variedad nacida en California.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Avocado_Hass_-_single_and_halved.jpg?width=900",
+     "alt": "Aguacate Hass entero y partido a la mitad",
+     "pie": "Aguacate Hass: la cáscara oscura y rugosa que lo distingue.",
+     "credito": "Wikimedia Commons"
+    },
+    "fuente": {
+     "nombre": "UC Riverside: breve historia del aguacate Hass",
+     "url": "https://avocado.ucr.edu/short-history-hass-avocado"
+    },
+    "wiki": "Hass (variedad de Persea americana)",
+    "claves": [
+     {
+      "nombre": "Persea americana",
+      "quien": "La especie del aguacate, nativa de Mesoamérica.",
+      "wiki": "Persea americana"
+     },
+     {
+      "nombre": "Michoacán",
+      "quien": "El estado que produce la mayor parte del aguacate mexicano.",
+      "wiki": "Michoacán"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Por qué todos los aguacates Hass son clones de un solo árbol?",
+     "respuesta": "Porque la variedad solo se reproduce por injerto, y todos vienen del árbol madre de Rudolph Hass."
+    },
+    "fecha": "2026-12-08"
+   },
+   {
     "claves": [
      {
       "nombre": "Tijuana",
@@ -1769,36 +1797,6 @@
     },
     "titulo": "Durante 3,000 años, el chocolate solo se bebía",
     "wiki": "Tableta de chocolate"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Reunión (Francia)",
-      "quien": "La isla francesa del océano Índico donde vivía Albius.",
-      "wiki": "Reunión (Francia)"
-     },
-     {
-      "nombre": "Polinización",
-      "quien": "El paso del polen que convierte la flor en fruto.",
-      "wiki": "Polinización"
-     }
-    ],
-    "dato": "Durante siglos, la vainilla casi solo daba fruto en México. En 1841, Edmond Albius, un niño esclavizado de 12 años en la isla de Reunión, inventó la forma de polinizarla a mano que todavía se usa.",
-    "epoca": "1841",
-    "explicacion": "La vainilla es una orquídea nativa de México; los totonacas de la región de Papantla la cultivaban mucho antes de los españoles. Llevada a otras tierras, la planta florecía pero casi no daba vainas: faltaban sus [[polinizadores|Animales que llevan el polen de una flor a otra; en la vainilla mexicana, ciertas abejas.]] naturales.\n\nAlbius descubrió que, con una varita fina, se levanta la membrana que separa las partes de la flor y, con el pulgar, se unen. Gracias a eso, Reunión y luego Madagascar se volvieron grandes productores. Albius fue liberado en 1848, con la abolición de la esclavitud en las colonias francesas, y murió pobre en 1880.",
-    "fecha": "2026-11-26",
-    "fuente": {
-     "nombre": "Linnean Society: Edmond Albius (2019)",
-     "url": "https://linnean.org/news/2019/10/16/edmond-albius"
-    },
-    "materia": "Gastronomía, vino y destilados",
-    "pilar": "gusto",
-    "repaso": {
-     "pregunta": "¿Qué descubrió Edmond Albius en 1841?",
-     "respuesta": "Cómo polinizar la vainilla a mano, con una varita y el pulgar; así pudo cultivarse fuera de México."
-    },
-    "titulo": "La vainilla mexicana conquistó el mundo gracias a un niño de 12 años",
-    "wiki": "Vanilla planifolia"
    }
   ],
   "Historia y geopolítica": [
@@ -2211,23 +2209,6 @@
   ],
   "Liderazgo e influencia": [
    {
-    "materia": "Liderazgo e influencia",
-    "pilar": "caracter",
-    "epoca": "2004",
-    "titulo": "En Amazon, las juntas empiezan en silencio",
-    "dato": "El 9 de junio de 2004, Jeff Bezos prohibió las presentaciones de PowerPoint en su equipo directivo. Desde entonces, las juntas empiezan con todos leyendo en silencio un memorando de seis páginas.",
-    "explicacion": "Bezos lo explicó en su carta a los accionistas de 2017: en Amazon se escriben «memorandos de seis páginas con estructura narrativa» y se leen en silencio al empezar, en una especie de «sala de estudio». La razón: las diapositivas permiten esconder ideas flojas detrás de viñetas; un texto completo obliga a pensar cómo se conectan.\n\nLeer juntos también iguala la junta. Nadie llega sin haber leído, nadie gana por hablar más fuerte. Escribir un buen memorando lleva días, y Bezos lo admite: la calidad del texto es el trabajo, no un trámite.",
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jeff_Bezos_2016.jpg?width=900",
-     "alt": "Retrato de Jeff Bezos en 2016",
-     "pie": "Jeff Bezos, fundador de Amazon, en 2016.",
-     "credito": "Wikimedia Commons"
-    },
-    "fuente": {
-     "nombre": "Amazon: carta a los accionistas de 2017",
-     "url": "https://www.aboutamazon.com/news/company-news/2017-letter-to-shareholders"
-    },
-    "wiki": "Amazon",
     "claves": [
      {
       "nombre": "Jeff Bezos",
@@ -2240,11 +2221,28 @@
       "wiki": "Microsoft PowerPoint"
      }
     ],
+    "dato": "El 9 de junio de 2004, Jeff Bezos prohibió las presentaciones de PowerPoint en su equipo directivo. Desde entonces, las juntas empiezan con todos leyendo en silencio un memorando de seis páginas.",
+    "epoca": "2004",
+    "explicacion": "Bezos lo explicó en su carta a los accionistas de 2017: en Amazon se escriben «memorandos de seis páginas con estructura narrativa» y se leen en silencio al empezar, en una especie de «sala de estudio». La razón: las diapositivas permiten esconder ideas flojas detrás de viñetas; un texto completo obliga a pensar cómo se conectan.\n\nLeer juntos también iguala la junta. Nadie llega sin haber leído, nadie gana por hablar más fuerte. Escribir un buen memorando lleva días, y Bezos lo admite: la calidad del texto es el trabajo, no un trámite.",
+    "fecha": "2026-12-07",
+    "fuente": {
+     "nombre": "Amazon: carta a los accionistas de 2017",
+     "url": "https://www.aboutamazon.com/news/company-news/2017-letter-to-shareholders"
+    },
+    "imagen": {
+     "alt": "Retrato de Jeff Bezos en 2016",
+     "credito": "Wikimedia Commons",
+     "pie": "Jeff Bezos, fundador de Amazon, en 2016.",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jeff_Bezos_2016.jpg?width=900"
+    },
+    "materia": "Liderazgo e influencia",
+    "pilar": "caracter",
     "repaso": {
      "pregunta": "¿Con qué empiezan las juntas directivas de Amazon?",
      "respuesta": "Con lectura en silencio de un memorando narrativo de seis páginas, en lugar de PowerPoint."
     },
-    "fecha": "2026-12-07"
+    "titulo": "En Amazon, las juntas empiezan en silencio",
+    "wiki": "Amazon"
    },
    {
     "claves": [
@@ -2500,6 +2498,36 @@
   ],
   "Mente y decisiones": [
    {
+    "materia": "Mente y decisiones",
+    "pilar": "mente",
+    "epoca": "1968",
+    "titulo": "Te gusta más lo que ya viste, aunque no recuerdes haberlo visto",
+    "dato": "En 1968, Robert Zajonc mostró palabras sin sentido y caracteres chinos de 0 a 25 veces. Cuantas más veces los veía la gente, mejor los calificaba, aunque no supiera qué significaban.",
+    "explicacion": "Es el [[efecto de mera exposición|Tendencia a preferir algo solo porque ya nos es familiar.]]. Zajonc lo probó también con fotos de rostros: la mayoría resultó más agradable tras verse más veces. La familiaridad se siente como seguridad, y la seguridad, como agrado.\n\nPor eso la publicidad repite, y por eso los jingles funcionan aunque nos parezcan tontos. Es también la defensa más útil de la temporada: cuando algo te gusta «sin razón», pregúntate cuántas veces lo has visto.",
+    "fuente": {
+     "nombre": "Universidad de Michigan (ISR): informe técnico de Zajonc sobre la mera exposición",
+     "url": "https://cdn.isr.umich.edu/pubFiles/historicPublications/Theattitudinaleffects_2360_.PDF"
+    },
+    "wiki": "Efecto de mera exposición",
+    "claves": [
+     {
+      "nombre": "Sesgo cognitivo",
+      "quien": "La familia de atajos mentales a la que pertenece este efecto.",
+      "wiki": "Sesgo cognitivo"
+     },
+     {
+      "nombre": "Publicidad",
+      "quien": "La industria que más aprovecha la repetición.",
+      "wiki": "Publicidad"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Qué mostró Zajonc en 1968 con palabras sin sentido?",
+     "respuesta": "Que cuantas más veces las veía la gente, mejor las calificaba: el efecto de mera exposición."
+    },
+    "fecha": "2026-12-08"
+   },
+   {
     "claves": [
      {
       "nombre": "Superforecasting",
@@ -2594,43 +2622,45 @@
     },
     "titulo": "No puedes dejar de leer aunque lo intentes",
     "wiki": "Efecto de Stroop"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Paradoja del cumpleaños",
-      "quien": "El problema clásico de probabilidad detrás de este dato.",
-      "wiki": "Paradoja del cumpleaños"
-     },
-     {
-      "nombre": "Principio del palomar",
-      "quien": "Con 367 personas la coincidencia es segura: hay más personas que días posibles.",
-      "wiki": "Principio del palomar"
-     }
-    ],
-    "dato": "Basta reunir a 23 personas para que la probabilidad de que dos compartan cumpleaños sea de 50.7%. Con 70 personas sube a 99.9%.",
-    "epoca": "Siglo XX",
-    "explicacion": "La intuición falla porque pensamos en *nuestro* cumpleaños: que alguien coincida conmigo sí es raro. Pero la pregunta es si coinciden *dos cualesquiera*. Con 23 personas hay 253 parejas posibles, y cada una es una oportunidad de coincidencia. Lo fácil es calcular lo contrario: la probabilidad de que nadie coincida, que con 23 baja apenas de la mitad.\n\nSe le llama [[paradoja|Resultado verdadero que contradice la intuición; aquí no hay contradicción lógica, solo sorpresa.]] del cumpleaños, aunque no tiene nada de contradictorio. La lección sirve fuera de las fiestas: las «coincidencias increíbles» casi siempre son esperables cuando hay muchas combinaciones posibles. Antes de ver una conspiración en una casualidad, cuenta las parejas.",
-    "fecha": "2026-11-26",
-    "fuente": {
-     "nombre": "Wikipedia (inglés): Birthday problem",
-     "url": "https://en.wikipedia.org/wiki/Birthday_problem"
-    },
-    "materia": "Mente y decisiones",
-    "pilar": "mente",
-    "profundizar": {
-     "titulo": "Harvey Mudd College, Math Fun Facts: The Birthday Problem (en inglés)",
-     "url": "https://math.hmc.edu/funfacts/?p=206"
-    },
-    "repaso": {
-     "pregunta": "¿Cuántas personas hacen falta para que sea más probable que no que dos cumplan años el mismo día?",
-     "respuesta": "23; la probabilidad es de 50.7% porque hay 253 parejas posibles."
-    },
-    "titulo": "Con 23 personas en una sala, ya es probable que dos cumplan años el mismo día",
-    "wiki": "Paradoja del cumpleaños"
    }
   ],
   "Música": [
+   {
+    "materia": "Música",
+    "pilar": "cultura",
+    "epoca": "1968",
+    "titulo": "El Canon de Pachelbel estuvo olvidado casi 250 años",
+    "dato": "La pieza más tocada en bodas fue escrita hacia 1680 y no se imprimió hasta 1918-1919. Se volvió famosa con una grabación de Jean-François Paillard en 1968.",
+    "explicacion": "Johann Pachelbel era famoso por su música de órgano, no por esta pieza. El canon sobrevivió en una copia del siglo XIX que hoy está en Berlín. El musicólogo Gustav Beckmann lo publicó en 1918 en una revista académica.\n\nLa primera grabación fue en 1938, pero la de Paillard, más lenta y romántica, llegó a la radio en 1970 y no se detuvo. Su secreto es un [[bajo ostinato|Línea grave que se repite sin cambios mientras arriba la música varía.]] de ocho notas que el pop ha copiado decenas de veces.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pachelbel%27s_Canon_-_Mus.MS_16481-8_Page_1.jpg?width=900",
+     "alt": "Primera página manuscrita del Canon de Pachelbel",
+     "pie": "La copia manuscrita que se conserva en Berlín: así sobrevivió la pieza.",
+     "credito": "Wikimedia Commons"
+    },
+    "fuente": {
+     "nombre": "Chamber Music Society of Lincoln Center: el Canon de Pachelbel",
+     "url": "https://www.chambermusicsociety.org/about-the-music/compositions/pachelbel-canon"
+    },
+    "wiki": "Canon en re mayor de Pachelbel",
+    "claves": [
+     {
+      "nombre": "Johann Pachelbel",
+      "quien": "Organista alemán del Barroco, maestro del hermano mayor de Bach.",
+      "wiki": "Johann Pachelbel"
+     },
+     {
+      "nombre": "Música del Barroco",
+      "quien": "La época en que se compuso el canon.",
+      "wiki": "Música del Barroco"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Qué grabación volvió famoso el Canon de Pachelbel?",
+     "respuesta": "La de Jean-François Paillard, de 1968, popular en la radio desde 1970."
+    },
+    "fecha": "2026-12-08"
+   },
    {
     "claves": [
      {
@@ -2726,45 +2756,39 @@
     },
     "titulo": "«Cumpleaños feliz» cobró regalías durante décadas sin derecho válido",
     "wiki": "Cumpleaños feliz"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Claude Joseph Rouget de Lisle",
-      "quien": "Oficial francés que escribió letra y música en 1792.",
-      "wiki": "Claude Joseph Rouget de Lisle"
-     },
-     {
-      "nombre": "Estrasburgo",
-      "quien": "Ciudad de Alsacia donde se cantó por primera vez.",
-      "wiki": "Estrasburgo"
-     }
-    ],
-    "dato": "El himno de Francia nació en la frontera con Alemania, no en Marsella. Se llamaba *Canto de guerra para el Ejército del Rin*.",
-    "epoca": "1792",
-    "explicacion": "Rouget de Lisle, un oficial de ingenieros, lo compuso en Estrasburgo la noche del 25 al 26 de abril de 1792, días después de que Francia declarara la guerra a Austria.\n\nTomó su nombre porque lo cantaban los voluntarios de Marsella que llegaron a París en el verano de 1792. Los parisinos lo oyeron en su boca y lo llamaron «la marsellesa». Fue declarado himno nacional en 1795.",
-    "fecha": "2026-11-12",
-    "fuente": {
-     "nombre": "Wikipedia: La Marsellesa",
-     "url": "https://es.wikipedia.org/wiki/La_marsellesa"
-    },
-    "imagen": {
-     "alt": "Pintura de un hombre cantando de pie ante un grupo en un salón",
-     "credito": "Wikimedia Commons",
-     "pie": "Isidore Pils, *Rouget de Lisle canta la Marsellesa* (1849)",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pils_-_Rouget_de_Lisle_chantant_la_Marseillaise.jpg?width=900"
-    },
-    "materia": "Música",
-    "pilar": "cultura",
-    "repaso": {
-     "pregunta": "¿Dónde se compuso La Marsellesa y por qué se llama así?",
-     "respuesta": "En Estrasburgo, en 1792; la popularizaron en París los voluntarios de Marsella."
-    },
-    "titulo": "La Marsellesa se escribió en Estrasburgo",
-    "wiki": "La Marsellesa"
    }
   ],
   "Negocios y estrategia": [
+   {
+    "materia": "Negocios y estrategia",
+    "pilar": "patrimonio",
+    "epoca": "1924",
+    "titulo": "Kleenex se vendía para desmaquillarse, no para la nariz",
+    "dato": "En 1924, Kimberly-Clark lanzó Kleenex como toallita para quitar crema facial. Los clientes la usaban para sonarse. En 1930 cambió de mensaje y sus ventas se duplicaron en un año.",
+    "explicacion": "El material nació en la Primera Guerra Mundial: el Cellucotton se usaba en vendajes y en filtros de máscaras antigás. Después de la guerra sobraba, y la empresa buscó un uso civil. Lo anunció con estrellas de cine como desmaquillante.\n\nLas cartas de los clientes contaban otra historia. En 1930 la empresa lo vendió como «el pañuelo que puedes tirar». La lección: el mercado te dice para qué sirve tu producto. Hoy «klínex» es una [[marca vulgarizada|Marca tan popular que el público la usa como nombre genérico del producto.]].",
+    "fuente": {
+     "nombre": "Kimberly-Clark: evolución del pañuelo facial (PDF)",
+     "url": "https://www.kimberly-clark.com/-/media/kimberly/pdf/innovation/ProductEvol_FacialTissue_umbracoFile.pdf?rev=-1"
+    },
+    "wiki": "Kimberly-Clark",
+    "claves": [
+     {
+      "nombre": "Marca vulgarizada",
+      "quien": "Lo que le pasó a Kleenex: su nombre se volvió genérico.",
+      "wiki": "Marca vulgarizada"
+     },
+     {
+      "nombre": "Pañuelo",
+      "quien": "El objeto de tela que Kleenex reemplazó en millones de bolsillos.",
+      "wiki": "Pañuelo"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Para qué se lanzó Kleenex en 1924?",
+     "respuesta": "Como toallita para quitar crema facial; en 1930 se reposicionó como pañuelo desechable."
+    },
+    "fecha": "2026-12-08"
+   },
    {
     "claves": [
      {
@@ -2858,47 +2882,6 @@
     },
     "titulo": "El Nescafé nació para salvar las cosechas sobrantes de Brasil",
     "wiki": "Café instantáneo"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Elizabeth Magie",
-      "quien": "Diseñadora de juegos y escritora que patentó el antecesor del Monopoly.",
-      "wiki": "Elizabeth Magie"
-     },
-     {
-      "nombre": "Progreso y pobreza",
-      "quien": "El libro de Henry George (1879) que inspiró el juego.",
-      "wiki": "Progreso y Pobreza"
-     },
-     {
-      "nombre": "Monopoly",
-      "quien": "El juego de mesa en que terminó convertido.",
-      "wiki": "Monopoly"
-     }
-    ],
-    "dato": "En 1904, Elizabeth Magie patentó *The Landlord's Game* para enseñar que los terratenientes empobrecen a los demás. Décadas después, ese juego se volvió el Monopoly.",
-    "epoca": "1904",
-    "explicacion": "Magie seguía las ideas de Henry George, autor de *Progreso y pobreza*, que proponía un impuesto único sobre la tierra. Su juego tenía dos reglas: una premiaba la cooperación y otra el monopolio, para mostrar cuál era peor. La gente prefirió la del monopolio y el juego circuló copiado a mano durante años.\n\nCharles Darrow vendió su versión a Parker Brothers en 1935 y se contó como su inventor. Ese mismo año la empresa compró la patente de Magie por 500 dólares. La lección de negocio: el mercado puede tomar tu producto y quedarse con la parte que tú querías criticar.",
-    "fecha": "2026-11-20",
-    "fuente": {
-     "nombre": "History.com: The Woman Who Invented Monopoly",
-     "url": "https://www.history.com/articles/monopoly-game-inventor-elizabeth-magie"
-    },
-    "imagen": {
-     "alt": "Tablero cuadrado de juego con casillas alrededor",
-     "credito": "Wikimedia Commons",
-     "pie": "Tablero de The Landlord's Game según la patente revisada de 1924.",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Landlords_Game_board_based_on_1924_patent.png?width=900"
-    },
-    "materia": "Negocios y estrategia",
-    "pilar": "patrimonio",
-    "repaso": {
-     "pregunta": "¿Para qué creó Elizabeth Magie el antecesor del Monopoly?",
-     "respuesta": "Para mostrar los males del monopolio de la tierra, según las ideas de Henry George. Lo patentó en 1904."
-    },
-    "titulo": "El Monopoly nació para criticar a los monopolios",
-    "wiki": "Historia del Monopoly"
    }
   ],
   "Oficios del lujo y estilo": [
@@ -3419,23 +3402,6 @@
   ],
   "Retórica y oratoria": [
    {
-    "materia": "Retórica y oratoria",
-    "pilar": "mente",
-    "epoca": "Siglo V a. C.",
-    "titulo": "En Atenas, los discursos se medían con agua",
-    "dato": "En los tribunales de Atenas, acusador y acusado hablaban mientras se vaciaba una vasija de barro. Una hallada en el Ágora tiene marcados dos *choes*: unos 6.4 litros, cerca de seis minutos.",
-    "explicacion": "Esa vasija es una [[clepsidra|Del griego «ladrón de agua»: reloj que mide el tiempo por el agua que escurre.]]. Se llenaba arriba, se quitaba el tapón y el agua salía por un tubito de bronce. Cuando se vaciaba, el orador callaba. El tiempo era igual para las dos partes: una forma de justicia procesal.\n\nEso cambió la oratoria. Con el tiempo medido, había que ir al punto y dejar fuera lo débil. Los grandes oradores aprendieron a ordenar el discurso para el reloj, igual que hoy se prepara una presentación de diez minutos.",
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AGMA_Klepsydra_-_Water_Clock_1.JPG?width=900",
-     "alt": "Clepsidra de barro del Museo del Ágora de Atenas",
-     "pie": "La clepsidra del Ágora, finales del siglo V a. C.: seis minutos de palabra.",
-     "credito": "Wikimedia Commons"
-    },
-    "fuente": {
-     "nombre": "Dickinson College Commentaries: clepsidra del Ágora",
-     "url": "https://dcc.dickinson.edu/node/31749"
-    },
-    "wiki": "Reloj de agua",
     "claves": [
      {
       "nombre": "Ágora de Atenas",
@@ -3448,6 +3414,22 @@
       "wiki": "Democracia ateniense"
      }
     ],
+    "dato": "En los tribunales de Atenas, acusador y acusado hablaban mientras se vaciaba una vasija de barro. Una hallada en el Ágora tiene marcados dos *choes*: unos 6.4 litros, cerca de seis minutos.",
+    "epoca": "Siglo V a. C.",
+    "explicacion": "Esa vasija es una [[clepsidra|Del griego «ladrón de agua»: reloj que mide el tiempo por el agua que escurre.]]. Se llenaba arriba, se quitaba el tapón y el agua salía por un tubito de bronce. Cuando se vaciaba, el orador callaba. El tiempo era igual para las dos partes: una forma de justicia procesal.\n\nEso cambió la oratoria. Con el tiempo medido, había que ir al punto y dejar fuera lo débil. Los grandes oradores aprendieron a ordenar el discurso para el reloj, igual que hoy se prepara una presentación de diez minutos.",
+    "fecha": "2026-12-07",
+    "fuente": {
+     "nombre": "Dickinson College Commentaries: clepsidra del Ágora",
+     "url": "https://dcc.dickinson.edu/node/31749"
+    },
+    "imagen": {
+     "alt": "Clepsidra de barro del Museo del Ágora de Atenas",
+     "credito": "Wikimedia Commons",
+     "pie": "La clepsidra del Ágora, finales del siglo V a. C.: seis minutos de palabra.",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AGMA_Klepsydra_-_Water_Clock_1.JPG?width=900"
+    },
+    "materia": "Retórica y oratoria",
+    "pilar": "mente",
     "profundizar": {
      "titulo": "MacTutor (St Andrews): historia de los relojes de agua",
      "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Water_clocks/"
@@ -3456,7 +3438,8 @@
      "pregunta": "¿Cuánto duraba la clepsidra hallada en el Ágora?",
      "respuesta": "Unos seis minutos: dos choes, cerca de 6.4 litros."
     },
-    "fecha": "2026-12-07"
+    "titulo": "En Atenas, los discursos se medían con agua",
+    "wiki": "Reloj de agua"
    },
    {
     "claves": [
@@ -3562,6 +3545,36 @@
    }
   ],
   "Salud y longevidad": [
+   {
+    "materia": "Salud y longevidad",
+    "pilar": "cuerpo",
+    "epoca": "2025",
+    "titulo": "El fármaco para bajar de peso ya viene en pastilla",
+    "dato": "El 22 de diciembre de 2025, la FDA aprobó Wegovy oral, una pastilla diaria de semaglutida de 25 mg. Es el primer GLP-1 en pastilla aprobado para la obesidad.",
+    "explicacion": "Hasta entonces, estos fármacos eran inyecciones semanales. En el ensayo OASIS 4, la pastilla logró una pérdida de peso promedio de 13.6% en 64 semanas, contra 2.2% con placebo. Salió a la venta en EE. UU. el 5 de enero de 2026.\n\nEl reto técnico era que el estómago destruye los péptidos. La pastilla incluye un compuesto que ayuda a absorberlo, por eso se toma en ayunas y con poca agua. No es un consejo médico: es un ejemplo de cómo un cambio de formato puede abrir un mercado entero.",
+    "fuente": {
+     "nombre": "AJMC: la FDA aprueba la semaglutida oral para bajar de peso",
+     "url": "https://www.ajmc.com/view/fda-approves-oral-semaglutide-as-first-glp-1-pill-for-weight-loss"
+    },
+    "wiki": "Semaglutida",
+    "claves": [
+     {
+      "nombre": "Agonistas del GLP-1",
+      "quien": "La familia de fármacos que imita una hormona de la saciedad.",
+      "wiki": "Agonista del receptor del péptido 1 similar al glucagón"
+     },
+     {
+      "nombre": "Obesidad",
+      "quien": "La enfermedad para la que se aprobó la pastilla.",
+      "wiki": "Obesidad"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Qué aprobó la FDA el 22 de diciembre de 2025?",
+     "respuesta": "Wegovy oral: la primera pastilla GLP-1 (semaglutida 25 mg) para la obesidad."
+    },
+    "fecha": "2026-12-08"
+   },
    {
     "claves": [
      {
@@ -3672,42 +3685,6 @@
     },
     "titulo": "La monja de 101 años con el cerebro lleno de Alzheimer, y la mente intacta",
     "wiki": "Enfermedad de Alzheimer"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Rayos X",
-      "quien": "Radiación capaz de atravesar tejidos blandos; base de la radiografía moderna.",
-      "wiki": "Rayos X"
-     },
-     {
-      "nombre": "Radiografía",
-      "quien": "La prueba diagnóstica que nació de la imagen de 1895.",
-      "wiki": "Radiografía (prueba diagnóstica)"
-     }
-    ],
-    "dato": "El 22 de diciembre de 1895, Wilhelm Röntgen fotografió con sus nuevos rayos la mano de su esposa, Anna Bertha. Se veían los huesos y el anillo de bodas.",
-    "epoca": "1895",
-    "explicacion": "Röntgen había descubierto los rayos X el 8 de noviembre de 1895 en Würzburg, mientras experimentaba con tubos de vacío. Publicó su hallazgo el 28 de diciembre. Según se cuenta, al ver la imagen su esposa dijo: «He visto mi muerte». La frase es parte de la leyenda, no está documentada.\n\nLo que sí está documentado es su decisión: nunca patentó el descubrimiento, por razones éticas, para que cualquiera pudiera usarlo. En 1901 recibió el primer Premio Nobel de Física y dejó el dinero a la Universidad de Würzburg. En pocos meses, los hospitales de todo el mundo ya hacían radiografías.",
-    "fecha": "2026-11-30",
-    "fuente": {
-     "nombre": "Oficina Alemana de Patentes (DPMA): Röntgen's X-rays",
-     "url": "https://www.dpma.de/en/explore/milestones/inventions-that-made-history/roentgens-x-rays"
-    },
-    "imagen": {
-     "alt": "Radiografía antigua de una mano con los huesos visibles y un anillo oscuro en un dedo",
-     "credito": "Wikimedia Commons",
-     "pie": "La radiografía de la mano de Anna Bertha Röntgen, 22 de diciembre de 1895.",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/First_medical_X-ray_by_Wilhelm_Röntgen_of_his_wife_Anna_Bertha_Ludwig's_hand_-_18951222.jpg?width=900"
-    },
-    "materia": "Salud y longevidad",
-    "pilar": "cuerpo",
-    "repaso": {
-     "pregunta": "¿Por qué Röntgen no patentó los rayos X?",
-     "respuesta": "Por razones éticas: quería que el descubrimiento fuera de uso libre."
-    },
-    "titulo": "La primera radiografía de la historia médica fue la mano de una esposa",
-    "wiki": "Wilhelm Conrad Röntgen"
    }
   ]
  }
