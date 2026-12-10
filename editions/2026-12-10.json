@@ -1,0 +1,953 @@
+{
+ "schemaVersion": 6,
+ "id": "auxo-2026-12-10",
+ "numero": 49,
+ "fecha": "2026-12-10",
+ "disponibleDesde": "2026-12-10T08:00:00-06:00",
+ "titulo": "1925: Eisenstein, Kuleshov y el montaje como argumento",
+ "temporada": {
+  "id": "t08",
+  "numero": 8,
+  "titulo": "Cine: los directores que cambiaron la mirada",
+  "episodio": 2,
+  "totalEpisodios": 6
+ },
+ "calentamiento": [
+  {
+   "origen": "Edición #48",
+   "pregunta": "¿Cuántas personas pagaron la primera función del cinematógrafo Lumière, el 28 de diciembre de 1895?",
+   "respuesta": "Unas 33, a un franco cada una, en el sótano del Grand Café de París."
+  },
+  {
+   "origen": "Edición #48",
+   "pregunta": "¿Qué figura retórica usó Colosio al repetir «Yo veo un México…»?",
+   "respuesta": "La anáfora: repetir el mismo arranque al inicio de frases seguidas."
+  },
+  {
+   "origen": "Edición #48",
+   "pregunta": "¿Por qué el whisky escocés madura sobre todo en barricas de bourbon?",
+   "respuesta": "Porque la ley de EE. UU. exige barricas nuevas para el bourbon, y las usadas sobran."
+  }
+ ],
+ "portada": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vintage_Potemkin.jpg?width=900",
+  "alt": "Cartel de época de El acorazado Potemkin",
+  "pie": "El acorazado Potemkin (1925): la película que convirtió el montaje en un argumento.",
+  "credito": "Wikimedia Commons"
+ },
+ "noticias": [
+  {
+   "id": "n1",
+   "ambito": "local",
+   "ambitoTexto": "Guadalajara",
+   "fecha": "2026-12-09",
+   "historiaEnCurso": {
+    "id": "agua-gdl",
+    "titulo": "Crisis del agua en Guadalajara",
+    "capitulo": 27,
+    "dondeIbamos": "El 8 de diciembre, Salud Jalisco dijo que el agua sale bien de las potabilizadoras, pero seguía sin confirmarse el tercer bombeo de Las Pintas."
+   },
+   "titular": "El SIAPA dice que el tercer bombeo de Las Pintas ya opera y entra en vigor la condonación del 100%",
+   "quePaso": "El director del SIAPA, Ismael Jáuregui, dijo a UDG TV que el tercer sistema de bombeo de Las Pintas empezó a operar «hace 10 días» y que ya aumentó el volumen de agua. Es la primera confirmación pública de algo que estaba pendiente desde el 5 de diciembre.\n\nEl mismo 9 de diciembre entró en vigor el decreto de condonación: 100% de los primeros 25 m³ al mes en noviembre y diciembre, y 80% retroactivo sobre el consumo de octubre, en las 627 colonias con tandeo.",
+   "aMiQue": "Hecho: la condonación se aplica sola, no exige estar al corriente y lo ya pagado queda como saldo a favor. En uso comercial solo aplica si el consumo no pasa de 25 m³ al mes. Enero de 2027 «no está autorizado».\n\nInterpretación: un local, oficina o bodega que consume más de 25 m³ no recibe el beneficio. Conviene revisar el recibo de diciembre y presupuestar enero sin descuento.",
+   "contexto": "Las 627 colonias se reparten así: Guadalajara 259, Zapopan 209, Tlaquepaque 110 y Tonalá 49. Según el SIAPA, las quejas por falta de agua bajaron de unas 486 a inicios de mes a 42 en un día; las de calidad, de casi 50 a 6. Son cifras del propio organismo, sin verificación independiente.\n\nEl 9 de diciembre solo hubo bajas de presión en las zonas 3 y 5: «No son cortes totales», según el reporte. El tandeo cubre cerca del 40% del área que abastece la Planta Potabilizadora 1.",
+   "queVigilar": "Si la reducción de tandeos arranca de verdad el 15 de diciembre. El informe del SIAPA al Congreso en la primera quincena de enero decidirá si la condonación se extiende.",
+   "fuentes": [
+    {
+     "nombre": "UDG TV: SIAPA presume reducción de quejas y anuncia menos tandeos",
+     "url": "https://udgtv.com/noticias/siapa-presume-reduccion-de-quejas-y-anuncia-menos-tandeos/340903"
+    },
+    {
+     "nombre": "Publimetro: condonación del SIAPA 2026",
+     "url": "https://www.publimetro.com.mx/jalisco/2026/12/09/condonacion-del-siapa-2026-descuentos-y-bonificaciones-por-el-agua-en-guadalajara/"
+    },
+    {
+     "nombre": "El Informador: colonias con cortes el 9 de diciembre",
+     "url": "https://www.informador.mx/jalisco/siapa-lista-de-colonias-con-cortes-de-agua-hoy-miercoles-9-de-diciembre-en-el-amg-por-los-tandeos-20261209-0045.html"
+    }
+   ]
+  },
+  {
+   "id": "n2",
+   "ambito": "mexico",
+   "ambitoTexto": "México",
+   "fecha": "2026-12-09",
+   "historiaEnCurso": {
+    "id": "mx-inflacion-banxico",
+    "titulo": "Inflación, peso y Banxico",
+    "capitulo": 2,
+    "dondeIbamos": "Los analistas esperaban una inflación de 3.89% en noviembre; la primera quincena había marcado 3.96%."
+   },
+   "titular": "La inflación de noviembre fue de 3.88% anual; la luz y el jitomate empujaron, el resto se calmó",
+   "quePaso": "El INEGI reportó una inflación general de 3.88% anual en noviembre, prácticamente lo que esperaba el mercado. La [[inflación subyacente|Mide los precios menos volátiles: quita agropecuarios y energéticos para ver la tendencia de fondo.]] bajó a 3.65%.\n\nLa presión vino de la parte volátil: frutas y verduras subieron 7.78% en el mes, y energéticos y tarifas 2.50%. El INEGI lo atribuye sobre todo al fin del subsidio eléctrico de temporada cálida en 11 ciudades.",
+   "aMiQue": "Hecho: la subyacente, la que más mira Banxico, está en 3.65%, dentro del rango de 2% a 4%.\n\nInterpretación: los costos que más se mueven ahora son la luz y los insumos frescos, no la ropa ni los servicios. Para una marca de bebidas, el riesgo inmediato está en energía, fruta y empaque, no en una presión general de salarios.",
+   "contexto": "Banxico tiene su tasa en 6.25% y decide el 17 de diciembre. El peso cerró el 9 de diciembre en 19.74 por dólar, con ganancia de 0.55%, según datos de Reuters citados por El Mañana.",
+   "queVigilar": "La decisión de Banxico del 17 de diciembre, ahora con una Fed que sube tasas (ver la noticia siguiente).",
+   "fuentes": [
+    {
+     "nombre": "La Razón: inflación de noviembre de 2026, 3.88%",
+     "url": "https://www.razon.com.mx/negocios/2026/12/09/inflacion-en-noviembre-del-2026-baja-a-388-inegi/"
+    },
+    {
+     "nombre": "El Mañana: cierre del dólar el 9 de diciembre de 2026",
+     "url": "https://elmanana.com.mx/nacional/2026/12/9/a-como-cerro-el-dolar-en-mexico-este-miercoles-9-de-diciembre-de-2026-185874.html"
+    }
+   ]
+  },
+  {
+   "id": "n3",
+   "ambito": "mundo",
+   "ambitoTexto": "Mundo",
+   "fecha": "2026-12-09",
+   "titular": "La Fed sube su tasa a 4.00–4.25% y Trump responde: «LOWER INTEREST RATES!»",
+   "quePaso": "La Reserva Federal subió su tasa 25 puntos base, a un rango de 4.00% a 4.25%. La votación fue unánime, 12 a 0. Es la segunda alza del año; la primera fue en septiembre. La razón: una inflación que no baja.\n\nSus proyecciones apuntan a unos 50 puntos base más de alzas en 2027. El presidente de la Fed, Kevin Warsh, dijo que no recibió los correos en que Trump pedía tasas más bajas, y resumió: «Independiente no significa aislado».",
+   "aMiQue": "Hecho: con la Fed subiendo y Banxico bajando, la diferencia de tasas entre México y EE. UU. se achica.\n\nInterpretación: un diferencial menor hace menos atractivo traer dólares a México para ganar tasa, lo que puede presionar al peso y encarecer insumos importados. Para quien financia inventario o maquinaria en dólares, el crédito no se abarata pronto.",
+   "contexto": "El S&P 500 caía casi 1% por la tarde y el bono del Tesoro a 10 años rondaba 4.99%. Janus Henderson lo calificó como un mensaje «decididamente restrictivo».",
+   "queVigilar": "El choque público entre Trump y la Fed, y si Banxico pausa sus recortes el 17 de diciembre.",
+   "fuentes": [
+    {
+     "nombre": "Yahoo Finance: la Fed en vivo, decisión de diciembre de 2026",
+     "url": "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-federal-reserve-meets-for-final-interest-rate-decision-of-2026-with-dot-plot-in-focus-153511028.html"
+    },
+    {
+     "nombre": "Fox Business: decisión de la Fed del 9 de diciembre de 2026",
+     "url": "https://www.foxbusiness.com/economy/federal-reserve-interest-rate-decision-december-9-2026"
+    }
+   ]
+  }
+ ],
+ "historia": {
+  "tarjetas": [
+   {
+    "tipo": "adivina",
+    "gancho": "El público elogió la actuación de un actor que, en realidad, no estaba actuando nada.",
+    "contexto": "Moscú, hacia 1920. La Revolución dejó al cine ruso casi sin película virgen. Un profesor de 20 y tantos años, [[Lev Kuleshov|Cineasta y teórico soviético (1899–1970), maestro de la primera escuela estatal de cine del mundo.]], decide estudiar el cine con lo que tiene: tijeras y rollos viejos.\n\nToma un primer plano del actor [[Iván Mozzhujin|Estrella del cine zarista (1889–1939), famoso por su mirada; luego emigró a Francia.]], con el rostro quieto. Lo pega junto a tres planos distintos: un plato de sopa, una niña en un ataúd y una mujer recostada en un diván. Proyecta las tres secuencias a un público.\n\nLa gente sale fascinada: el actor expresa hambre, luego un dolor profundo, luego deseo. «Qué actor», dicen.",
+    "pregunta": "¿Qué cambió en el rostro de Mozzhujin entre las tres secuencias?",
+    "opciones": [
+     "Kuleshov le pidió gestos distintos en cada toma",
+     "Nada: era exactamente la misma toma del rostro",
+     "Se retocó cada copia a mano, cuadro por cuadro"
+    ],
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ivan_Mosjoukine.png?width=900",
+     "alt": "Retrato de Iván Mozzhujin",
+     "pie": "Iván Mozzhujin, el rostro del experimento.",
+     "credito": "Wikimedia Commons"
+    }
+   },
+   {
+    "tipo": "historia",
+    "titulo": "Un joven de Riga y una película por encargo",
+    "texto": "[[Serguéi Eisenstein|Director y teórico soviético (1898–1948); hizo La huelga, El acorazado Potemkin y Iván el Terrible.]] venía del teatro y de la ingeniería. Admiraba el circo y el music-hall. En 1923 publicó un ensayo con un nombre raro: el [[montaje de atracciones|Idea de Eisenstein: encadenar «impactos» al espectador, como números de circo, para llevarlo a una conclusión.]]. Su tesis: el espectador no debe solo mirar, debe recibir golpes calculados.\n\nEn 1925 el gobierno le encarga una película para el vigésimo aniversario de la revolución de 1905. Elige un episodio: el motín de los marineros del acorazado *Potemkin*, hartos de comer carne con gusanos.\n\nEl estreno fue el 21 de diciembre de 1925, en el Teatro Bolshói de Moscú. En la Unión Soviética la recibieron con respeto. El estallido llegó en Berlín, en abril de 1926: una acogida sensacional que la llevó a Inglaterra y a Estados Unidos.\n\nAhí estaba lo que estaba en juego. Si un rostro neutro podía significar hambre o deseo según lo que se pegara a su lado, el director no solo cuenta una historia. Decide lo que el público va a sentir y pensar.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sergei_Eisenstein_03.jpg?width=900",
+     "alt": "Retrato de Serguéi Eisenstein",
+     "pie": "Serguéi Eisenstein, el ingeniero que trató los planos como piezas de un motor.",
+     "credito": "Wikimedia Commons"
+    }
+   },
+   {
+    "tipo": "giro",
+    "titulo": "Era la misma toma",
+    "texto": "**Nada cambió.** Las tres secuencias usaban la misma toma del rostro de Mozzhujin. Vsévolod Pudovkin, alumno de Kuleshov, lo contó en 1929: el público elogió la actuación, «pero nosotros sabíamos que en los tres casos el rostro era exactamente el mismo».\n\nEl hallazgo se conoce como [[efecto Kuleshov|Fenómeno por el que el espectador interpreta un plano según los planos que lo rodean.]]. El sentido no estaba en el plano: nacía del choque entre dos planos.\n\nAhora el matiz honesto. El metraje original se perdió y los relatos no coinciden en los detalles: unos hablan de una niña en un ataúd, otros de un niño con un osito. En 1992, un estudio con 137 personas no encontró el efecto. En 2016, otro con secuencias mejor controladas concluyó que «probablemente existe», y en 2024 un estudio con resonancia magnética en 102 voluntarios encontró que el contexto sí cambia cómo leemos un rostro neutro.\n\nEisenstein llevó la idea más lejos que su maestro. Para él, el montaje no era pegar planos en orden: era conflicto. Un plano choca con otro y de ese choque sale una idea que no está en ninguno de los dos. Lo comparó con las explosiones sucesivas de un motor de combustión interna.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Potemkin-still1.jpg?width=900",
+     "alt": "Fotograma de El acorazado Potemkin",
+     "pie": "Un fotograma de Potemkin: cada plano dura poco y choca con el siguiente.",
+     "credito": "Wikimedia Commons"
+    }
+   },
+   {
+    "tipo": "herramienta",
+    "nombre": "El sentido está en lo que pones al lado",
+    "texto": "Kuleshov demostró algo que vale fuera del cine: la gente no juzga una cosa aislada. La juzga por lo que tiene junto.\n\nEl mismo precio parece caro junto a uno más barato y razonable junto a uno más caro. El mismo dato parece bueno después de una mala noticia y malo después de una buena.\n\nLa herramienta tiene dos caras. Cuando presentes algo, decide de forma consciente qué va antes y qué va al lado. Y cuando te presenten algo, pregúntate: ¿qué opinaría de esta toma si la viera sola?"
+   },
+   {
+    "tipo": "dondeMas",
+    "titulo": "Eisenstein en México, y Kuleshov en tu anaquel",
+    "texto": "Eisenstein llegó a México el 5 de diciembre de 1930, con dinero de la escritora Mary Craig Sinclair y su esposo, el novelista [[Upton Sinclair|Novelista estadounidense (1878–1968), autor de La jungla; financió el rodaje en México.]]. Empezó a filmar el 11 de diciembre en Tacuba. El presupuesto inicial era de unos 25,000 dólares para tres o cuatro meses; creció a más de 50,000.\n\nFilmó más de 200,000 pies de película, unos 60,000 metros. A fines de 1931, Stalin telegrafió a Sinclair que Eisenstein era visto como desertor. Sinclair detuvo el rodaje en enero de 1932. Eisenstein nunca pudo montar *¡Que viva México!*; la versión más conocida la armó su colaborador Grigori Aleksándrov en 1979. Muchos críticos ven su manera de filmar el maguey, los rostros y las nubes en el cine mexicano de los años cuarenta, aunque esa influencia es una lectura, no un dato.\n\nY en los negocios: un anaquel es un montaje. Tu botella junto a una marca de supermercado dice «cara»; junto a un destilado de 2,000 pesos dice «accesible». El producto es la misma toma."
+   },
+   {
+    "tipo": "llevaloATuVida",
+    "pregunta": "En la próxima presentación de tu marca, ¿qué vas a poner justo antes y justo al lado de tu producto?",
+    "texto": "Elige el «plano vecino» a propósito: una comparación, un dato o una imagen que haga que tu producto signifique lo que quieres."
+   },
+   {
+    "tipo": "paraRecordar",
+    "frase": "Nadie ve una toma sola: el sentido nace de lo que pones al lado."
+   }
+  ],
+  "paraProfundizar": {
+   "titulo": "London Review of Books: Tony Wood sobre el México de Eisenstein (en inglés)",
+   "url": "https://www.lrb.co.uk/v31/n23/tony-wood/reel-after-seemingly-needless-reel",
+   "minutos": 15
+  },
+  "repaso": [
+   {
+    "pregunta": "¿Qué demostró el experimento de Kuleshov?",
+    "respuesta": "Que el público interpreta un mismo rostro según el plano que va al lado: el sentido nace del montaje."
+   },
+   {
+    "pregunta": "¿Dónde y cuándo se estrenó El acorazado Potemkin?",
+    "respuesta": "En el Teatro Bolshói de Moscú, el 21 de diciembre de 1925."
+   }
+  ],
+  "fuentes": [
+   {
+    "nombre": "University of East Anglia: Ildirar y Ewing, revisión del efecto Kuleshov",
+    "url": "https://ueaeprints.uea.ac.uk/id/document/30463"
+   },
+   {
+    "nombre": "Copenhagen Business School: Barratt et al. (2016), ¿existe el efecto Kuleshov?",
+    "url": "https://research.cbs.dk/en/publications/does-the-kuleshov-effect-really-exist-revisiting-a-classic-film-e-2/"
+   },
+   {
+    "nombre": "TCM: Battleship Potemkin (1925)",
+    "url": "https://www.tcm.com/articles/silent/180855/battleship-potemkin-1925"
+   },
+   {
+    "nombre": "Britannica: Battleship Potemkin",
+    "url": "https://www.britannica.com/topic/Battleship%2DPotemkin"
+   },
+   {
+    "nombre": "Wikipedia: ¡Que viva México! (película inacabada)",
+    "url": "https://es.wikipedia.org/wiki/%C2%A1Que_viva_M%C3%A9xico!_(pel%C3%ADcula_inacabada)"
+   },
+   {
+    "nombre": "London Review of Books: Tony Wood, «In Excess»",
+    "url": "https://www.lrb.co.uk/v31/n23/tony-wood/reel-after-seemingly-needless-reel"
+   }
+  ]
+ },
+ "materias": [
+  {
+   "materia": "Literatura y mitología",
+   "pilar": "cultura",
+   "formato": "diaQueCambio",
+   "titulo": "2 de febrero de 1922: una librera de París publica el libro que nadie se atrevía a imprimir",
+   "contexto": "París, 1922. James Joyce lleva siete años escribiendo una novela que transcurre en un solo día de Dublín: el 16 de junio de 1904. Varios capítulos ya salieron en una revista de Nueva York, y el correo de EE. UU. confiscó y quemó esos números por obscenos.\n\nNingún editor serio quiere el libro. Lo publica una estadounidense que tiene una pequeña librería en la rue de l'Odéon: Sylvia Beach, de *Shakespeare and Company*. Los primeros ejemplares llegan el 2 de febrero de 1922, el día que Joyce cumple 40 años.",
+   "pregunta": "¿Qué hizo que *Ulises* pudiera venderse legalmente en Estados Unidos?",
+   "opciones": [
+    "Un juez leyó el libro completo y decidió que no era obsceno",
+    "Joyce aceptó censurar los capítulos polémicos",
+    "El Congreso aprobó una ley de libertad de imprenta"
+   ],
+   "correcta": 0,
+   "revelacion": "**Un juez lo leyó.** La primera edición fue de 1,000 ejemplares: 100 firmados en papel holandés a 350 francos, 150 en gran formato a 250 y 750 corrientes a 150. EE. UU. y Gran Bretaña prohibieron enviarlo por correo; se quemaron cientos de ejemplares en aduanas, y algunos entraron de contrabando disfrazados de obras de Shakespeare.\n\nEl 6 de diciembre de 1933, el juez federal John M. Woolsey resolvió el caso *Estados Unidos contra un libro llamado Ulises*. Tras leerlo, escribió que en muchos pasajes su efecto sobre el lector era «algo [[emético|Que provoca vómito.]]», pero que en ninguna parte tendía a ser afrodisíaco. Juzgó la obra completa, no frases sueltas. La apelación lo confirmó en 1934 y Random House lo publicó.\n\nEse criterio, juzgar una obra por su efecto de conjunto y no por párrafos aislados, cambió la forma de censurar libros en EE. UU. Y el 16 de junio se celebra hoy en todo el mundo como el *Bloomsday*.",
+   "idea": "Una obra no se juzga por sus frases más escandalosas, sino por lo que hace completa.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ulysses_by_James_Joyce_-_first_edition,_1922.jpg?width=900",
+    "alt": "Primera edición de Ulises, de James Joyce, 1922",
+    "pie": "La primera edición de Ulises (1922): 1,000 ejemplares impresos para una librería de París.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Harry Ransom Center: las mujeres que hicieron posible Ulises",
+    "url": "https://sites.utexas.edu/ransomcentermagazine/2022/04/12/women-and-the-making-of-joyces-ulysses-a-history-in-ten-objects-4"
+   },
+   "wiki": "Ulises (novela)",
+   "claves": [
+    {
+     "nombre": "James Joyce",
+     "quien": "El autor irlandés; escribió Ulises en Trieste, Zúrich y París.",
+     "wiki": "James Joyce"
+    },
+    {
+     "nombre": "Odisea",
+     "quien": "La epopeya de Homero que Ulises reescribe capítulo por capítulo en Dublín.",
+     "wiki": "Odisea"
+    }
+   ],
+   "profundizar": {
+    "titulo": "Sydney: la decisión del juez Woolsey sobre Ulises",
+    "url": "https://theory-practice.sydney.edu.au/2014/02/judge-woolseys-decision-on-ulysses/"
+   },
+   "repaso": {
+    "pregunta": "¿Quién publicó Ulises en 1922 y qué juez permitió su venta en EE. UU.?",
+    "respuesta": "Sylvia Beach, de Shakespeare and Company, en París; el juez John M. Woolsey, en 1933."
+   }
+  },
+  {
+   "materia": "Economía y mercados",
+   "pilar": "patrimonio",
+   "formato": "adivinaNumero",
+   "titulo": "1 de enero de 1993: México le quita ceros al peso",
+   "contexto": "En 1987, la inflación en México cerró en 168% anual, según el Banco de México. Los precios se medían en miles y millones: un refresco costaba cientos de pesos y un coche, decenas de millones. Las cajas registradoras y los sistemas contables se quedaban sin dígitos.\n\nEn junio de 1992 el Congreso aprobó crear una nueva unidad: el «nuevo peso», con el símbolo N$. Empezó a circular en enero de 1993.",
+   "pregunta": "¿Cuántos pesos viejos valía un nuevo peso?",
+   "opciones": [
+    "100",
+    "1,000",
+    "10,000"
+   ],
+   "correcta": 1,
+   "revelacion": "**Mil.** Un nuevo peso equivalía a 1,000 pesos anteriores. Las emisiones empezaron el 1 de enero de 1993 y los billetes nuevos circularon desde el 4 de enero. Volvieron los centavos, que la inflación había vuelto inútiles.\n\nBanxico dio tres razones: entender más rápido las cantidades, facilitar pagos y sistemas de cómputo, y recuperar la confianza en la moneda. Quitar ceros no baja la inflación por sí mismo: es una [[redenominación|Cambio de la unidad monetaria que divide todos los precios entre la misma cifra, sin cambiar su valor real.]]. Funciona si llega después de controlar precios, no en lugar de hacerlo.\n\nLa palabra «nuevo» duró tres años. Desde el 1 de enero de 1996, los billetes de la familia D volvieron a decir solo «pesos».",
+   "idea": "Quitar ceros no crea valor: solo funciona cuando ya se controló la inflación que los puso.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/500_pesos_de_México_de_1986-1992_(cospel).jpg?width=900",
+    "alt": "Moneda de 500 pesos mexicanos de 1986–1992",
+    "pie": "Una moneda de 500 pesos de antes de 1993: con el cambio, valía 50 centavos.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Banco de México: la nueva unidad monetaria",
+    "url": "https://www.banxico.org.mx/elib/hbm/19/2.html"
+   },
+   "wiki": "Peso (moneda de México)",
+   "claves": [
+    {
+     "nombre": "Banco de México",
+     "quien": "El banco central que emitió los nuevos pesos.",
+     "wiki": "Banco de México"
+    },
+    {
+     "nombre": "Devaluación del peso mexicano",
+     "quien": "Las crisis que llenaron de ceros los precios en los ochenta.",
+     "wiki": "Devaluación del peso mexicano"
+    },
+    {
+     "nombre": "Hiperinflación",
+     "quien": "Lo que se intenta evitar: precios que suben sin control.",
+     "wiki": "Hiperinflación"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Cuántos pesos viejos valía un nuevo peso y cuándo empezó a circular?",
+    "respuesta": "1,000 pesos; en enero de 1993."
+   }
+  },
+  {
+   "materia": "Derecho y poder",
+   "pilar": "mundo",
+   "formato": "elCaso",
+   "titulo": "Salomon contra Salomon, 1897: la sentencia que protege tu patrimonio de tu empresa",
+   "contexto": "Londres, 1892. Aron Salomon fabrica botas de cuero en Whitechapel. Decide convertir su negocio en una sociedad limitada. La ley pide siete socios: él toma 20,001 acciones y su esposa y cinco hijos, una cada uno.\n\nLa sociedad le compra el negocio por 39,000 libras, mucho más de lo que valía. Parte se paga en acciones y 10,000 libras en [[obligaciones|Títulos de deuda emitidos por una empresa; con garantía, se cobran antes que los acreedores comunes.]] con garantía, a favor del propio Salomon. Al año, la empresa quiebra. Tras pagar a quien tenía esas obligaciones quedan 1,055 libras, y los proveedores sin garantía no cobran.",
+   "pregunta": "El liquidador demanda a Salomon: dice que la empresa era solo él disfrazado. ¿Qué decide la última instancia?",
+   "opciones": [
+    "Salomon debe pagar las deudas: la empresa era una ficción",
+    "La empresa es una persona distinta de Salomon; él no responde por sus deudas",
+    "Las deudas se reparten por partes iguales entre los siete accionistas"
+   ],
+   "correcta": 1,
+   "revelacion": "**La empresa es otra persona.** El juez de primera instancia y la Corte de Apelación fallaron contra Salomon: llamaron a la sociedad un «mito» y una «ficción». Pero en 1897 la Cámara de los Lores revocó por unanimidad. Lord Halsbury: «O la sociedad limitada era una entidad legal o no lo era». Lord Macnaghten: la sociedad es ante la ley «una persona distinta por completo» de quienes la suscriben.\n\nEse principio, la [[personalidad jurídica separada|La empresa tiene derechos, bienes y deudas propios, distintos de los de sus socios.]], es la base de casi todo el derecho de sociedades moderno, incluida la S. A. y la S. de R. L. mexicanas.\n\nLa contracara llegó después: cuando alguien usa la sociedad para defraudar, los jueces pueden [[levantar el velo|Ignorar la separación entre sociedad y socios para hacerlos responder en casos de abuso o fraude.]]. La lección para un emprendedor: la protección existe, pero se pierde si se mezclan las cuentas o se usa la empresa como escudo para engañar.",
+   "idea": "Tu empresa es otra persona: eso te protege, siempre que la trates como otra persona.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/House_of_Lords_Chamber.png?width=900",
+    "alt": "Cámara de los Lores en Londres",
+    "pie": "La Cámara de los Lores, que fue el tribunal supremo británico hasta 2009.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "The Legal Quorum: Salomon v Salomon & Co Ltd [1897] AC 22",
+    "url": "https://thelegalquorum.com/salomon-v-salomon-co-ltd-1897-ac-22/"
+   },
+   "wiki": "Persona jurídica",
+   "claves": [
+    {
+     "nombre": "Levantamiento del velo",
+     "quien": "La excepción: cuando un juez ignora la separación por abuso.",
+     "wiki": "Levantamiento del velo"
+    },
+    {
+     "nombre": "Derecho de sociedades",
+     "quien": "La rama que regula cómo se crean y gobiernan las empresas.",
+     "wiki": "Derecho de sociedades"
+    },
+    {
+     "nombre": "Cámara de los Lores",
+     "quien": "El tribunal que dictó la sentencia definitiva.",
+     "wiki": "Cámara de los Lores"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué principio estableció el caso Salomon (1897)?",
+    "respuesta": "Que la sociedad es una persona jurídica distinta de sus socios, que no responden por sus deudas."
+   }
+  },
+  {
+   "materia": "Productos digitales escalables",
+   "pilar": "patrimonio",
+   "formato": "queHarias",
+   "titulo": "Nathan Barry, 2012: el mismo ebook a 29, 59 o 129 dólares",
+   "contexto": "Septiembre de 2012. Nathan Barry, diseñador de apps, termina un libro electrónico sobre diseño de aplicaciones para iPhone. Producir un ejemplar más le cuesta casi cero. Tiene una lista de correos de lectores interesados y una sola duda: cuánto cobrar.",
+   "pregunta": "¿Qué harías tú para lanzar el libro?",
+   "opciones": [
+    "Un solo precio claro, 29 dólares, para no confundir a nadie",
+    "Tres paquetes: solo el libro, libro con extras y paquete completo con videos",
+    "Regalarlo y vender consultoría después"
+   ],
+   "revelacion": "**Barry eligió tres paquetes**: 29, 59 y 129 dólares. El libro era el mismo; los paquetes caros sumaban videos, archivos de Photoshop y Xcode y plantillas. El 4 de septiembre, a media jornada, llevaba 6,469.90 dólares. Calculó que con solo el paquete de 29 habría juntado unos 3,422. Al final del día superó los 12,000.\n\nPor qué funciona: el producto digital casi no cuesta reproducirse, así que cada cliente que elige el paquete caro deja casi todo como margen. Esto es [[discriminación de precios|Cobrar distinto a clientes distintos por versiones del mismo producto, según cuánto valoran.]] por versiones: cada quien se clasifica solo según cuánto le importa el tema.\n\nCon su libro *Authority* repitió el modelo y publicó los números: el paquete básico fue el 48% de las ventas pero solo el 16% del ingreso; el completo, 26% de las ventas y 60% del ingreso. Ojo: la lista de correos previa hizo la mitad del trabajo. Sin audiencia, tres precios no venden nada.",
+   "idea": "En un producto digital, el paquete caro no es para todos: es para quien más lo valora, y ahí está el margen.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kobo_Aura.jpg?width=900",
+    "alt": "Lector de libros electrónicos",
+    "pie": "Un libro digital: producir un ejemplar más cuesta casi cero.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Nathan Barry: lo que aprendí vendiendo mi ebook (4 sep 2012)",
+    "url": "https://nathanbarry.com/?p=1498"
+   },
+   "wiki": "Autopublicación",
+   "claves": [
+    {
+     "nombre": "Discriminación de precios",
+     "quien": "La teoría detrás de vender el mismo producto a varios precios.",
+     "wiki": "Discriminación de precios"
+    },
+    {
+     "nombre": "Libro electrónico",
+     "quien": "El formato: costo marginal casi nulo.",
+     "wiki": "Libro electrónico"
+    }
+   ],
+   "profundizar": {
+    "titulo": "Nathan Barry: estadísticas del lanzamiento de Authority",
+    "url": "https://nathanbarry.com/self-doubt-launch-stats/"
+   },
+   "repaso": {
+    "pregunta": "En el lanzamiento de Authority, ¿qué paquete dejó la mayor parte del ingreso?",
+    "respuesta": "El paquete completo: 26% de las ventas y 60% del ingreso."
+   }
+  }
+ ],
+ "hechos": [
+  {
+   "materia": "Retórica y oratoria",
+   "pilar": "mente",
+   "epoca": "1950",
+   "titulo": "El discurso Nobel más citado casi nadie lo oyó",
+   "dato": "El 10 de diciembre de 1950, William Faulkner dio en Estocolmo su discurso del Nobel: «Me niego a aceptar el fin del hombre». Habló rápido, lejos del micrófono y con su suave acento sureño; en la sala apenas se le oyó.",
+   "explicacion": "El discurso se volvió famoso al publicarse en la prensa, no en la sala. En el papel, su idea brillaba: en plena Guerra Fría y con miedo a la bomba, Faulkner dijo que el hombre no solo resistirá, sino que prevalecerá, porque tiene alma, compasión y capacidad de sacrificio.\n\nLa lección para un orador es doble. Un texto fuerte sobrevive a una mala entrega, pero solo si llega a escribirse y circular. Y si quieres que te escuchen en vivo, la voz, el ritmo y el micrófono importan tanto como la idea.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carl_Van_Vechten_-_William_Faulkner.jpg?width=900",
+    "alt": "Retrato de William Faulkner",
+    "pie": "William Faulkner fotografiado por Carl Van Vechten.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "NobelPrize.org: discurso de William Faulkner en el banquete",
+    "url": "https://nobelprize.org/prizes/literature/1949/faulkner/speech"
+   },
+   "wiki": "William Faulkner",
+   "claves": [
+    {
+     "nombre": "Premio Nobel de Literatura",
+     "quien": "Faulkner recibió el de 1949, entregado en 1950.",
+     "wiki": "Premio Nobel de Literatura"
+    },
+    {
+     "nombre": "El ruido y la furia",
+     "quien": "Su novela más conocida (1929).",
+     "wiki": "El ruido y la furia"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué frase central dijo Faulkner en su discurso del Nobel de 1950?",
+    "respuesta": "«Me niego a aceptar el fin del hombre»; el hombre no solo resistirá, prevalecerá."
+   }
+  },
+  {
+   "materia": "Liderazgo e influencia",
+   "pilar": "caracter",
+   "epoca": "1970",
+   "titulo": "El «liderazgo de servicio» salió de una novela de Hermann Hesse",
+   "dato": "Robert K. Greenleaf, un ejecutivo de AT&T, acuñó la idea de *servant leadership* en su ensayo de 1970 «The Servant as Leader». La inspiración fue Leo, un criado de la novela *Viaje al Oriente*, de Hermann Hesse.",
+   "explicacion": "En la novela, Leo hace las tareas humildes de una expedición: carga, canta, anima. Cuando desaparece, el grupo se deshace. Al final se descubre que Leo era el jefe de la orden que organizaba el viaje. Greenleaf lo resumió: era siervo primero, y por eso líder.\n\nSu tesis: la autoridad que dura no nace del puesto, sino de servir a quienes guías. Hoy la idea se enseña en escuelas de negocios, aunque la evidencia sobre sus efectos varía según la empresa y cómo se mida.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hermann_Hesse_1927_Photo_Gret_Widmann.jpg?width=900",
+    "alt": "Hermann Hesse en 1927",
+    "pie": "Hermann Hesse en 1927, cinco años antes de publicar Viaje al Oriente.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Gonzaga University: Robert Greenleaf y el liderazgo de servicio",
+    "url": "https://www.gonzaga.edu/news-events/stories/robert-greenleaf-servant-leadership"
+   },
+   "wiki": "Viaje al Oriente",
+   "claves": [
+    {
+     "nombre": "Hermann Hesse",
+     "quien": "Novelista alemán, Nobel de Literatura 1946.",
+     "wiki": "Hermann Hesse"
+    },
+    {
+     "nombre": "Liderazgo",
+     "quien": "El concepto general que Greenleaf quiso redefinir.",
+     "wiki": "Liderazgo"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué personaje inspiró a Greenleaf la idea del liderazgo de servicio?",
+    "respuesta": "Leo, el criado de Viaje al Oriente de Hermann Hesse, que resultó ser el jefe de la orden."
+   }
+  },
+  {
+   "materia": "Salud y longevidad",
+   "pilar": "cuerpo",
+   "epoca": "1961",
+   "titulo": "«Factor de riesgo» empezó en las aseguradoras, no en el consultorio",
+   "dato": "La expresión «factor de riesgo» se volvió parte del lenguaje médico gracias a un artículo de 1961 del Estudio del Corazón de Framingham. Pero ya existía: las aseguradoras la usaban desde 1895 y los economistas desde 1907.",
+   "explicacion": "El estudio empezó en 1948 en Framingham, Massachusetts, siguiendo a miles de vecinos sanos durante años. En 1961, William Kannel y su equipo publicaron «Factores de riesgo en el desarrollo de la enfermedad coronaria»: presión alta, colesterol y tabaco aparecían antes del infarto. Los historiadores Jones y Oppenheimer muestran que no querían acuñar nada; Kannel incluso había olvidado que usaron la frase.\n\nEl cambio de fondo fue de mirada: pasar de curar al enfermo a calcular la probabilidad de enfermar en alguien sano. Esa lógica, la de una aseguradora, es la que hoy usa tu médico cuando mide tu presión.",
+   "fuente": {
+    "nombre": "Jones y Oppenheimer: si Framingham no inventó el factor de riesgo",
+    "url": "https://sph.cuny.edu/wp-content/uploads/2018/02/Jones-Oppenheimer-If-Framingham-Didnt-Invent-the-Risk-Factor...-1.pdf"
+   },
+   "wiki": "Estudio de Framingham",
+   "claves": [
+    {
+     "nombre": "Factor de riesgo",
+     "quien": "Lo que eleva la probabilidad de una enfermedad sin causarla por sí solo.",
+     "wiki": "Factor de riesgo"
+    },
+    {
+     "nombre": "Estudio de cohorte",
+     "quien": "El método: seguir a un grupo sano durante años.",
+     "wiki": "Estudio de cohorte"
+    },
+    {
+     "nombre": "Hipertensión arterial",
+     "quien": "Uno de los primeros factores identificados.",
+     "wiki": "Hipertensión arterial"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Inventó el Estudio de Framingham la expresión «factor de riesgo»?",
+    "respuesta": "No: la popularizó en medicina en 1961; las aseguradoras ya la usaban desde 1895."
+   }
+  },
+  {
+   "materia": "Cine y fotografía",
+   "pilar": "cultura",
+   "epoca": "1927",
+   "titulo": "La primera película hablada casi no habla",
+   "dato": "*El cantante de jazz* (1927), considerada la primera película sonora con diálogo, dura unos 88 minutos y tiene apenas dos minutos de diálogo sincronizado, en buena parte improvisado.",
+   "explicacion": "Usaba el sistema Vitaphone: el sonido iba grabado en discos que se sincronizaban con el proyector. Warner Bros. lo pensó para las canciones de Al Jolson; cerca de una cuarta parte de la película tiene sonido sincronizado y el resto sigue siendo cine mudo con intertítulos. Las primeras palabras habladas llegan hacia el minuto 17: «Espera un minuto, espera un minuto, ¡todavía no han oído nada!».\n\nEsos dos minutos bastaron. El público oyó a un actor hablar con naturalidad y en tres años el cine mudo casi desapareció. A veces una innovación no necesita ser completa: basta con que el público pruebe lo que viene.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Jazz_Singer_1927_Poster.jpg?width=900",
+    "alt": "Cartel de El cantante de jazz, 1927",
+    "pie": "Cartel de The Jazz Singer (1927).",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Britannica: The Jazz Singer",
+    "url": "https://www.britannica.com/topic/The-Jazz-Singer-film-1927"
+   },
+   "wiki": "The Jazz Singer (película de 1927)",
+   "claves": [
+    {
+     "nombre": "Cine sonoro",
+     "quien": "El cambio que la película aceleró.",
+     "wiki": "Cine sonoro"
+    },
+    {
+     "nombre": "Cine mudo",
+     "quien": "Lo que dominaba hasta 1927.",
+     "wiki": "Cine mudo"
+    },
+    {
+     "nombre": "Warner Bros.",
+     "quien": "El estudio que apostó por el Vitaphone.",
+     "wiki": "Warner Bros."
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Cuánto diálogo sincronizado tiene El cantante de jazz?",
+    "respuesta": "Unos dos minutos, de una película de unos 88."
+   }
+  },
+  {
+   "materia": "Ciudades del mundo",
+   "pilar": "mundo",
+   "epoca": "2022",
+   "titulo": "Por una sola estación de Tokio pasan 2.7 millones de personas al día",
+   "dato": "La estación de Shinjuku, en Tokio, tiene el récord Guinness como la más transitada del mundo: un promedio de 2,704,703 pasajeros al día en 2022. Antes de la pandemia eran unos 3.5 millones.",
+   "explicacion": "Shinjuku no es una sola estación sino un nudo: la comparten cinco operadores de trenes y metro, entre ellos JR East, Odakyu, Keio, Toei y Tokyo Metro. Por eso sus cifras se suman y superan a cualquier otra estación del planeta.\n\nPara compararlo: Jalisco tenía unos 8.3 millones de habitantes en el censo de 2020, así que por Shinjuku pasa cada día el equivalente a un tercio del estado. Una ciudad no se mide solo por sus edificios, sino por cómo mueve a su gente.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shinjuku-STA_East-entrance_2023.jpg?width=900",
+    "alt": "Entrada este de la estación de Shinjuku en 2023",
+    "pie": "La entrada este de la estación de Shinjuku.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Guinness World Records: estación más transitada",
+    "url": "https://www.guinnessworldrecords.com/world-records/Busiest-Station"
+   },
+   "profundizar": {
+    "titulo": "Nippon.com: las estaciones más transitadas de Japón",
+    "url": "https://www.nippon.com/en/articles/-/17339"
+   },
+   "wiki": "Estación de Shinjuku",
+   "claves": [
+    {
+     "nombre": "Shinjuku",
+     "quien": "El barrio de Tokio que creció alrededor de la estación.",
+     "wiki": "Shinjuku"
+    },
+    {
+     "nombre": "Metro de Tokio",
+     "quien": "Una de las redes que pasan por ahí.",
+     "wiki": "Metro de Tokio"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Cuántos pasajeros diarios registró Guinness en Shinjuku (2022)?",
+    "respuesta": "Un promedio de 2,704,703 al día."
+   }
+  },
+  {
+   "materia": "Inversión y finanzas personales",
+   "pilar": "patrimonio",
+   "epoca": "1990",
+   "titulo": "El primer ETF no nació en Wall Street, sino en Toronto",
+   "dato": "El primer fondo cotizado del mundo fue TIPs (Toronto 35 Index Participation Units), que empezó a cotizar en la Bolsa de Toronto el 9 de marzo de 1990. El famoso SPY, sobre el S&P 500, llegó casi tres años después, en enero de 1993.",
+   "explicacion": "Un [[ETF|Fondo cotizado: canasta de valores que se compra y vende en bolsa como si fuera una sola acción.]] junta dos ideas: la canasta diversificada de un fondo y la facilidad de comprar y vender en bolsa a cualquier hora del mercado. TIPs replicaba las 35 empresas más grandes de Toronto con costos muy bajos.\n\nCanadá probó el modelo y Estados Unidos lo escaló. Es un patrón común en finanzas: un mercado pequeño sirve de laboratorio y uno grande se queda con el nombre. Esto es historia de un producto, no una recomendación de compra.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Toronto_Stock_Exchange.jpg?width=900",
+    "alt": "Bolsa de Toronto",
+    "pie": "La Bolsa de Toronto, donde nació el primer ETF.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "etf.com: TIPs de Canadá, el primer ETF del mundo, cumple 35 años",
+    "url": "https://www.etf.com/sections/news/canadas-tips-worlds-first-etf-celebrates-35th-year"
+   },
+   "wiki": "Fondo cotizado",
+   "claves": [
+    {
+     "nombre": "Bolsa de Toronto",
+     "quien": "El mercado donde empezó TIPs.",
+     "wiki": "Bolsa de Toronto"
+    },
+    {
+     "nombre": "Fondo de inversión",
+     "quien": "El antecesor: una canasta que no cotizaba en bolsa.",
+     "wiki": "Fondo de inversión"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Dónde y cuándo nació el primer ETF?",
+    "respuesta": "En la Bolsa de Toronto, el 9 de marzo de 1990 (TIPs)."
+   }
+  },
+  {
+   "materia": "Ciencia y tecnología",
+   "pilar": "futuro",
+   "epoca": "2025",
+   "titulo": "En un chip de «2 nanómetros» no hay nada que mida 2 nanómetros",
+   "dato": "TSMC confirmó que su proceso N2, llamado «de 2 nanómetros», entró en producción en volumen en el cuarto trimestre de 2025. Pero el nombre es una etiqueta comercial: las piezas reales del transistor miden varias veces más.",
+   "explicacion": "Hace unos veinte años, el nombre del proceso dejó de corresponder a una medida física, según IEEE Spectrum. La hoja de ruta de la industria (IRDS 2021) proyecta, para la etiqueta de «2.1 nm», una separación entre puertas de transistor de unos 45 nanómetros y entre pistas de metal de unos 20. El número pequeño solo dice «esta generación es más densa que la anterior»: N2 tiene alrededor de 15% más densidad que N3.\n\nPor eso los ingenieros proponen medir el progreso con otras cifras, como transistores por milímetro cuadrado. Lección útil fuera de los chips: cuando una cifra se vuelve marca, deja de ser una medida.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/TSMC_fabs_in_Hsinchu_01.jpg?width=900",
+    "alt": "Fábricas de TSMC en Hsinchu, Taiwán",
+    "pie": "Fábricas de TSMC en Hsinchu, Taiwán.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "IEEE Spectrum: una mejor manera de medir el progreso en semiconductores",
+    "url": "https://spectrum.ieee.org/a-better-way-to-measure-progress-in-semiconductors"
+   },
+   "wiki": "Taiwan Semiconductor Manufacturing Company",
+   "claves": [
+    {
+     "nombre": "Fotolitografía",
+     "quien": "La técnica que dibuja los transistores con luz.",
+     "wiki": "Fotolitografía"
+    },
+    {
+     "nombre": "Industria de semiconductores",
+     "quien": "El sector que fija estos nombres comerciales.",
+     "wiki": "Industria de semiconductores"
+    }
+   ],
+   "profundizar": {
+    "titulo": "Focus Taiwan: TSMC confirma la producción en volumen de N2",
+    "url": "https://focustaiwan.tw/sci-tech/202512300026"
+   },
+   "repaso": {
+    "pregunta": "¿Mide algo 2 nm en un chip «de 2 nanómetros»?",
+    "respuesta": "No: es una etiqueta comercial; las separaciones reales rondan decenas de nanómetros."
+   }
+  },
+  {
+   "materia": "Etiqueta y protocolo",
+   "pilar": "gusto",
+   "epoca": "2026",
+   "titulo": "Hoy, los premios Nobel ensayan sus reverencias, y el rey no va al ensayo",
+   "dato": "Cada 10 de diciembre, aniversario de la muerte de Alfred Nobel, el rey de Suecia entrega los premios en la Sala de Conciertos de Estocolmo. Esa misma mañana, los laureados ensayan cómo recibir la medalla y hacer la reverencia, sin el rey.",
+   "explicacion": "El código de vestimenta es el más formal que existe: frac con corbata blanca para los hombres y traje de noche para las mujeres; el traje nacional también se acepta. Para 2026 se esperan unos 1,560 invitados en la ceremonia, que empieza a las 16:00. Después viene el banquete en el Salón Azul del Ayuntamiento, para unas 1,250 personas en 2026.\n\nEl detalle: el Salón Azul no es azul. El arquitecto Ragnar Östberg pensaba pintarlo, pero al ver el ladrillo rojo cambió de idea, y el nombre se quedó. Y el de la Paz no se entrega en Estocolmo sino en Oslo, porque cuando murió Nobel, Suecia y Noruega estaban unidas.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Blå_hallen-Stockholm.jpg?width=900",
+    "alt": "Salón Azul del Ayuntamiento de Estocolmo",
+    "pie": "El Salón Azul de Estocolmo: de ladrillo rojo, sin una gota de pintura azul.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "NobelPrize.org: código de vestimenta",
+    "url": "https://www.nobelprize.org/ceremonies/dresscode/index.html"
+   },
+   "wiki": "Premio Nobel",
+   "claves": [
+    {
+     "nombre": "Ayuntamiento de Estocolmo",
+     "quien": "Donde está el Salón Azul del banquete.",
+     "wiki": "Ayuntamiento de Estocolmo"
+    },
+    {
+     "nombre": "Carlos XVI Gustavo de Suecia",
+     "quien": "El rey que entrega las medallas.",
+     "wiki": "Carlos XVI Gustavo de Suecia"
+    },
+    {
+     "nombre": "Fundación Nobel",
+     "quien": "La que organiza ceremonia y banquete.",
+     "wiki": "Fundación Nobel"
+    }
+   ],
+   "profundizar": {
+    "titulo": "Konserthuset: la ceremonia de entrega del Nobel",
+    "url": "https://konserthuset.se/en/about-us/our-operation/a-venue-for-award-ceremonies/the-nobel-prize-award-ceremony"
+   },
+   "repaso": {
+    "pregunta": "¿De qué color es el Salón Azul donde se celebra el banquete Nobel?",
+    "respuesta": "Rojo ladrillo: el arquitecto decidió no pintarlo, pero el nombre se quedó."
+   }
+  }
+ ],
+ "palabra": {
+  "palabra": "Yuxtaponer",
+  "categoria": "Verbo",
+  "pronunciacion": "yux-ta-po-NER",
+  "definicion": "Poner una cosa junto a otra, sin conectarlas de forma explícita.",
+  "origen": "Del latín *iuxta*, «junto a», y *ponere*, «poner».",
+  "ejemplo": "Kuleshov yuxtapuso el mismo rostro a un plato de sopa y a un ataúd, y el público vio dos emociones distintas.",
+  "repaso": {
+   "pregunta": "¿Qué significa «yuxtaponer»?",
+   "respuesta": "Poner una cosa junto a otra, sin unirlas explícitamente."
+  }
+ },
+ "frances": {
+  "frase": "Ça ne tient pas debout.",
+  "traduccion": "Eso no se sostiene (no tiene sentido).",
+  "pronunciacion": "sa ne TIÁN pa de-BÚ",
+  "uso": "Conversación. Literalmente: «eso no se tiene en pie». Se dice de un argumento, una excusa o un plan que no resiste el menor examen. Muy útil para reaccionar a un razonamiento como los de Pangloss.",
+  "variante": "Más formal: « Cet argument ne résiste pas à l'examen. »",
+  "repaso": {
+   "pregunta": "¿Cómo dices en francés que un argumento no tiene sentido?",
+   "respuesta": "« Ça ne tient pas debout. »"
+  }
+ },
+ "microexamen": [
+  {
+   "origen": "Historia",
+   "pregunta": "En el experimento de Kuleshov, ¿por qué el público vio hambre, dolor y deseo en el rostro del actor?",
+   "opciones": [
+    "Porque el actor cambió su expresión en cada toma",
+    "Por el plano que iba al lado; el rostro era siempre la misma toma",
+    "Porque los intertítulos explicaban la emoción"
+   ],
+   "correcta": 1,
+   "explicacion": "Era la misma toma del rostro de Mozzhujin. El sentido nacía de la yuxtaposición con la sopa, el ataúd o la mujer."
+  },
+  {
+   "origen": "Noticias",
+   "pregunta": "¿Cuál fue la inflación anual de noviembre de 2026 en México, según el INEGI?",
+   "opciones": [
+    "3.88%",
+    "4.01%",
+    "6.25%"
+   ],
+   "correcta": 0,
+   "explicacion": "3.88% general; la subyacente bajó a 3.65%. El 6.25% es la tasa de Banxico."
+  },
+  {
+   "origen": "Materias",
+   "pregunta": "¿Qué decidió la Cámara de los Lores en el caso Salomon (1897)?",
+   "opciones": [
+    "Que la empresa era una ficción y Salomon debía pagar",
+    "Que las deudas se dividían entre los siete accionistas",
+    "Que la sociedad es una persona distinta de sus socios"
+   ],
+   "correcta": 2,
+   "explicacion": "Por unanimidad: la sociedad es una persona jurídica distinta, y Salomon no respondía por sus deudas."
+  }
+ ],
+ "libro": null,
+ "proximo": "1941: Ciudadano Kane y la profundidad de campo",
+ "lectura": {
+  "libro": "Cándido",
+  "autor": "Voltaire",
+  "capitulo": {
+   "numero": 1,
+   "total": 6,
+   "titulo": "El mejor de los castillos posibles"
+  },
+  "minutos": 9,
+  "imagen": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Voltaire_-_Candide_-_Delignon_-_Moreau.jpg?width=900",
+   "alt": "Grabado para Cándido de Voltaire",
+   "pie": "Cándido en grabado de Delignon según Moreau le Jeune.",
+   "credito": "Wikimedia Commons"
+  },
+  "secciones": [
+   {
+    "tipo": "texto",
+    "texto": "¿Qué le pasa a una idea cuando la obligas a explicarlo todo, incluso lo que no tiene explicación?\n\nEn 1759 apareció en Ginebra un librito de apariencia inocente. La portada decía que era una traducción del alemán, obra de un tal «doctor Ralph». Nadie se lo creyó por mucho tiempo. El estilo, rápido, cruel y divertido, tenía una firma inconfundible: la de [[Voltaire|François-Marie Arouet (1694–1778), escritor y filósofo francés, la figura más famosa de la Ilustración.]]. Él nunca lo admitió abiertamente.\n\nEl libro se llamaba *Candide, ou l'Optimisme*. En pocos días salieron ediciones en París, Ámsterdam, Londres y Bruselas. Ese primer año se vendieron entre 20,000 y 30,000 ejemplares, y se conocen unas 20 ediciones de 1759. Fue prohibido en muchos lugares por blasfemo y sedicioso. Como suele pasar, la prohibición lo vendió más."
+   },
+   {
+    "tipo": "imagen",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Candide1759.jpg?width=900",
+    "alt": "Portada de la primera edición de Cándido, 1759",
+    "pie": "Portada de 1759: «traducido del alemán del señor doctor Ralph». Voltaire nunca firmó el libro.",
+    "credito": "Wikimedia Commons"
+   },
+   {
+    "tipo": "texto",
+    "texto": "¿Quién era el autor en 1759? Un hombre de 64 años, rico y famoso, que había aprendido a desconfiar del poder por experiencia propia. De joven pasó casi un año en la [[Bastilla|Fortaleza-prisión de París; símbolo del poder arbitrario del rey, tomada el 14 de julio de 1789.]] por unos versos contra el regente. Después vivió exiliado en Inglaterra, donde admiró la libertad de prensa y la ciencia de Newton. Desde 1755 vivía en una finca a las afueras de Ginebra, Les Délices, lo bastante cerca de la frontera para escapar si las cosas se ponían feas.\n\nDesde ahí escribía cartas, obras de teatro, panfletos y libros de historia. Entre tanta obra seria, Cándido parecía un juego menor, y terminó siendo la más leída. Es corto: treinta capítulos breves que se leen como una serie. AUXO lo recorrerá en seis entregas."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Un castillo en Westfalia"
+   },
+   {
+    "tipo": "texto",
+    "texto": "La historia empieza como un cuento de hadas. En [[Westfalia|Región del noroeste de Alemania; en tiempos de Voltaire, un mosaico de pequeños señoríos.]], en el castillo del barón de Thunder-ten-tronckh, vive un muchacho dulce y sencillo. Se llama Cándido, y el nombre lo dice todo: es incapaz de sospechar."
+   },
+   {
+    "tipo": "cita",
+    "texto": "«Había en Westfalia, en el castillo del señor barón de Thunder-ten-tronckh, un joven a quien la naturaleza había dado las costumbres más dulces.»",
+    "fuente": "Voltaire, Cándido, capítulo I"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Fíjate en el tono. Voltaire describe el castillo como si fuera un palacio, pero los detalles lo traicionan. El barón es uno de los señores más poderosos de Westfalia porque su castillo tiene puerta y ventanas. Sus perros de corral le sirven de jauría de caza. Sus mozos de cuadra hacen de cazadores. El vicario del pueblo es su capellán. La baronesa pesa unas 350 libras y por eso se hace respetar.\n\nEs la técnica de todo el libro: la [[ironía|Decir algo de modo que se entienda lo contrario, o algo más de lo que se dice.]]. Voltaire nunca te dice «este noble es ridículo». Te lo describe con toda seriedad y deja que tú te rías.\n\nEn el castillo vive también Cunegunda, la hija del barón, de 17 años, «fresca, rolliza, apetecible». Y vive el maestro de todos: el doctor Pangloss."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Pangloss: el hombre que lo explicaba todo"
+   },
+   {
+    "tipo": "texto",
+    "texto": "[[Pangloss|Personaje de Cándido; su nombre viene del griego: «todo lengua». Caricatura del filósofo que tiene una explicación para todo.]] enseña una ciencia con nombre pomposo: la «metafísico-teólogo-cosmolonigología». Su tesis es una sola: no hay efecto sin causa, y este es el mejor de los mundos posibles.\n\nEsa frase no la inventó Voltaire. Era una idea seria del filósofo alemán [[Gottfried Leibniz|Filósofo y matemático alemán (1646–1716); sostuvo que Dios eligió crear el mejor de los mundos posibles.]], que había intentado resolver un problema viejo: si Dios es bueno y todopoderoso, ¿por qué existe el mal? Su respuesta: Dios eligió el mejor mundo posible, y los males que vemos son necesarios para un bien mayor que no alcanzamos a ver.\n\nPangloss lleva esa idea al absurdo. Escucha cómo razona:"
+   },
+   {
+    "tipo": "cita",
+    "texto": "«Está demostrado, decía, que las cosas no pueden ser de otro modo: porque, estando todo hecho para un fin, todo es necesariamente para el mejor fin. Observen bien que las narices se hicieron para llevar anteojos; por eso tenemos anteojos. Las piernas están visiblemente hechas para ir calzadas, y tenemos calzas.»",
+    "fuente": "Voltaire, Cándido, capítulo I"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Es un error de lógica que todavía cometemos: confundir el uso que le damos a algo con la razón por la que existe. Las narices no existen para los anteojos; los anteojos se hicieron para las narices. Pangloss invierte la causa y el efecto, y como su conclusión ya estaba decidida, cualquier dato le sirve para confirmarla."
+   },
+   {
+    "tipo": "pregunta",
+    "pregunta": "¿Cuál es el error de razonamiento de Pangloss con las narices y los anteojos?",
+    "opciones": [
+     "Usa datos falsos sobre la forma de la nariz",
+     "Invierte causa y efecto: cree que algo existe para el uso que le damos",
+     "Desconfía de toda explicación y no concluye nada"
+    ],
+    "correcta": 1,
+    "explicacion": "Pangloss parte de que todo tiene el mejor fin y acomoda los hechos a esa idea. Los anteojos se adaptaron a la nariz, no al revés."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Una patada detrás de un biombo"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Un día, Cunegunda ve entre los arbustos a Pangloss dando una «lección de física experimental» a una sirvienta. Vuelve al castillo pensativa, con ganas de hacer sus propios experimentos con Cándido. Detrás de un biombo, sus manos se encuentran, sus labios también. Y justo entonces pasa el barón."
+   },
+   {
+    "tipo": "cita",
+    "texto": "«El señor barón de Thunder-ten-tronckh pasó junto al biombo y, viendo aquella causa y aquel efecto, echó a Cándido del castillo a grandes patadas en el trasero.»",
+    "fuente": "Voltaire, Cándido, capítulo I"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Nota la broma: «aquella causa y aquel efecto». Es el vocabulario de Pangloss aplicado a un beso. Así termina el capítulo uno: el muchacho expulsado del «más bello de los castillos» en el «mejor de los mundos posibles»."
+   },
+   {
+    "tipo": "imagen",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Voltaire_-_Candide_-_Delignon_-_Moreau.jpg?width=900",
+    "alt": "Grabado de Delignon según Moreau le Jeune para Cándido",
+    "pie": "Grabado de Delignon según Moreau le Jeune para una edición ilustrada de Cándido.",
+    "credito": "Wikimedia Commons"
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Del castillo al ejército"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Sin dinero y sin rumbo, Cándido llega a un pueblo. Dos hombres de uniforme azul lo invitan a comer, le preguntan si ama al rey de los búlgaros y le hacen brindar por él. Cuando termina de brindar, ya es soldado. Lo entrenan a golpes de vara. Un día sale a pasear, convencido de que los hombres son libres de usar sus piernas, y lo tratan como desertor: le dan a escoger entre pasar 36 veces bajo los palos de todo el regimiento o recibir doce balas en la cabeza.\n\nLos «búlgaros» y los «ávaros» del libro son máscaras: los lectores de 1759 reconocían a Prusia y a Francia, enfrentadas en la [[Guerra de los Siete Años|Conflicto de 1756 a 1763 entre las grandes potencias europeas, peleado en Europa, América y Asia.]]."
+   },
+   {
+    "tipo": "cita",
+    "texto": "«Nada era tan bello, tan ágil, tan brillante, tan bien ordenado como los dos ejércitos.»",
+    "fuente": "Voltaire, Cándido, capítulo III"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Y en la página siguiente, el mismo tono elegante describe miles de muertos, pueblos incendiados, mujeres degolladas. Cándido, que «temblaba como un filósofo», se esconde lo mejor que puede durante aquella «carnicería heroica».\n\nEsas dos palabras juntas son todo un ensayo. «Heroica» es como la llaman los reyes; «carnicería» es lo que es. Voltaire no necesita un sermón contra la guerra: le basta con poner la palabra noble junto a la palabra verdadera."
+   },
+   {
+    "tipo": "nota",
+    "titulo": "Por qué Voltaire estaba tan enojado",
+    "texto": "El 1 de noviembre de 1755, día de Todos los Santos, un terremoto, un tsunami y varios incendios destruyeron Lisboa mientras las iglesias estaban llenas. Murieron decenas de miles. Los optimistas explicaron que era parte del mejor plan posible. Voltaire respondió en 1756 con un poema furioso sobre el desastre, y tres años después con Cándido. Lisboa aparecerá en un capítulo próximo."
+   },
+   {
+    "tipo": "imagen",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1755_Lisbon_earthquake.jpg?width=900",
+    "alt": "Grabado del terremoto de Lisboa de 1755",
+    "pie": "El terremoto de Lisboa de 1755, la catástrofe que hizo dudar a Europa del «mejor de los mundos posibles».",
+    "credito": "Wikimedia Commons"
+   },
+   {
+    "tipo": "pregunta",
+    "pregunta": "¿Qué logra Voltaire al llamar a la batalla «carnicería heroica»?",
+    "opciones": [
+     "Elogia el valor de los soldados búlgaros",
+     "Junta la palabra oficial con la palabra real y deja ver la hipocresía",
+     "Describe con exactitud una táctica militar"
+    ],
+    "correcta": 1,
+    "explicacion": "Es ironía por yuxtaposición: «heroica» es la versión de la propaganda y «carnicería» la de la realidad. Juntas, se desmienten."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Este primer tramo deja planteado el juego del libro. Cándido cree lo que le enseñaron. El mundo le pega, literalmente, y él trata de seguir creyendo. Cada capítulo será una prueba más dura para la frase de Pangloss.\n\nPara un lector de hoy, Pangloss tiene descendientes: el analista que explica cualquier dato a favor de su pronóstico, el empresario que llama «oportunidad» a todo desastre sin cambiar nada, el discurso que dice «todo pasa por algo» para no preguntar qué se pudo hacer. Voltaire no está contra la esperanza. Está contra la explicación que llega antes de mirar los hechos."
+   }
+  ],
+  "paraLlevar": [
+   "Si tu conclusión ya está decidida, cualquier dato parecerá confirmarla: así razona Pangloss.",
+   "La ironía funciona mejor que el sermón: describe con seriedad y deja que el lector descubra el absurdo.",
+   "Junta la palabra oficial con la palabra real y la hipocresía se ve sola: «carnicería heroica»."
+  ],
+  "repaso": [
+   {
+    "pregunta": "¿Qué idea de Leibniz caricaturiza Pangloss?",
+    "respuesta": "Que vivimos en el mejor de los mundos posibles y todo mal sirve a un bien mayor."
+   },
+   {
+    "pregunta": "¿Por qué expulsan a Cándido del castillo?",
+    "respuesta": "El barón lo sorprende besando a Cunegunda detrás de un biombo y lo echa a patadas."
+   }
+  ],
+  "proximo": "Capítulo 2 de 6: el anabaptista Jacques, la tormenta y Lisboa.",
+  "fuentes": [
+   {
+    "nombre": "Proyecto Gutenberg: Candide, de Voltaire (texto francés, #4650)",
+    "url": "https://www.gutenberg.org/ebooks/4650"
+   },
+   {
+    "nombre": "History of Information: la publicación de Candide (1759)",
+    "url": "https://historyofinformation.com/detail.php?id=2858"
+   },
+   {
+    "nombre": "Wikipedia: Cándido",
+    "url": "https://es.wikipedia.org/wiki/C%C3%A1ndido"
+   }
+  ],
+  "nota": "Citas traducidas por AUXO a partir de la edición francesa de dominio público del Proyecto Gutenberg (#4650)."
+ }
+}

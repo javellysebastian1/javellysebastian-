@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09",
+ "actualizado": "2026-12-10",
  "materias": {
   "Arquitectura y diseño": [
    {
@@ -296,6 +296,46 @@
   ],
   "Ciencia y tecnología": [
    {
+    "materia": "Ciencia y tecnología",
+    "pilar": "futuro",
+    "epoca": "2025",
+    "titulo": "En un chip de «2 nanómetros» no hay nada que mida 2 nanómetros",
+    "dato": "TSMC confirmó que su proceso N2, llamado «de 2 nanómetros», entró en producción en volumen en el cuarto trimestre de 2025. Pero el nombre es una etiqueta comercial: las piezas reales del transistor miden varias veces más.",
+    "explicacion": "Hace unos veinte años, el nombre del proceso dejó de corresponder a una medida física, según IEEE Spectrum. La hoja de ruta de la industria (IRDS 2021) proyecta, para la etiqueta de «2.1 nm», una separación entre puertas de transistor de unos 45 nanómetros y entre pistas de metal de unos 20. El número pequeño solo dice «esta generación es más densa que la anterior»: N2 tiene alrededor de 15% más densidad que N3.\n\nPor eso los ingenieros proponen medir el progreso con otras cifras, como transistores por milímetro cuadrado. Lección útil fuera de los chips: cuando una cifra se vuelve marca, deja de ser una medida.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/TSMC_fabs_in_Hsinchu_01.jpg?width=900",
+     "alt": "Fábricas de TSMC en Hsinchu, Taiwán",
+     "pie": "Fábricas de TSMC en Hsinchu, Taiwán.",
+     "credito": "Wikimedia Commons"
+    },
+    "fuente": {
+     "nombre": "IEEE Spectrum: una mejor manera de medir el progreso en semiconductores",
+     "url": "https://spectrum.ieee.org/a-better-way-to-measure-progress-in-semiconductors"
+    },
+    "wiki": "Taiwan Semiconductor Manufacturing Company",
+    "claves": [
+     {
+      "nombre": "Fotolitografía",
+      "quien": "La técnica que dibuja los transistores con luz.",
+      "wiki": "Fotolitografía"
+     },
+     {
+      "nombre": "Industria de semiconductores",
+      "quien": "El sector que fija estos nombres comerciales.",
+      "wiki": "Industria de semiconductores"
+     }
+    ],
+    "profundizar": {
+     "titulo": "Focus Taiwan: TSMC confirma la producción en volumen de N2",
+     "url": "https://focustaiwan.tw/sci-tech/202512300026"
+    },
+    "repaso": {
+     "pregunta": "¿Mide algo 2 nm en un chip «de 2 nanómetros»?",
+     "respuesta": "No: es una etiqueta comercial; las separaciones reales rondan decenas de nanómetros."
+    },
+    "fecha": "2026-12-10"
+   },
+   {
     "claves": [
      {
       "nombre": "Tiempo Unix",
@@ -390,39 +430,50 @@
     },
     "titulo": "Desde abril, toda laptop nueva en Europa debe cargarse por USB-C",
     "wiki": "USB-C"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Tiempo universal coordinado",
-      "quien": "La hora de referencia mundial (UTC), basada en relojes atómicos.",
-      "wiki": "Tiempo universal coordinado"
-     },
-     {
-      "nombre": "Reloj atómico",
-      "quien": "Reloj que mide el tiempo por las oscilaciones de los átomos; el más preciso que existe.",
-      "wiki": "Reloj atómico"
-     }
-    ],
-    "dato": "Desde 1972 se han agregado de vez en cuando «segundos intercalares» para que la hora atómica no se separe de la rotación de la Tierra. En 2022, la Conferencia General de Pesas y Medidas decidió dejar de hacerlo a más tardar en 2035.",
-    "epoca": "2035",
-    "explicacion": "Los relojes atómicos son perfectamente regulares; la Tierra no: su giro varía un poco. La regla actual permite que la diferencia entre ambas horas llegue hasta casi 0.9 segundos; por eso, cada tanto, se añade un segundo. Para las computadoras, las redes y los mercados, ese segundo extra es un dolor de cabeza: puede hacer fallar sistemas que no lo esperan.\n\nLa solución votada no elimina la diferencia, la deja crecer: se ampliará el margen permitido para que la hora oficial pueda seguir sin saltos durante al menos un siglo. El 28.º encuentro de la Conferencia, previsto para 2026, debía recibir la propuesta del nuevo límite.",
-    "fecha": "2026-11-28",
-    "fuente": {
-     "nombre": "BIPM: Resolución 4 de la 27.ª CGPM (2022)",
-     "url": "https://www.bipm.org/en/-/resolution-cgpm-27-4"
-    },
-    "materia": "Ciencia y tecnología",
-    "pilar": "futuro",
-    "repaso": {
-     "pregunta": "¿Qué se decidió en 2022 sobre el segundo intercalar?",
-     "respuesta": "Dejar de añadirlo a más tardar en 2035, ampliando el margen entre la hora atómica y la rotación terrestre."
-    },
-    "titulo": "Los relojes del mundo dejarán de añadir segundos en 2035",
-    "wiki": "Segundo intercalar"
    }
   ],
   "Cine y fotografía": [
+   {
+    "materia": "Cine y fotografía",
+    "pilar": "cultura",
+    "epoca": "1927",
+    "titulo": "La primera película hablada casi no habla",
+    "dato": "*El cantante de jazz* (1927), considerada la primera película sonora con diálogo, dura unos 88 minutos y tiene apenas dos minutos de diálogo sincronizado, en buena parte improvisado.",
+    "explicacion": "Usaba el sistema Vitaphone: el sonido iba grabado en discos que se sincronizaban con el proyector. Warner Bros. lo pensó para las canciones de Al Jolson; cerca de una cuarta parte de la película tiene sonido sincronizado y el resto sigue siendo cine mudo con intertítulos. Las primeras palabras habladas llegan hacia el minuto 17: «Espera un minuto, espera un minuto, ¡todavía no han oído nada!».\n\nEsos dos minutos bastaron. El público oyó a un actor hablar con naturalidad y en tres años el cine mudo casi desapareció. A veces una innovación no necesita ser completa: basta con que el público pruebe lo que viene.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Jazz_Singer_1927_Poster.jpg?width=900",
+     "alt": "Cartel de El cantante de jazz, 1927",
+     "pie": "Cartel de The Jazz Singer (1927).",
+     "credito": "Wikimedia Commons"
+    },
+    "fuente": {
+     "nombre": "Britannica: The Jazz Singer",
+     "url": "https://www.britannica.com/topic/The-Jazz-Singer-film-1927"
+    },
+    "wiki": "The Jazz Singer (película de 1927)",
+    "claves": [
+     {
+      "nombre": "Cine sonoro",
+      "quien": "El cambio que la película aceleró.",
+      "wiki": "Cine sonoro"
+     },
+     {
+      "nombre": "Cine mudo",
+      "quien": "Lo que dominaba hasta 1927.",
+      "wiki": "Cine mudo"
+     },
+     {
+      "nombre": "Warner Bros.",
+      "quien": "El estudio que apostó por el Vitaphone.",
+      "wiki": "Warner Bros."
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Cuánto diálogo sincronizado tiene El cantante de jazz?",
+     "respuesta": "Unos dos minutos, de una película de unos 88."
+    },
+    "fecha": "2026-12-10"
+   },
    {
     "claves": [
      {
@@ -524,45 +575,49 @@
     },
     "titulo": "El primer hombre fotografiado se estaba lustrando las botas",
     "wiki": "Daguerrotipo"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Cinematógrafo",
-      "quien": "La cámara y proyector de los Lumière, patentado en 1895.",
-      "wiki": "Cinematógrafo"
-     },
-     {
-      "nombre": "La Ciotat",
-      "quien": "Pueblo costero de Provenza donde se filmó la llegada del tren.",
-      "wiki": "La Ciotat"
-     }
-    ],
-    "dato": "La leyenda dice que en 1896 el público salió corriendo al ver en pantalla un tren que llegaba a la estación. No hay pruebas de esa estampida: los historiadores la llaman «el mito fundador del cine».",
-    "epoca": "1896",
-    "explicacion": "El historiador alemán Martin Loiperdinger revisó en 2004 la prensa de la época y no encontró relatos de pánico. Las crónicas hablan de asombro, no de fuga. La película, *La llegada de un tren a la estación de La Ciotat*, ni siquiera estaba en la primera función pública de los Lumière, el 28 de diciembre de 1895 en el Gran Café de París; se sumó semanas después.\n\n¿Por qué sobrevive la leyenda? Porque cuenta algo que queremos creer: que la primera imagen en movimiento fue tan real que asustó. Mirada hoy, lo que sí impresiona es la composición: el tren entra en diagonal y crece hacia la cámara, una lección de perspectiva en 50 segundos.",
-    "fecha": "2026-11-15",
-    "fuente": {
-     "nombre": "TCM: Lumière's First Picture Shows 1895–1897",
-     "url": "https://www.tcm.com/articles/651203/lumieres-first-picture-shows-1895-1897"
-    },
-    "imagen": {
-     "alt": "Fotograma en blanco y negro de un tren llegando a un andén",
-     "credito": "Wikimedia Commons",
-     "pie": "Fotograma de La llegada de un tren a La Ciotat (1896), de los hermanos Lumière",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/L'Arrivée_d'un_train_en_gare_de_La_Ciotat.jpg?width=900"
-    },
-    "materia": "Cine y fotografía",
-    "pilar": "cultura",
-    "repaso": {
-     "pregunta": "¿Huyó el público al ver el tren de los Lumière?",
-     "respuesta": "No hay pruebas: la prensa de la época habla de asombro. El historiador Martin Loiperdinger lo llamó el mito fundador del cine."
-    },
-    "titulo": "Nadie huyó del tren de los Lumière",
-    "wiki": "Hermanos Lumière"
    }
   ],
   "Ciudades del mundo": [
+   {
+    "materia": "Ciudades del mundo",
+    "pilar": "mundo",
+    "epoca": "2022",
+    "titulo": "Por una sola estación de Tokio pasan 2.7 millones de personas al día",
+    "dato": "La estación de Shinjuku, en Tokio, tiene el récord Guinness como la más transitada del mundo: un promedio de 2,704,703 pasajeros al día en 2022. Antes de la pandemia eran unos 3.5 millones.",
+    "explicacion": "Shinjuku no es una sola estación sino un nudo: la comparten cinco operadores de trenes y metro, entre ellos JR East, Odakyu, Keio, Toei y Tokyo Metro. Por eso sus cifras se suman y superan a cualquier otra estación del planeta.\n\nPara compararlo: Jalisco tenía unos 8.3 millones de habitantes en el censo de 2020, así que por Shinjuku pasa cada día el equivalente a un tercio del estado. Una ciudad no se mide solo por sus edificios, sino por cómo mueve a su gente.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shinjuku-STA_East-entrance_2023.jpg?width=900",
+     "alt": "Entrada este de la estación de Shinjuku en 2023",
+     "pie": "La entrada este de la estación de Shinjuku.",
+     "credito": "Wikimedia Commons"
+    },
+    "fuente": {
+     "nombre": "Guinness World Records: estación más transitada",
+     "url": "https://www.guinnessworldrecords.com/world-records/Busiest-Station"
+    },
+    "profundizar": {
+     "titulo": "Nippon.com: las estaciones más transitadas de Japón",
+     "url": "https://www.nippon.com/en/articles/-/17339"
+    },
+    "wiki": "Estación de Shinjuku",
+    "claves": [
+     {
+      "nombre": "Shinjuku",
+      "quien": "El barrio de Tokio que creció alrededor de la estación.",
+      "wiki": "Shinjuku"
+     },
+     {
+      "nombre": "Metro de Tokio",
+      "quien": "Una de las redes que pasan por ahí.",
+      "wiki": "Metro de Tokio"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Cuántos pasajeros diarios registró Guinness en Shinjuku (2022)?",
+     "respuesta": "Un promedio de 2,704,703 al día."
+    },
+    "fecha": "2026-12-10"
+   },
    {
     "claves": [
      {
@@ -670,63 +725,10 @@
     },
     "titulo": "Seúl tiró una autopista para recuperar un río",
     "wiki": "Seúl"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Marqués de Pombal",
-      "quien": "Ministro de Portugal (1699–1782) que dirigió la reconstrucción de Lisboa.",
-      "wiki": "Sebastião José de Carvalho e Melo"
-     },
-     {
-      "nombre": "Lisboa",
-      "quien": "La capital de Portugal, cuyo centro reconstruido se conserva hoy.",
-      "wiki": "Lisboa"
-     }
-    ],
-    "dato": "Después del terremoto del 1 de noviembre de 1755, Lisboa reconstruyó su centro, la Baixa, con edificios que esconden un esqueleto de madera en forma de cruces dentro de la mampostería: la «gaiola pombalina», uno de los primeros sistemas antisísmicos de Europa.",
-    "epoca": "1755",
-    "explicacion": "El ministro Sebastião José de Carvalho e Melo, futuro marqués de Pombal, impuso el método. La idea: la piedra resiste el peso pero se rompe al sacudirse; la madera trabada en diagonales se flexiona y mantiene el edificio en pie mientras los muros se agrietan. Un palacio con el mismo principio en Filogaso, en Calabria, sobrevivió al terremoto de 1783 que destruyó el resto del pueblo.\n\nLa Baixa también se trazó en cuadrícula, con calles anchas y fachadas iguales, algo nuevo para una ciudad medieval. Fue una de las primeras veces que una catástrofe se convirtió en un proyecto de ingeniería y urbanismo pensado para la siguiente.",
-    "fecha": "2026-11-28",
-    "fuente": {
-     "nombre": "Wikipedia (inglés): Gaiola (construction)",
-     "url": "https://en.wikipedia.org/wiki/Gaiola_(construction)"
-    },
-    "imagen": {
-     "alt": "Grabado antiguo que muestra Lisboa en ruinas y en llamas, con barcos en el río sacudidos por olas",
-     "credito": "Wikimedia Commons",
-     "pie": "Grabado de la época del terremoto, el incendio y el tsunami de Lisboa en 1755.",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1755_Lisbon_earthquake.jpg?width=900"
-    },
-    "materia": "Ciudades del mundo",
-    "pilar": "mundo",
-    "repaso": {
-     "pregunta": "¿Qué es la «gaiola pombalina»?",
-     "respuesta": "Un esqueleto de madera en cruces dentro de los muros, usado para reconstruir Lisboa tras el terremoto de 1755 y resistir sismos."
-    },
-    "titulo": "Lisboa se reconstruyó con una jaula de madera dentro de cada muro",
-    "wiki": "Terremoto de Lisboa de 1755"
    }
   ],
   "Deporte y aire libre": [
    {
-    "materia": "Deporte y aire libre",
-    "pilar": "cuerpo",
-    "epoca": "2030",
-    "titulo": "Los Juegos de Invierno de 2030 tendrán hockey en una ciudad sin pistas de esquí",
-    "dato": "Los Alpes Franceses 2030 se diseñaron para usar sedes que ya existen. En junio de 2026, el COI aprobó mover el hockey, el patinaje artístico, el short track y el curling de Niza a Lyon, y el patinaje de velocidad iría al Thialf de Heerenveen, en Países Bajos.",
-    "explicacion": "Construir estadios para dos semanas dejó «elefantes blancos» en varias sedes. El COI ahora premia proyectos que reutilizan instalaciones, aunque estén lejos de la montaña o incluso en otro país.\n\nSi se cierra el acuerdo con Heerenveen, serían los primeros Juegos de Invierno con pruebas en varios países. Francia fue elegida el 24 de julio de 2024, con condiciones de garantía del Estado.",
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Thialf_ice_stadium,_Heerenveen,_June_2019_22.jpg?width=900",
-     "alt": "Estadio de patinaje Thialf en Heerenveen",
-     "pie": "El Thialf de Heerenveen, posible sede del patinaje de velocidad en 2030.",
-     "credito": "Wikimedia Commons"
-    },
-    "fuente": {
-     "nombre": "NBC Sports: los Alpes Franceses 2030 mueven sedes a Lyon",
-     "url": "https://www.nbcsports.com/olympics/news/french-alps-2030-winter-olympics-lyon-nice"
-    },
-    "wiki": "Juegos Olímpicos de Alpes Franceses 2030",
     "claves": [
      {
       "nombre": "Comité Olímpico Internacional",
@@ -744,6 +746,22 @@
       "wiki": "Heerenveen"
      }
     ],
+    "dato": "Los Alpes Franceses 2030 se diseñaron para usar sedes que ya existen. En junio de 2026, el COI aprobó mover el hockey, el patinaje artístico, el short track y el curling de Niza a Lyon, y el patinaje de velocidad iría al Thialf de Heerenveen, en Países Bajos.",
+    "epoca": "2030",
+    "explicacion": "Construir estadios para dos semanas dejó «elefantes blancos» en varias sedes. El COI ahora premia proyectos que reutilizan instalaciones, aunque estén lejos de la montaña o incluso en otro país.\n\nSi se cierra el acuerdo con Heerenveen, serían los primeros Juegos de Invierno con pruebas en varios países. Francia fue elegida el 24 de julio de 2024, con condiciones de garantía del Estado.",
+    "fecha": "2026-12-09",
+    "fuente": {
+     "nombre": "NBC Sports: los Alpes Franceses 2030 mueven sedes a Lyon",
+     "url": "https://www.nbcsports.com/olympics/news/french-alps-2030-winter-olympics-lyon-nice"
+    },
+    "imagen": {
+     "alt": "Estadio de patinaje Thialf en Heerenveen",
+     "credito": "Wikimedia Commons",
+     "pie": "El Thialf de Heerenveen, posible sede del patinaje de velocidad en 2030.",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Thialf_ice_stadium,_Heerenveen,_June_2019_22.jpg?width=900"
+    },
+    "materia": "Deporte y aire libre",
+    "pilar": "cuerpo",
     "profundizar": {
      "titulo": "Olympics.com: el COI elige a los Alpes Franceses 2030",
      "url": "https://olympics.com/ioc/news/ioc-elects-french-alps-2030-as-olympic-and-paralympic-winter-games-host"
@@ -752,7 +770,8 @@
      "pregunta": "¿A qué ciudad se movieron el hockey y el patinaje artístico de los Juegos de 2030?",
      "respuesta": "A Lyon, desde Niza."
     },
-    "fecha": "2026-12-09"
+    "titulo": "Los Juegos de Invierno de 2030 tendrán hockey en una ciudad sin pistas de esquí",
+    "wiki": "Juegos Olímpicos de Alpes Franceses 2030"
    },
    {
     "claves": [
@@ -1396,6 +1415,51 @@
   ],
   "Etiqueta y protocolo": [
    {
+    "materia": "Etiqueta y protocolo",
+    "pilar": "gusto",
+    "epoca": "2026",
+    "titulo": "Hoy, los premios Nobel ensayan sus reverencias, y el rey no va al ensayo",
+    "dato": "Cada 10 de diciembre, aniversario de la muerte de Alfred Nobel, el rey de Suecia entrega los premios en la Sala de Conciertos de Estocolmo. Esa misma mañana, los laureados ensayan cómo recibir la medalla y hacer la reverencia, sin el rey.",
+    "explicacion": "El código de vestimenta es el más formal que existe: frac con corbata blanca para los hombres y traje de noche para las mujeres; el traje nacional también se acepta. Para 2026 se esperan unos 1,560 invitados en la ceremonia, que empieza a las 16:00. Después viene el banquete en el Salón Azul del Ayuntamiento, para unas 1,250 personas en 2026.\n\nEl detalle: el Salón Azul no es azul. El arquitecto Ragnar Östberg pensaba pintarlo, pero al ver el ladrillo rojo cambió de idea, y el nombre se quedó. Y el de la Paz no se entrega en Estocolmo sino en Oslo, porque cuando murió Nobel, Suecia y Noruega estaban unidas.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Blå_hallen-Stockholm.jpg?width=900",
+     "alt": "Salón Azul del Ayuntamiento de Estocolmo",
+     "pie": "El Salón Azul de Estocolmo: de ladrillo rojo, sin una gota de pintura azul.",
+     "credito": "Wikimedia Commons"
+    },
+    "fuente": {
+     "nombre": "NobelPrize.org: código de vestimenta",
+     "url": "https://www.nobelprize.org/ceremonies/dresscode/index.html"
+    },
+    "wiki": "Premio Nobel",
+    "claves": [
+     {
+      "nombre": "Ayuntamiento de Estocolmo",
+      "quien": "Donde está el Salón Azul del banquete.",
+      "wiki": "Ayuntamiento de Estocolmo"
+     },
+     {
+      "nombre": "Carlos XVI Gustavo de Suecia",
+      "quien": "El rey que entrega las medallas.",
+      "wiki": "Carlos XVI Gustavo de Suecia"
+     },
+     {
+      "nombre": "Fundación Nobel",
+      "quien": "La que organiza ceremonia y banquete.",
+      "wiki": "Fundación Nobel"
+     }
+    ],
+    "profundizar": {
+     "titulo": "Konserthuset: la ceremonia de entrega del Nobel",
+     "url": "https://konserthuset.se/en/about-us/our-operation/a-venue-for-award-ceremonies/the-nobel-prize-award-ceremony"
+    },
+    "repaso": {
+     "pregunta": "¿De qué color es el Salón Azul donde se celebra el banquete Nobel?",
+     "respuesta": "Rojo ladrillo: el arquitecto decidió no pintarlo, pero el nombre se quedó."
+    },
+    "fecha": "2026-12-10"
+   },
+   {
     "claves": [
      {
       "nombre": "Victoria del Reino Unido",
@@ -1496,63 +1560,10 @@
     },
     "titulo": "La tarjeta de Navidad de 1843 escandalizó por un niño bebiendo vino",
     "wiki": "Tarjeta navideña"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Norbert Elias",
-      "quien": "Sociólogo alemán (1897–1990), autor de «El proceso de la civilización».",
-      "wiki": "Norbert Elias"
-     },
-     {
-      "nombre": "Renacimiento",
-      "quien": "La época en que Erasmo escribió, cuando los manuales de conducta se multiplicaron gracias a la imprenta.",
-      "wiki": "Renacimiento"
-     }
-    ],
-    "dato": "En 1530, el humanista Erasmo de Róterdam publicó «De la urbanidad en las maneras de los niños», un librito escrito para Enrique de Borgoña, de once años. Se tradujo a muchos idiomas y se reimprimió tanto que una tipografía francesa acabó llamándose «civilité».",
-    "epoca": "1530",
-    "explicacion": "Erasmo era el intelectual más famoso de Europa, y aun así dedicó un tratado a cómo comportarse en la mesa, cómo vestirse o cómo mirar a los demás. Su idea era moderna: los modales no son un lujo de la nobleza, sino algo que se aprende y que expresa respeto por los otros.\n\nCuatro siglos después, el sociólogo Norbert Elias usó este libro como pieza clave de *El proceso de la civilización*. Mostró cómo lo que hoy nos parece «natural», como no comer con las manos del plato común, fue una conquista lenta, escrita en manuales como este.",
-    "fecha": "2026-11-28",
-    "fuente": {
-     "nombre": "Wikipedia (inglés): On Civility in Children",
-     "url": "https://en.wikipedia.org/wiki/On_Civility_in_Children"
-    },
-    "imagen": {
-     "alt": "Retrato de perfil de Erasmo de Róterdam escribiendo, con gorro negro",
-     "credito": "Wikimedia Commons",
-     "pie": "Erasmo de Róterdam, retratado por Hans Holbein el Joven (Louvre).",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hans_Holbein_d._J._-_Erasmus_-_Louvre.jpg?width=900"
-    },
-    "materia": "Etiqueta y protocolo",
-    "pilar": "gusto",
-    "repaso": {
-     "pregunta": "¿Para quién escribió Erasmo su manual de urbanidad de 1530?",
-     "respuesta": "Para Enrique de Borgoña, un niño de once años; el libro se tradujo a muchos idiomas."
-    },
-    "titulo": "Uno de los primeros éxitos editoriales de buenos modales lo escribió Erasmo para un niño",
-    "wiki": "Erasmo de Róterdam"
    }
   ],
   "Filosofía para vivir": [
    {
-    "materia": "Filosofía para vivir",
-    "pilar": "mente",
-    "epoca": "c. 524",
-    "titulo": "El libro más leído de la Edad Media se escribió esperando la ejecución",
-    "dato": "Boecio, que había sido el hombre más poderoso de la corte de Teodorico, escribió «La consolación de la filosofía» en prisión, acusado de traición y esperando su muerte. Se tradujo a casi todas las lenguas medievales.",
-    "explicacion": "En el libro, la Filosofía se le aparece como una mujer y le enseña que la [[Fortuna|En la tradición clásica, la diosa de la suerte; su rueda sube y baja a los hombres sin aviso.]] es una rueda: lo que te dio poder te lo puede quitar. La felicidad verdadera es lo que nadie puede arrebatar.\n\nAlfredo el Grande lo tradujo al inglés antiguo y Chaucer al inglés medio. Durante mil años fue el manual de quien lo perdía todo. Boecio fue ejecutado hacia 524–526.",
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Boethius_initial_consolation_philosophy.jpg?width=900",
-     "alt": "Inicial miniada con Boecio en prisión y la Filosofía",
-     "pie": "Boecio y la Filosofía en un manuscrito medieval.",
-     "credito": "Wikimedia Commons"
-    },
-    "fuente": {
-     "nombre": "Stanford Encyclopedia of Philosophy: Boethius",
-     "url": "https://plato.stanford.edu/entries/boethius/"
-    },
-    "wiki": "Consolación de la filosofía",
     "claves": [
      {
       "nombre": "Boecio",
@@ -1570,11 +1581,28 @@
       "wiki": "Geoffrey Chaucer"
      }
     ],
+    "dato": "Boecio, que había sido el hombre más poderoso de la corte de Teodorico, escribió «La consolación de la filosofía» en prisión, acusado de traición y esperando su muerte. Se tradujo a casi todas las lenguas medievales.",
+    "epoca": "c. 524",
+    "explicacion": "En el libro, la Filosofía se le aparece como una mujer y le enseña que la [[Fortuna|En la tradición clásica, la diosa de la suerte; su rueda sube y baja a los hombres sin aviso.]] es una rueda: lo que te dio poder te lo puede quitar. La felicidad verdadera es lo que nadie puede arrebatar.\n\nAlfredo el Grande lo tradujo al inglés antiguo y Chaucer al inglés medio. Durante mil años fue el manual de quien lo perdía todo. Boecio fue ejecutado hacia 524–526.",
+    "fecha": "2026-12-09",
+    "fuente": {
+     "nombre": "Stanford Encyclopedia of Philosophy: Boethius",
+     "url": "https://plato.stanford.edu/entries/boethius/"
+    },
+    "imagen": {
+     "alt": "Inicial miniada con Boecio en prisión y la Filosofía",
+     "credito": "Wikimedia Commons",
+     "pie": "Boecio y la Filosofía en un manuscrito medieval.",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Boethius_initial_consolation_philosophy.jpg?width=900"
+    },
+    "materia": "Filosofía para vivir",
+    "pilar": "mente",
     "repaso": {
      "pregunta": "¿En qué circunstancias escribió Boecio «La consolación de la filosofía»?",
      "respuesta": "En prisión, acusado de traición, esperando su ejecución (c. 524)."
     },
-    "fecha": "2026-12-09"
+    "titulo": "El libro más leído de la Edad Media se escribió esperando la ejecución",
+    "wiki": "Consolación de la filosofía"
    },
    {
     "claves": [
@@ -1827,23 +1855,6 @@
   ],
   "Historia y geopolítica": [
    {
-    "materia": "Historia y geopolítica",
-    "pilar": "mundo",
-    "epoca": "1557",
-    "titulo": "Ningún bizantino supo que era bizantino",
-    "dato": "Los habitantes del «Imperio bizantino» se llamaban a sí mismos romanos (rhomaioi) y a su Estado, Imperio de los romanos. El término «bizantino» lo introdujo el humanista alemán Hieronymus Wolf en 1557, más de un siglo después de la caída de Constantinopla.",
-    "explicacion": "Para ellos no había ruptura: eran el Imperio romano que siguió vivo en Oriente tras el 476. El nombre viene de Bizancio, la ciudad griega sobre la que se fundó Constantinopla.\n\nLa etiqueta se popularizó en los siglos XVII y XVIII, con autores como Montesquieu, y llevaba un juicio: separar a la «Roma verdadera» de un Oriente griego visto como decadente. Los nombres que usamos para el pasado también son argumentos.",
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Justinian555AD.png?width=900",
-     "alt": "Mapa del Imperio romano de Oriente hacia el año 555",
-     "pie": "El Imperio romano de Oriente hacia 555, bajo Justiniano.",
-     "credito": "Wikimedia Commons"
-    },
-    "fuente": {
-     "nombre": "Britannica: ¿cómo obtuvo su nombre el Imperio bizantino?",
-     "url": "https://www.britannica.com/question/How-did-the-Byzantine-Empire-get-its-name"
-    },
-    "wiki": "Imperio bizantino",
     "claves": [
      {
       "nombre": "Constantinopla",
@@ -1861,11 +1872,28 @@
       "wiki": "Justiniano I"
      }
     ],
+    "dato": "Los habitantes del «Imperio bizantino» se llamaban a sí mismos romanos (rhomaioi) y a su Estado, Imperio de los romanos. El término «bizantino» lo introdujo el humanista alemán Hieronymus Wolf en 1557, más de un siglo después de la caída de Constantinopla.",
+    "epoca": "1557",
+    "explicacion": "Para ellos no había ruptura: eran el Imperio romano que siguió vivo en Oriente tras el 476. El nombre viene de Bizancio, la ciudad griega sobre la que se fundó Constantinopla.\n\nLa etiqueta se popularizó en los siglos XVII y XVIII, con autores como Montesquieu, y llevaba un juicio: separar a la «Roma verdadera» de un Oriente griego visto como decadente. Los nombres que usamos para el pasado también son argumentos.",
+    "fecha": "2026-12-09",
+    "fuente": {
+     "nombre": "Britannica: ¿cómo obtuvo su nombre el Imperio bizantino?",
+     "url": "https://www.britannica.com/question/How-did-the-Byzantine-Empire-get-its-name"
+    },
+    "imagen": {
+     "alt": "Mapa del Imperio romano de Oriente hacia el año 555",
+     "credito": "Wikimedia Commons",
+     "pie": "El Imperio romano de Oriente hacia 555, bajo Justiniano.",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Justinian555AD.png?width=900"
+    },
+    "materia": "Historia y geopolítica",
+    "pilar": "mundo",
     "repaso": {
      "pregunta": "¿Cómo se llamaban a sí mismos los «bizantinos»?",
      "respuesta": "Romanos (rhomaioi)."
     },
-    "fecha": "2026-12-09"
+    "titulo": "Ningún bizantino supo que era bizantino",
+    "wiki": "Imperio bizantino"
    },
    {
     "claves": [
@@ -1975,17 +2003,6 @@
   ],
   "IA y el futuro": [
    {
-    "materia": "IA y el futuro",
-    "pilar": "futuro",
-    "epoca": "1952",
-    "titulo": "La primera máquina que entendía voces solo entendía la de su inventor",
-    "dato": "En 1952, los Laboratorios Bell presentaron «Audrey», que reconocía los dígitos del 0 al 9 dichos en voz alta, con 90% de precisión. Pero solo si hablaba su inventor.",
-    "explicacion": "Audrey ocupaba un rack de circuitos y comparaba la forma de las ondas de la voz con patrones guardados. Con otra persona, la precisión caía mucho: cada voz suena distinta.\n\nEse problema, entender a cualquiera, tardó medio siglo en resolverse y se logró con aprendizaje automático y enormes cantidades de voces grabadas. Hoy un asistente te entiende porque aprendió de millones de personas, no de una.",
-    "fuente": {
-     "nombre": "Computer History Museum: Audrey, la máquina que escuchaba",
-     "url": "https://computerhistory.org/blog/audrey/"
-    },
-    "wiki": "Reconocimiento del habla",
     "claves": [
      {
       "nombre": "Laboratorios Bell",
@@ -1998,11 +2015,22 @@
       "wiki": "Aprendizaje automático"
      }
     ],
+    "dato": "En 1952, los Laboratorios Bell presentaron «Audrey», que reconocía los dígitos del 0 al 9 dichos en voz alta, con 90% de precisión. Pero solo si hablaba su inventor.",
+    "epoca": "1952",
+    "explicacion": "Audrey ocupaba un rack de circuitos y comparaba la forma de las ondas de la voz con patrones guardados. Con otra persona, la precisión caía mucho: cada voz suena distinta.\n\nEse problema, entender a cualquiera, tardó medio siglo en resolverse y se logró con aprendizaje automático y enormes cantidades de voces grabadas. Hoy un asistente te entiende porque aprendió de millones de personas, no de una.",
+    "fecha": "2026-12-09",
+    "fuente": {
+     "nombre": "Computer History Museum: Audrey, la máquina que escuchaba",
+     "url": "https://computerhistory.org/blog/audrey/"
+    },
+    "materia": "IA y el futuro",
+    "pilar": "futuro",
     "repaso": {
      "pregunta": "¿Qué reconocía «Audrey» (1952) y cuál era su límite?",
      "respuesta": "Los dígitos del 0 al 9; solo funcionaba bien con la voz de su inventor."
     },
-    "fecha": "2026-12-09"
+    "titulo": "La primera máquina que entendía voces solo entendía la de su inventor",
+    "wiki": "Reconocimiento del habla"
    },
    {
     "claves": [
@@ -2103,6 +2131,42 @@
   ],
   "Inversión y finanzas personales": [
    {
+    "materia": "Inversión y finanzas personales",
+    "pilar": "patrimonio",
+    "epoca": "1990",
+    "titulo": "El primer ETF no nació en Wall Street, sino en Toronto",
+    "dato": "El primer fondo cotizado del mundo fue TIPs (Toronto 35 Index Participation Units), que empezó a cotizar en la Bolsa de Toronto el 9 de marzo de 1990. El famoso SPY, sobre el S&P 500, llegó casi tres años después, en enero de 1993.",
+    "explicacion": "Un [[ETF|Fondo cotizado: canasta de valores que se compra y vende en bolsa como si fuera una sola acción.]] junta dos ideas: la canasta diversificada de un fondo y la facilidad de comprar y vender en bolsa a cualquier hora del mercado. TIPs replicaba las 35 empresas más grandes de Toronto con costos muy bajos.\n\nCanadá probó el modelo y Estados Unidos lo escaló. Es un patrón común en finanzas: un mercado pequeño sirve de laboratorio y uno grande se queda con el nombre. Esto es historia de un producto, no una recomendación de compra.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Toronto_Stock_Exchange.jpg?width=900",
+     "alt": "Bolsa de Toronto",
+     "pie": "La Bolsa de Toronto, donde nació el primer ETF.",
+     "credito": "Wikimedia Commons"
+    },
+    "fuente": {
+     "nombre": "etf.com: TIPs de Canadá, el primer ETF del mundo, cumple 35 años",
+     "url": "https://www.etf.com/sections/news/canadas-tips-worlds-first-etf-celebrates-35th-year"
+    },
+    "wiki": "Fondo cotizado",
+    "claves": [
+     {
+      "nombre": "Bolsa de Toronto",
+      "quien": "El mercado donde empezó TIPs.",
+      "wiki": "Bolsa de Toronto"
+     },
+     {
+      "nombre": "Fondo de inversión",
+      "quien": "El antecesor: una canasta que no cotizaba en bolsa.",
+      "wiki": "Fondo de inversión"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Dónde y cuándo nació el primer ETF?",
+     "respuesta": "En la Bolsa de Toronto, el 9 de marzo de 1990 (TIPs)."
+    },
+    "fecha": "2026-12-10"
+   },
+   {
     "claves": [
      {
       "nombre": "Riesgo de tipo de interés",
@@ -2197,45 +2261,45 @@
     },
     "titulo": "Desde octubre de 2027, una acción en Europa se pagará en un día",
     "wiki": "Autoridad Europea de Valores y Mercados"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Charles Henry Dow",
-      "quien": "Periodista que creó el índice y fundó el Wall Street Journal.",
-      "wiki": "Charles Henry Dow"
-     },
-     {
-      "nombre": "General Electric",
-      "quien": "La empresa que más tiempo resistió de las originales del Dow.",
-      "wiki": "General Electric"
-     }
-    ],
-    "dato": "El índice Dow Jones empezó en 1896 con 12 empresas. General Electric fue la última de ellas en salir: la sacaron en junio de 2018.",
-    "epoca": "2018",
-    "explicacion": "Charles Dow creó el promedio para resumir en un número cómo iba la industria de Estados Unidos. En 1896 eran empresas de algodón, azúcar, tabaco, cuero y gas. Casi todas desaparecieron, se fusionaron o dejaron de importar. GE, fundada por el entorno de Edison, fue la que más aguantó (con matices: entró y salió en los primeros años y estaba de forma continua desde 1907). La reemplazó la farmacéutica Walgreens Boots Alliance.\n\nLa lección para entender el dinero: un [[índice bursátil|Número que resume el precio de un grupo de acciones para medir cómo va un mercado.]] sobrevive porque cambia de miembros. Las empresas, incluso las gigantes, no son eternas. Es una explicación de historia, no una recomendación de compra o venta.",
-    "fecha": "2026-11-24",
-    "fuente": {
-     "nombre": "NPR: Dow Jones Drops GE, A Member Of The Original Industrial Average In 1896 (2018)",
-     "url": "https://www.npr.org/2018/06/19/621659846/dow-jones-drops-ge-a-member-of-the-original-industrial-average-in-1896"
-    },
-    "imagen": {
-     "alt": "Retrato antiguo de Charles Henry Dow con barba",
-     "credito": "Wikimedia Commons",
-     "pie": "Charles Henry Dow, cofundador de Dow Jones & Company y del Wall Street Journal.",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles_Henry_Dow.jpg?width=900"
-    },
-    "materia": "Inversión y finanzas personales",
-    "pilar": "patrimonio",
-    "repaso": {
-     "pregunta": "¿Cuál fue la última empresa original del Dow Jones en salir del índice y cuándo?",
-     "respuesta": "General Electric, en junio de 2018; la reemplazó Walgreens Boots Alliance."
-    },
-    "titulo": "De las 12 empresas originales del Dow Jones, la última salió en 2018",
-    "wiki": "Promedio Industrial Dow Jones"
    }
   ],
   "Liderazgo e influencia": [
+   {
+    "materia": "Liderazgo e influencia",
+    "pilar": "caracter",
+    "epoca": "1970",
+    "titulo": "El «liderazgo de servicio» salió de una novela de Hermann Hesse",
+    "dato": "Robert K. Greenleaf, un ejecutivo de AT&T, acuñó la idea de *servant leadership* en su ensayo de 1970 «The Servant as Leader». La inspiración fue Leo, un criado de la novela *Viaje al Oriente*, de Hermann Hesse.",
+    "explicacion": "En la novela, Leo hace las tareas humildes de una expedición: carga, canta, anima. Cuando desaparece, el grupo se deshace. Al final se descubre que Leo era el jefe de la orden que organizaba el viaje. Greenleaf lo resumió: era siervo primero, y por eso líder.\n\nSu tesis: la autoridad que dura no nace del puesto, sino de servir a quienes guías. Hoy la idea se enseña en escuelas de negocios, aunque la evidencia sobre sus efectos varía según la empresa y cómo se mida.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hermann_Hesse_1927_Photo_Gret_Widmann.jpg?width=900",
+     "alt": "Hermann Hesse en 1927",
+     "pie": "Hermann Hesse en 1927, cinco años antes de publicar Viaje al Oriente.",
+     "credito": "Wikimedia Commons"
+    },
+    "fuente": {
+     "nombre": "Gonzaga University: Robert Greenleaf y el liderazgo de servicio",
+     "url": "https://www.gonzaga.edu/news-events/stories/robert-greenleaf-servant-leadership"
+    },
+    "wiki": "Viaje al Oriente",
+    "claves": [
+     {
+      "nombre": "Hermann Hesse",
+      "quien": "Novelista alemán, Nobel de Literatura 1946.",
+      "wiki": "Hermann Hesse"
+     },
+     {
+      "nombre": "Liderazgo",
+      "quien": "El concepto general que Greenleaf quiso redefinir.",
+      "wiki": "Liderazgo"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Qué personaje inspiró a Greenleaf la idea del liderazgo de servicio?",
+     "respuesta": "Leo, el criado de Viaje al Oriente de Hermann Hesse, que resultó ser el jefe de la orden."
+    },
+    "fecha": "2026-12-10"
+   },
    {
     "claves": [
      {
@@ -2331,63 +2395,10 @@
     },
     "titulo": "En el Ritz-Carlton, hasta quien lava platos puede gastar 2,000 dólares",
     "wiki": "Ritz-Carlton"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Chesley Sullenberger",
-      "quien": "El capitán del vuelo 1549, piloto con décadas de experiencia.",
-      "wiki": "Chesley Sullenberger"
-     },
-     {
-      "nombre": "Airbus A320",
-      "quien": "El modelo de avión, uno de los más usados del mundo para vuelos cortos.",
-      "wiki": "Airbus A320"
-     }
-    ],
-    "dato": "El 15 de enero de 2009, un Airbus A320 de US Airways perdió casi todo el empuje de sus dos motores al chocar con aves y acuatizó en el río Hudson. Sobrevivieron los 155 a bordo, y la autoridad investigadora no lo atribuyó solo al piloto.",
-    "epoca": "2009",
-    "explicacion": "El capitán Chesley «Sully» Sullenberger se volvió héroe nacional. Pero la Junta Nacional de Seguridad del Transporte (NTSB) señaló entre los factores de supervivencia «la toma de decisiones de los tripulantes y su gestión de los recursos de la cabina»: copiloto y sobrecargos trabajaron como equipo, con listas de procedimiento y roles claros. Iban 150 pasajeros, entre ellos un bebé en brazos, y 5 tripulantes.\n\nEs una lección de liderazgo: en una crisis, el líder no lo hace todo. Decide lo esencial y confía en un equipo entrenado para ejecutar. El mismo informe pidió mejorar el diseño de las listas de emergencia, porque estaban pensadas para fallas a gran altura.",
-    "fecha": "2026-11-28",
-    "fuente": {
-     "nombre": "NTSB: Loss of Thrust in Both Engines… Ditching on the Hudson River",
-     "url": "https://www.ntsb.gov/investigations/Pages/DCA09MA026.aspx"
-    },
-    "imagen": {
-     "alt": "Un avión flotando en el río Hudson con pasajeros de pie sobre las alas y lanchas alrededor",
-     "credito": "Wikimedia Commons",
-     "pie": "El vuelo 1549 en el Hudson, con los pasajeros sobre las alas.",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/US_Airways_Flight_1549_(N106US)_after_crashing_into_the_Hudson_River_(crop_2).jpg?width=900"
-    },
-    "materia": "Liderazgo e influencia",
-    "pilar": "caracter",
-    "repaso": {
-     "pregunta": "¿A qué atribuyó la NTSB, además del piloto, la supervivencia del vuelo 1549?",
-     "respuesta": "A las decisiones de toda la tripulación y su gestión de los recursos de la cabina (trabajo en equipo)."
-    },
-    "titulo": "El «milagro del Hudson» fue también un trabajo de equipo",
-    "wiki": "Vuelo 1549 de US Airways"
    }
   ],
   "Literatura y mitología": [
    {
-    "materia": "Literatura y mitología",
-    "pilar": "cultura",
-    "epoca": "1851",
-    "titulo": "«Moby Dick» vendió 3,215 ejemplares en vida de Melville",
-    "dato": "En Estados Unidos se vendieron 3,215 copias de «Moby Dick» mientras Melville vivió, y el libro le dejó unos 1,259 dólares. Murió en 1891 con la novela agotada y casi olvidado.",
-    "explicacion": "La crítica de 1851 no supo qué hacer con un libro que mezclaba aventura, tratado sobre ballenas y filosofía. Melville terminó trabajando como inspector de aduanas en Nueva York.\n\nEl rescate empezó en 1919, en el centenario de su nacimiento, y se consolidó en los años veinte. Hoy es «la gran novela americana». El éxito de una obra a veces depende de que llegue su público, no de su calidad.",
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Moby-Dick_FE_title_page.jpg?width=900",
-     "alt": "Portada de la primera edición estadounidense de Moby-Dick",
-     "pie": "Portada de la primera edición estadounidense (1851).",
-     "credito": "Wikimedia Commons"
-    },
-    "fuente": {
-     "nombre": "U.S. Copyright Office, Copyright Lore (oct. 2014)",
-     "url": "https://www.copyright.gov/history/lore/pdfs/201410%20CLore_October2014.pdf"
-    },
-    "wiki": "Moby Dick",
     "claves": [
      {
       "nombre": "Herman Melville",
@@ -2400,11 +2411,28 @@
       "wiki": "Capitán Ahab"
      }
     ],
+    "dato": "En Estados Unidos se vendieron 3,215 copias de «Moby Dick» mientras Melville vivió, y el libro le dejó unos 1,259 dólares. Murió en 1891 con la novela agotada y casi olvidado.",
+    "epoca": "1851",
+    "explicacion": "La crítica de 1851 no supo qué hacer con un libro que mezclaba aventura, tratado sobre ballenas y filosofía. Melville terminó trabajando como inspector de aduanas en Nueva York.\n\nEl rescate empezó en 1919, en el centenario de su nacimiento, y se consolidó en los años veinte. Hoy es «la gran novela americana». El éxito de una obra a veces depende de que llegue su público, no de su calidad.",
+    "fecha": "2026-12-09",
+    "fuente": {
+     "nombre": "U.S. Copyright Office, Copyright Lore (oct. 2014)",
+     "url": "https://www.copyright.gov/history/lore/pdfs/201410%20CLore_October2014.pdf"
+    },
+    "imagen": {
+     "alt": "Portada de la primera edición estadounidense de Moby-Dick",
+     "credito": "Wikimedia Commons",
+     "pie": "Portada de la primera edición estadounidense (1851).",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Moby-Dick_FE_title_page.jpg?width=900"
+    },
+    "materia": "Literatura y mitología",
+    "pilar": "cultura",
     "repaso": {
      "pregunta": "¿Cuántos ejemplares de «Moby Dick» se vendieron en EE. UU. en vida de Melville?",
      "respuesta": "3,215."
     },
-    "fecha": "2026-12-09"
+    "titulo": "«Moby Dick» vendió 3,215 ejemplares en vida de Melville",
+    "wiki": "Moby Dick"
    },
    {
     "claves": [
@@ -2909,17 +2937,6 @@
   ],
   "Oficios del lujo y estilo": [
    {
-    "materia": "Oficios del lujo y estilo",
-    "pilar": "gusto",
-    "epoca": "2026",
-    "titulo": "Desde julio, las grandes marcas no pueden destruir ropa sin vender en Europa",
-    "dato": "Desde el 19 de julio de 2026, la Unión Europea prohíbe a las grandes empresas destruir ropa y calzado que no vendieron. Las medianas tendrán la misma obligación desde 2030; las pequeñas están exentas.",
-    "explicacion": "Durante años, varias casas de moda y de lujo destruyeron excedentes para que no acabaran rebajados y no abarataran la marca. La regla busca empujar a producir con más precisión y a reutilizar en vez de quemar.\n\nHay excepciones: productos inseguros, dañados o falsificados. El reto para el lujo ahora es encontrar salidas discretas, como el reciclaje, la reparación o la venta privada, sin perder exclusividad.",
-    "fuente": {
-     "nombre": "Comisión Europea: entra en aplicación la prohibición de destruir ropa y calzado sin vender",
-     "url": "https://environment.ec.europa.eu/news/ban-destruction-unsold-clothes-and-shoes-enters-application-2026-07-17_en"
-    },
-    "wiki": "Economía circular",
     "claves": [
      {
       "nombre": "Economía circular",
@@ -2932,11 +2949,22 @@
       "wiki": "Unión Europea"
      }
     ],
+    "dato": "Desde el 19 de julio de 2026, la Unión Europea prohíbe a las grandes empresas destruir ropa y calzado que no vendieron. Las medianas tendrán la misma obligación desde 2030; las pequeñas están exentas.",
+    "epoca": "2026",
+    "explicacion": "Durante años, varias casas de moda y de lujo destruyeron excedentes para que no acabaran rebajados y no abarataran la marca. La regla busca empujar a producir con más precisión y a reutilizar en vez de quemar.\n\nHay excepciones: productos inseguros, dañados o falsificados. El reto para el lujo ahora es encontrar salidas discretas, como el reciclaje, la reparación o la venta privada, sin perder exclusividad.",
+    "fecha": "2026-12-09",
+    "fuente": {
+     "nombre": "Comisión Europea: entra en aplicación la prohibición de destruir ropa y calzado sin vender",
+     "url": "https://environment.ec.europa.eu/news/ban-destruction-unsold-clothes-and-shoes-enters-application-2026-07-17_en"
+    },
+    "materia": "Oficios del lujo y estilo",
+    "pilar": "gusto",
     "repaso": {
      "pregunta": "¿Desde cuándo prohíbe la UE a las grandes empresas destruir ropa sin vender?",
      "respuesta": "Desde el 19 de julio de 2026."
     },
-    "fecha": "2026-12-09"
+    "titulo": "Desde julio, las grandes marcas no pueden destruir ropa sin vender en Europa",
+    "wiki": "Economía circular"
    },
    {
     "claves": [
@@ -3035,17 +3063,6 @@
   ],
   "Productos digitales escalables": [
    {
-    "materia": "Productos digitales escalables",
-    "pilar": "patrimonio",
-    "epoca": "2008",
-    "titulo": "Ocho personas pagaron 999.99 dólares por una app que no hacía nada",
-    "dato": "El 5 de agosto de 2008, Armin Heinrich subió a la App Store «I Am Rich»: solo mostraba una gema roja brillante. Costaba 999.99 dólares, el máximo permitido. La compraron 8 personas antes de que Apple la retirara en menos de 24 horas.",
-    "explicacion": "Es un caso extremo de [[bien de Veblen|Bien cuya demanda sube con el precio porque el precio mismo es lo que se presume.]]: lo que se compraba era poder decir que se pagó. Heinrich recibió unos 5,600 dólares tras la comisión de Apple.\n\nLa lección para productos digitales: el precio también comunica. Pero sin valor real detrás, la plataforma o el cliente terminan cerrando la puerta.",
-    "fuente": {
-     "nombre": "MacRumors: 8 personas compraron I Am Rich",
-     "url": "https://www.macrumors.com/2008/08/07/8-people-bought-999-99-i-am-rich-app/"
-    },
-    "wiki": "App Store (iOS)",
     "claves": [
      {
       "nombre": "App Store",
@@ -3058,11 +3075,22 @@
       "wiki": "Bien de Veblen"
      }
     ],
+    "dato": "El 5 de agosto de 2008, Armin Heinrich subió a la App Store «I Am Rich»: solo mostraba una gema roja brillante. Costaba 999.99 dólares, el máximo permitido. La compraron 8 personas antes de que Apple la retirara en menos de 24 horas.",
+    "epoca": "2008",
+    "explicacion": "Es un caso extremo de [[bien de Veblen|Bien cuya demanda sube con el precio porque el precio mismo es lo que se presume.]]: lo que se compraba era poder decir que se pagó. Heinrich recibió unos 5,600 dólares tras la comisión de Apple.\n\nLa lección para productos digitales: el precio también comunica. Pero sin valor real detrás, la plataforma o el cliente terminan cerrando la puerta.",
+    "fecha": "2026-12-09",
+    "fuente": {
+     "nombre": "MacRumors: 8 personas compraron I Am Rich",
+     "url": "https://www.macrumors.com/2008/08/07/8-people-bought-999-99-i-am-rich-app/"
+    },
+    "materia": "Productos digitales escalables",
+    "pilar": "patrimonio",
     "repaso": {
      "pregunta": "¿Cuánto costaba «I Am Rich» y cuántas personas la compraron?",
      "respuesta": "999.99 dólares; 8 personas."
     },
-    "fecha": "2026-12-09"
+    "titulo": "Ocho personas pagaron 999.99 dólares por una app que no hacía nada",
+    "wiki": "App Store (iOS)"
    },
    {
     "claves": [
@@ -3161,17 +3189,6 @@
   ],
   "Relaciones y vida social": [
    {
-    "materia": "Relaciones y vida social",
-    "pilar": "caracter",
-    "epoca": "2000",
-    "titulo": "Reímos 30 veces más acompañados, y casi nunca por un chiste",
-    "dato": "El neurocientífico Robert Provine observó miles de risas espontáneas. Encontró que reímos unas 30 veces más con otras personas que a solas, y que solo 10–15% de lo que precede a una risa tiene algo de gracioso.",
-    "explicacion": "La risa no es sobre todo una reacción al humor: es una señal social. Dice «estamos bien», «te escucho», «somos del mismo grupo». Por eso reímos tras frases como «nos vemos luego».\n\nProvine también vio que quien habla ríe más que quien escucha. En una junta o una cena, la risa compartida mide la confianza mejor que los chistes.",
-    "fuente": {
-     "nombre": "APA Monitor (2006): Laughing",
-     "url": "https://www.apa.org/monitor/jun06/laughing"
-    },
-    "wiki": "Robert Provine",
     "claves": [
      {
       "nombre": "Risa",
@@ -3184,11 +3201,22 @@
       "wiki": "Robert Provine"
      }
     ],
+    "dato": "El neurocientífico Robert Provine observó miles de risas espontáneas. Encontró que reímos unas 30 veces más con otras personas que a solas, y que solo 10–15% de lo que precede a una risa tiene algo de gracioso.",
+    "epoca": "2000",
+    "explicacion": "La risa no es sobre todo una reacción al humor: es una señal social. Dice «estamos bien», «te escucho», «somos del mismo grupo». Por eso reímos tras frases como «nos vemos luego».\n\nProvine también vio que quien habla ríe más que quien escucha. En una junta o una cena, la risa compartida mide la confianza mejor que los chistes.",
+    "fecha": "2026-12-09",
+    "fuente": {
+     "nombre": "APA Monitor (2006): Laughing",
+     "url": "https://www.apa.org/monitor/jun06/laughing"
+    },
+    "materia": "Relaciones y vida social",
+    "pilar": "caracter",
     "repaso": {
      "pregunta": "Según Provine, ¿cuánto más reímos acompañados que solos?",
      "respuesta": "Unas 30 veces más."
     },
-    "fecha": "2026-12-09"
+    "titulo": "Reímos 30 veces más acompañados, y casi nunca por un chiste",
+    "wiki": "Robert Provine"
    },
    {
     "claves": [
@@ -3417,6 +3445,42 @@
   ],
   "Retórica y oratoria": [
    {
+    "materia": "Retórica y oratoria",
+    "pilar": "mente",
+    "epoca": "1950",
+    "titulo": "El discurso Nobel más citado casi nadie lo oyó",
+    "dato": "El 10 de diciembre de 1950, William Faulkner dio en Estocolmo su discurso del Nobel: «Me niego a aceptar el fin del hombre». Habló rápido, lejos del micrófono y con su suave acento sureño; en la sala apenas se le oyó.",
+    "explicacion": "El discurso se volvió famoso al publicarse en la prensa, no en la sala. En el papel, su idea brillaba: en plena Guerra Fría y con miedo a la bomba, Faulkner dijo que el hombre no solo resistirá, sino que prevalecerá, porque tiene alma, compasión y capacidad de sacrificio.\n\nLa lección para un orador es doble. Un texto fuerte sobrevive a una mala entrega, pero solo si llega a escribirse y circular. Y si quieres que te escuchen en vivo, la voz, el ritmo y el micrófono importan tanto como la idea.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carl_Van_Vechten_-_William_Faulkner.jpg?width=900",
+     "alt": "Retrato de William Faulkner",
+     "pie": "William Faulkner fotografiado por Carl Van Vechten.",
+     "credito": "Wikimedia Commons"
+    },
+    "fuente": {
+     "nombre": "NobelPrize.org: discurso de William Faulkner en el banquete",
+     "url": "https://nobelprize.org/prizes/literature/1949/faulkner/speech"
+    },
+    "wiki": "William Faulkner",
+    "claves": [
+     {
+      "nombre": "Premio Nobel de Literatura",
+      "quien": "Faulkner recibió el de 1949, entregado en 1950.",
+      "wiki": "Premio Nobel de Literatura"
+     },
+     {
+      "nombre": "El ruido y la furia",
+      "quien": "Su novela más conocida (1929).",
+      "wiki": "El ruido y la furia"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Qué frase central dijo Faulkner en su discurso del Nobel de 1950?",
+     "respuesta": "«Me niego a aceptar el fin del hombre»; el hombre no solo resistirá, prevalecerá."
+    },
+    "fecha": "2026-12-10"
+   },
+   {
     "claves": [
      {
       "nombre": "Ágora de Atenas",
@@ -3521,45 +3585,44 @@
     },
     "titulo": "El discurso más largo no mató a quien lo dio",
     "wiki": "William Henry Harrison"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Franklin D. Roosevelt",
-      "quien": "Presidente de Estados Unidos (1933–1945); pidió al Congreso declarar la guerra a Japón.",
-      "wiki": "Franklin D. Roosevelt"
-     },
-     {
-      "nombre": "Ataque a Pearl Harbor",
-      "quien": "El ataque japonés del 7 de diciembre de 1941 a la base de Hawái.",
-      "wiki": "Ataque a Pearl Harbor"
-     }
-    ],
-    "dato": "El primer borrador del discurso de Roosevelt tras Pearl Harbor decía que el 7 de diciembre de 1941 era «una fecha que vivirá en la historia mundial». Él mismo tachó «historia mundial» y escribió a mano «infamia».",
-    "epoca": "1941",
-    "explicacion": "Roosevelt dictó el texto a su secretaria, Grace Tully, al anochecer del 7 de diciembre, y luego lo corrigió a lápiz. También cambió «simultáneamente» por «de repente». El discurso, de poco más de 500 palabras, duró unos seis minutos ante el Congreso, al día siguiente.\n\nLa corrección muestra una regla de oro de la retórica: «historia mundial» describe; «infamia» juzga. Una palabra con carga moral convierte un dato en una emoción compartida. Por eso hoy nadie recuerda el borrador y todos recuerdan «el día de la infamia».",
-    "fecha": "2026-11-28",
-    "fuente": {
-     "nombre": "National Archives (EE. UU.), Prologue: Crafting the «Day of Infamy» speech",
-     "url": "https://www.archives.gov/publications/prologue/2001/winter/crafting-day-of-infamy-speech.html"
-    },
-    "imagen": {
-     "alt": "Franklin D. Roosevelt de pie ante un atril con micrófonos, frente al Congreso",
-     "credito": "Wikimedia Commons",
-     "pie": "Roosevelt pronuncia el discurso ante el Congreso, el 8 de diciembre de 1941.",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fdr_delivers_speech.jpg?width=900"
-    },
-    "materia": "Retórica y oratoria",
-    "pilar": "mente",
-    "repaso": {
-     "pregunta": "¿Qué decía el borrador antes de «infamia»?",
-     "respuesta": "«Una fecha que vivirá en la historia mundial»; Roosevelt lo corrigió a mano."
-    },
-    "titulo": "«Infamia» fue una corrección de última hora",
-    "wiki": "Ataque a Pearl Harbor"
    }
   ],
   "Salud y longevidad": [
+   {
+    "materia": "Salud y longevidad",
+    "pilar": "cuerpo",
+    "epoca": "1961",
+    "titulo": "«Factor de riesgo» empezó en las aseguradoras, no en el consultorio",
+    "dato": "La expresión «factor de riesgo» se volvió parte del lenguaje médico gracias a un artículo de 1961 del Estudio del Corazón de Framingham. Pero ya existía: las aseguradoras la usaban desde 1895 y los economistas desde 1907.",
+    "explicacion": "El estudio empezó en 1948 en Framingham, Massachusetts, siguiendo a miles de vecinos sanos durante años. En 1961, William Kannel y su equipo publicaron «Factores de riesgo en el desarrollo de la enfermedad coronaria»: presión alta, colesterol y tabaco aparecían antes del infarto. Los historiadores Jones y Oppenheimer muestran que no querían acuñar nada; Kannel incluso había olvidado que usaron la frase.\n\nEl cambio de fondo fue de mirada: pasar de curar al enfermo a calcular la probabilidad de enfermar en alguien sano. Esa lógica, la de una aseguradora, es la que hoy usa tu médico cuando mide tu presión.",
+    "fuente": {
+     "nombre": "Jones y Oppenheimer: si Framingham no inventó el factor de riesgo",
+     "url": "https://sph.cuny.edu/wp-content/uploads/2018/02/Jones-Oppenheimer-If-Framingham-Didnt-Invent-the-Risk-Factor...-1.pdf"
+    },
+    "wiki": "Estudio de Framingham",
+    "claves": [
+     {
+      "nombre": "Factor de riesgo",
+      "quien": "Lo que eleva la probabilidad de una enfermedad sin causarla por sí solo.",
+      "wiki": "Factor de riesgo"
+     },
+     {
+      "nombre": "Estudio de cohorte",
+      "quien": "El método: seguir a un grupo sano durante años.",
+      "wiki": "Estudio de cohorte"
+     },
+     {
+      "nombre": "Hipertensión arterial",
+      "quien": "Uno de los primeros factores identificados.",
+      "wiki": "Hipertensión arterial"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Inventó el Estudio de Framingham la expresión «factor de riesgo»?",
+     "respuesta": "No: la popularizó en medicina en 1961; las aseguradoras ya la usaban desde 1895."
+    },
+    "fecha": "2026-12-10"
+   },
    {
     "claves": [
      {
@@ -3664,42 +3727,6 @@
     },
     "titulo": "La primera transfusión a un humano usó sangre de oveja",
     "wiki": "Transfusión de sangre"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Deterioro cognitivo leve",
-      "quien": "La etapa intermedia entre el envejecimiento normal y la demencia.",
-      "wiki": "Deterioro cognitivo leve"
-     },
-     {
-      "nombre": "Envejecimiento del cerebro",
-      "quien": "Los cambios normales del cerebro con la edad.",
-      "wiki": "Envejecimiento del cerebro"
-     }
-    ],
-    "dato": "La hermana Mary sacaba buenas calificaciones en pruebas de memoria poco antes de morir a los 101 años. La autopsia mostró su cerebro lleno de las placas y ovillos típicos del Alzheimer.",
-    "epoca": "1986",
-    "explicacion": "El Estudio de las Monjas, dirigido por David Snowdon desde 1986, siguió a 678 religiosas de las Hermanas Escolares de Notre Dame. Llevaban vidas muy parecidas, lo que limpiaba muchas variables, y donaron su cerebro. Las cartas autobiográficas que escribieron a los 22 años en promedio predijeron, unos 58 años después, quién tendría Alzheimer: cerca de 90% de las que lo tuvieron habían escrito con baja densidad de ideas, contra 13% de las que no.\n\nDe ahí viene la idea de [[reserva cognitiva|Capacidad del cerebro para seguir funcionando pese al daño, ligada a la educación y la actividad mental.]]: el daño en el cerebro y los síntomas no siempre van juntos.",
-    "fecha": "2026-12-02",
-    "fuente": {
-     "nombre": "Snowdon (1997), The Gerontologist",
-     "url": "https://gerontologist.gerontologyjournals.org/cgi/content/abstract/37/2/150"
-    },
-    "imagen": {
-     "alt": "Comparación de un cerebro sano y uno encogido por Alzheimer avanzado",
-     "credito": "Wikimedia Commons",
-     "pie": "Cerebro sano (izquierda) y con Alzheimer avanzado (derecha).",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Healthy_Brain_and_Severe_AD_Brain_(24239522109).jpg?width=900"
-    },
-    "materia": "Salud y longevidad",
-    "pilar": "cuerpo",
-    "repaso": {
-     "pregunta": "¿Qué predijeron las cartas que las monjas escribieron a los 22 años?",
-     "respuesta": "Quién tendría Alzheimer décadas después: la baja densidad de ideas se asoció con la enfermedad."
-    },
-    "titulo": "La monja de 101 años con el cerebro lleno de Alzheimer, y la mente intacta",
-    "wiki": "Enfermedad de Alzheimer"
    }
   ]
  }
