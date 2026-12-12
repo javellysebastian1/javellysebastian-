@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11",
+ "actualizado": "2026-12-12",
  "materias": {
   "Arquitectura y diseño": [
    {
@@ -151,23 +151,6 @@
   ],
   "Arte y pintura": [
    {
-    "materia": "Arte y pintura",
-    "pilar": "cultura",
-    "epoca": "Siglo V a. C.",
-    "titulo": "Las estatuas griegas no eran blancas: estaban pintadas",
-    "dato": "El mármol blanco que asociamos con Grecia es un accidente del tiempo. Las esculturas estaban pintadas con colores vivos, ojos, labios y ropa con patrones, según el Museo Metropolitano de Nueva York.",
-    "explicacion": "El pigmento se fue perdiendo con los siglos. Cuando el Renacimiento y luego el Neoclasicismo redescubrieron la escultura antigua, la vieron blanca y la copiaron blanca. El blanco se volvió sinónimo de «clásico» y de elegancia, aunque los griegos no lo veían así.\n\nCon luz ultravioleta y análisis químicos, investigadores como Vinzenz Brinkmann han reconstruido los colores. En 2022 el Met los mostró en la exposición «Chroma». El arte antiguo, dice el museo, estaba «vivamente pintado y ricamente adornado». La [[policromía|Uso de varios colores en una obra, sobre todo en escultura y arquitectura.]] era la norma, no la excepción.",
-    "fuente": {
-     "nombre": "The Met: Chroma, Ancient Sculpture in Color (2022)",
-     "url": "https://www.metmuseum.org/press-releases/chroma-2022-exhibitions"
-    },
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/NAMABG-Peplos_Kore_as_Athena.JPG?width=900",
-     "alt": "Reconstrucción en color de la Kore del peplo",
-     "pie": "Reconstrucción en color de la Kore del peplo, de la exposición Dioses en color.",
-     "credito": "Wikimedia Commons"
-    },
-    "wiki": "Policromía",
     "claves": [
      {
       "nombre": "Kore de Frasiclea",
@@ -180,11 +163,28 @@
       "wiki": "Arte de la Antigua Grecia"
      }
     ],
+    "dato": "El mármol blanco que asociamos con Grecia es un accidente del tiempo. Las esculturas estaban pintadas con colores vivos, ojos, labios y ropa con patrones, según el Museo Metropolitano de Nueva York.",
+    "epoca": "Siglo V a. C.",
+    "explicacion": "El pigmento se fue perdiendo con los siglos. Cuando el Renacimiento y luego el Neoclasicismo redescubrieron la escultura antigua, la vieron blanca y la copiaron blanca. El blanco se volvió sinónimo de «clásico» y de elegancia, aunque los griegos no lo veían así.\n\nCon luz ultravioleta y análisis químicos, investigadores como Vinzenz Brinkmann han reconstruido los colores. En 2022 el Met los mostró en la exposición «Chroma». El arte antiguo, dice el museo, estaba «vivamente pintado y ricamente adornado». La [[policromía|Uso de varios colores en una obra, sobre todo en escultura y arquitectura.]] era la norma, no la excepción.",
+    "fecha": "2026-12-11",
+    "fuente": {
+     "nombre": "The Met: Chroma, Ancient Sculpture in Color (2022)",
+     "url": "https://www.metmuseum.org/press-releases/chroma-2022-exhibitions"
+    },
+    "imagen": {
+     "alt": "Reconstrucción en color de la Kore del peplo",
+     "credito": "Wikimedia Commons",
+     "pie": "Reconstrucción en color de la Kore del peplo, de la exposición Dioses en color.",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/NAMABG-Peplos_Kore_as_Athena.JPG?width=900"
+    },
+    "materia": "Arte y pintura",
+    "pilar": "cultura",
     "repaso": {
      "pregunta": "¿Por qué creemos que la escultura griega era blanca?",
      "respuesta": "Porque la pintura se perdió con los siglos y el Renacimiento y el Neoclasicismo copiaron el mármol desnudo."
     },
-    "fecha": "2026-12-11"
+    "titulo": "Las estatuas griegas no eran blancas: estaban pintadas",
+    "wiki": "Policromía"
    },
    {
     "claves": [
@@ -729,23 +729,6 @@
   ],
   "Deporte y aire libre": [
    {
-    "materia": "Deporte y aire libre",
-    "pilar": "cuerpo",
-    "epoca": "1978",
-    "titulo": "El Ironman nació para resolver una discusión de sobremesa",
-    "dato": "El primer Ironman se corrió el 18 de febrero de 1978 en Oahu, Hawái. Empezaron 15 hombres y terminaron 12. Ganó Gordon Haller, un técnico de comunicaciones, en 11 horas, 46 minutos y 58 segundos.",
-    "explicacion": "La idea surgió en una premiación de una carrera de relevos en Hawái. Se discutía quién era más atleta: los corredores o los nadadores. El comandante de la Marina John Collins propuso juntar tres pruebas que ya existían en la isla: la natación de Waikiki (3.8 km), la vuelta en bicicleta a Oahu (180 km) y el maratón de Honolulu. «El que termine primero, lo llamaremos el Iron Man», dijo.\n\nLa distancia no salió de un estudio, sino de sumar tres carreras locales. Hoy el [[triatlón|Deporte que combina natación, ciclismo y carrera a pie, sin pausa.]] de esa distancia es un circuito mundial con su final en Kona.",
-    "fuente": {
-     "nombre": "Pacific University: Gordon Haller, el primer Ironman",
-     "url": "https://www.pacificu.edu/magazine/gordon-haller-72-inaugural-ironman"
-    },
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Iron_man_start_Kailua_Kona_Big_island,_Hawaii_(32405205278).jpg?width=900",
-     "alt": "Salida del Ironman en Kailua-Kona, Hawái",
-     "pie": "La salida del Ironman en Kailua-Kona, donde se corre hoy el campeonato mundial.",
-     "credito": "Wikimedia Commons"
-    },
-    "wiki": "Campeonato Mundial de Ironman",
     "claves": [
      {
       "nombre": "Triatlón",
@@ -758,11 +741,28 @@
       "wiki": "Kailua (condado de Hawái)"
      }
     ],
+    "dato": "El primer Ironman se corrió el 18 de febrero de 1978 en Oahu, Hawái. Empezaron 15 hombres y terminaron 12. Ganó Gordon Haller, un técnico de comunicaciones, en 11 horas, 46 minutos y 58 segundos.",
+    "epoca": "1978",
+    "explicacion": "La idea surgió en una premiación de una carrera de relevos en Hawái. Se discutía quién era más atleta: los corredores o los nadadores. El comandante de la Marina John Collins propuso juntar tres pruebas que ya existían en la isla: la natación de Waikiki (3.8 km), la vuelta en bicicleta a Oahu (180 km) y el maratón de Honolulu. «El que termine primero, lo llamaremos el Iron Man», dijo.\n\nLa distancia no salió de un estudio, sino de sumar tres carreras locales. Hoy el [[triatlón|Deporte que combina natación, ciclismo y carrera a pie, sin pausa.]] de esa distancia es un circuito mundial con su final en Kona.",
+    "fecha": "2026-12-11",
+    "fuente": {
+     "nombre": "Pacific University: Gordon Haller, el primer Ironman",
+     "url": "https://www.pacificu.edu/magazine/gordon-haller-72-inaugural-ironman"
+    },
+    "imagen": {
+     "alt": "Salida del Ironman en Kailua-Kona, Hawái",
+     "credito": "Wikimedia Commons",
+     "pie": "La salida del Ironman en Kailua-Kona, donde se corre hoy el campeonato mundial.",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Iron_man_start_Kailua_Kona_Big_island,_Hawaii_(32405205278).jpg?width=900"
+    },
+    "materia": "Deporte y aire libre",
+    "pilar": "cuerpo",
     "repaso": {
      "pregunta": "¿De dónde salió la distancia del Ironman?",
      "respuesta": "De sumar tres carreras de Hawái: la natación de Waikiki, la vuelta a Oahu en bici y el maratón de Honolulu."
     },
-    "fecha": "2026-12-11"
+    "titulo": "El Ironman nació para resolver una discusión de sobremesa",
+    "wiki": "Campeonato Mundial de Ironman"
    },
    {
     "claves": [
@@ -878,27 +878,6 @@
   ],
   "Derecho y poder": [
    {
-    "materia": "Derecho y poder",
-    "pilar": "mundo",
-    "epoca": "c. 1259 a. C.",
-    "titulo": "En la ONU cuelga una copia del tratado de paz más antiguo",
-    "dato": "Hacia 1259 a. C., Ramsés II de Egipto y Hattusili III de los hititas firmaron un tratado de paz. La ONU lo llama «el tratado de paz más antiguo conocido», y una copia en cobre cuelga cerca de la sala del Consejo de Seguridad.",
-    "explicacion": "Tras años de guerra, incluida la batalla de Qadesh, los dos imperios pactaron no agredirse, ayudarse contra enemigos y devolverse a los fugitivos. Sobrevivieron las dos versiones: la egipcia, en jeroglíficos en templos, y la hitita, en tablillas de barro en acadio, la lengua diplomática de la época.\n\nLo notable es que cada bando contó la historia a su favor: en Egipto, los hititas pidieron la paz; en la versión hitita, fue al revés. La réplica la regaló Turquía a la ONU en 1970. En 2026 apareció en Hattusa un fragmento nuevo, sobre las cláusulas de los que huían, según Smithsonian.",
-    "fuente": {
-     "nombre": "ONU: regalo del Tratado de Qadesh",
-     "url": "https://www.un.org/ungifts/node/615"
-    },
-    "profundizar": {
-     "titulo": "Smithsonian: hallan un nuevo fragmento del tratado (2026)",
-     "url": "https://www.smithsonianmag.com/smart-news/researchers-in-turkey-have-unearthed-an-ancient-fragment-inscribed-with-the-worlds-oldest-peace-treaty-180989554/"
-    },
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Istanbul_-_Museo_archeol._-_Trattato_di_Qadesh_fra_ittiti_ed_egizi_(1269_a.C.)_-_Foto_G._Dall'Orto_28-5-2006.jpg?width=900",
-     "alt": "Tablilla hitita del Tratado de Qadesh",
-     "pie": "La tablilla hitita del tratado, en el Museo Arqueológico de Estambul.",
-     "credito": "Wikimedia Commons"
-    },
-    "wiki": "Tratado de Qadesh",
     "claves": [
      {
       "nombre": "Ramsés II",
@@ -911,11 +890,32 @@
       "wiki": "Hattusili III"
      }
     ],
+    "dato": "Hacia 1259 a. C., Ramsés II de Egipto y Hattusili III de los hititas firmaron un tratado de paz. La ONU lo llama «el tratado de paz más antiguo conocido», y una copia en cobre cuelga cerca de la sala del Consejo de Seguridad.",
+    "epoca": "c. 1259 a. C.",
+    "explicacion": "Tras años de guerra, incluida la batalla de Qadesh, los dos imperios pactaron no agredirse, ayudarse contra enemigos y devolverse a los fugitivos. Sobrevivieron las dos versiones: la egipcia, en jeroglíficos en templos, y la hitita, en tablillas de barro en acadio, la lengua diplomática de la época.\n\nLo notable es que cada bando contó la historia a su favor: en Egipto, los hititas pidieron la paz; en la versión hitita, fue al revés. La réplica la regaló Turquía a la ONU en 1970. En 2026 apareció en Hattusa un fragmento nuevo, sobre las cláusulas de los que huían, según Smithsonian.",
+    "fecha": "2026-12-11",
+    "fuente": {
+     "nombre": "ONU: regalo del Tratado de Qadesh",
+     "url": "https://www.un.org/ungifts/node/615"
+    },
+    "imagen": {
+     "alt": "Tablilla hitita del Tratado de Qadesh",
+     "credito": "Wikimedia Commons",
+     "pie": "La tablilla hitita del tratado, en el Museo Arqueológico de Estambul.",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Istanbul_-_Museo_archeol._-_Trattato_di_Qadesh_fra_ittiti_ed_egizi_(1269_a.C.)_-_Foto_G._Dall'Orto_28-5-2006.jpg?width=900"
+    },
+    "materia": "Derecho y poder",
+    "pilar": "mundo",
+    "profundizar": {
+     "titulo": "Smithsonian: hallan un nuevo fragmento del tratado (2026)",
+     "url": "https://www.smithsonianmag.com/smart-news/researchers-in-turkey-have-unearthed-an-ancient-fragment-inscribed-with-the-worlds-oldest-peace-treaty-180989554/"
+    },
     "repaso": {
      "pregunta": "¿Dónde está la réplica del Tratado de Qadesh y quién la regaló?",
      "respuesta": "En la sede de la ONU en Nueva York; la regaló Turquía en 1970."
     },
-    "fecha": "2026-12-11"
+    "titulo": "En la ONU cuelga una copia del tratado de paz más antiguo",
+    "wiki": "Tratado de Qadesh"
    },
    {
     "claves": [
@@ -1027,23 +1027,6 @@
   ],
   "Disciplina y hábitos": [
    {
-    "materia": "Disciplina y hábitos",
-    "pilar": "caracter",
-    "epoca": "2003",
-    "titulo": "El ritual de Twyla Tharp no es el ejercicio: es el taxi",
-    "dato": "La coreógrafa Twyla Tharp se levanta a las 5:30, se pone su ropa de ejercicio y toma un taxi a un gimnasio de Manhattan. En su libro de 2003 aclara: «El ritual no es el ejercicio… el ritual es el taxi».",
-    "explicacion": "Tharp, que creó coreografías para Barýshnikov y el American Ballet Theatre, escribió *The Creative Habit* para explicar su disciplina. Su idea: lo difícil no es entrenar dos horas, sino empezar. Si el primer paso es automático y pequeño (decirle una dirección al taxista), el resto ocurre solo.\n\nEs la misma lógica de los hábitos que estudian los psicólogos: un disparador fijo vale más que la motivación del día. Para ella, el taxi es un compromiso que ya no se discute. Una vez dentro, la decisión está tomada.",
-    "fuente": {
-     "nombre": "James Clear: la rutina de Twyla Tharp",
-     "url": "https://jamesclear.com/twyla-tharp"
-    },
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Twyla_Tharp.jpg?width=900",
-     "alt": "Retrato de Twyla Tharp",
-     "pie": "Twyla Tharp, coreógrafa estadounidense.",
-     "credito": "Wikimedia Commons"
-    },
-    "wiki": "Danza moderna",
     "claves": [
      {
       "nombre": "Mijaíl Barýshnikov",
@@ -1056,11 +1039,28 @@
       "wiki": "Danza moderna"
      }
     ],
+    "dato": "La coreógrafa Twyla Tharp se levanta a las 5:30, se pone su ropa de ejercicio y toma un taxi a un gimnasio de Manhattan. En su libro de 2003 aclara: «El ritual no es el ejercicio… el ritual es el taxi».",
+    "epoca": "2003",
+    "explicacion": "Tharp, que creó coreografías para Barýshnikov y el American Ballet Theatre, escribió *The Creative Habit* para explicar su disciplina. Su idea: lo difícil no es entrenar dos horas, sino empezar. Si el primer paso es automático y pequeño (decirle una dirección al taxista), el resto ocurre solo.\n\nEs la misma lógica de los hábitos que estudian los psicólogos: un disparador fijo vale más que la motivación del día. Para ella, el taxi es un compromiso que ya no se discute. Una vez dentro, la decisión está tomada.",
+    "fecha": "2026-12-11",
+    "fuente": {
+     "nombre": "James Clear: la rutina de Twyla Tharp",
+     "url": "https://jamesclear.com/twyla-tharp"
+    },
+    "imagen": {
+     "alt": "Retrato de Twyla Tharp",
+     "credito": "Wikimedia Commons",
+     "pie": "Twyla Tharp, coreógrafa estadounidense.",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Twyla_Tharp.jpg?width=900"
+    },
+    "materia": "Disciplina y hábitos",
+    "pilar": "caracter",
     "repaso": {
      "pregunta": "¿Cuál es, según Twyla Tharp, su verdadero ritual?",
      "respuesta": "Tomar el taxi al gimnasio a las 5:30, no el ejercicio en sí."
     },
-    "fecha": "2026-12-11"
+    "titulo": "El ritual de Twyla Tharp no es el ejercicio: es el taxi",
+    "wiki": "Danza moderna"
    },
    {
     "claves": [
@@ -1159,21 +1159,6 @@
   ],
   "Economía y mercados": [
    {
-    "materia": "Economía y mercados",
-    "pilar": "patrimonio",
-    "epoca": "2026",
-    "titulo": "El salario mínimo en México se multiplicó por 3.5 desde 2018",
-    "dato": "En 2018, el salario mínimo general era de 88.36 pesos diarios. Desde el 1 de enero de 2026 es de 315.04 pesos, tras un aumento de 13%. En la frontera norte es de 440.87.",
-    "explicacion": "Es un aumento nominal de más de 250% en ocho años. Descontando la inflación, la Secretaría del Trabajo calcula una recuperación del poder adquisitivo de 154% desde 2018. Durante décadas había pasado lo contrario: el mínimo perdió valor real desde los años setenta.\n\nLa duda de muchos economistas era si tanto aumento destruiría empleos formales. Hasta ahora no se ha visto una pérdida grande, aunque el debate sigue, sobre todo para pequeñas empresas y regiones pobres. Para un negocio, significa que los costos laborales de entrada suben cada enero, y conviene presupuestarlo.",
-    "fuente": {
-     "nombre": "Holland & Knight: ajustes a los salarios mínimos en México para 2026",
-     "url": "https://www.hklaw.com/en/insights/publications/2025/12/ajustes-a-los-salarios-minimos-en-mexico-para-el-2026"
-    },
-    "profundizar": {
-     "titulo": "IDC Online: evolución del salario mínimo y poder adquisitivo (2026)",
-     "url": "https://idconline.mx/laboral/2026/10/20/crecimiento-del-salario-minimo-evolucion-del-poder-adquisitivo-e-impacto-en-el-empleo"
-    },
-    "wiki": "Comisión Nacional de los Salarios Mínimos",
     "claves": [
      {
       "nombre": "Salario mínimo",
@@ -1186,11 +1171,26 @@
       "wiki": "Secretaría del Trabajo y Previsión Social (México)"
      }
     ],
+    "dato": "En 2018, el salario mínimo general era de 88.36 pesos diarios. Desde el 1 de enero de 2026 es de 315.04 pesos, tras un aumento de 13%. En la frontera norte es de 440.87.",
+    "epoca": "2026",
+    "explicacion": "Es un aumento nominal de más de 250% en ocho años. Descontando la inflación, la Secretaría del Trabajo calcula una recuperación del poder adquisitivo de 154% desde 2018. Durante décadas había pasado lo contrario: el mínimo perdió valor real desde los años setenta.\n\nLa duda de muchos economistas era si tanto aumento destruiría empleos formales. Hasta ahora no se ha visto una pérdida grande, aunque el debate sigue, sobre todo para pequeñas empresas y regiones pobres. Para un negocio, significa que los costos laborales de entrada suben cada enero, y conviene presupuestarlo.",
+    "fecha": "2026-12-11",
+    "fuente": {
+     "nombre": "Holland & Knight: ajustes a los salarios mínimos en México para 2026",
+     "url": "https://www.hklaw.com/en/insights/publications/2025/12/ajustes-a-los-salarios-minimos-en-mexico-para-el-2026"
+    },
+    "materia": "Economía y mercados",
+    "pilar": "patrimonio",
+    "profundizar": {
+     "titulo": "IDC Online: evolución del salario mínimo y poder adquisitivo (2026)",
+     "url": "https://idconline.mx/laboral/2026/10/20/crecimiento-del-salario-minimo-evolucion-del-poder-adquisitivo-e-impacto-en-el-empleo"
+    },
     "repaso": {
      "pregunta": "¿Cuánto era el salario mínimo general en 2018 y cuánto en 2026?",
      "respuesta": "88.36 pesos diarios en 2018; 315.04 en 2026."
     },
-    "fecha": "2026-12-11"
+    "titulo": "El salario mínimo en México se multiplicó por 3.5 desde 2018",
+    "wiki": "Comisión Nacional de los Salarios Mínimos"
    },
    {
     "claves": [
@@ -1295,27 +1295,6 @@
   ],
   "El cosmos": [
    {
-    "materia": "El cosmos",
-    "pilar": "futuro",
-    "epoca": "2026",
-    "titulo": "La Luna necesita su propia hora: ahí el tiempo corre más rápido",
-    "dato": "Un reloj en la Luna se adelanta, en promedio, 58.7 millonésimas de segundo por día frente a uno en la Tierra. Por eso la Casa Blanca pidió a la NASA una estrategia para una hora lunar a más tardar el 31 de diciembre de 2026.",
-    "explicacion": "Es la relatividad de Einstein: donde la gravedad es más débil, el tiempo pasa un poco más rápido. 58.7 microsegundos parecen nada, pero para navegar la luz recorre unos 17 kilómetros en ese tiempo. Sin corregirlo, un sistema de posicionamiento lunar se desviaría kilómetros cada día.\n\nLa Unión Astronómica Internacional ya pidió a las agencias un estándar común, y en 2024 físicos del NIST publicaron los cálculos. Con las misiones Artemis y otras naciones rumbo a la Luna, la hora lunar es un tema de ingeniería y de diplomacia: alguien tiene que acordar qué hora es allá.",
-    "fuente": {
-     "nombre": "NASA: tiempo lunar",
-     "url": "https://www.nasa.gov/communicating-with-missions/lunar-time/"
-    },
-    "profundizar": {
-     "titulo": "AIP: el estándar de tiempo lunar toma forma",
-     "url": "https://www.aip.org/fyi/lunar-time-standard-taking-shape"
-    },
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/NASA-Apollo8-Dec24-Earthrise.jpg?width=900",
-     "alt": "La Tierra saliendo sobre el horizonte de la Luna",
-     "pie": "Salida de la Tierra, fotografiada por el Apolo 8 el 24 de diciembre de 1968.",
-     "credito": "Wikimedia Commons"
-    },
-    "wiki": "Tiempo universal coordinado",
     "claves": [
      {
       "nombre": "Tiempo terrestre",
@@ -1328,11 +1307,32 @@
       "wiki": "Programa Artemis"
      }
     ],
+    "dato": "Un reloj en la Luna se adelanta, en promedio, 58.7 millonésimas de segundo por día frente a uno en la Tierra. Por eso la Casa Blanca pidió a la NASA una estrategia para una hora lunar a más tardar el 31 de diciembre de 2026.",
+    "epoca": "2026",
+    "explicacion": "Es la relatividad de Einstein: donde la gravedad es más débil, el tiempo pasa un poco más rápido. 58.7 microsegundos parecen nada, pero para navegar la luz recorre unos 17 kilómetros en ese tiempo. Sin corregirlo, un sistema de posicionamiento lunar se desviaría kilómetros cada día.\n\nLa Unión Astronómica Internacional ya pidió a las agencias un estándar común, y en 2024 físicos del NIST publicaron los cálculos. Con las misiones Artemis y otras naciones rumbo a la Luna, la hora lunar es un tema de ingeniería y de diplomacia: alguien tiene que acordar qué hora es allá.",
+    "fecha": "2026-12-11",
+    "fuente": {
+     "nombre": "NASA: tiempo lunar",
+     "url": "https://www.nasa.gov/communicating-with-missions/lunar-time/"
+    },
+    "imagen": {
+     "alt": "La Tierra saliendo sobre el horizonte de la Luna",
+     "credito": "Wikimedia Commons",
+     "pie": "Salida de la Tierra, fotografiada por el Apolo 8 el 24 de diciembre de 1968.",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/NASA-Apollo8-Dec24-Earthrise.jpg?width=900"
+    },
+    "materia": "El cosmos",
+    "pilar": "futuro",
+    "profundizar": {
+     "titulo": "AIP: el estándar de tiempo lunar toma forma",
+     "url": "https://www.aip.org/fyi/lunar-time-standard-taking-shape"
+    },
     "repaso": {
      "pregunta": "¿Cuánto se adelanta al día un reloj en la Luna y por qué?",
      "respuesta": "Unos 58.7 microsegundos; la gravedad lunar es más débil y el tiempo corre más rápido (relatividad)."
     },
-    "fecha": "2026-12-11"
+    "titulo": "La Luna necesita su propia hora: ahí el tiempo corre más rápido",
+    "wiki": "Tiempo universal coordinado"
    },
    {
     "claves": [
@@ -1588,6 +1588,46 @@
   ],
   "Filosofía para vivir": [
    {
+    "materia": "Filosofía para vivir",
+    "pilar": "mente",
+    "epoca": "415",
+    "titulo": "Hipatia no murió por la ciencia: murió por la política",
+    "dato": "La filósofa de Alejandría suele presentarse como mártir de la ciencia frente a la religión. Los historiadores cuentan otra historia: la mató una turba en medio de una pelea de poder entre dos cristianos.",
+    "explicacion": "[[Hipatia|Filósofa y matemática de Alejandría (c. 355/370–415); enseñó filosofía neoplatónica a paganos y cristianos.]] era consejera de Orestes, el prefecto romano. Su rival era Cirilo, el obispo. Para el bando de Cirilo, ella era el obstáculo entre los dos. En 415 una turba la asesinó; no hay prueba de que Cirilo lo ordenara (National Geographic).\n\nTampoco es cierto que con ella ardiera la Biblioteca de Alejandría: lo que quedaba se destruyó en 391, 24 años antes. Lo que su caso enseña es otra cosa: quien media entre dos poderosos puede volverse el blanco de ambos.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hypatia_(Charles_William_Mitchell).jpg?width=900",
+     "alt": "Hipatia según Charles William Mitchell",
+     "pie": "Hipatia imaginada por Charles William Mitchell en 1885.",
+     "credito": "Wikimedia Commons"
+    },
+    "fuente": {
+     "nombre": "National Geographic: el asesinato de Hipatia",
+     "url": "https://www.nationalgeographic.com/premium/article/murder-hypatia-philosopher-alexandria"
+    },
+    "wiki": "Hipatia",
+    "claves": [
+     {
+      "nombre": "Cirilo de Alejandría",
+      "quien": "Obispo rival de Orestes; su bando veía a Hipatia como amenaza.",
+      "wiki": "Cirilo de Alejandría"
+     },
+     {
+      "nombre": "Orestes",
+      "quien": "Prefecto romano de Egipto, aliado de Hipatia.",
+      "wiki": "Orestes (prefecto)"
+     }
+    ],
+    "profundizar": {
+     "titulo": "World History Encyclopedia: Hipatia de Alejandría",
+     "url": "https://www.worldhistory.org/article/76/hypatia-of-alexandria-the-passing-of-philosophy-to/"
+    },
+    "repaso": {
+     "pregunta": "¿En qué conflicto murió Hipatia en 415?",
+     "respuesta": "En la pelea de poder entre el prefecto Orestes y el obispo Cirilo, no en una guerra entre ciencia y religión."
+    },
+    "fecha": "2026-12-12"
+   },
+   {
     "claves": [
      {
       "nombre": "Boecio",
@@ -1691,63 +1731,10 @@
     },
     "titulo": "La obra maestra de Hume «nació muerta», según él mismo",
     "wiki": "David Hume"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Cristina de Suecia",
-      "quien": "Reina culta que invitó a Descartes a su corte y le pidió clases de madrugada.",
-      "wiki": "Cristina de Suecia"
-     },
-     {
-      "nombre": "Las pasiones del alma",
-      "quien": "Último libro publicado por Descartes (1649), sobre las emociones.",
-      "wiki": "Las pasiones del alma"
-     }
-    ],
-    "dato": "El filósofo que escribió «pienso, luego existo» amaba quedarse en cama hasta tarde. Murió en Estocolmo, en febrero de 1650, pocas semanas después de empezar a dar clases a la reina Cristina a las cinco de la mañana.",
-    "epoca": "1650",
-    "explicacion": "Descartes llegó a Suecia en octubre de 1649, invitado por la reina. En diciembre empezaron las lecciones: él caminaba al castillo de madrugada, en pleno invierno nórdico. Murió el 11 de febrero de 1650. La causa oficial fue una neumonía.\n\nHay una teoría alternativa. El filósofo alemán Theodor Ebert sostuvo en 2009, y amplió en 2019, que lo envenenaron con arsénico. Es una hipótesis minoritaria, no un consenso. Lo seguro es que cambiar de golpe el horario de un hombre de 53 años en el invierno sueco no ayudó.",
-    "fecha": "2026-11-30",
-    "fuente": {
-     "nombre": "Hektoen International: René Descartes found that Sweden was hazardous to his health",
-     "url": "https://hekint.org/2024/03/28/rene-descartes-found-that-sweden-was-hazardous-to-his-health/"
-    },
-    "imagen": {
-     "alt": "Retrato al óleo de un hombre de pelo largo, bigote y cuello blanco",
-     "credito": "Wikimedia Commons",
-     "pie": "Retrato de René Descartes atribuido a Frans Hals.",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Frans_Hals_-_Portret_van_René_Descartes.jpg?width=900"
-    },
-    "materia": "Filosofía para vivir",
-    "pilar": "mente",
-    "repaso": {
-     "pregunta": "¿Cuál fue la causa oficial de la muerte de Descartes?",
-     "respuesta": "Una neumonía, en Estocolmo, en 1650; el envenenamiento es solo una hipótesis minoritaria."
-    },
-    "titulo": "Descartes murió tras dar clases a las cinco de la mañana",
-    "wiki": "René Descartes"
    }
   ],
   "Gastronomía, vino y destilados": [
    {
-    "materia": "Gastronomía, vino y destilados",
-    "pilar": "gusto",
-    "epoca": "1751",
-    "titulo": "Londres tuvo una epidemia de ginebra, y una ley para frenarla",
-    "dato": "En la primera mitad del siglo XVIII, Londres vivió la «locura de la ginebra». En el barrio de St Giles, una de cada cinco casas vendía ginebra, según el Museo de Londres. La Ley de la Ginebra de 1751 ayudó a frenarla.",
-    "explicacion": "La ginebra llegó de Holanda y el gobierno favoreció su destilación para dar salida al grano inglés. Era barata, fuerte y sin control. Hacia 1723, los londinenses bebían en promedio una pinta (570 ml) por semana, según el Museo de Londres. El Parlamento intentó impuestos en 1729, 1736 y 1743, sin éxito.\n\nLa ley de 1751 obligó a vender solo en locales establecidos, de renta alta. Ese año William Hogarth publicó *Gin Lane*, un grabado de una calle arruinada por la bebida, como parte de una campaña del novelista Henry Fielding. Los historiadores atribuyen buena parte de la caída también al alza del precio del grano.",
-    "fuente": {
-     "nombre": "Museo de Londres: la locura de la ginebra",
-     "url": "https://www.londonmuseum.org.uk/collections/london-stories/gin-craze-ruin-1700s-london/"
-    },
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/William_Hogarth_-_Gin_Lane.jpg?width=900",
-     "alt": "Grabado Gin Lane de William Hogarth",
-     "pie": "Gin Lane (1751), de William Hogarth: la propaganda visual contra la ginebra.",
-     "credito": "Wikimedia Commons"
-    },
-    "wiki": "Ginebra (bebida)",
     "claves": [
      {
       "nombre": "William Hogarth",
@@ -1760,11 +1747,28 @@
       "wiki": "Juniperus communis"
      }
     ],
+    "dato": "En la primera mitad del siglo XVIII, Londres vivió la «locura de la ginebra». En el barrio de St Giles, una de cada cinco casas vendía ginebra, según el Museo de Londres. La Ley de la Ginebra de 1751 ayudó a frenarla.",
+    "epoca": "1751",
+    "explicacion": "La ginebra llegó de Holanda y el gobierno favoreció su destilación para dar salida al grano inglés. Era barata, fuerte y sin control. Hacia 1723, los londinenses bebían en promedio una pinta (570 ml) por semana, según el Museo de Londres. El Parlamento intentó impuestos en 1729, 1736 y 1743, sin éxito.\n\nLa ley de 1751 obligó a vender solo en locales establecidos, de renta alta. Ese año William Hogarth publicó *Gin Lane*, un grabado de una calle arruinada por la bebida, como parte de una campaña del novelista Henry Fielding. Los historiadores atribuyen buena parte de la caída también al alza del precio del grano.",
+    "fecha": "2026-12-11",
+    "fuente": {
+     "nombre": "Museo de Londres: la locura de la ginebra",
+     "url": "https://www.londonmuseum.org.uk/collections/london-stories/gin-craze-ruin-1700s-london/"
+    },
+    "imagen": {
+     "alt": "Grabado Gin Lane de William Hogarth",
+     "credito": "Wikimedia Commons",
+     "pie": "Gin Lane (1751), de William Hogarth: la propaganda visual contra la ginebra.",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/William_Hogarth_-_Gin_Lane.jpg?width=900"
+    },
+    "materia": "Gastronomía, vino y destilados",
+    "pilar": "gusto",
     "repaso": {
      "pregunta": "¿Qué ley y qué grabado de 1751 se asocian al fin de la locura de la ginebra?",
      "respuesta": "La Ley de la Ginebra de 1751 y Gin Lane, de Hogarth."
     },
-    "fecha": "2026-12-11"
+    "titulo": "Londres tuvo una epidemia de ginebra, y una ley para frenarla",
+    "wiki": "Ginebra (bebida)"
    },
    {
     "claves": [
@@ -1880,6 +1884,46 @@
   ],
   "Historia y geopolítica": [
    {
+    "materia": "Historia y geopolítica",
+    "pilar": "mundo",
+    "epoca": "1917",
+    "titulo": "Alemania le ofreció a México recuperar Texas",
+    "dato": "En enero de 1917, el canciller alemán Arthur Zimmermann envió un telegrama cifrado: si México se aliaba con Alemania, recuperaría Texas, Nuevo México y Arizona.",
+    "explicacion": "El plan era distraer a Estados Unidos con una guerra en su frontera. Pero los británicos de la [[Habitación 40|Oficina de criptografía de la Marina británica que descifró códigos alemanes en la Primera Guerra Mundial.]] lo descifraron. El 1 de marzo de 1917 apareció en la prensa estadounidense y empujó a EE. UU. a entrar a la guerra.\n\nVenustiano Carranza pidió un estudio a sus militares: México no tenía fuerza para pelear con su vecino. Rechazó la oferta. Un telegrama pensado para usar a México terminó acelerando la derrota de quien lo envió.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Zimmermann_Telegram.jpeg?width=900",
+     "alt": "El telegrama Zimmermann cifrado",
+     "pie": "El telegrama cifrado de Zimmermann, enero de 1917.",
+     "credito": "Wikimedia Commons"
+    },
+    "fuente": {
+     "nombre": "Archivos Nacionales de EE. UU.: el telegrama Zimmermann",
+     "url": "https://www.archives.gov/milestone-documents/zimmermann-telegram"
+    },
+    "wiki": "México durante la Primera Guerra Mundial",
+    "claves": [
+     {
+      "nombre": "Venustiano Carranza",
+      "quien": "Presidente de México que rechazó la oferta alemana.",
+      "wiki": "Venustiano Carranza"
+     },
+     {
+      "nombre": "Habitación 40",
+      "quien": "Los criptógrafos británicos que descifraron el telegrama.",
+      "wiki": "Habitación 40"
+     }
+    ],
+    "profundizar": {
+     "titulo": "Prologue (NARA): el telegrama que cambió la guerra",
+     "url": "https://www.archives.gov/publications/prologue/2016/winter/zimmermann-telegram.html"
+    },
+    "repaso": {
+     "pregunta": "¿Qué le ofrecía a México el telegrama Zimmermann?",
+     "respuesta": "Recuperar Texas, Nuevo México y Arizona si se aliaba con Alemania; Carranza lo rechazó."
+    },
+    "fecha": "2026-12-12"
+   },
+   {
     "claves": [
      {
       "nombre": "Constantinopla",
@@ -1994,39 +2038,39 @@
     },
     "titulo": "Bulgaria entró al euro con el tipo de cambio del marco alemán",
     "wiki": "Leva búlgara"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Tratado anglo-portugués de 1373",
-      "quien": "El acuerdo original firmado en Londres.",
-      "wiki": "Tratado anglo-portugués de 1373"
-     },
-     {
-      "nombre": "Portugal durante la Segunda Guerra Mundial",
-      "quien": "Neutral, pero cedió las Azores a los Aliados invocando la alianza.",
-      "wiki": "Portugal durante la Segunda Guerra Mundial"
-     }
-    ],
-    "dato": "Inglaterra y Portugal firmaron una alianza en Londres en 1373. Más de 650 años después sigue en vigor, y se invocó en plena Segunda Guerra Mundial.",
-    "epoca": "1373",
-    "explicacion": "El tratado lo firmaron Eduardo III de Inglaterra y Fernando I de Portugal. Se renovó en el Tratado de Windsor de 1386. Los Archivos Nacionales británicos la llaman «la alianza continua más larga de la historia».\n\nNo es un museo diplomático. El 23 de junio de 1943, Gran Bretaña invocó la «alianza de 600 años» para pedir a Portugal, que era neutral, el uso de las islas Azores. Portugal aceptó en agosto, y las Azores se volvieron clave contra los submarinos alemanes en el Atlántico. Churchill dijo que la alianza no tenía «paralelo en la historia del mundo».",
-    "fecha": "2026-11-30",
-    "fuente": {
-     "nombre": "The National Archives (Reino Unido): History's unparalleled alliance, the Anglo-Portuguese Treaty of Windsor",
-     "url": "https://history.blog.gov.uk/2016/05/09/historys-unparalleled-alliance-the-anglo-portuguese-treaty-of-windsor-9th-may-1386/"
-    },
-    "materia": "Historia y geopolítica",
-    "pilar": "mundo",
-    "repaso": {
-     "pregunta": "¿Para qué invocó Gran Bretaña la alianza con Portugal en 1943?",
-     "respuesta": "Para usar las islas Azores contra los submarinos alemanes en el Atlántico."
-    },
-    "titulo": "La alianza más antigua del mundo sigue vigente desde 1373",
-    "wiki": "Alianza anglo-portuguesa"
    }
   ],
   "IA y el futuro": [
+   {
+    "materia": "IA y el futuro",
+    "pilar": "futuro",
+    "epoca": "2023",
+    "titulo": "«300 millones de empleos expuestos» no quiere decir 300 millones de despidos",
+    "dato": "En 2023, Goldman Sachs calculó que la IA generativa podría exponer a la automatización el equivalente a 300 millones de empleos de tiempo completo. Muchos titulares lo tradujeron como «300 millones de empleos perdidos».",
+    "explicacion": "«Expuesto» significa que parte de las tareas de un puesto las podría hacer una IA. El propio informe dice que no todo ese trabajo se traducirá en despidos: la mayoría de los empleos serían complementados, no sustituidos. Calcula además que podría subir el PIB mundial 7% en diez años.\n\nCerca de dos tercios de las ocupaciones de EE. UU. tienen alguna tarea expuesta. La pregunta útil no es «¿mi puesto desaparece?», sino «¿qué parte de mi trabajo hará una máquina y qué haré con ese tiempo?». Es una proyección, no una certeza.",
+    "fuente": {
+     "nombre": "Goldman Sachs: la IA generativa podría elevar el PIB global 7%",
+     "url": "https://www.goldmansachs.com/insights/articles/generative-ai-could-raise-global-gdp-by-7-percent"
+    },
+    "wiki": "Inteligencia artificial generativa",
+    "claves": [
+     {
+      "nombre": "Goldman Sachs",
+      "quien": "Banco de inversión que publicó la estimación en marzo de 2023.",
+      "wiki": "Goldman Sachs"
+     },
+     {
+      "nombre": "Automatización",
+      "quien": "Hacer con máquinas tareas que antes hacían personas.",
+      "wiki": "Automatización"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Qué significa que un empleo esté «expuesto» a la IA, según Goldman Sachs?",
+     "respuesta": "Que parte de sus tareas podría automatizarse; la mayoría se complementaría, no se perdería."
+    },
+    "fecha": "2026-12-12"
+   },
    {
     "claves": [
      {
@@ -2122,36 +2166,6 @@
     },
     "titulo": "La jugada de Deep Blue que inquietó a Kaspárov pudo ser un error de programa",
     "wiki": "Deep Blue (computadora)"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Regulación de la inteligencia artificial",
-      "quien": "Panorama de cómo países y bloques regulan la IA.",
-      "wiki": "Regulación de la inteligencia artificial"
-     },
-     {
-      "nombre": "Unión Europea",
-      "quien": "El bloque que aprobó en 2024 la primera ley integral de IA.",
-      "wiki": "Unión Europea"
-     }
-    ],
-    "dato": "Las obligaciones de la ley europea de IA para sistemas de «alto riesgo», como los que filtran candidatos o deciden créditos, iban a aplicar en agosto de 2026. Un reglamento de julio de 2026 las movió al 2 de diciembre de 2027.",
-    "epoca": "2026",
-    "explicacion": "El cambio llegó con el llamado Ómnibus Digital: el Reglamento (UE) 2026/1744, en vigor desde el 27 de julio de 2026. Para la IA integrada en productos, como máquinas o dispositivos médicos, el plazo pasa de agosto de 2027 a agosto de 2028. La razón oficial: dar tiempo a que existan normas técnicas para cumplir.\n\nPero no todo se aplazó. Este 2 de diciembre de 2026 entra en vigor una nueva prohibición: los sistemas de IA que generan imágenes íntimas sin consentimiento o material de abuso infantil. Para una empresa mexicana que vende en Europa, la regla práctica es que el calendario se mueve, pero la dirección no.",
-    "fecha": "2026-11-30",
-    "fuente": {
-     "nombre": "White & Case: EU AI Omnibus enters into force, amending the AI Act",
-     "url": "https://www.whitecase.com/insight-alert/eu-ai-omnibus-enters-force-amending-ai-act"
-    },
-    "materia": "IA y el futuro",
-    "pilar": "futuro",
-    "repaso": {
-     "pregunta": "¿Hasta cuándo se aplazaron las reglas europeas para la IA de alto riesgo?",
-     "respuesta": "Hasta el 2 de diciembre de 2027 (y agosto de 2028 para la IA integrada en productos)."
-    },
-    "titulo": "Europa aplazó a diciembre de 2027 sus reglas para la IA de alto riesgo",
-    "wiki": "Ley de Inteligencia Artificial"
    }
   ],
   "Inversión y finanzas personales": [
@@ -2574,17 +2588,6 @@
   ],
   "Mente y decisiones": [
    {
-    "materia": "Mente y decisiones",
-    "pilar": "mente",
-    "epoca": "1977",
-    "titulo": "Repetir una frase la vuelve más creíble, aunque sepas la verdad",
-    "dato": "En 1977, tres psicólogos demostraron que una afirmación repetida se juzga más verdadera que una nueva. En 2015 se descubrió algo peor: pasa incluso cuando la persona ya sabe la respuesta correcta.",
-    "explicacion": "Hasher, Goldstein y Toppino mostraron a estudiantes frases dudosas en tres sesiones, con semanas de diferencia. Las que se repetían subían de credibilidad. Se llama [[efecto de verdad ilusoria|Tendencia a creer más lo que hemos oído muchas veces.]]: el cerebro confunde «me suena» con «es cierto», porque lo familiar se procesa con menos esfuerzo.\n\nFazio y su equipo (2015) probaron frases como «el sari es la falda escocesa». Aunque los participantes sabían que era el kilt, la repetición las hacía parecer más verdaderas. Lo que protege no es saber, sino detenerse a comprobar. Por eso la publicidad y la propaganda repiten.",
-    "fuente": {
-     "nombre": "PubMed: Fazio et al. (2015), Knowledge does not protect against illusory truth",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/26301795/"
-    },
-    "wiki": "Sesgo cognitivo",
     "claves": [
      {
       "nombre": "Memoria implícita",
@@ -2597,11 +2600,22 @@
       "wiki": "Técnicas de propaganda"
      }
     ],
+    "dato": "En 1977, tres psicólogos demostraron que una afirmación repetida se juzga más verdadera que una nueva. En 2015 se descubrió algo peor: pasa incluso cuando la persona ya sabe la respuesta correcta.",
+    "epoca": "1977",
+    "explicacion": "Hasher, Goldstein y Toppino mostraron a estudiantes frases dudosas en tres sesiones, con semanas de diferencia. Las que se repetían subían de credibilidad. Se llama [[efecto de verdad ilusoria|Tendencia a creer más lo que hemos oído muchas veces.]]: el cerebro confunde «me suena» con «es cierto», porque lo familiar se procesa con menos esfuerzo.\n\nFazio y su equipo (2015) probaron frases como «el sari es la falda escocesa». Aunque los participantes sabían que era el kilt, la repetición las hacía parecer más verdaderas. Lo que protege no es saber, sino detenerse a comprobar. Por eso la publicidad y la propaganda repiten.",
+    "fecha": "2026-12-11",
+    "fuente": {
+     "nombre": "PubMed: Fazio et al. (2015), Knowledge does not protect against illusory truth",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/26301795/"
+    },
+    "materia": "Mente y decisiones",
+    "pilar": "mente",
     "repaso": {
      "pregunta": "¿Saber la respuesta correcta te protege del efecto de verdad ilusoria?",
      "respuesta": "No del todo: Fazio (2015) mostró que la repetición engaña incluso a quien sabe; protege detenerse a comprobar."
     },
-    "fecha": "2026-12-11"
+    "titulo": "Repetir una frase la vuelve más creíble, aunque sepas la verdad",
+    "wiki": "Sesgo cognitivo"
    },
    {
     "claves": [
@@ -2836,6 +2850,46 @@
   ],
   "Negocios y estrategia": [
    {
+    "materia": "Negocios y estrategia",
+    "pilar": "patrimonio",
+    "epoca": "578",
+    "titulo": "Una constructora japonesa duró 1,428 años como empresa independiente",
+    "dato": "Kongō Gumi se fundó en el año 578 para construir el templo Shitennō-ji, en Osaka. Funcionó por su cuenta hasta 2006, cuando pasó a ser filial de Takamatsu Construction.",
+    "explicacion": "El príncipe Shōtoku trajo artesanos del reino coreano de [[Baekje|Uno de los Tres Reinos de Corea (18 a. C.–660 d. C.), que llevó el budismo y técnicas de construcción a Japón.]] para levantar el templo. Uno de ellos fundó la empresa. Durante unas 40 generaciones se especializó en lo mismo: construir y reparar templos budistas.\n\nLa estrategia fue la paciencia: un nicho estrecho y clientes que existen por siglos. Pero en los años 80 se endeudó para entrar a bienes raíces. La crisis inmobiliaria japonesa la dejó sin salida. Catorce siglos de enfoque los deshizo una sola diversificación.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shitennoji_-_pagoda.jpg?width=900",
+     "alt": "Pagoda del templo Shitennō-ji en Osaka",
+     "pie": "El Shitennō-ji, en Osaka, el templo para el que nació Kongō Gumi.",
+     "credito": "Wikimedia Commons"
+    },
+    "fuente": {
+     "nombre": "Al Jazeera (2003): la empresa más antigua del mundo",
+     "url": "https://www.aljazeera.com/news/2003/5/25/japan-firm-is-worlds-oldest"
+    },
+    "wiki": "Kongō Gumi",
+    "claves": [
+     {
+      "nombre": "Shitennō-ji",
+      "quien": "Templo budista de Osaka fundado en 593; el primer encargo de la empresa.",
+      "wiki": "Shitennō-ji"
+     },
+     {
+      "nombre": "Burbuja económica japonesa",
+      "quien": "La crisis inmobiliaria que hundió a Kongō Gumi.",
+      "wiki": "Burbuja económica japonesa"
+     }
+    ],
+    "profundizar": {
+     "titulo": "Works That Work: Kongō Gumi",
+     "url": "https://worksthatwork.com/3/kongo-gumi"
+    },
+    "repaso": {
+     "pregunta": "¿Qué llevó a Kongō Gumi a perder su independencia en 2006?",
+     "respuesta": "Las deudas por diversificarse a bienes raíces en los años 80, tras siglos construyendo templos."
+    },
+    "fecha": "2026-12-12"
+   },
+   {
     "claves": [
      {
       "nombre": "Marca vulgarizada",
@@ -2928,39 +2982,49 @@
     },
     "titulo": "El mueble en caja de IKEA nació de una mesa que no cabía en un coche",
     "wiki": "IKEA"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Café liofilizado",
-      "quien": "Una técnica posterior de café instantáneo: congelar y secar al vacío.",
-      "wiki": "Café liofilizado"
-     },
-     {
-      "nombre": "Producción de café en Brasil",
-      "quien": "El mayor productor de café del mundo, entonces y ahora.",
-      "wiki": "Producción de café en Brasil"
-     }
-    ],
-    "dato": "En 1930 el Instituto Brasileño del Café le pidió a Nestlé una solución para los enormes excedentes de grano. Tras años de pruebas, el Nescafé salió a la venta en Suiza en 1938.",
-    "epoca": "1938",
-    "explicacion": "La Gran Depresión había hundido el precio del café y Brasil tenía montañas de grano que no podía vender. La idea era convertirlo en un polvo que durara y se preparara solo con agua. El químico de Nestlé Max Morgenthaler trabajó en ello durante años hasta lograr un polvo que conservara el sabor.\n\nEl lanzamiento llegó en 1938 y la Segunda Guerra Mundial lo volvió masivo: era ligero y no se echaba a perder. Un problema de excedente agrícola terminó en una de las marcas más vendidas del mundo. La estrategia: cuando sobra algo, pregunta qué forma nueva lo haría deseable.",
-    "fecha": "2026-11-25",
-    "fuente": {
-     "nombre": "Nescafé: The NESCAFÉ Story",
-     "url": "https://nescafe.com/about-us"
-    },
-    "materia": "Negocios y estrategia",
-    "pilar": "patrimonio",
-    "repaso": {
-     "pregunta": "¿Qué problema buscaba resolver el Nescafé?",
-     "respuesta": "Los excedentes de café de Brasil en la Gran Depresión; el Instituto Brasileño del Café se lo pidió a Nestlé en 1930 y salió en 1938."
-    },
-    "titulo": "El Nescafé nació para salvar las cosechas sobrantes de Brasil",
-    "wiki": "Café instantáneo"
    }
   ],
   "Oficios del lujo y estilo": [
+   {
+    "materia": "Oficios del lujo y estilo",
+    "pilar": "gusto",
+    "epoca": "Siglo XX",
+    "titulo": "La lana más fina del mundo estuvo a punto de desaparecer",
+    "dato": "La fibra de vicuña mide unas 12 micras, más fina que la cachemira. A mediados de los años 60 quedaban entre 6,000 y 10,000 vicuñas; hoy son unas 350,000.",
+    "explicacion": "La vicuña es salvaje: no se cría, se captura y se suelta. Los incas la esquilaban en el [[chaccu|Captura comunitaria andina: se arrea a las vicuñas a un corral, se esquilan y se liberan.]], cada pocos años. Con la Colonia y la caza con armas de fuego, se mataba al animal para quitarle la lana, y casi se extinguió.\n\nLa salvó volver a la regla antigua: el chaccu, con comercio regulado por CITES y ganancias para las comunidades. Cada animal da unos 200 gramos cada dos años. Por eso un saco de vicuña cuesta miles de dólares: no hay forma de producir más rápido.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vicuña_-_Chimborazo,_Ecuador.jpg?width=900",
+     "alt": "Vicuña en el Chimborazo, Ecuador",
+     "pie": "Una vicuña en las faldas del Chimborazo, en Ecuador.",
+     "credito": "Wikimedia Commons"
+    },
+    "fuente": {
+     "nombre": "Smithsonian: la ceremonia andina que salva a la vicuña",
+     "url": "https://www.smithsonianmag.com/travel/how-an-ancestral-peruvian-ceremony-is-saving-the-once-endangered-vicuna-180986933/"
+    },
+    "wiki": "Vicugna vicugna",
+    "claves": [
+     {
+      "nombre": "Chaccu",
+      "quien": "La captura y esquila comunitaria que viene de los incas.",
+      "wiki": "Chaccu"
+     },
+     {
+      "nombre": "CITES",
+      "quien": "Convención que regula el comercio de especies amenazadas.",
+      "wiki": "Convención sobre el Comercio Internacional de Especies Amenazadas de Fauna y Flora Silvestres"
+     }
+    ],
+    "profundizar": {
+     "titulo": "ITC (ONU): cómo el comercio salvó a la vicuña",
+     "url": "https://intracen.org/news-and-events/news/how-trade-helped-save-the-andean-vicuna-from-extinction"
+    },
+    "repaso": {
+     "pregunta": "¿Qué salvó a la vicuña de la extinción?",
+     "respuesta": "Volver al chaccu inca (capturar, esquilar y soltar) con comercio regulado que beneficia a las comunidades."
+    },
+    "fecha": "2026-12-12"
+   },
    {
     "claves": [
      {
@@ -3054,36 +3118,6 @@
     },
     "titulo": "La gabardina viajó al Polo Sur antes de llegar a las pasarelas",
     "wiki": "Burberry"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Montecristi",
-      "quien": "Ciudad de la costa de Ecuador famosa por los sombreros más finos; tiene denominación de origen desde 2011.",
-      "wiki": "Montecristi (Ecuador)"
-     },
-     {
-      "nombre": "Cuenca",
-      "quien": "Ciudad andina de Ecuador que concentra el acabado y la exportación.",
-      "wiki": "Cuenca (Ecuador)"
-     }
-    ],
-    "dato": "El famoso sombrero «Panamá» no es de Panamá: se teje a mano en Ecuador con paja toquilla. Se llamó así porque se vendía y embarcaba en el istmo.",
-    "epoca": "Siglo XIX",
-    "explicacion": "El nombre aparece impreso desde 1828: los sombreros tomaban el nombre del puerto donde se compraban. Se popularizó con los buscadores de oro que cruzaban Panamá rumbo a California hacia 1848, y después con la construcción del canal. En 1906, Theodore Roosevelt se fotografió con uno en las obras, y la imagen dio la vuelta al mundo.\n\nLos más finos vienen de Montecristi y Pile, en la costa ecuatoriana, y pueden tardar meses en tejerse. Cuenca concentra la mayor parte de la exportación. En 2012, la UNESCO inscribió el tejido del sombrero de [[paja toquilla|Fibra de la planta *Carludovica palmata*, que crece en la costa de Ecuador.]] como patrimonio cultural inmaterial. La calidad se reconoce por la finura y regularidad del tejido.",
-    "fecha": "2026-11-30",
-    "fuente": {
-     "nombre": "UNESCO: Tejido tradicional del sombrero ecuatoriano de paja toquilla",
-     "url": "https://ich.unesco.org/en/RL/traditional-weaving-of-the-ecuadorian-toquilla-straw-hat-00729"
-    },
-    "materia": "Oficios del lujo y estilo",
-    "pilar": "gusto",
-    "repaso": {
-     "pregunta": "¿Por qué el sombrero de paja toquilla se llama «Panamá»?",
-     "respuesta": "Porque se vendía y embarcaba en el istmo de Panamá; se popularizó con la fiebre del oro y la construcción del canal."
-    },
-    "titulo": "El sombrero Panamá se teje en Ecuador",
-    "wiki": "Sombrero de paja toquilla"
    }
   ],
   "Productos digitales escalables": [
@@ -3214,6 +3248,40 @@
   ],
   "Relaciones y vida social": [
    {
+    "materia": "Relaciones y vida social",
+    "pilar": "caracter",
+    "epoca": "1973",
+    "titulo": "El trabajo te lo consigue el conocido, no el amigo",
+    "dato": "En 1973, Mark Granovetter preguntó a personas que habían conseguido empleo por un contacto cuánto veían a esa persona. Solo 16.7% lo veía seguido; 55.6%, de vez en cuando, y 27.8%, casi nunca.",
+    "explicacion": "Granovetter lo llamó «la fuerza de los [[lazos débiles|Relaciones con conocidos que vemos poco; conectan con círculos distintos al nuestro.]]». Tus amigos cercanos se mueven en tus mismos círculos y saben lo mismo que tú. El conocido lejano tiene información que no te llega por ningún otro lado.\n\nEn 2022, un experimento en LinkedIn con más de 20 millones de personas durante cinco años lo confirmó (Science). Los lazos moderadamente débiles generaron más cambios de empleo que los fuertes. Cuidar a los conocidos no es superficial: es una red de información.",
+    "fuente": {
+     "nombre": "PubMed: Rajkumar et al. (2022), Science, experimento de LinkedIn",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36107999/"
+    },
+    "wiki": "LinkedIn",
+    "claves": [
+     {
+      "nombre": "Mark Granovetter",
+      "quien": "Sociólogo de Stanford que publicó «The Strength of Weak Ties» en 1973.",
+      "wiki": "Mark Granovetter"
+     },
+     {
+      "nombre": "Red social",
+      "quien": "El campo que estudia cómo las conexiones mueven información.",
+      "wiki": "Red social"
+     }
+    ],
+    "profundizar": {
+     "titulo": "Granovetter (1973), The Strength of Weak Ties (copia del MIT)",
+     "url": "https://smg.media.mit.edu/classes/library/granovetter.weak.ties/granovetter.html"
+    },
+    "repaso": {
+     "pregunta": "¿Qué tipo de contacto ayuda más a conseguir empleo, según Granovetter?",
+     "respuesta": "Los lazos débiles: conocidos que vemos poco, porque traen información nueva."
+    },
+    "fecha": "2026-12-12"
+   },
+   {
     "claves": [
      {
       "nombre": "Risa",
@@ -3302,39 +3370,43 @@
     },
     "titulo": "Dos presidentes dejaron de hablarse 11 años; un amigo los reconcilió",
     "wiki": "John Adams"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Aislamiento social",
-      "quien": "Falta objetiva de contacto con otros; distinta de la soledad, que es un sentimiento.",
-      "wiki": "Aislamiento social"
-     },
-     {
-      "nombre": "Cirujano General de los Estados Unidos",
-      "quien": "Cargo de salud pública que en 2023 declaró la soledad una epidemia.",
-      "wiki": "Cirujano general de los Estados Unidos"
-     }
-    ],
-    "dato": "Un metaanálisis de 2010 con 148 estudios y más de 300,000 personas encontró que tener relaciones sociales fuertes aumenta en 50% la probabilidad de sobrevivir. La famosa cifra de los «15 cigarros» vino después, como aproximación visual.",
-    "epoca": "2010",
-    "explicacion": "Julianne Holt-Lunstad y sus colegas publicaron el estudio en *PLoS Medicine*. Su texto dice que el efecto es comparable al de dejar de fumar y mayor que el de la obesidad o la inactividad. En 2023, el cirujano general de EE. UU., Vivek Murthy, lo resumió así: la falta de conexión social es tan peligrosa como fumar «hasta 15 cigarros al día».\n\nOjo con lo que la frase no dice. Compara riesgos de mortalidad, no mecanismos, y los estudios muestran asociación, no causa probada. Aun así, el mensaje de fondo es sólido: los amigos no son un lujo, son un factor de salud tan serio como los que sí cuidamos.",
-    "fecha": "2026-11-30",
-    "fuente": {
-     "nombre": "PLoS Medicine: Social Relationships and Mortality Risk, a Meta-analytic Review (2010)",
-     "url": "https://journals.plos.org/plosmedicine/article/info:doi/10.1371/journal.pmed.1000316"
-    },
-    "materia": "Relaciones y vida social",
-    "pilar": "caracter",
-    "repaso": {
-     "pregunta": "¿De dónde sale la comparación de la soledad con «hasta 15 cigarros al día»?",
-     "respuesta": "De una aproximación visual del cirujano general de EE. UU. (2023) basada en metaanálisis como el de Holt-Lunstad (2010)."
-    },
-    "titulo": "«La soledad equivale a 15 cigarros al día» es una comparación, no una medición",
-    "wiki": "Soledad"
    }
   ],
   "Religiones y grandes textos": [
+   {
+    "materia": "Religiones y grandes textos",
+    "pilar": "cultura",
+    "epoca": "2035",
+    "titulo": "Hacia 2035 el islam sería la religión con más fieles del mundo",
+    "dato": "Una proyección de Pew publicada en noviembre de 2026 calcula que los musulmanes superarán en número a los cristianos hacia 2035. En 2015, Pew todavía proyectaba que en 2050 solo estarían casi igualados.",
+    "explicacion": "La razón no es principalmente que la gente cambie de religión. Es [[demografía|Estudio de la población: nacimientos, muertes, edades y migraciones.]]: los musulmanes son, en promedio, la población más joven y con más hijos por mujer. El crecimiento depende de cuántos jóvenes están por formar familia.\n\nEl cristianismo también seguirá creciendo, sobre todo en África. Las proyecciones son escenarios, no destinos: cambian si cambian la fecundidad o la migración. Por eso la fecha se adelantó de una proyección a otra.",
+    "fuente": {
+     "nombre": "Pew Research Center (18 nov 2026): el islam pronto será la religión más grande",
+     "url": "https://www.pewresearch.org/short-reads/2026-11-18/islam-will-soon-be-the-worlds-largest-religion-but-christianity-will-keep-growing-too/"
+    },
+    "wiki": "Islam",
+    "claves": [
+     {
+      "nombre": "Pew Research Center",
+      "quien": "Centro de investigación de Washington que mide religión y opinión pública.",
+      "wiki": "Pew Research Center"
+     },
+     {
+      "nombre": "Cristianismo",
+      "quien": "La religión más numerosa hoy, con fuerte crecimiento en África.",
+      "wiki": "Cristianismo"
+     }
+    ],
+    "profundizar": {
+     "titulo": "Pew (2015): proyecciones religiosas 2010–2050",
+     "url": "https://www.pewresearch.org/religion/2015/04/02/number-of-muslims-worldwide-expected-to-nearly-equal-number-of-christians-by-2050-religiously-unaffiliated-will-make-up-declining-share-of-worlds-population/"
+    },
+    "repaso": {
+     "pregunta": "¿Por qué crece más rápido la población musulmana, según Pew?",
+     "respuesta": "Sobre todo por demografía: es más joven y tiene más hijos por mujer, no tanto por conversiones."
+    },
+    "fecha": "2026-12-12"
+   },
    {
     "claves": [
      {
@@ -3430,42 +3502,6 @@
     },
     "titulo": "La Biblia no tuvo versículos numerados durante 1,500 años",
     "wiki": "Capítulos y versículos de la Biblia"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Qumrán",
-      "quien": "El sitio arqueológico junto a las cuevas donde aparecieron los rollos.",
-      "wiki": "Qumrán"
-     },
-     {
-      "nombre": "Santuario del Libro",
-      "quien": "El edificio del Museo de Israel donde se conservan.",
-      "wiki": "Santuario del Libro"
-     }
-    ],
-    "dato": "El 1 de junio de 1954, un pequeño anuncio clasificado ofrecía en venta «Los cuatro Rollos del Mar Muerto». Israel los compró en secreto por 250,000 dólares.",
-    "epoca": "1954",
-    "explicacion": "Los rollos los encontraron pastores beduinos en cuevas cerca de Qumrán a partir de 1947. Cuatro llegaron a manos del metropolitano Athanasius Samuel, de la Iglesia siria ortodoxa, que los llevó a Estados Unidos. Al no encontrar comprador, puso el anuncio. El arqueólogo israelí Yigael Yadin lo vio y compró los rollos a través de un intermediario, con ayuda del filántropo D. S. Gottesman.\n\nEntre ellos estaba el Gran Rollo de Isaías, de unos mil años más antiguo que los manuscritos hebreos completos que se conocían. Hoy está en el [[Santuario del Libro|Edificio del Museo de Israel, en Jerusalén, con un techo blanco en forma de tapa de vasija.]]. Uno de los hallazgos más importantes del siglo XX pasó por la sección de clasificados.",
-    "fecha": "2026-11-19",
-    "fuente": {
-     "nombre": "Center for Online Judaic Studies: Discovery and acquisition of the Dead Sea Scrolls",
-     "url": "https://cojs.org/discovery_and_acquisition/"
-    },
-    "imagen": {
-     "alt": "Un rollo de pergamino antiguo desenrollado, con columnas de escritura hebrea",
-     "credito": "Wikimedia Commons",
-     "pie": "El Gran Rollo de Isaías, uno de los cuatro anunciados en 1954.",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Great_Isaiah_Scroll.jpg?width=900"
-    },
-    "materia": "Religiones y grandes textos",
-    "pilar": "cultura",
-    "repaso": {
-     "pregunta": "¿Cómo llegó Israel a comprar cuatro de los Rollos del Mar Muerto?",
-     "respuesta": "Por un anuncio en el Wall Street Journal del 1 de junio de 1954; Yigael Yadin los compró por 250,000 dólares mediante un intermediario."
-    },
-    "titulo": "Cuatro Rollos del Mar Muerto se anunciaron en el Wall Street Journal",
-    "wiki": "Manuscritos del Mar Muerto"
    }
   ],
   "Retórica y oratoria": [
@@ -3614,6 +3650,42 @@
   ],
   "Salud y longevidad": [
    {
+    "materia": "Salud y longevidad",
+    "pilar": "cuerpo",
+    "epoca": "Hoy",
+    "titulo": "En el espacio, un astronauta pierde en un mes el hueso de un año de vejez",
+    "dato": "Durante misiones de cuatro a seis meses, los astronautas pierden entre 1% y 1.5% de su densidad ósea cada mes, según la NASA. En la Tierra, una persona mayor pierde algo parecido en un año.",
+    "explicacion": "El hueso es tejido vivo: se fabrica y se destruye todo el tiempo. Lo que le dice que se mantenga fuerte es la carga, el peso que soporta. En [[ingravidez|Estado en que un cuerpo no siente su propio peso, como en una nave en órbita.]], la columna y la cadera dejan de cargar y el cuerpo «decide» que ese hueso sobra.\n\nPor eso en la Estación Espacial Internacional se hace ejercicio unas dos horas al día, con caminadoras con arneses y aparatos de resistencia. La lección vale en la Tierra: el hueso responde a la carga, y el sedentarismo es una pequeña ingravidez.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ISS-30_André_Kuipers_exercises_on_the_COLBERT_treadmill.jpg?width=900",
+     "alt": "Astronauta en una caminadora de la Estación Espacial",
+     "pie": "André Kuipers corre sujeto con arneses en la Estación Espacial Internacional.",
+     "credito": "Wikimedia Commons"
+    },
+    "fuente": {
+     "nombre": "NASA: riesgo de cambios óseos por vuelo espacial",
+     "url": "https://www.nasa.gov/reference/risk-of-spaceflight-induced-bone-changes/"
+    },
+    "wiki": "Ingravidez",
+    "claves": [
+     {
+      "nombre": "Osteoporosis",
+      "quien": "Pérdida de masa ósea que vuelve frágiles los huesos.",
+      "wiki": "Osteoporosis"
+     },
+     {
+      "nombre": "Estación Espacial Internacional",
+      "quien": "Donde se estudia cómo el cuerpo cambia sin gravedad.",
+      "wiki": "Estación Espacial Internacional"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Cuánta densidad ósea pierden los astronautas por mes, según la NASA?",
+     "respuesta": "Entre 1% y 1.5% en misiones de cuatro a seis meses."
+    },
+    "fecha": "2026-12-12"
+   },
+   {
     "claves": [
      {
       "nombre": "Factor de riesgo",
@@ -3716,42 +3788,6 @@
     },
     "titulo": "Muchos centenarios de las «zonas azules» quizá no tenían acta de nacimiento",
     "wiki": "Zona azul (longevidad)"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Karl Landsteiner",
-      "quien": "Médico austriaco que describió los grupos sanguíneos en 1901.",
-      "wiki": "Karl Landsteiner"
-     },
-     {
-      "nombre": "Grupo sanguíneo",
-      "quien": "La clasificación que hace segura una transfusión.",
-      "wiki": "Grupo sanguíneo"
-     }
-    ],
-    "dato": "En 1667, el médico francés Jean-Baptiste Denys pasó sangre de oveja a un muchacho de 15 años. Sobrevivió, quizá porque recibió muy poca.",
-    "epoca": "1667",
-    "explicacion": "Denys repitió el experimento con sangre de ternero en Antoine Mauroy, un hombre con un trastorno mental. Mauroy murió. La historiadora Holly Tucker sostiene que lo envenenaron con arsénico cirujanos rivales. Denys fue absuelto, pero un tribunal francés prohibió las transfusiones de todos modos.\n\nLa técnica quedó dormida más de un siglo. Faltaba entender por qué la sangre de otro podía matar: en 1901, Karl Landsteiner describió los grupos sanguíneos. Una idea correcta puede fracasar si llega antes que el conocimiento que la hace segura.",
-    "fecha": "2026-12-04",
-    "fuente": {
-     "nombre": "Smithsonian: 350 years ago, a doctor performed the first human blood transfusion",
-     "url": "https://www.smithsonianmag.com/smart-news/350-years-ago-doctor-performed-first-human-blood-transfusion-sheep-was-involved-180963631/"
-    },
-    "imagen": {
-     "alt": "Retrato antiguo de un hombre con peluca larga",
-     "credito": "Wikimedia Commons",
-     "pie": "Jean-Baptiste Denys, médico francés del siglo XVII.",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Baptiste-Denys.jpg?width=900"
-    },
-    "materia": "Salud y longevidad",
-    "pilar": "cuerpo",
-    "repaso": {
-     "pregunta": "¿De qué animal fue la sangre de la primera transfusión a un humano, en 1667?",
-     "respuesta": "De oveja; la hizo Jean-Baptiste Denys a un muchacho de 15 años."
-    },
-    "titulo": "La primera transfusión a un humano usó sangre de oveja",
-    "wiki": "Transfusión de sangre"
    }
   ]
  }

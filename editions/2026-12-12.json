@@ -1,0 +1,962 @@
+{
+ "schemaVersion": 6,
+ "id": "auxo-2026-12-12",
+ "numero": 51,
+ "fecha": "2026-12-12",
+ "disponibleDesde": "2026-12-12T08:00:00-06:00",
+ "titulo": "1950: Los olvidados, Buñuel mira a México",
+ "temporada": {
+  "id": "t08",
+  "numero": 8,
+  "titulo": "Cine: los directores que cambiaron la mirada",
+  "episodio": 4,
+  "totalEpisodios": 6
+ },
+ "calentamiento": [
+  {
+   "pregunta": "¿Cuántos Oscar ganó Ciudadano Kane en 1942?",
+   "respuesta": "Uno: mejor guion original. Su prestigio llegó después, con la encuesta de Sight & Sound de 1962.",
+   "origen": "Edición #50"
+  },
+  {
+   "pregunta": "¿Qué protege mejor contra el efecto de verdad ilusoria: saber la respuesta o detenerse a comprobar?",
+   "respuesta": "Detenerse a comprobar. La repetición engaña incluso a quien sabe (Fazio, 2015).",
+   "origen": "Edición #50"
+  },
+  {
+   "pregunta": "¿Qué porcentaje de «muy decepcionados» propone Sean Ellis como señal de producto necesario?",
+   "respuesta": "40%. Superhuman empezó en 22% y llegó a 58%.",
+   "origen": "Edición #50"
+  }
+ ],
+ "portada": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Luis_Buñuel.JPG?width=900",
+  "alt": "Retrato de Luis Buñuel",
+  "pie": "Luis Buñuel, el aragonés que se hizo mexicano en 1949 y filmó la Ciudad de México sin postal.",
+  "credito": "Wikimedia Commons"
+ },
+ "noticias": [
+  {
+   "id": "n1",
+   "ambito": "mexico",
+   "ambitoTexto": "México",
+   "fecha": "2026-12-11",
+   "historiaEnCurso": {
+    "id": "aranceles-mx-eeuu",
+    "titulo": "Acuerdo arancelario México–EE. UU.",
+    "capitulo": 2,
+    "dondeIbamos": "El 3 de diciembre, El Financiero (citando a Politico) reportó que Sheinbaum y Trump podrían firmar un acuerdo provisional en el G20 de Doral, Florida, para bajar aranceles a acero, aluminio y autos."
+   },
+   "titular": "Sheinbaum viaja el domingo al G20, pero la cita con Trump depende de cerrar el acuerdo de aranceles; el CCE ve «probabilidad muy baja»",
+   "quePaso": "El 11 de diciembre, en la mañanera, Claudia Sheinbaum dijo que la reunión con Donald Trump «todavía» no está acordada. «Salgo el domingo, eso sí», añadió, según Infobae. La cumbre del G20 será el 14 y 15 de diciembre en el Trump National Doral, en Florida.\n\nUn día antes, La Jornada citó la condición: la reunión «depende del acuerdo arancelario que continuamos trabajando». Y: «Vamos muy avanzados, pero todavía hay temas en los que no estamos de acuerdo».",
+   "aMiQue": "Hecho: lo que se negocia son los aranceles de la [[Sección 232|Ley de EE. UU. de 1962 que permite poner aranceles por «seguridad nacional»; Trump la usa para acero, aluminio y autos.]]: acero, aluminio, sus derivados y automóviles. Sheinbaum dijo: «nuestro objetivo es que ya no haya más aranceles y que nos bajen la 232».\n\nInterpretación: para una marca de consumo premium, el efecto es indirecto pero real. Latas de aluminio, maquinaria y transporte cuestan más con esos aranceles. Y la incertidumbre frena la inversión, lo que pesa en el peso y en el crédito.",
+   "contexto": "El Consejo Coordinador Empresarial es más pesimista. Su presidente, José Medina Mora, dijo que «no hay la certeza de que se vaya a cerrar la negociación en estas reuniones», «con una probabilidad muy baja». Si no hay anuncio en la cumbre, «pudiera ser a principios del próximo año».\n\nMedina Mora pidió que la meta sea «la eliminación total de los aranceles», no solo bajarlos. Fue reelegido al frente del CCE para 2027-2028. La revisión de fondo del T-MEC ya pasó a 2027.",
+   "queVigilar": "Si Sheinbaum confirma la reunión antes del domingo y si sale un texto firmado, con tasas concretas. Sin texto, cualquier «acuerdo» es solo intención.",
+   "fuentes": [
+    {
+     "nombre": "Infobae: CCE ve bajas probabilidades de acuerdo en el G20 (11 dic)",
+     "url": "https://www.infobae.com/mexico/2026/12/11/cce-vislumbra-bajas-probabilidades-de-que-mexico-alcance-un-acuerdo-arancelario-con-eeuu-durante-cumbre-del-g20/"
+    },
+    {
+     "nombre": "La Jornada: Sheinbaum, reunión con Trump solo si hay acuerdo en aranceles (10 dic)",
+     "url": "https://www.jornada.com.mx/2026/12/10/economia/016n1eco?partner=rss"
+    },
+    {
+     "nombre": "En Blanco y Negro: Sheinbaum mantiene en suspenso el encuentro (11 dic)",
+     "url": "https://enblancoynegro.com.mx/2026/12/11/sheinbaum-mantiene-en-suspenso-encuentro-con-trump-en-el-g20-busca-pacto-comercial/"
+    }
+   ]
+  },
+  {
+   "id": "n2",
+   "ambito": "mundo",
+   "ambitoTexto": "Mundo",
+   "fecha": "2026-12-11",
+   "historiaEnCurso": {
+    "id": "fed-2026",
+    "titulo": "La Fed contra la inflación (y contra Trump)",
+    "capitulo": 2,
+    "dondeIbamos": "El 9 de diciembre la Fed subió su tasa 25 puntos base, a 4.00–4.25%, por unanimidad; Trump exigía bajarla."
+   },
+   "titular": "La inflación de EE. UU. se queda en 3.7%: la gasolina bajó, pero la comida y las rentas subieron y los salarios reales cayeron",
+   "quePaso": "El 10 de diciembre se publicó la inflación de noviembre en Estados Unidos: 3.7% anual. En el mes, los precios bajaron 0.1%, casi solo por la gasolina, que cayó 8.6% según El Litoral. El galón promedió 3.83 dólares, contra 4.32 en octubre (AAA, vía Infobae).\n\nLa [[inflación subyacente|La que excluye alimentos y energía, los precios más volátiles; los bancos centrales la vigilan para ver la tendencia.]] subió 0.2% en el mes y 2.9% anual, desde 2.8%. Los alimentos subieron 0.5% mensual. Los ingresos semanales, descontada la inflación, cayeron 0.4% en un año.",
+   "aMiQue": "Hecho: la Fed ya proyecta su tasa en 4.6% a fines de 2027, según Kevin Warsh. Sus funcionarios no esperan llegar a 2% de inflación antes de 2029 (Infobae).\n\nInterpretación: tasas altas en EE. UU. suelen presionar al peso, que la semana pasada tocó su nivel más débil desde abril de 2025. Banxico decide el 17 de diciembre con menos espacio para bajar tasas. Para un emprendedor, eso significa crédito caro un buen rato más.",
+   "contexto": "Es el primer mes en que la gasolina queda abajo de 4 dólares desde julio, pero sigue 48 centavos arriba de antes de la guerra con Irán. El diésel promedió 5.99 dólares y empuja el costo de transportar comida.\n\nEl día anterior, la Fed subió tasas por segunda vez en el año. Trump había pedido bajarlas. Warsh dijo que «más de la mitad de las categorías de productos registran aumentos superiores al 3% anual».",
+   "queVigilar": "La decisión de Banxico del 17 de diciembre y el tipo de cambio. Si el peso pasa de 20 por dólar, sube el costo de todo lo importado.",
+   "fuentes": [
+    {
+     "nombre": "Infobae: la gasolina baja pero la inflación se sostiene en 3.7% (10 dic)",
+     "url": "https://www.infobae.com/estados-unidos/2026/12/10/la-gasolina-baja-pero-la-inflacion-anual-de-estados-unidos-se-sostiene-en-37-y-los-salarios-siguen-perdiendo-terreno/"
+    },
+    {
+     "nombre": "El Litoral: inflación de 3.7% y caída del salario real (10 dic)",
+     "url": "https://www.ellitoral.com/internacionales/inflacion-estados-unidos-ipc-noviembre-2026-precios-alimentos-alquileres-salario-real-reserva-federal-kevin-warsh-tasas-interes_0_KZAU11YUV6.html"
+    },
+    {
+     "nombre": "Infobae/EFE: Wall Street abre en rojo tras el dato (10 dic)",
+     "url": "https://infobae.com/america/agencias/2026/12/10/wall-street-abre-en-rojo-tras-subir-la-inflacion-en-eeuu-hasta-el-37-en-noviembre"
+    }
+   ]
+  },
+  {
+   "id": "n3",
+   "ambito": "mundo",
+   "ambitoTexto": "Mundo",
+   "fecha": "2026-12-11",
+   "titular": "Trump anuncia dos treguas entre Rusia y Ucrania en las fiestas y un canje de 3,404 prisioneros",
+   "quePaso": "El 11 de diciembre, Trump escribió que habló con Vladímir Putin y que Rusia aceptó dos treguas: del 31 de diciembre al 2 de enero y del 6 al 8 de enero. Incluye un canje de 3,404 prisioneros, 1,702 de cada lado, negociado en Abu Dabi (El Tiempo, Público/EFE).\n\nEl asesor del Kremlin Yuri Ushakov dijo que la propuesta fue de Putin y fijó los horarios: desde las 00:01 del 31 de diciembre hasta las 00:01 del 2 de enero, y del 6 al 8 de enero. Trump pidió además una tregua del 24 al 26 de diciembre; dijo que «ambas partes lo están considerando».",
+   "aMiQue": "Interpretación: una pausa no es la paz, pero los mercados la leen como menos riesgo. Menos riesgo en Europa del Este y en el Golfo suele bajar el petróleo y aliviar el costo del transporte y de los empaques.\n\nPara un emprendedor, la lección es de método: un anuncio en redes no es un acuerdo firmado. Conviene esperar el texto y los hechos antes de cambiar planes.",
+   "contexto": "Las treguas coinciden con el Año Nuevo y con la Navidad ortodoxa (7 de enero). El mismo día, al menos 25 civiles murieron en dos ataques rusos contra autobuses en Zaporiyia, y un coche bomba en el centro de Kiev mató a cuatro personas, entre ellas un general, según AFP citada por El Tiempo.\n\nCuando El Tiempo publicó, Ucrania no se había pronunciado. Medios posteriores reportan que Zelenski habló con Trump y dijo apoyar el alto el fuego, pero no hay mecanismo de verificación público.",
+   "queVigilar": "Si el canje se hace (se habla del 15 y 16 de diciembre) y si las treguas se cumplen. En treguas pasadas hubo violaciones de ambos lados.",
+   "fuentes": [
+    {
+     "nombre": "El Tiempo: Trump anuncia que Putin accedió a dos treguas (11 dic)",
+     "url": "https://www.eltiempo.com/mundo/europa/donald-trump-anuncia-que-vladimir-putin-accedio-a-dos-treguas-entre-rusia-y-ucrania-en-diciembre-y-enero-y-a-un-canje-de-3-400-presos-3608693"
+    },
+    {
+     "nombre": "Público (EFE): Trump anuncia que Putin acepta una tregua navideña (11 dic)",
+     "url": "https://www.publico.es/internacional/trump-anuncia-putin-acepta-tregua-navidena-intercambio-prisioneros-ucrania.html"
+    },
+    {
+     "nombre": "Excélsior: Trump afirma que Putin aceptó un alto al fuego (11 dic)",
+     "url": "https://excelsior.com.mx/internacional/trump-afirma-tregua-guerra-rusia-ucrania-navidad"
+    }
+   ]
+  }
+ ],
+ "historia": {
+  "tarjetas": [
+   {
+    "tipo": "adivina",
+    "gancho": "En 1950 un cineasta español filmó la miseria de la Ciudad de México y le pidieron que se fuera del país.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Los_olvidados_U.S._still_(1950)_3_(cropped).jpg?width=900",
+     "alt": "Fotograma de Los olvidados",
+     "pie": "Una escena de Los olvidados (1950), filmada en barrios como Doctores, Guerrero y Nonoalco.",
+     "credito": "Wikimedia Commons"
+    },
+    "contexto": "Ciudad de México, noviembre de 1950. El país vive el «milagro mexicano»: avenidas nuevas, fábricas, optimismo. El cine nacional vende charros, rancheras y mamás abnegadas.\n\nEntonces se estrena una película sobre niños de la calle que roban, golpean y mueren en un basurero. Dura unos días en cartelera. La prensa la ataca. Hay quien pide expulsar a su director.",
+    "pregunta": "¿Qué hizo que México cambiara de opinión sobre *Los olvidados*?",
+    "opciones": [
+     "Un decreto del presidente Miguel Alemán",
+     "Un premio en el Festival de Cannes de 1951",
+     "Una campaña de la Iglesia a favor de la película"
+    ]
+   },
+   {
+    "tipo": "historia",
+    "titulo": "Un exiliado con su ropa más vieja",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Luis_Buñuel.JPG?width=900",
+     "alt": "Luis Buñuel",
+     "pie": "Buñuel recorrió durante meses las «ciudades perdidas» antes de escribir una sola escena.",
+     "credito": "Wikimedia Commons"
+    },
+    "texto": "[[Luis Buñuel|Cineasta aragonés (1900–1983), pionero del surrealismo con Un perro andaluz (1929); hizo en México más de 20 películas.]] llegó a México en 1946. Venía del surrealismo de París y de años de exilio tras la Guerra Civil española. En México hacía comedias por encargo para sobrevivir. En 1949 obtuvo la nacionalidad mexicana.\n\nEl productor [[Óscar Dancigers|Productor de origen ruso radicado en México; produjo varias películas mexicanas de Buñuel.]] le ofreció hacer una película sobre niños pobres. Buñuel no la escribió desde un escritorio. Durante cuatro o cinco meses caminó por las [[ciudades perdidas|Asentamientos irregulares y vecindades miserables en la periferia de la Ciudad de México a mediados del siglo XX.]] con su ropa más vieja, según el estudio de la Revista RAS de la UNAM. Escuchó, anotó y miró.\n\nCon Luis Alcoriza escribió la historia de Pedro, un niño que quiere ser bueno, y del Jaibo, un muchacho que sale de la correccional y lo arrastra. La filmaron en unas tres semanas en Doctores, Guerrero y Nonoalco. La fotografía fue de [[Gabriel Figueroa|Cinefotógrafo mexicano (1907–1997), autor de la imagen del cine de oro: cielos dramáticos y nubes monumentales.]], famoso por sus nubes y sus cielos heroicos.\n\nLa película empieza con un aviso: «Las grandes ciudades modernas, Nueva York, París, Londres…» esconden miseria. «México, la gran ciudad moderna, no es la excepción». Era un golpe directo al orgullo nacional.\n\nEl rodaje ya anunciaba problemas. La peluquera renunció por una escena en la que la madre de Pedro le niega comida a su hijo. Alguien del equipo dijo que aquello era «de una cochambre tremenda». El 9 de noviembre de 1950 se estrenó en el cine México. Duró apenas unos días.\n\nLa reacción fue feroz. Un periódico lo llamó «gachupín que viene a insultar a México». [[Jorge Negrete|Actor y cantante mexicano (1911–1953), estrella del cine de charros y líder del sindicato de actores.]], líder del sindicato de actores, dijo que si no hubiera estado de gira «habría prohibido su rodaje». Grupos conservadores la acusaron de dar una «falsa imagen de la realidad mexicana»."
+   },
+   {
+    "tipo": "giro",
+    "titulo": "El poeta que la salvó en Cannes",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Octavio_Paz_1984_(colorized).jpg?width=900",
+     "alt": "Octavio Paz",
+     "pie": "Octavio Paz, entonces diplomático en París, defendió la película en Cannes en abril de 1951.",
+     "credito": "Wikimedia Commons"
+    },
+    "texto": "**La respuesta correcta es el premio en Cannes.** En abril de 1951, la película llegó al [[Festival de Cannes|Festival de cine que se celebra cada año en la Riviera francesa desde 1946; uno de los más prestigiosos del mundo.]]. México no la quería mandar como representante oficial. La defendió un joven diplomático de la embajada en Francia: [[Octavio Paz|Poeta y ensayista mexicano (1914–1998), Premio Nobel de Literatura 1990.]].\n\nPaz escribió un texto de presentación y lo repartió a la entrada de la proyección. Escribió que en esa película «la acción es precisa como un mecanismo». Buñuel ganó el premio a mejor director y el de la crítica internacional.\n\nY aquí está la sorpresa: el mismo público que la había rechazado corrió a verla. Se reestrenó en el cine Prado y estuvo más de dos meses en cartelera. Ganó después varios premios Ariel. En 2003, la UNESCO la inscribió en el [[Programa Memoria del Mundo|Registro de la UNESCO de documentos de valor universal; incluye pocas películas.]].\n\nHay un segundo giro. En los años 2000, la Filmoteca de la UNAM encontró un final alternativo: Pedro empuja al Jaibo desde un tejado, devuelve el dinero y vuelve a la escuela. Dancigers lo había pedido por miedo a la censura. Buñuel lo filmó, pero eligió el otro: Pedro muere y su cuerpo termina tirado en un basurero. Ese final, sin consuelo, es lo que hace inolvidable la película."
+   },
+   {
+    "tipo": "herramienta",
+    "nombre": "La prueba del final cómodo",
+    "texto": "Cuando presentes algo (una campaña, un informe, un producto), pregúntate: ¿cuál sería la versión que todos aplaudirían? Y luego: ¿cuál es la verdadera?\n\nBuñuel tenía las dos versiones filmadas. Eligió la incómoda porque era la que decía algo. La regla: si tu mensaje no molesta a nadie, revisa si todavía dice algo. Y si molesta, revisa que moleste por verdadero, no por gratuito.\n\nLa prueba tiene un segundo paso: busca a tu Octavio Paz. Una obra difícil necesita a alguien con prestigio que explique por qué vale la pena. Sin Cannes, *Los olvidados* habría desaparecido en cuatro días."
+   },
+   {
+    "tipo": "dondeMas",
+    "titulo": "Dónde más aparece",
+    "texto": "**En marcas mexicanas.** Las campañas que más se recuerdan suelen enseñar algo que el público reconoce y que nadie decía. La versión «postal» se olvida en una semana.\n\n**En informes para un consejo.** El director que muestra el problema rojo a tiempo, como Mark Fields en Ford (lo verás hoy en las materias), le hace un favor a la empresa, aunque la sala se quede en silencio.\n\n**En el cine que vino después.** Desde *Amores perros* (2000) hasta *Roma* (2018), el cine mexicano premiado afuera filma la ciudad sin maquillaje. Buñuel abrió esa puerta en 1950."
+   },
+   {
+    "tipo": "llevaloATuVida",
+    "pregunta": "¿Qué verdad incómoda de tu negocio estás presentando con «final feliz»?",
+    "texto": "Piensa en el último reporte que viste de tus marcas. Si todo estaba en verde, pregúntate qué no se dijo."
+   },
+   {
+    "tipo": "paraRecordar",
+    "frase": "La versión que todos aplauden rara vez es la que se recuerda."
+   }
+  ],
+  "paraProfundizar": {
+   "titulo": "Octavio Paz a Luis Buñuel, carta desde Cannes (abril de 1951), Centro Virtual Cervantes",
+   "url": "https://cvc.cervantes.es/actcult/bunuel/escritos/paz.htm",
+   "minutos": 6
+  },
+  "repaso": [
+   {
+    "pregunta": "¿Cuánto duró *Los olvidados* en cartelera en su estreno de noviembre de 1950?",
+    "respuesta": "Apenas unos días; después de Cannes se reestrenó y estuvo más de dos meses."
+   },
+   {
+    "pregunta": "¿Qué final alternativo encontró la Filmoteca de la UNAM?",
+    "respuesta": "Uno «feliz»: Pedro empuja al Jaibo, devuelve el dinero y vuelve a la escuela. Buñuel eligió el final trágico."
+   }
+  ],
+  "fuentes": [
+   {
+    "nombre": "Revista RAS (UNAM): Buñuel y Los olvidados",
+    "url": "https://investigacion.politicas.unam.mx/ras/wp-content/uploads/2016/12/030_09_bu%C3%B1elylosolvidados.pdf"
+   },
+   {
+    "nombre": "Festival de Cannes: ficha de Los olvidados",
+    "url": "https://www.festival-cannes.com/en/films/los-olvidados"
+   },
+   {
+    "nombre": "Excélsior: Los olvidados, 65 años de un clásico",
+    "url": "https://www.excelsior.com.mx/funcion/los-olvidados-65-anos-de-un-clasico/1055746"
+   },
+   {
+    "nombre": "Centro Virtual Cervantes: carta de Octavio Paz a Buñuel",
+    "url": "https://cvc.cervantes.es/actcult/bunuel/escritos/paz.htm"
+   },
+   {
+    "nombre": "UNESCO: Registro Memoria del Mundo",
+    "url": "https://www.unesco.org/en/memory-world/list"
+   },
+   {
+    "nombre": "Vanguardia/EFE: revelan nuevo final de Los olvidados",
+    "url": "https://vanguardia.com.mx/revelannuevofinaldelosolvidadosdebunuel-581681.html"
+   }
+  ]
+ },
+ "materias": [
+  {
+   "materia": "Liderazgo e influencia",
+   "pilar": "caracter",
+   "formato": "queHarias",
+   "titulo": "Ford, 2006: todas las gráficas en verde y 17,000 millones de pérdida",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alan_Mulally_2011-04-01_001.jpg?width=900",
+    "alt": "Alan Mulally",
+    "pie": "Alan Mulally, director de Ford de 2006 a 2014.",
+    "credito": "Wikimedia Commons"
+   },
+   "contexto": "Septiembre de 2006. Alan Mulally llega de Boeing a dirigir Ford. La empresa va a perder una fortuna: ese año pierde 12,700 millones de dólares, la peor cifra de sus 103 años (CBS).\n\nMulally crea una junta cada jueves en la mañana. Cada directivo presenta sus proyectos con colores: verde, todo en orden; amarillo, problema con solución en marcha; rojo, problema grave. En las primeras semanas, todas las gráficas salen en verde. «Íbamos a perder 17,000 millones y, al parecer, todo estaba bien», recordó Mulally.\n\nUn día, Mark Fields, jefe de las Américas, pone la primera gráfica en rojo: hay un problema con el lanzamiento de la camioneta Edge. Silencio total en la sala.",
+   "pregunta": "Eres Mulally. ¿Qué haces en ese momento?",
+   "opciones": [
+    "Le pides explicaciones duras para que todos vean que el rojo tiene consecuencias",
+    "Aplaudes y preguntas quién puede ayudarle",
+    "Agradeces el dato y lo resuelves con él en privado, después de la junta"
+   ],
+   "correcta": 1,
+   "revelacion": "**Mulally aplaudió.** Así lo contó Fields a Fortune en 2010: después de un «silencio absoluto», «Alan empieza a aplaudir». Luego preguntó al equipo quién podía ayudar. Las versiones de su frase exacta varían; la idea fue agradecer la transparencia.\n\nLa semana siguiente, Fields seguía en su puesto. Y las gráficas empezaron a llenarse de amarillo y rojo. Por fin la junta veía la empresa real. Eso es [[seguridad psicológica|Creencia de un equipo de que puede decir problemas o errores sin ser castigado; la estudió Amy Edmondson en Harvard.]]: si el castigo llega con la mala noticia, la mala noticia deja de llegar.\n\nAl mismo tiempo, Ford pidió prestados unos 23,600 millones de dólares a fines de 2006, con casi todo como garantía, hasta el óvalo azul de su logo (Fortune, Bloomberg). Con ese colchón, en la crisis de 2008–2009 no tomó el rescate del gobierno. En 2009 ganó 2,700 millones, su primera utilidad en cuatro años.",
+   "idea": "Si castigas al mensajero del rojo, solo te llegarán gráficas verdes.",
+   "fuente": {
+    "nombre": "Fortune (2010): el punto de quiebre en la recuperación de Ford",
+    "url": "https://fortune.com/2010/12/20/the-tipping-point-in-fords-turnaround/"
+   },
+   "profundizar": {
+    "titulo": "IMD: cómo Mulally salvó a Ford",
+    "url": "https://www.imd.org/ibyimd/future-readiness/how-ceos-drive-saved-car-giant-ford-from-the-scrapyard/"
+   },
+   "wiki": "Ford Motor Company",
+   "claves": [
+    {
+     "nombre": "Ford Motor Company",
+     "quien": "La automotriz que perdió 12,700 millones en 2006 y no pidió rescate en 2009.",
+     "wiki": "Ford Motor Company"
+    },
+    {
+     "nombre": "Andon",
+     "quien": "El sistema de alertas visuales de Toyota, pariente del semáforo de Mulally.",
+     "wiki": "Andon (sistema de control)"
+    },
+    {
+     "nombre": "Crisis financiera de 2008",
+     "quien": "La crisis en la que GM y Chrysler recibieron rescate; Ford no.",
+     "wiki": "Crisis financiera de 2008"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué hizo Mulally cuando Mark Fields mostró la primera gráfica roja?",
+    "respuesta": "Aplaudió y preguntó quién podía ayudar; desde entonces aparecieron los problemas reales."
+   }
+  },
+  {
+   "materia": "Arquitectura y diseño",
+   "pilar": "cultura",
+   "formato": "comoFunciona",
+   "titulo": "La Torre Latinoamericana: el rascacielos que flota sobre un lago",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Torre_Latinoamericana_from_Alameda_Central_promenade.jpg?width=900",
+    "alt": "Torre Latinoamericana vista desde la Alameda Central",
+    "pie": "La Torre Latinoamericana, inaugurada el 30 de abril de 1956.",
+    "credito": "Wikimedia Commons"
+   },
+   "contexto": "La Ciudad de México está construida sobre el fondo de un lago. El suelo es arcilla blanda, casi una gelatina, que amplifica los sismos. En los años 50 nadie había levantado ahí un edificio de 44 pisos.\n\nLa Torre Latinoamericana se inauguró el 30 de abril de 1956: 166 metros de arquitectura y 182 con la antena. Un año después, el 28 de julio de 1957, llegó un terremoto de magnitud cercana a 8. Cayeron edificios y el Ángel de la Independencia.",
+   "pregunta": "¿Qué crees que permitió a la torre resistir en un suelo así?",
+   "opciones": [
+    "Muros de concreto muy gruesos que la hacen pesada e inmóvil",
+    "Pilotes hasta una capa de arena firme y una base que «pesa» lo mismo que la tierra que se sacó",
+    "Una estructura de madera flexible, como las pagodas japonesas"
+   ],
+   "correcta": 1,
+   "revelacion": "**La clave está abajo.** El ingeniero [[Leonardo Zeevaert|Ingeniero mexicano (1914–2010), pionero de la mecánica de suelos; diseñó la cimentación de la torre.]] apoyó la torre en 361 pilotes de concreto que bajan a unos 33 o 34 metros, hasta una capa de arena dura. Encima puso un cajón de cimentación a 13.5 metros (ICE, Uno TV).\n\nLa idea es una [[cimentación compensada|Base que pesa más o menos lo mismo que la tierra excavada, para que el suelo blando no se hunda ni se levante.]]: se saca tanta tierra como lo que pesa el edificio. Así, la arcilla casi no nota la torre. Arriba, una estructura de acero flexible absorbe el movimiento en vez de pelear contra él. El ingeniero estadounidense Nathan Newmark revisó los cálculos sísmicos.\n\nEn 1957 la torre no sufrió daños graves. El Instituto Estadounidense de la Construcción en Acero le dio un premio como el edificio más alto expuesto a una gran fuerza sísmica. En 1985, con un sismo de 8.1, volvió a quedar en pie. Por eso se le llama un caso excepcional de ingeniería.",
+   "idea": "En suelo blando, la fortaleza no está en resistir, sino en no pesar y en saber moverse.",
+   "fuente": {
+    "nombre": "Institution of Civil Engineers: Torre Latinoamericana",
+    "url": "https://www.ice.org.uk/what-is-civil-engineering/what-do-civil-engineers-do/torre-latinoamericana"
+   },
+   "profundizar": {
+    "titulo": "Uno TV: la Torre Latino y los sismos que ha resistido",
+    "url": "https://www.unotv.com/nacional/torre-latino-65-anos-cuales-son-los-sismos-mas-fuertes-que-ha-resistido/"
+   },
+   "wiki": "Torre Latinoamericana",
+   "claves": [
+    {
+     "nombre": "Leonardo Zeevaert",
+     "quien": "Diseñó la cimentación con pilotes y cajón compensado.",
+     "wiki": "Leonardo Zeevaert"
+    },
+    {
+     "nombre": "Terremoto de 1957",
+     "quien": "El sismo del 28 de julio que derribó el Ángel; la torre resistió.",
+     "wiki": "Terremoto de México de 1957"
+    },
+    {
+     "nombre": "Terremoto de 1985",
+     "quien": "Magnitud 8.1; la torre volvió a quedar en pie.",
+     "wiki": "Terremoto de México de 1985"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué es una cimentación compensada?",
+    "respuesta": "Una base que pesa casi lo mismo que la tierra excavada, para que el suelo blando no se hunda."
+   }
+  },
+  {
+   "materia": "Ciudades del mundo",
+   "pilar": "mundo",
+   "formato": "diaQueCambio",
+   "titulo": "22 de agosto de 1812: un falso jeque entra a Petra",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Al_Khazneh_(The_Treasury)_in_Petra.jpg?width=900",
+    "alt": "El Tesoro de Petra",
+    "pie": "El Tesoro (al-Jazneh), tallado de arriba abajo en la roca rosada de Petra.",
+    "credito": "Wikimedia Commons"
+   },
+   "contexto": "Siria otomana, 1812. Un suizo de 27 años, Johann Ludwig Burckhardt, viaja disfrazado de musulmán. Se hace llamar «jeque Ibrahim ibn Abdallah». Habla árabe y estudia el islam. Su meta real es llegar al río Níger.\n\nEn el camino oye hablar de unas ruinas escondidas en un valle de Jordania. Ningún europeo las ha visto en siglos. Los guías desconfían de los extranjeros que buscan tesoros.",
+   "pregunta": "¿Qué excusa crees que usó para que lo llevaran?",
+   "opciones": [
+    "Dijo que iba a comprar caballos",
+    "Dijo que había prometido sacrificar una cabra en la tumba de Aarón, cerca de las ruinas",
+    "Dijo que era un médico enviado por el sultán"
+   ],
+   "correcta": 1,
+   "revelacion": "**Fingió una promesa religiosa.** Según la Universidad de Cambridge, dijo haber hecho el voto de sacrificar una cabra en honor de Aarón, el hermano de Moisés, cuya tumba está en un monte cercano. Así cruzó Petra el 22 de agosto de 1812. No podía tomar notas a la vista, así que memorizó lo que vio.\n\nPetra fue la capital de los [[nabateos|Pueblo árabe que dominó rutas de incienso y especias entre Arabia y el Mediterráneo, con capital en Petra.]]. Su riqueza venía del comercio de incienso y especias. Y su genio fue el agua: en pleno desierto construyeron canales, túneles, presas de desvío y cisternas para guardar cada lluvia (UNESCO). Las fachadas se tallaron de arriba hacia abajo, sin andamios.\n\nPetra entró a la lista de la UNESCO en 1985 y a las Nuevas Siete Maravillas en 2007. En 2023 recibió unos 1.2 millones de visitantes. Burckhardt nunca llegó al Níger: murió en El Cairo en 1817, a los 32 años.",
+   "idea": "Una ciudad en el desierto no se sostiene con oro, sino con el control del agua.",
+   "fuente": {
+    "nombre": "Universidad de Cambridge: el hombre que descubrió una maravilla perdida",
+    "url": "https://www.cam.ac.uk/research/news/the-man-who-discovered-a-lost-wonder-of-the-world"
+   },
+   "profundizar": {
+    "titulo": "UNESCO: Petra, Patrimonio de la Humanidad",
+    "url": "https://whc.unesco.org/en/list/326/"
+   },
+   "wiki": "Petra",
+   "claves": [
+    {
+     "nombre": "Johann Ludwig Burckhardt",
+     "quien": "Explorador suizo que llegó a Petra disfrazado de jeque.",
+     "wiki": "Johann Ludwig Burckhardt"
+    },
+    {
+     "nombre": "Nabateos",
+     "quien": "Los constructores de Petra, maestros del agua en el desierto.",
+     "wiki": "Nabateos"
+    },
+    {
+     "nombre": "El Tesoro",
+     "quien": "La fachada más famosa de Petra, tallada en la roca.",
+     "wiki": "Tesoro de Petra"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué excusa usó Burckhardt para llegar a Petra en 1812?",
+    "respuesta": "Dijo que había prometido sacrificar una cabra en honor de Aarón, cuya tumba está cerca."
+   }
+  },
+  {
+   "materia": "Productos digitales escalables",
+   "pilar": "patrimonio",
+   "formato": "sigueDinero",
+   "titulo": "Calm: cobrar por ayudarte a dormir",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Meditation_Session.jpg?width=900",
+    "alt": "Personas meditando",
+    "pie": "Calm convirtió la meditación y los cuentos para dormir en una suscripción.",
+    "credito": "Wikimedia Commons"
+   },
+   "contexto": "2012. Michael Acton Smith y Alex Tew lanzan Calm, una app de meditación. Un audio de meditación se graba una vez y se puede escuchar millones de veces: producir otra copia no cuesta nada.\n\nPero meditar es difícil de vender. En diciembre de 2016 lanzan algo distinto: 23 «Sleep Stories», cuentos leídos con voz pausada para adultos que no pueden dormir.",
+   "pregunta": "Para febrero de 2019, ¿cuántos suscriptores de pago crees que tenía Calm?",
+   "opciones": [
+    "Unos 50,000",
+    "Más de 1 millón",
+    "Más de 20 millones"
+   ],
+   "correcta": 1,
+   "revelacion": "**Más de un millón.** Ese mes, Calm levantó 88 millones de dólares y alcanzó una valuación de 1,000 millones, según TechCrunch. Sus ingresos se habían cuadruplicado en 2018. En diciembre de 2020 llegó a 4 millones de usuarios de pago y a una valuación de 2,000 millones. El precio rondaba 70 dólares al año o 15 al mes.\n\nSigue el dinero: Calm no vende la meditación, vende una [[suscripción|Modelo de negocio en el que el cliente paga una cuota periódica por acceso continuo.]] a un hábito. Las Sleep Stories resolvieron un problema que se repite cada noche. Un problema diario justifica un cobro mensual. En 2018 grabaron un cuento con Matthew McConaughey, «Wonder»: una voz famosa trae prensa gratis.\n\nLa lección para un producto digital: el catálogo cuesta una vez y se vende infinitas veces, pero lo que retiene al cliente es la razón para volver. Las cifras de valuación no son ingresos ni ganancias, y nada garantiza que otro producto repita el caso.",
+   "idea": "Un problema que se repite cada noche justifica un cobro cada mes.",
+   "fuente": {
+    "nombre": "TechCrunch (2019): Calm alcanza el estatus de unicornio",
+    "url": "https://techcrunch.com/2019/02/06/meditation-app-calm-hits-unicorn-status-with-fresh-88-million-funding"
+   },
+   "profundizar": {
+    "titulo": "TechCrunch (2020): Calm levanta 75 millones con valuación de 2,000 millones",
+    "url": "https://techcrunch.com/2020/12/08/calm-raises-75m-more-at-2b-valuation/amp/"
+   },
+   "wiki": "Suscripción",
+   "claves": [
+    {
+     "nombre": "Meditación",
+     "quien": "La práctica que Calm empaquetó como producto digital.",
+     "wiki": "Meditación"
+    },
+    {
+     "nombre": "Suscripción",
+     "quien": "El modelo de cobro recurrente que sostiene a Calm.",
+     "wiki": "Suscripción"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué lanzó Calm en diciembre de 2016 que cambió su negocio?",
+    "respuesta": "Las Sleep Stories: cuentos para adultos que no pueden dormir, un problema que se repite cada noche."
+   }
+  }
+ ],
+ "hechos": [
+  {
+   "materia": "Filosofía para vivir",
+   "pilar": "mente",
+   "epoca": "415",
+   "titulo": "Hipatia no murió por la ciencia: murió por la política",
+   "dato": "La filósofa de Alejandría suele presentarse como mártir de la ciencia frente a la religión. Los historiadores cuentan otra historia: la mató una turba en medio de una pelea de poder entre dos cristianos.",
+   "explicacion": "[[Hipatia|Filósofa y matemática de Alejandría (c. 355/370–415); enseñó filosofía neoplatónica a paganos y cristianos.]] era consejera de Orestes, el prefecto romano. Su rival era Cirilo, el obispo. Para el bando de Cirilo, ella era el obstáculo entre los dos. En 415 una turba la asesinó; no hay prueba de que Cirilo lo ordenara (National Geographic).\n\nTampoco es cierto que con ella ardiera la Biblioteca de Alejandría: lo que quedaba se destruyó en 391, 24 años antes. Lo que su caso enseña es otra cosa: quien media entre dos poderosos puede volverse el blanco de ambos.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hypatia_(Charles_William_Mitchell).jpg?width=900",
+    "alt": "Hipatia según Charles William Mitchell",
+    "pie": "Hipatia imaginada por Charles William Mitchell en 1885.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "National Geographic: el asesinato de Hipatia",
+    "url": "https://www.nationalgeographic.com/premium/article/murder-hypatia-philosopher-alexandria"
+   },
+   "wiki": "Hipatia",
+   "claves": [
+    {
+     "nombre": "Cirilo de Alejandría",
+     "quien": "Obispo rival de Orestes; su bando veía a Hipatia como amenaza.",
+     "wiki": "Cirilo de Alejandría"
+    },
+    {
+     "nombre": "Orestes",
+     "quien": "Prefecto romano de Egipto, aliado de Hipatia.",
+     "wiki": "Orestes (prefecto)"
+    }
+   ],
+   "profundizar": {
+    "titulo": "World History Encyclopedia: Hipatia de Alejandría",
+    "url": "https://www.worldhistory.org/article/76/hypatia-of-alexandria-the-passing-of-philosophy-to/"
+   },
+   "repaso": {
+    "pregunta": "¿En qué conflicto murió Hipatia en 415?",
+    "respuesta": "En la pelea de poder entre el prefecto Orestes y el obispo Cirilo, no en una guerra entre ciencia y religión."
+   }
+  },
+  {
+   "materia": "Relaciones y vida social",
+   "pilar": "caracter",
+   "epoca": "1973",
+   "titulo": "El trabajo te lo consigue el conocido, no el amigo",
+   "dato": "En 1973, Mark Granovetter preguntó a personas que habían conseguido empleo por un contacto cuánto veían a esa persona. Solo 16.7% lo veía seguido; 55.6%, de vez en cuando, y 27.8%, casi nunca.",
+   "explicacion": "Granovetter lo llamó «la fuerza de los [[lazos débiles|Relaciones con conocidos que vemos poco; conectan con círculos distintos al nuestro.]]». Tus amigos cercanos se mueven en tus mismos círculos y saben lo mismo que tú. El conocido lejano tiene información que no te llega por ningún otro lado.\n\nEn 2022, un experimento en LinkedIn con más de 20 millones de personas durante cinco años lo confirmó (Science). Los lazos moderadamente débiles generaron más cambios de empleo que los fuertes. Cuidar a los conocidos no es superficial: es una red de información.",
+   "fuente": {
+    "nombre": "PubMed: Rajkumar et al. (2022), Science, experimento de LinkedIn",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36107999/"
+   },
+   "wiki": "LinkedIn",
+   "claves": [
+    {
+     "nombre": "Mark Granovetter",
+     "quien": "Sociólogo de Stanford que publicó «The Strength of Weak Ties» en 1973.",
+     "wiki": "Mark Granovetter"
+    },
+    {
+     "nombre": "Red social",
+     "quien": "El campo que estudia cómo las conexiones mueven información.",
+     "wiki": "Red social"
+    }
+   ],
+   "profundizar": {
+    "titulo": "Granovetter (1973), The Strength of Weak Ties (copia del MIT)",
+    "url": "https://smg.media.mit.edu/classes/library/granovetter.weak.ties/granovetter.html"
+   },
+   "repaso": {
+    "pregunta": "¿Qué tipo de contacto ayuda más a conseguir empleo, según Granovetter?",
+    "respuesta": "Los lazos débiles: conocidos que vemos poco, porque traen información nueva."
+   }
+  },
+  {
+   "materia": "Salud y longevidad",
+   "pilar": "cuerpo",
+   "epoca": "Hoy",
+   "titulo": "En el espacio, un astronauta pierde en un mes el hueso de un año de vejez",
+   "dato": "Durante misiones de cuatro a seis meses, los astronautas pierden entre 1% y 1.5% de su densidad ósea cada mes, según la NASA. En la Tierra, una persona mayor pierde algo parecido en un año.",
+   "explicacion": "El hueso es tejido vivo: se fabrica y se destruye todo el tiempo. Lo que le dice que se mantenga fuerte es la carga, el peso que soporta. En [[ingravidez|Estado en que un cuerpo no siente su propio peso, como en una nave en órbita.]], la columna y la cadera dejan de cargar y el cuerpo «decide» que ese hueso sobra.\n\nPor eso en la Estación Espacial Internacional se hace ejercicio unas dos horas al día, con caminadoras con arneses y aparatos de resistencia. La lección vale en la Tierra: el hueso responde a la carga, y el sedentarismo es una pequeña ingravidez.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ISS-30_André_Kuipers_exercises_on_the_COLBERT_treadmill.jpg?width=900",
+    "alt": "Astronauta en una caminadora de la Estación Espacial",
+    "pie": "André Kuipers corre sujeto con arneses en la Estación Espacial Internacional.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "NASA: riesgo de cambios óseos por vuelo espacial",
+    "url": "https://www.nasa.gov/reference/risk-of-spaceflight-induced-bone-changes/"
+   },
+   "wiki": "Ingravidez",
+   "claves": [
+    {
+     "nombre": "Osteoporosis",
+     "quien": "Pérdida de masa ósea que vuelve frágiles los huesos.",
+     "wiki": "Osteoporosis"
+    },
+    {
+     "nombre": "Estación Espacial Internacional",
+     "quien": "Donde se estudia cómo el cuerpo cambia sin gravedad.",
+     "wiki": "Estación Espacial Internacional"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Cuánta densidad ósea pierden los astronautas por mes, según la NASA?",
+    "respuesta": "Entre 1% y 1.5% en misiones de cuatro a seis meses."
+   }
+  },
+  {
+   "materia": "Religiones y grandes textos",
+   "pilar": "cultura",
+   "epoca": "2035",
+   "titulo": "Hacia 2035 el islam sería la religión con más fieles del mundo",
+   "dato": "Una proyección de Pew publicada en noviembre de 2026 calcula que los musulmanes superarán en número a los cristianos hacia 2035. En 2015, Pew todavía proyectaba que en 2050 solo estarían casi igualados.",
+   "explicacion": "La razón no es principalmente que la gente cambie de religión. Es [[demografía|Estudio de la población: nacimientos, muertes, edades y migraciones.]]: los musulmanes son, en promedio, la población más joven y con más hijos por mujer. El crecimiento depende de cuántos jóvenes están por formar familia.\n\nEl cristianismo también seguirá creciendo, sobre todo en África. Las proyecciones son escenarios, no destinos: cambian si cambian la fecundidad o la migración. Por eso la fecha se adelantó de una proyección a otra.",
+   "fuente": {
+    "nombre": "Pew Research Center (18 nov 2026): el islam pronto será la religión más grande",
+    "url": "https://www.pewresearch.org/short-reads/2026-11-18/islam-will-soon-be-the-worlds-largest-religion-but-christianity-will-keep-growing-too/"
+   },
+   "wiki": "Islam",
+   "claves": [
+    {
+     "nombre": "Pew Research Center",
+     "quien": "Centro de investigación de Washington que mide religión y opinión pública.",
+     "wiki": "Pew Research Center"
+    },
+    {
+     "nombre": "Cristianismo",
+     "quien": "La religión más numerosa hoy, con fuerte crecimiento en África.",
+     "wiki": "Cristianismo"
+    }
+   ],
+   "profundizar": {
+    "titulo": "Pew (2015): proyecciones religiosas 2010–2050",
+    "url": "https://www.pewresearch.org/religion/2015/04/02/number-of-muslims-worldwide-expected-to-nearly-equal-number-of-christians-by-2050-religiously-unaffiliated-will-make-up-declining-share-of-worlds-population/"
+   },
+   "repaso": {
+    "pregunta": "¿Por qué crece más rápido la población musulmana, según Pew?",
+    "respuesta": "Sobre todo por demografía: es más joven y tiene más hijos por mujer, no tanto por conversiones."
+   }
+  },
+  {
+   "materia": "Historia y geopolítica",
+   "pilar": "mundo",
+   "epoca": "1917",
+   "titulo": "Alemania le ofreció a México recuperar Texas",
+   "dato": "En enero de 1917, el canciller alemán Arthur Zimmermann envió un telegrama cifrado: si México se aliaba con Alemania, recuperaría Texas, Nuevo México y Arizona.",
+   "explicacion": "El plan era distraer a Estados Unidos con una guerra en su frontera. Pero los británicos de la [[Habitación 40|Oficina de criptografía de la Marina británica que descifró códigos alemanes en la Primera Guerra Mundial.]] lo descifraron. El 1 de marzo de 1917 apareció en la prensa estadounidense y empujó a EE. UU. a entrar a la guerra.\n\nVenustiano Carranza pidió un estudio a sus militares: México no tenía fuerza para pelear con su vecino. Rechazó la oferta. Un telegrama pensado para usar a México terminó acelerando la derrota de quien lo envió.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Zimmermann_Telegram.jpeg?width=900",
+    "alt": "El telegrama Zimmermann cifrado",
+    "pie": "El telegrama cifrado de Zimmermann, enero de 1917.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Archivos Nacionales de EE. UU.: el telegrama Zimmermann",
+    "url": "https://www.archives.gov/milestone-documents/zimmermann-telegram"
+   },
+   "wiki": "México durante la Primera Guerra Mundial",
+   "claves": [
+    {
+     "nombre": "Venustiano Carranza",
+     "quien": "Presidente de México que rechazó la oferta alemana.",
+     "wiki": "Venustiano Carranza"
+    },
+    {
+     "nombre": "Habitación 40",
+     "quien": "Los criptógrafos británicos que descifraron el telegrama.",
+     "wiki": "Habitación 40"
+    }
+   ],
+   "profundizar": {
+    "titulo": "Prologue (NARA): el telegrama que cambió la guerra",
+    "url": "https://www.archives.gov/publications/prologue/2016/winter/zimmermann-telegram.html"
+   },
+   "repaso": {
+    "pregunta": "¿Qué le ofrecía a México el telegrama Zimmermann?",
+    "respuesta": "Recuperar Texas, Nuevo México y Arizona si se aliaba con Alemania; Carranza lo rechazó."
+   }
+  },
+  {
+   "materia": "Negocios y estrategia",
+   "pilar": "patrimonio",
+   "epoca": "578",
+   "titulo": "Una constructora japonesa duró 1,428 años como empresa independiente",
+   "dato": "Kongō Gumi se fundó en el año 578 para construir el templo Shitennō-ji, en Osaka. Funcionó por su cuenta hasta 2006, cuando pasó a ser filial de Takamatsu Construction.",
+   "explicacion": "El príncipe Shōtoku trajo artesanos del reino coreano de [[Baekje|Uno de los Tres Reinos de Corea (18 a. C.–660 d. C.), que llevó el budismo y técnicas de construcción a Japón.]] para levantar el templo. Uno de ellos fundó la empresa. Durante unas 40 generaciones se especializó en lo mismo: construir y reparar templos budistas.\n\nLa estrategia fue la paciencia: un nicho estrecho y clientes que existen por siglos. Pero en los años 80 se endeudó para entrar a bienes raíces. La crisis inmobiliaria japonesa la dejó sin salida. Catorce siglos de enfoque los deshizo una sola diversificación.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shitennoji_-_pagoda.jpg?width=900",
+    "alt": "Pagoda del templo Shitennō-ji en Osaka",
+    "pie": "El Shitennō-ji, en Osaka, el templo para el que nació Kongō Gumi.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Al Jazeera (2003): la empresa más antigua del mundo",
+    "url": "https://www.aljazeera.com/news/2003/5/25/japan-firm-is-worlds-oldest"
+   },
+   "wiki": "Kongō Gumi",
+   "claves": [
+    {
+     "nombre": "Shitennō-ji",
+     "quien": "Templo budista de Osaka fundado en 593; el primer encargo de la empresa.",
+     "wiki": "Shitennō-ji"
+    },
+    {
+     "nombre": "Burbuja económica japonesa",
+     "quien": "La crisis inmobiliaria que hundió a Kongō Gumi.",
+     "wiki": "Burbuja económica japonesa"
+    }
+   ],
+   "profundizar": {
+    "titulo": "Works That Work: Kongō Gumi",
+    "url": "https://worksthatwork.com/3/kongo-gumi"
+   },
+   "repaso": {
+    "pregunta": "¿Qué llevó a Kongō Gumi a perder su independencia en 2006?",
+    "respuesta": "Las deudas por diversificarse a bienes raíces en los años 80, tras siglos construyendo templos."
+   }
+  },
+  {
+   "materia": "IA y el futuro",
+   "pilar": "futuro",
+   "epoca": "2023",
+   "titulo": "«300 millones de empleos expuestos» no quiere decir 300 millones de despidos",
+   "dato": "En 2023, Goldman Sachs calculó que la IA generativa podría exponer a la automatización el equivalente a 300 millones de empleos de tiempo completo. Muchos titulares lo tradujeron como «300 millones de empleos perdidos».",
+   "explicacion": "«Expuesto» significa que parte de las tareas de un puesto las podría hacer una IA. El propio informe dice que no todo ese trabajo se traducirá en despidos: la mayoría de los empleos serían complementados, no sustituidos. Calcula además que podría subir el PIB mundial 7% en diez años.\n\nCerca de dos tercios de las ocupaciones de EE. UU. tienen alguna tarea expuesta. La pregunta útil no es «¿mi puesto desaparece?», sino «¿qué parte de mi trabajo hará una máquina y qué haré con ese tiempo?». Es una proyección, no una certeza.",
+   "fuente": {
+    "nombre": "Goldman Sachs: la IA generativa podría elevar el PIB global 7%",
+    "url": "https://www.goldmansachs.com/insights/articles/generative-ai-could-raise-global-gdp-by-7-percent"
+   },
+   "wiki": "Inteligencia artificial generativa",
+   "claves": [
+    {
+     "nombre": "Goldman Sachs",
+     "quien": "Banco de inversión que publicó la estimación en marzo de 2023.",
+     "wiki": "Goldman Sachs"
+    },
+    {
+     "nombre": "Automatización",
+     "quien": "Hacer con máquinas tareas que antes hacían personas.",
+     "wiki": "Automatización"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué significa que un empleo esté «expuesto» a la IA, según Goldman Sachs?",
+    "respuesta": "Que parte de sus tareas podría automatizarse; la mayoría se complementaría, no se perdería."
+   }
+  },
+  {
+   "materia": "Oficios del lujo y estilo",
+   "pilar": "gusto",
+   "epoca": "Siglo XX",
+   "titulo": "La lana más fina del mundo estuvo a punto de desaparecer",
+   "dato": "La fibra de vicuña mide unas 12 micras, más fina que la cachemira. A mediados de los años 60 quedaban entre 6,000 y 10,000 vicuñas; hoy son unas 350,000.",
+   "explicacion": "La vicuña es salvaje: no se cría, se captura y se suelta. Los incas la esquilaban en el [[chaccu|Captura comunitaria andina: se arrea a las vicuñas a un corral, se esquilan y se liberan.]], cada pocos años. Con la Colonia y la caza con armas de fuego, se mataba al animal para quitarle la lana, y casi se extinguió.\n\nLa salvó volver a la regla antigua: el chaccu, con comercio regulado por CITES y ganancias para las comunidades. Cada animal da unos 200 gramos cada dos años. Por eso un saco de vicuña cuesta miles de dólares: no hay forma de producir más rápido.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vicuña_-_Chimborazo,_Ecuador.jpg?width=900",
+    "alt": "Vicuña en el Chimborazo, Ecuador",
+    "pie": "Una vicuña en las faldas del Chimborazo, en Ecuador.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Smithsonian: la ceremonia andina que salva a la vicuña",
+    "url": "https://www.smithsonianmag.com/travel/how-an-ancestral-peruvian-ceremony-is-saving-the-once-endangered-vicuna-180986933/"
+   },
+   "wiki": "Vicugna vicugna",
+   "claves": [
+    {
+     "nombre": "Chaccu",
+     "quien": "La captura y esquila comunitaria que viene de los incas.",
+     "wiki": "Chaccu"
+    },
+    {
+     "nombre": "CITES",
+     "quien": "Convención que regula el comercio de especies amenazadas.",
+     "wiki": "Convención sobre el Comercio Internacional de Especies Amenazadas de Fauna y Flora Silvestres"
+    }
+   ],
+   "profundizar": {
+    "titulo": "ITC (ONU): cómo el comercio salvó a la vicuña",
+    "url": "https://intracen.org/news-and-events/news/how-trade-helped-save-the-andean-vicuna-from-extinction"
+   },
+   "repaso": {
+    "pregunta": "¿Qué salvó a la vicuña de la extinción?",
+    "respuesta": "Volver al chaccu inca (capturar, esquilar y soltar) con comercio regulado que beneficia a las comunidades."
+   }
+  }
+ ],
+ "lectura": {
+  "libro": "Cándido",
+  "autor": "Voltaire",
+  "capitulo": {
+   "numero": 3,
+   "total": 6,
+   "titulo": "La anciana: cada quien cree ser el más desgraciado"
+  },
+  "minutos": 9,
+  "imagen": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Voltaire_-_Candide_-_Delignon_-_Moreau.jpg?width=900",
+   "alt": "Grabado de Moreau para Cándido",
+   "pie": "Ilustración de Jean-Michel Moreau para Cándido.",
+   "credito": "Wikimedia Commons"
+  },
+  "secciones": [
+   {
+    "tipo": "texto",
+    "texto": "¿Qué pasa cuando cada persona que conoces cree que su desgracia es la peor del mundo?\n\nEn el capítulo anterior, Lisboa tembló, Pangloss fue ahorcado en un [[auto de fe|Ceremonia pública de la Inquisición en la que se leían y ejecutaban las condenas.]] y Cándido fue azotado. Hoy leemos los capítulos VII a XIII. Voltaire acelera: reencuentros imposibles, dos muertes en una noche, un robo, una huida al Nuevo Mundo y la historia de una anciana que lo ha perdido todo, menos el humor."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Cunegunda está viva"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Una anciana misteriosa recoge a Cándido, lo cura y lo lleva a una casa en las afueras de Lisboa. Ahí, detrás de un velo, aparece Cunegunda. La creían muerta. Está viva.\n\nCunegunda cuenta su historia. Los soldados búlgaros mataron a su familia y abusaron de ella. Un capitán la vendió a un comerciante, don Issachar. Ahora la comparten dos hombres poderosos: Issachar y el Gran Inquisidor, que se reparten los días de la semana. Ella resume su desgracia con una frase que es puro Voltaire, cruel y absurda a la vez:"
+   },
+   {
+    "tipo": "cita",
+    "texto": "«Una persona de honor puede ser violada una vez, pero su virtud sale fortalecida.»",
+    "fuente": "Voltaire, Cándido, capítulo VIII"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Voltaire no se burla de ella, sino del lenguaje que usa la gente para tapar el horror. La frase suena a sermón y describe una atrocidad. Ese choque es su arma: obliga al lector a notar lo que las palabras bonitas esconden."
+   },
+   {
+    "tipo": "pregunta",
+    "pregunta": "¿Qué hace Voltaire con la frase de Cunegunda sobre la «virtud fortalecida»?",
+    "opciones": [
+     "Elogia la fortaleza moral de su personaje",
+     "Muestra cómo el lenguaje piadoso puede disfrazar el horror",
+     "Defiende las costumbres de la Inquisición"
+    ],
+    "correcta": 1,
+    "explicacion": "Es [[ironía|Decir algo que significa lo contrario de lo que parece, para criticar.]]: la frase suena a sermón y describe un crimen, y ese contraste es la crítica."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Dos muertos en una noche"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Esa noche llega don Issachar, furioso al ver a un rival, y se lanza contra Cándido. El joven bondadoso, alumno del optimismo, lo mata con la espada. Minutos después llega el Gran Inquisidor. Cándido hace un cálculo rapidísimo:"
+   },
+   {
+    "tipo": "cita",
+    "texto": "«Si este santo hombre pide auxilio, me hará quemar infaliblemente; podría hacer lo mismo con Cunegunda; me hizo azotar sin piedad; es mi rival; ya estoy matando; no hay que dudar.»",
+    "fuente": "Voltaire, Cándido, capítulo IX"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Voltaire añade: «Este razonamiento fue claro y rápido». Es una burla de la lógica de Pangloss. El maestro usaba silogismos para justificar el mundo; el alumno los usa para justificar dos homicidios en una noche. La razón, sin juicio, sirve para lo que sea.\n\nCándido mismo lo admite después: «cuando uno está enamorado, celoso y azotado por la Inquisición, uno ya no se reconoce»."
+   },
+   {
+    "tipo": "imagen",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Voltaire_-_Candide_-_Delignon_-_Moreau.jpg?width=900",
+    "alt": "Grabado de Moreau para Cándido",
+    "pie": "Grabado de Jean-Michel Moreau para una edición de Cándido del siglo XVIII.",
+    "credito": "Wikimedia Commons"
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Rumbo a otro mundo"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Los tres huyen a caballo: Cándido, Cunegunda y la anciana. En una posada de Badajoz, un fraile les roba las joyas y el dinero. En Cádiz, Cándido consigue algo inesperado: como sabe hacer los ejercicios militares que le enseñaron los búlgaros, lo nombran capitán de una expedición contra los jesuitas de Paraguay.\n\nSe embarcan hacia América. Y Cándido, con la terquedad del optimista, cambia de geografía su esperanza:"
+   },
+   {
+    "tipo": "cita",
+    "texto": "«Vamos a otro universo, decía Cándido; es en ese, sin duda, donde todo está bien: porque hay que confesar que uno podría quejarse un poco de lo que pasa en el nuestro, en lo físico y en lo moral.»",
+    "fuente": "Voltaire, Cándido, capítulo X"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Fíjate en el detalle de la profesión. Cándido no consigue el puesto por su bondad ni por su inteligencia, sino por saber marchar al paso que le enseñaron a golpes. Voltaire se burla de cómo se reparten los cargos: no gana el mejor, gana el que tiene la habilidad que alguien necesita en ese momento.\n\nTambién hay un blanco político. Los [[jesuitas|Orden católica fundada en 1540 por Ignacio de Loyola; en Paraguay organizó las «reducciones», pueblos de indígenas guaraníes.]] de Paraguay administraban pueblos enteros de guaraníes y, para sus enemigos en Europa, eran casi un Estado dentro del Estado. En 1759, el año de *Cándido*, Portugal los expulsó de sus dominios; España lo haría en 1767. Voltaire, que había estudiado con jesuitas, escribe en medio de esa pelea."
+   },
+   {
+    "tipo": "nota",
+    "titulo": "El Nuevo Mundo como promesa",
+    "texto": "En el siglo XVIII, América era para muchos europeos el lugar donde todo podía empezar de nuevo. Voltaire juega con esa idea: el optimismo que ya no cabe en Europa se muda al otro lado del mar. Más adelante, el libro pondrá a prueba esa promesa con el mito de [[El Dorado|Leyenda de una ciudad o reino de oro en América del Sur, buscada por exploradores desde el siglo XVI.]]."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "La anciana que perdió todo"
+   },
+   {
+    "tipo": "texto",
+    "texto": "En el barco, la anciana cuenta su historia. Empieza así:"
+   },
+   {
+    "tipo": "cita",
+    "texto": "«No siempre tuve los ojos irritados y bordeados de escarlata; mi nariz no siempre tocó mi barbilla, y no siempre fui sirvienta.»",
+    "fuente": "Voltaire, Cándido, capítulo XI"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Dice ser hija de un papa ficticio, Urbano X, y de la princesa de Palestrina. Un detalle escandaloso para la época: un papa con hija. Creció en un palacio. Su prometido murió envenenado el día de la boda. Piratas la capturaron con su madre. En Marruecos, en medio de una guerra civil, vio morir a su madre.\n\nLuego fue vendida una y otra vez: de Argel a Egipto, de Turquía a Rusia. En el sitio de Azov, los soldados hambrientos le cortaron una nalga a cada mujer para comer. La anciana lo cuenta sin lágrimas, con una ironía que desarma. Ha sobrevivido a todo, y aun así conserva el gusto por la vida."
+   },
+   {
+    "tipo": "imagen",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Voltaire_-_Candide_-_Baquoy_-_Moreau.jpg?width=900",
+    "alt": "Otro grabado de Moreau para Cándido",
+    "pie": "Las ilustraciones de Moreau acompañaron las ediciones de Voltaire de finales del siglo XVIII.",
+    "credito": "Wikimedia Commons"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Al final, la anciana le hace a Cunegunda, que se queja de ser la mujer más desgraciada, un desafío que es el centro del libro:"
+   },
+   {
+    "tipo": "cita",
+    "texto": "«Dese un gusto: pida a cada pasajero que le cuente su historia, y si hay uno solo que no haya maldecido a menudo su vida, que no se haya dicho a sí mismo que era el más desgraciado de los hombres, arrójeme al mar de cabeza.»",
+    "fuente": "Voltaire, Cándido, capítulo XII"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Es una de las ideas más modernas del libro. Cada quien cree que su sufrimiento es único. Pero si escuchas, descubres que casi todos cargan algo. La anciana no niega el mal, como Pangloss; tampoco se rinde. Lo pone en perspectiva.\n\nHay algo más. La anciana es el primer personaje del libro que habla desde la experiencia y no desde una teoría. Pangloss explica el mundo con sistemas; ella lo cuenta con cicatrices. Por eso su voz pesa más. Cuando dice «tengo experiencia, conozco el mundo», el lector le cree, aunque su historia sea tan exagerada como un cuento de piratas.\n\nVoltaire usa la exageración con un propósito. Ninguna persona real vive todo lo que vive la anciana. Pero cada una de sus desgracias existió en el siglo XVIII: la piratería en el Mediterráneo, la venta de esclavos en el norte de África, los sitios de ciudades donde la gente moría de hambre. El libro junta en una sola vida lo que estaba repartido en miles."
+   },
+   {
+    "tipo": "pregunta",
+    "pregunta": "¿Qué propone la anciana para probar que Cunegunda no es la más desgraciada?",
+    "opciones": [
+     "Rezar durante todo el viaje",
+     "Escuchar la historia de cada pasajero del barco",
+     "Volver a Europa a buscar justicia"
+    ],
+    "correcta": 1,
+    "explicacion": "Les pide contar sus historias: todos han maldecido su vida alguna vez. La desgracia propia se mide distinto cuando escuchas la ajena."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Buenos Aires y otra separación"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Llegan a Buenos Aires. El gobernador se presenta con un nombre interminable: don Fernando d'Ibaraa y Figueora y Mascarenes y Lampourdos y Souza. Voltaire remata: «tenía un orgullo adecuado a un hombre que llevaba tantos nombres». La [[vanidad|Orgullo de uno mismo y deseo excesivo de ser admirado.]] también es un tema.\n\nEl gobernador quiere a Cunegunda. La anciana le aconseja aceptar: la supervivencia antes que el romance. Y entonces llegan oficiales de España buscando al asesino del Inquisidor. Cándido tiene que huir con su nuevo criado, Cacambo. Cunegunda y la anciana se quedan. Otra vez, separados."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Lo que deja este capítulo: Voltaire ya no solo se burla de Pangloss. Empieza a mostrar otra forma de vivir con el mal: la de la anciana, que no lo justifica ni lo niega, y sigue adelante."
+   }
+  ],
+  "paraLlevar": [
+   "La razón sin juicio sirve para justificar cualquier cosa, hasta dos crímenes en una noche.",
+   "Cambiar de lugar no cambia la realidad: el optimismo que no funciona aquí tampoco funciona del otro lado del mar.",
+   "Casi todos creen que su desgracia es la peor; escuchar la de otros pone la propia en perspectiva."
+  ],
+  "repaso": [
+   {
+    "pregunta": "¿De quién dice ser hija la anciana?",
+    "respuesta": "Del papa Urbano X, un papa ficticio, y de la princesa de Palestrina."
+   },
+   {
+    "pregunta": "¿Por qué Cándido tiene que huir de Buenos Aires?",
+    "respuesta": "Llegan oficiales buscando al asesino del Gran Inquisidor; huye con su criado Cacambo."
+   }
+  ],
+  "proximo": "Capítulo 4 de 6: Paraguay, los jesuitas y El Dorado, el país donde todo parece estar bien.",
+  "fuentes": [
+   {
+    "nombre": "Proyecto Gutenberg: Candide, de Voltaire (texto francés, #4650)",
+    "url": "https://www.gutenberg.org/cache/epub/4650/pg4650-images.html"
+   }
+  ],
+  "nota": "Citas traducidas por AUXO a partir de la edición francesa de dominio público del Proyecto Gutenberg (#4650)."
+ },
+ "palabra": {
+  "palabra": "Sórdido",
+  "categoria": "Adjetivo",
+  "pronunciacion": "SÓR-di-do",
+  "definicion": "Sucio, miserable y pobre; también, lo que es mezquino o moralmente bajo.",
+  "origen": "Del latín *sordidus*, «sucio», de *sordes*, «suciedad».",
+  "ejemplo": "Buñuel mostró la miseria sórdida de las ciudades perdidas sin el maquillaje del cine de charros.",
+  "repaso": {
+   "pregunta": "¿Qué significa «sórdido»?",
+   "respuesta": "Sucio y miserable; en sentido moral, mezquino o bajo."
+  }
+ },
+ "frances": {
+  "frase": "C'est du grand art.",
+  "traduccion": "Esto es obra de un maestro (¡Es arte mayor!)",
+  "pronunciacion": "se dü GRAN-t AR",
+  "uso": "Cultura y conversación. Se dice ante algo hecho con maestría: una película, un platillo, una negociación bien llevada. En tono irónico también sirve para burlarse de una torpeza enorme («¡Bravo, du grand art!»).",
+  "variante": "Parecida: « C'est un chef-d'œuvre. » («Es una obra maestra.»)",
+  "repaso": {
+   "pregunta": "¿Cómo dices en francés que algo está hecho con maestría?",
+   "respuesta": "« C'est du grand art. »"
+  }
+ },
+ "microexamen": [
+  {
+   "origen": "Historia",
+   "pregunta": "¿Qué rescató el prestigio de Los olvidados después de su fracaso en 1950?",
+   "opciones": [
+    "El premio a mejor director en Cannes 1951, con el apoyo de Octavio Paz",
+    "Un decreto del gobierno mexicano",
+    "Un final feliz agregado para el reestreno"
+   ],
+   "correcta": 0,
+   "explicacion": "Cannes le dio el premio a mejor director; Paz repartió un texto en la proyección. Después se reestrenó y duró más de dos meses."
+  },
+  {
+   "origen": "Noticias",
+   "pregunta": "¿Qué aranceles busca México que EE. UU. le baje en la negociación previa al G20?",
+   "opciones": [
+    "Los de aguacate y tomate",
+    "Los de la Sección 232: acero, aluminio, derivados y autos",
+    "Los de servicios digitales"
+   ],
+   "correcta": 1,
+   "explicacion": "Sheinbaum: «nuestro objetivo es que ya no haya más aranceles y que nos bajen la 232»."
+  },
+  {
+   "origen": "Materias",
+   "pregunta": "¿Qué hizo Alan Mulally cuando vio la primera gráfica en rojo en Ford?",
+   "opciones": [
+    "Despidió al responsable",
+    "Pidió rehacer la gráfica",
+    "Aplaudió y preguntó quién podía ayudar"
+   ],
+   "correcta": 2,
+   "explicacion": "Aplaudir el rojo enseñó al equipo que decir problemas no se castiga; desde entonces aparecieron los problemas reales."
+  }
+ ],
+ "libro": null,
+ "proximo": "1960: Psicosis, Hitchcock mata a la protagonista a la mitad"
+}
