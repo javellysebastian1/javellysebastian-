@@ -1,0 +1,946 @@
+{
+ "schemaVersion": 6,
+ "id": "auxo-2026-12-13",
+ "numero": 52,
+ "fecha": "2026-12-13",
+ "disponibleDesde": "2026-12-13T08:00:00-06:00",
+ "titulo": "1960: Psicosis, Hitchcock mata a la protagonista a la mitad",
+ "temporada": {
+  "id": "t08",
+  "numero": 8,
+  "titulo": "Cine: los directores que cambiaron la mirada",
+  "episodio": 5,
+  "totalEpisodios": 6
+ },
+ "portada": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alfred_Hitchcock_NYWTS.jpg?width=900",
+  "alt": "Retrato de Alfred Hitchcock",
+  "pie": "Alfred Hitchcock, el director que en 1960 apostó su propio dinero a una película que su estudio no quería.",
+  "credito": "Wikimedia Commons"
+ },
+ "calentamiento": [
+  {
+   "pregunta": "¿Qué rescató a *Los olvidados* después de su fracaso en la cartelera de 1950?",
+   "respuesta": "El premio a mejor director en Cannes 1951. Octavio Paz la defendió repartiendo un texto en la proyección.",
+   "origen": "Edición #51"
+  },
+  {
+   "pregunta": "¿Qué hizo Alan Mulally cuando un director le mostró la primera gráfica en rojo en Ford?",
+   "respuesta": "Aplaudió y preguntó quién podía ayudar. Desde entonces aparecieron los problemas reales.",
+   "origen": "Edición #51"
+  },
+  {
+   "pregunta": "¿Cómo se disfrazó Burckhardt para llegar a Petra en 1812?",
+   "respuesta": "Como un jeque llamado Ibrahim, con el pretexto de sacrificar una cabra en la tumba de Aarón.",
+   "origen": "Edición #51"
+  }
+ ],
+ "noticias": [
+  {
+   "id": "n1",
+   "ambito": "jalisco",
+   "ambitoTexto": "Guadalajara",
+   "historiaEnCurso": {
+    "id": "agua-gdl",
+    "titulo": "Crisis del agua en Guadalajara",
+    "capitulo": 28,
+    "dondeIbamos": "El gobernador Pablo Lemus prometió que desde el 15 de diciembre empezaría una reducción paulatina de los tandeos. El 9 de diciembre el SIAPA dijo que las quejas por falta de agua bajaron de unas 486 a 42 diarias."
+   },
+   "fecha": "2026-12-12",
+   "titular": "Los tandeos siguen este fin de semana y el 15 de diciembre llega sin calendario oficial",
+   "quePaso": "El SIAPA mantiene el racionamiento rotatorio el sábado 12 y el domingo 13 de diciembre, según El Informador. Afecta a 627 colonias, cerca del 40% de los hogares que abastece la Planta Potabilizadora No. 1.\n\nHoy domingo hay bajas de presión o suspensiones en las zonas 1, 2, 4, 6 y 7. La nota aclara que «no son cortes totales en toda la red, sino reducciones de presión». Siguen las pipas gratuitas y las plantas potabilizadoras móviles.",
+   "aMiQue": "Hecho: a dos días de la fecha prometida, no hay un calendario público de reducción por zonas.\n\nInterpretación: si tienes oficina, bodega o personal en alguna de las 627 colonias, planea como si los tandeos siguieran hasta enero. Una promesa sin calendario no es un plan de operación. Y vigila tu recibo: la condonación de noviembre y diciembre debería verse como saldo a favor.",
+   "contexto": "El 3 y 4 de diciembre, Lemus dijo: «A partir del día 15 de diciembre vamos a iniciar una reducción paulatina de los esquemas de rotación» (UnoTV). El 9 de diciembre, el director del SIAPA, Ismael Jáuregui, dijo a UDGTV que el tercer bombeo de Las Pintas lleva unos 10 días operando.\n\nHay una contradicción que aclarar: la nota del 12 de diciembre habla de extracción «suspendida» en Las Pintas. Ni el gobierno ni el SIAPA han publicado fases ni fechas posteriores al 15.",
+   "queVigilar": "Si el lunes 15 aparece un calendario oficial por zonas, con cifras. Si no aparece, la promesa se queda en intención.",
+   "fuentes": [
+    {
+     "nombre": "El Informador: colonias con cortes el 12 y 13 de diciembre",
+     "url": "https://www.informador.mx/jalisco/siapa-lista-de-colonias-con-cortes-de-agua-este-sabado-12-y-domingo-13-de-diciembre-en-el-amg-por-los-tandeos-20261212-0042.html"
+    },
+    {
+     "nombre": "UDGTV: SIAPA presume reducción de quejas",
+     "url": "https://udgtv.com/noticias/siapa-presume-reduccion-de-quejas-y-anuncia-menos-tandeos/340903"
+    },
+    {
+     "nombre": "UnoTV: Jalisco eliminará gradualmente los tandeos",
+     "url": "https://www.unotv.com/estados/jalisco/jalisco-eliminara-gradualmente-los-tandeos-de-agua-en-guadalajara-a-partir-del-15-de-diciembre/"
+    }
+   ]
+  },
+  {
+   "id": "n2",
+   "ambito": "mexico",
+   "ambitoTexto": "México",
+   "historiaEnCurso": {
+    "id": "aranceles-mx-eeuu",
+    "titulo": "Acuerdo arancelario México–EE. UU.",
+    "capitulo": 3,
+    "dondeIbamos": "Sheinbaum viaja hoy al G20 de Miami. La reunión con Trump dependía de cerrar el acuerdo sobre los aranceles de la Sección 232: acero, aluminio y autos."
+   },
+   "fecha": "2026-12-12",
+   "titular": "EE. UU. no prevé anunciar un acuerdo arancelario con México en el G20 de Miami",
+   "quePaso": "El 12 de diciembre, funcionarios de EE. UU. dijeron en una sesión informativa que no esperan anunciar acuerdos comerciales con México ni con Canadá en la cumbre del G20 (14 y 15 de diciembre). Las pláticas siguen. Trump no tiene programada una reunión bilateral con Sheinbaum, aunque podría haber un breve encuentro entre los tres líderes (Por Esto!).\n\nEl 10 de diciembre, Marcelo Ebrard dijo: «Nos falta la respuesta de ellos». México pide bajar el arancel a los autos de 25% a 15% y cuestiona el 50% al acero. «Nosotros no tenemos prisa, salvo que nos bajen la 232», dijo (El Financiero).",
+   "aMiQue": "Hecho: el aluminio sigue cargado por la [[Sección 232|Ley de EE. UU. de 1962 que permite poner aranceles por «seguridad nacional»; se usa para acero, aluminio y autos.]] al menos hasta 2027.\n\nInterpretación: para una bebida RTD en lata, el costo del envase no va a bajar pronto. Conviene cerrar precios de latas para el primer trimestre y no contar con alivio arancelario en tu presupuesto. El peso, en cambio, cerró el 11 de diciembre en 19.85 por dólar, más fuerte que el día anterior (Infobae).",
+   "contexto": "Ebrard dijo que la continuidad del [[T-MEC|Tratado comercial entre México, Estados Unidos y Canadá, vigente desde 2020; tiene una revisión obligatoria en 2026.]] «prácticamente ya está resuelta». Pero sigue abierta una investigación de EE. UU. por sobrecapacidad (Sección 301), que podría traer aranceles nuevos.",
+   "queVigilar": "Cualquier encuentro Trump–Sheinbaum el 14 y 15 de diciembre, y si EE. UU. responde la propuesta mexicana sobre autos y acero.",
+   "fuentes": [
+    {
+     "nombre": "Por Esto!: EU no prevé anunciar acuerdos con México y Canadá en el G20",
+     "url": "https://poresto.com/mexico/2026/12/12/eu-preve-anunciar-acuerdos-comerciales-mexico-canada-durante-g-reunion-trump-sheinbaum-sigue-confirmarse.html"
+    },
+    {
+     "nombre": "El Financiero: Ebrard pide a EU respuesta sobre aranceles",
+     "url": "https://elfinanciero.com.mx/economia/2026/12/10/ebrard-pide-a-eu-respuesta-sobre-aranceles-antes-de-que-sheinbaum-se-suba-al-avion-para-el-g20"
+    },
+    {
+     "nombre": "Infobae: precio del dólar al cierre del 11 de diciembre",
+     "url": "https://www.infobae.com/mexico/2026/12/11/precio-del-dolar-hoy-en-mexico-cotizacion-de-cierre-del-11-de-diciembre/"
+    }
+   ]
+  },
+  {
+   "id": "n3",
+   "ambito": "mundo",
+   "ambitoTexto": "Mundo",
+   "historiaEnCurso": {
+    "id": "golfo-petroleo",
+    "titulo": "Tensión en el Golfo y precio del petróleo",
+    "capitulo": 44,
+    "dondeIbamos": "La guerra de EE. UU. e Israel contra Irán mantenía el crudo alto y los ataques a buques en el estrecho de Ormuz."
+   },
+   "fecha": "2026-12-11",
+   "titular": "El petróleo cae 6% tras el voto de la Cámara de EE. UU. para frenar la guerra con Irán y el relevo de Netanyahu",
+   "quePaso": "El jueves 10, la Cámara de Representantes aprobó por estrecho margen una resolución para detener la guerra contra Irán, salvo que el Congreso autorice las hostilidades. El mismo día, Gadi Eisenkot reemplazó a Benjamin Netanyahu como primer ministro de Israel, al frente de un gobierno minoritario (Reuters).\n\nEl viernes 11, el Brent cerró en 84.77 dólares: bajó 5.41 dólares (6%), su nivel más bajo desde agosto. El WTI cerró en 77.20 dólares. Un analista de Phillip Nova lo resumió así: los mercados descuentan «la posibilidad de la paz, no la paz misma».",
+   "aMiQue": "Hecho: el crudo bajó por expectativa, no por un cambio en el estrecho de Ormuz, donde siguen los ataques a buques.\n\nInterpretación: si el precio se sostiene, bajan poco a poco el flete, el PET y los plásticos, y la presión sobre la inflación en México. Pero es una [[prima de riesgo|Parte del precio que paga el mercado por el miedo a un evento malo; se desinfla si el miedo baja.]] que se desinfla: un ataque nuevo la puede devolver en un día. No ajustes precios a la baja todavía.",
+   "contexto": "La Casa Blanca se opone a la resolución, según FinanceFeeds. Para que tenga efecto falta el Senado, y Trump puede vetarla. La Agencia Internacional de Energía redujo su previsión de oferta para 2027.",
+   "queVigilar": "El voto del Senado y un posible veto, la postura de Eisenkot hacia Irán y si el Brent se sostiene debajo de 85 dólares.",
+   "fuentes": [
+    {
+     "nombre": "Reuters vía Global Banking & Finance: el petróleo cae tras el voto de la Cámara",
+     "url": "https://www.globalbankingandfinance.com/oil-falls-us-house-vote-curb-iran-war-netanyahu-ouster/"
+    },
+    {
+     "nombre": "Reuters vía BOE Report",
+     "url": "https://boereport.com/2026/12/11/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster/"
+    },
+    {
+     "nombre": "FinanceFeeds: Brent en 84.77",
+     "url": "https://financefeeds.com/oil-price-today-brent-84-77-saturday-week-ahead-after-6-percent-drop-lowest-since-august-bull-90-bear-79/"
+    }
+   ]
+  }
+ ],
+ "historia": {
+  "tarjetas": [
+   {
+    "tipo": "adivina",
+    "gancho": "En 1960 un estudio de Hollywood se negó a pagar una película. El director la pagó de su bolsillo y mató a su estrella a los 45 minutos.",
+    "contexto": "Hollywood, 1959. Alfred Hitchcock es el director más famoso del mundo. Acaba de estrenar *Intriga internacional*, una superproducción en color.\n\nSu siguiente proyecto es una novela barata sobre un asesino en un motel. Paramount, su estudio, la lee y la rechaza. Le parece demasiado desagradable. No quiere poner el dinero.",
+    "pregunta": "¿Qué hizo Hitchcock cuando Paramount se negó a financiar *Psicosis*?",
+    "opciones": [
+     "Se llevó el proyecto a otro estudio que pagó todo",
+     "La pagó él mismo, con el equipo barato de su programa de televisión",
+     "La filmó en color en México para abaratarla"
+    ],
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Psycho_House-Universal_Studios-Hollywood-California4481.JPG?width=900",
+     "alt": "La casa de Psicosis en Universal Studios",
+     "pie": "La casa de la familia Bates sigue en pie en los terrenos de Universal, en Hollywood.",
+     "credito": "Wikimedia Commons"
+    }
+   },
+   {
+    "tipo": "historia",
+    "titulo": "Una novela barata y un director aburrido de sí mismo",
+    "texto": "En 1959, Robert Bloch publicó *Psycho*, una novela inspirada en un asesino real de Wisconsin. [[Alfred Hitchcock|Director británico (1899–1980), «el mago del suspenso»; hizo en Hollywood Vértigo, La ventana indiscreta y Los pájaros.]] la leyó y compró los derechos de forma anónima, a través de un agente. Pagó unos 9,000 dólares. Bloch supo quién era el comprador cuando el trato ya estaba cerrado (AFI). Según se cuenta, su equipo compró todos los ejemplares que pudo para que nadie conociera el final.\n\nHitchcock tenía 60 años y una sospecha: sus imitadores hacían películas de terror baratas y llenaban los cines. Él quería probar que podía hacer lo mismo, pero mejor.\n\nParamount la consideró demasiado repugnante. Entonces Hitchcock hizo algo raro para una estrella: la produjo con su propia compañía, Shamley Productions. Usó al equipo de su programa de televisión, *Alfred Hitchcock Presents*, acostumbrado a filmar rápido. La rodó en blanco y negro, en los terrenos de Universal. Costó 806,947 dólares (Wikipedia en inglés), una fracción de *Intriga internacional*.\n\nY apostó su sueldo. En lugar de cobrar como director, se quedó con el 60% de la película, según *Variety* (AFI). Si fracasaba, perdía mucho. Si funcionaba, ganaba como nunca.\n\nEl reparto tenía una estrella: [[Janet Leigh|Actriz estadounidense (1927–2004); por Psicosis ganó el Globo de Oro a mejor actriz de reparto.]], que cobró 25,000 dólares (TCM). Ella era Marion Crane, una secretaria que roba 40,000 dólares y huye. El público la seguiría como la heroína. Hitchcock tenía otros planes."
+   },
+   {
+    "tipo": "giro",
+    "titulo": "La heroína muere en la regadera",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Janet_Leigh_Psycho_Promotional_Still.jpg?width=900",
+     "alt": "Janet Leigh en una foto promocional de Psicosis",
+     "pie": "Janet Leigh como Marion Crane. El público creía que la película era sobre ella.",
+     "credito": "Wikimedia Commons"
+    },
+    "texto": "**La respuesta correcta es la segunda: la pagó él mismo, con su equipo de televisión.** Y la apuesta le salió enorme. Solo en sus primeras 3,750 exhibiciones en EE. UU. recaudó unos 7 millones de dólares (*Variety*, vía AFI). En 1966 Hitchcock dijo que llevaba 15 millones.\n\nPero el verdadero golpe estaba dentro. Hacia el minuto 45, Marion se mete a bañar en el motel Bates. Un asesino abre la cortina. La estrella de la película muere a la mitad de la historia. Nadie había hecho algo así con una actriz famosa.\n\nLa escena dura unos 45 segundos. Se filmó en siete días, del 17 al 23 de diciembre de 1959. Usaron 78 posiciones de cámara y 52 cortes, según el BFI; otras cuentas dan cifras un poco distintas. El cuchillo nunca toca el cuerpo en pantalla: el horror lo arma el [[montaje|Unión de planos en la edición; su ritmo y orden crean sentido y emoción.]]. La sangre era jarabe de chocolate, que en blanco y negro se ve más real.\n\nHitchcock quería la escena sin música. [[Bernard Herrmann|Compositor estadounidense (1911–1975); trabajó con Orson Welles y con Hitchcock.]] lo convenció de usar sus violines chillones, una partitura solo para cuerdas. Hitchcock admitió después que su idea había sido una sugerencia equivocada (TCM).\n\nFaltaba proteger el secreto. Hitchcock impuso una regla insólita: nadie podía entrar al cine después de empezada la función. Guardias de la agencia Pinkerton la hacían cumplir (AFI). Si llegabas tarde, te perdías a la estrella. Y te enterabas del final por los gritos de la sala."
+   },
+   {
+    "tipo": "herramienta",
+    "nombre": "La bomba bajo la mesa",
+    "texto": "En 1962, Hitchcock le explicó a [[François Truffaut|Cineasta francés (1932–1984), de la Nueva Ola; entrevistó a Hitchcock durante una semana para el libro El cine según Hitchcock (1966).]] la diferencia entre sorpresa y suspenso. Dos personas conversan en una mesa. De pronto, una bomba explota. El público tiene unos segundos de sorpresa.\n\nAhora, la misma escena, pero el público ve la bomba debajo de la mesa y el reloj que marca la hora. La plática más aburrida se vuelve angustiante: el público quiere gritarles que se vayan. Eso es suspenso. Su conclusión: siempre que sea posible, hay que informar al público.\n\nLa herramienta: antes de presentar algo, decide qué sabe tu público y cuándo. **Sorpresa** = ocultar para un golpe breve. **Suspenso** = mostrar la bomba y dejar que la atención trabaje sola. *Psicosis* usa las dos: primero esconde que la heroína va a morir, y después te enseña al asesino para que temas por los demás."
+   },
+   {
+    "tipo": "dondeMas",
+    "titulo": "Dónde más aparece",
+    "texto": "**En un lanzamiento.** Las marcas que anuncian la fecha de salida y muestran una cuenta regresiva usan suspenso: el público sabe que algo viene y espera. Un lanzamiento sorpresa da un pico de atención corto. Elige según lo que necesites: conversación larga o golpe breve.\n\n**En una negociación.** Dejar ver la «bomba» (una fecha límite real, otra oferta sobre la mesa) suele mover más que soltarla de golpe al final. La otra parte tiene tiempo de sentir el reloj.\n\n**En las series que ves.** Cuando una serie mata a su protagonista en la primera temporada, está repitiendo la jugada de 1960: romper el contrato con el público para que nadie se sienta a salvo."
+   },
+   {
+    "tipo": "llevaloATuVida",
+    "pregunta": "En tu próxima presentación, ¿le vas a mostrar la bomba a tu público o la vas a esconder?",
+    "texto": "Piensa en lo que quieres que sientan durante toda la junta: ¿tensión sostenida o un golpe al final?"
+   },
+   {
+    "tipo": "paraRecordar",
+    "frase": "La sorpresa dura segundos; el suspenso, mientras el público sepa algo que los personajes no."
+   }
+  ],
+  "paraProfundizar": {
+   "titulo": "Detrás de la ducha: cómo Hitchcock filmó la escena más influyente de Psicosis (Los Andes)",
+   "url": "https://www.losandes.com.ar/detras-de-la-ducha-como-se-filmo-la-escena-mas-influyente-de-psicosis/",
+   "minutos": 7
+  },
+  "repaso": [
+   {
+    "pregunta": "¿Cómo se quedó Hitchcock con gran parte de las ganancias de *Psicosis*?",
+    "respuesta": "Renunció a su sueldo de director a cambio del 60% de la película, y la produjo con su propia compañía."
+   },
+   {
+    "pregunta": "Según Hitchcock, ¿qué diferencia hay entre sorpresa y suspenso?",
+    "respuesta": "La sorpresa oculta la bomba y da un golpe breve; el suspenso muestra la bomba al público y lo mantiene tenso todo el tiempo."
+   }
+  ],
+  "fuentes": [
+   {
+    "nombre": "AFI Catalog: Psycho (1960)",
+    "url": "https://catalog.afi.com/Film/53260-Psycho"
+   },
+   {
+    "nombre": "BFI: 10 cosas sobre la escena de la regadera",
+    "url": "https://bfi.org.uk/interviews/psycho-shower-scene-alfred-hitchcock"
+   },
+   {
+    "nombre": "TCM: Behind the Camera, Psycho",
+    "url": "https://www.tcm.com/articles/191164/behind-the-camera-psycho"
+   },
+   {
+    "nombre": "The Conversation: Psycho turns 60",
+    "url": "https://theconversation.com/psycho-turns-60-hitchcocks-famous-fright-film-broke-all-the-rules-140175"
+   },
+   {
+    "nombre": "Wikipedia: Psicosis (película)",
+    "url": "https://es.wikipedia.org/wiki/Psicosis_(pel%C3%ADcula)"
+   },
+   {
+    "nombre": "No Film School: Hitchcock y Truffaut sobre sorpresa y suspenso",
+    "url": "https://nofilmschool.com/alfred-hitchcock-and-francois-truffaut-explain-surprise-vs-suspense"
+   }
+  ]
+ },
+ "materias": [
+  {
+   "materia": "Deporte y aire libre",
+   "pilar": "cuerpo",
+   "formato": "mitoRealidad",
+   "titulo": "¿Correr te destroza las rodillas?",
+   "contexto": "Es la advertencia que más oye cualquiera que empieza a correr: «te vas a acabar las rodillas». Suena lógico. Cada zancada golpea el suelo con varias veces tu peso. Miles de golpes por semana, durante años.\n\nEn 2017, un grupo de médicos juntó los datos de 25 estudios con 125,810 personas para responder con números. Compararon a sedentarios, a corredores recreativos y a corredores de competencia.",
+   "pregunta": "¿Quiénes tenían más [[artrosis|Desgaste del cartílago de una articulación; causa dolor y rigidez.]] de rodilla o cadera?",
+   "opciones": [
+    "Los corredores recreativos",
+    "Los sedentarios",
+    "Ninguno: los tres grupos tenían lo mismo"
+   ],
+   "correcta": 1,
+   "revelacion": "**Mito.** Los corredores recreativos tenían artrosis de cadera o rodilla en 3.5% de los casos. Los sedentarios, en 10.2%. El metaanálisis lo publicó el *Journal of Orthopaedic & Sports Physical Therapy* en 2017 (Alentorn-Geli y colegas).\n\nHay un matiz importante. Los corredores de élite, que entrenan volúmenes enormes durante años, tenían 13.3%. El problema no es correr: es la dosis extrema. Una explicación propuesta es que el cartílago se adapta a la carga moderada, como el hueso y el músculo, y sufre sin movimiento o con exceso.\n\nEl estudio es observacional: muestra asociación, no causa. Puede que quienes ya tienen rodillas sanas sean los que siguen corriendo. Aun así, la evidencia no apoya la idea de que correr por salud desgaste las rodillas.",
+   "idea": "Para el cartílago, el peligro no es el movimiento: es la falta de movimiento o el exceso.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Knee_Osteoarthritis.svg?width=900",
+    "alt": "Esquema de una rodilla con artrosis",
+    "pie": "Esquema de una rodilla con artrosis: el cartílago se adelgaza y el hueso roza.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "EurekAlert: los corredores recreativos tienen menos artrosis (2017)",
+    "url": "https://www.eurekalert.org/news-releases/681646"
+   },
+   "wiki": "Artrosis de rodilla",
+   "claves": [
+    {
+     "nombre": "Artrosis",
+     "quien": "La enfermedad articular más común; el estudio midió su prevalencia en cadera y rodilla.",
+     "wiki": "Artrosis"
+    },
+    {
+     "nombre": "Carrera a pie",
+     "quien": "Correr como deporte; la forma de ejercicio más sencilla y popular.",
+     "wiki": "Carrera a pie"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué grupo tuvo menos artrosis de rodilla o cadera en el metaanálisis de 2017?",
+    "respuesta": "Los corredores recreativos (3.5%), frente a sedentarios (10.2%) y corredores de élite (13.3%)."
+   }
+  },
+  {
+   "materia": "Filosofía para vivir",
+   "pilar": "mente",
+   "formato": "dilema",
+   "titulo": "El tranvía: ¿jalas la palanca para salvar a cinco?",
+   "contexto": "En 1967, la filósofa británica Philippa Foot planteó una escena. Un tranvía sin frenos va directo hacia cinco trabajadores en la vía. Tú estás junto a una palanca. Si la jalas, el tranvía se desvía a otra vía, donde hay un solo trabajador.\n\nAños después, Judith Jarvis Thomson le dio una vuelta. Ahora no hay palanca. Estás en un puente sobre la vía, junto a un hombre muy corpulento. Si lo empujas, su cuerpo frena el tranvía y salva a los cinco. Él muere.",
+   "pregunta": "En los dos casos mueren uno y se salvan cinco. ¿Qué haces?",
+   "opciones": [
+    "Jalo la palanca y empujo al hombre: el resultado es el mismo",
+    "Jalo la palanca, pero no empujo al hombre",
+    "No hago nada en ningún caso: no me toca decidir quién muere"
+   ],
+   "revelacion": "La mayoría responde la segunda: sí a la palanca, no al empujón. Lo interesante es explicar por qué, si el saldo es idéntico. Ahí chocan dos maneras de pensar. El [[utilitarismo|Doctrina ética que juzga una acción por sus consecuencias: lo correcto es lo que produce más bienestar para más gente.]] cuenta vidas: cinco valen más que una. La ética de los deberes dice que hay cosas que no se hacen, como usar a una persona como herramienta.\n\nFoot usó el caso para examinar la [[doctrina del doble efecto|Idea de que un daño previsto pero no buscado puede ser aceptable, y uno buscado como medio, no.]]. Al desviar el tranvía, la muerte del trabajador es un efecto secundario. Al empujar al hombre, su muerte es el medio. Thomson tomó ese contraste y lo volvió el dilema que hoy se enseña en todo el mundo.\n\nEn 2018, el MIT lo llevó a los coches autónomos. Su experimento *Moral Machine*, publicado en *Nature*, reunió 40 millones de decisiones en 233 países y territorios. Las preferencias más firmes: salvar humanos antes que animales, a más personas antes que a menos y a jóvenes antes que a viejos. Pero cambiaban por regiones: en el grupo «oriental» la preferencia por salvar a los jóvenes era menor. Un dilema de pizarrón se volvió una pregunta de ingeniería.",
+   "idea": "Cuando el resultado es el mismo, lo que te detiene suele ser el medio: eso dice mucho de tus principios.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Trolley_problem.png?width=900",
+    "alt": "Esquema del dilema del tranvía",
+    "pie": "El dilema clásico: un tranvía, una palanca, cinco personas en una vía y una en la otra.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "MIT News: cómo deberían programarse los vehículos autónomos (2018)",
+    "url": "https://news.mit.edu/2018/how-autonomous-vehicles-programmed-1024"
+   },
+   "wiki": "Dilema del tranvía",
+   "claves": [
+    {
+     "nombre": "Philippa Foot",
+     "quien": "Filósofa británica (1920–2010); planteó el caso del tranvía en 1967.",
+     "wiki": "Philippa Foot"
+    },
+    {
+     "nombre": "Judith Jarvis Thomson",
+     "quien": "Filósofa del MIT (1929–2020); inventó la versión del puente y bautizó el problema.",
+     "wiki": "Judith Jarvis Thomson"
+    },
+    {
+     "nombre": "Utilitarismo",
+     "quien": "La ética que cuenta consecuencias: la respuesta «jala la palanca y empuja».",
+     "wiki": "Utilitarismo"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué diferencia moral señala la doctrina del doble efecto entre la palanca y el empujón?",
+    "respuesta": "Con la palanca, la muerte es un efecto secundario; al empujar, la muerte del hombre es el medio para salvar a los otros."
+   }
+  },
+  {
+   "materia": "Oficios del lujo y estilo",
+   "pilar": "gusto",
+   "formato": "comoFunciona",
+   "titulo": "El orillo: por qué un jean con una línea roja cuesta el triple",
+   "contexto": "Voltea el dobladillo de un jean caro. A veces verás un borde limpio, blanco, con un hilo de color, casi siempre rojo. Se llama [[orillo|Borde de una tela que se cierra solo al tejerse, sin deshilacharse; en inglés, selvedge.]]. En las tiendas de mezclilla japonesa ese detalle puede subir el precio a varias veces el de un jean común.\n\nNo es un adorno cosido. Es la marca de cómo se tejió la tela.",
+   "pregunta": "¿Qué revela ese borde limpio?",
+   "opciones": [
+    "Que la tela se tejió en un telar viejo de lanzadera, angosto y lento",
+    "Que el jean se cosió a mano",
+    "Que el algodón es orgánico"
+   ],
+   "correcta": 0,
+   "revelacion": "En un [[telar de lanzadera|Telar donde una pieza, la lanzadera, lleva el hilo de un lado a otro y regresa; así cierra el borde de la tela.]], el hilo va y vuelve sin cortarse, y deja un borde cerrado. La tela sale angosta, de unas 30 pulgadas. Los telares modernos disparan cada pasada por separado: la tela sale de 60 pulgadas o más y el borde hay que rematarlo. Los telares de chorro de aire de Cone Mills producían al menos 12 veces más tela por hora (Craftsmanship).\n\nLa línea roja tiene historia. Desde 1927, Cone Mills tejía en Greensboro, Carolina del Norte, una mezclilla exclusiva para el Levi's 501. El hilo rojo en el borde la identificaba (Levi Strauss & Co.). Hacia 1984 Levi's pasó a telares más anchos. La planta White Oak, que tejía desde 1905, cerró el 31 de diciembre de 2017 (Textile World).\n\nCómo reconocer la calidad: el orillo solo garantiza un método, no un buen algodón. Fíjate en el peso de la tela (en onzas), en la costura y en que el orillo esté en el lado exterior de la pierna. Y desconfía del mito de que Japón compró todos los telares viejos de EE. UU.: varios expertos lo niegan.",
+   "idea": "El orillo prueba un método lento; la calidad todavía la tienes que revisar tú.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Selvage_edge.jpg?width=900",
+    "alt": "Borde de orillo en una tela",
+    "pie": "El orillo: el borde que se cierra solo cuando la tela sale de un telar de lanzadera.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Levi Strauss & Co.: la historia del orillo",
+    "url": "https://levistrauss.com/2023/02/21/501-fab-facts-the-story-of-selvedge"
+   },
+   "wiki": "Orillo",
+   "claves": [
+    {
+     "nombre": "Mezclilla",
+     "quien": "Tela de algodón de sarga, teñida con índigo; la base de todo jean.",
+     "wiki": "Mezclilla"
+    },
+    {
+     "nombre": "Levi Strauss & Co.",
+     "quien": "La marca de San Francisco (1853) que encargó la mezclilla con orillo rojo.",
+     "wiki": "Levi Strauss & Co."
+    },
+    {
+     "nombre": "Pantalón vaquero",
+     "quien": "El jean: de ropa de trabajo a prenda de lujo.",
+     "wiki": "Pantalón vaquero"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Por qué una tela con orillo sale más angosta y cara?",
+    "respuesta": "Porque se teje en telares de lanzadera, de unas 30 pulgadas y mucho más lentos que los modernos."
+   }
+  },
+  {
+   "materia": "Productos digitales escalables",
+   "pilar": "patrimonio",
+   "formato": "elCaso",
+   "titulo": "Unsplash, 2013: regalar fotos para salvar una empresa",
+   "contexto": "Montreal, 2013. Mikael Cho dirige Crew, una pequeña plataforma para contratar diseñadores. Se les acaba el dinero. Necesitan una foto para su página y contratan a un fotógrafo. Usan una toma; les sobran varias muy buenas.\n\nCho tiene una idea rara: en una tarde arma un blog en Tumblr con un tema de 19 dólares y sube 10 fotos de alta resolución. Gratis, para cualquier uso. Lo publican en Hacker News.",
+   "pregunta": "¿Qué pasó con ese blog de fotos gratis?",
+   "opciones": [
+    "Nadie lo notó y lo cerraron en un mes",
+    "Se volvió un banco de imágenes que Getty Images terminó comprando",
+    "Lo demandaron los bancos de fotos de pago"
+   ],
+   "correcta": 1,
+   "revelacion": "**El primer día se apuntaron 20,000 personas.** Durante un año publicaron 10 fotos cada 10 días. En pocos meses tenían 80,000 miembros y más de un millón de descargas (blog de Unsplash, 2017). Lo que empezó como un regalo se volvió el mejor anuncio de Crew: muchos clientes llegaban por las fotos.\n\nAquí está la lógica de producto digital: una foto subida una vez se descarga un millón de veces sin costo extra. Los fotógrafos ponían su trabajo a cambio de visibilidad. Unsplash ponía la plataforma. En 2017, Crew se vendió a Dribbble y los fundadores se quedaron con Unsplash. En marzo de 2021, Getty Images lo compró, sin revelar el precio. Para entonces tenía más de 2 millones de imágenes y más de 100 millones de descargas al mes.\n\n¿Y cómo gana dinero algo gratis? En 2022 lanzó Unsplash+, una suscripción con fotos exclusivas, a 7 dólares al mes al lanzarse. También cambió su licencia: en 2017 dejó el [[dominio público|CC0: renuncia a todos los derechos; cualquiera puede usar la obra sin pedir permiso.]] por una licencia propia, que prohíbe, por ejemplo, revender las fotos tal cual. Lección: lo gratis atrae; el negocio está en lo que construyes alrededor.",
+   "idea": "Un regalo digital bien elegido puede ser tu mejor canal de ventas, si sabes qué vas a cobrar después.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Unsplash_wordmark_logo.svg?width=900",
+    "alt": "Logotipo de Unsplash",
+    "pie": "Unsplash nació como un Tumblr con 10 fotos y terminó comprado por Getty Images.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Unsplash: Hello, Unsplash Inc. (Mikael Cho, 2017)",
+    "url": "https://unsplash.com/blog/hello-unsplash-inc"
+   },
+   "wiki": "Fotografía de stock",
+   "claves": [
+    {
+     "nombre": "Getty Images",
+     "quien": "La gran agencia de imágenes de pago que compró Unsplash en 2021.",
+     "wiki": "Getty Images"
+    },
+    {
+     "nombre": "Tumblr",
+     "quien": "La plataforma de blogs donde nació Unsplash con un tema de 19 dólares.",
+     "wiki": "Tumblr"
+    },
+    {
+     "nombre": "Dominio público",
+     "quien": "El régimen de las primeras fotos de Unsplash (licencia CC0).",
+     "wiki": "Dominio público"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Cómo cobra hoy Unsplash si sus fotos siguen siendo gratis?",
+    "respuesta": "Con Unsplash+, una suscripción de fotos exclusivas lanzada en 2022; además, es parte de Getty Images desde 2021."
+   }
+  }
+ ],
+ "hechos": [
+  {
+   "materia": "Retórica y oratoria",
+   "pilar": "mente",
+   "epoca": "1912",
+   "titulo": "Roosevelt dio su discurso con una bala en el pecho",
+   "dato": "En 1912, a Theodore Roosevelt le dispararon antes de un mitin en Milwaukee. El discurso doblado en su bolsillo frenó la bala, y él subió a pronunciarlo.",
+   "explicacion": "El 14 de octubre de 1912, John Schrank le disparó a [[Theodore Roosevelt|Presidente de EE. UU. de 1901 a 1909; en 1912 buscaba volver como candidato del Partido Progresista.]] frente a su hotel. La bala atravesó un discurso de 50 páginas doblado en dos y un estuche de acero para anteojos. Quedó alojada junto a su pulmón derecho por el resto de su vida (History.com, Smithsonian).\n\nRoosevelt tosió, vio que no escupía sangre y decidió hablar. «Hace falta más que eso para matar a un alce macho», dijo, por el apodo de su partido. Habló más de una hora; las fuentes no coinciden en la duración exacta. El discurso que lo salvó también fue su mejor argumento.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/TR_Assassination_Bullet_Damage.jpg?width=900",
+    "alt": "El discurso perforado por la bala",
+    "pie": "El discurso y el estuche de anteojos que frenaron la bala en Milwaukee.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Smithsonian: un discurso en el bolsillo frenó la bala",
+    "url": "https://www.smithsonianmag.com/history/theodore-roosevelt-survived-an-assassination-attempt-because-a-speech-tucked-inside-his-pocket-slowed-the-bullet-he-insisted-on-delivering-his-remarks-anyway-180988911/"
+   },
+   "wiki": "Intento de asesinato de Theodore Roosevelt",
+   "claves": [
+    {
+     "nombre": "John Schrank",
+     "quien": "El tabernero que disparó; fue declarado demente y recluido.",
+     "wiki": "John Schrank"
+    },
+    {
+     "nombre": "Partido Progresista (1912)",
+     "quien": "El partido del «alce macho» con el que Roosevelt quiso volver a la presidencia.",
+     "wiki": "Partido Progresista (Estados Unidos, 1912)"
+    }
+   ],
+   "profundizar": {
+    "titulo": "History.com: le dispararon en el pecho y siguió hablando",
+    "url": "https://www.history.com/news/shot-in-the-chest-100-years-ago-teddy-roosevelt-kept-on-talking"
+   },
+   "repaso": {
+    "pregunta": "¿Qué frenó la bala que le dispararon a Theodore Roosevelt en 1912?",
+    "respuesta": "Su discurso de 50 páginas doblado y un estuche de acero para anteojos."
+   }
+  },
+  {
+   "materia": "Liderazgo e influencia",
+   "pilar": "caracter",
+   "epoca": "2026",
+   "titulo": "Solo 20% de los empleados del mundo está comprometido, y los jefes cayeron más",
+   "dato": "El informe de Gallup de abril de 2026 encontró que el compromiso laboral bajó a 20% en 2025. El de los gerentes se desplomó de 27% a 22%.",
+   "explicacion": "Gallup encuesta cada año a trabajadores de más de 100 países. En 2025, el compromiso global bajó por segundo año seguido, algo que nunca había registrado. Ninguna región mejoró. Y los gerentes ya no están más comprometidos que la gente sin personal a cargo (Gallup, 2026).\n\nImporta porque el jefe es la palanca. Un estudio de Gallup de 2015 encontró que los gerentes explican al menos 70% de la variación del compromiso entre unidades de negocio. Si el jefe se apaga, se apaga el equipo. Gallup calcula el costo del bajo compromiso en unos 10 billones de dólares de productividad perdida, cerca de 9% del PIB mundial.",
+   "fuente": {
+    "nombre": "Gallup: State of the Global Workplace 2026 (comunicado)",
+    "url": "https://www.gallup.com/file/workplace/712607/SOGW_Global-Press-Release-2026-04.pdf"
+   },
+   "wiki": "Gallup (empresa)",
+   "claves": [
+    {
+     "nombre": "Compromiso organizacional",
+     "quien": "El vínculo de una persona con su trabajo y su empresa; lo que mide Gallup.",
+     "wiki": "Compromiso organizacional"
+    }
+   ],
+   "profundizar": {
+    "titulo": "Gallup: los gerentes explican el 70% de la variación del compromiso (2015)",
+    "url": "https://news.gallup.com/businessjournal/182792/managers-account-variance-employee-engagement.aspx"
+   },
+   "repaso": {
+    "pregunta": "¿Qué grupo cayó más en el compromiso laboral de 2025, según Gallup?",
+    "respuesta": "Los gerentes: de 27% a 22%. El promedio global bajó a 20%."
+   }
+  },
+  {
+   "materia": "Deporte y aire libre",
+   "pilar": "cuerpo",
+   "epoca": "1970",
+   "titulo": "El balón blanco y negro se diseñó para la televisión de México 70",
+   "dato": "El balón clásico de pentágonos negros y hexágonos blancos debutó en un Mundial en México 1970. Era así para que se viera en las televisiones en blanco y negro.",
+   "explicacion": "El Mundial de 1970 fue el primero transmitido en vivo a medio mundo. Adidas hizo su primer balón oficial: el Telstar, de 32 paneles de cuero, 12 pentágonos negros y 20 hexágonos blancos, un [[icosaedro truncado|Figura de 32 caras (12 pentágonos y 20 hexágonos) que se acerca mucho a una esfera.]]. Fue el primer balón mundialista con paneles negros (FIFA).\n\nEl contraste dejaba seguir el giro y la trayectoria en pantallas sin color. El nombre se explica de dos maneras: «la estrella de la televisión», según la FIFA, o el satélite Telstar de 1962. El diseño no era nuevo, pero el Mundial de México lo volvió el dibujo universal del balón de futbol.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Adidas_Telstar_Mexico_1970_Official_ball.jpg?width=900",
+    "alt": "Balón Adidas Telstar de México 1970",
+    "pie": "El Telstar, balón oficial de México 1970.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "FIFA: la historia del Telstar",
+    "url": "https://inside.fifa.com/en/news/telstar-story-fifa-world-cup-ball-3073424"
+   },
+   "wiki": "Adidas Telstar",
+   "claves": [
+    {
+     "nombre": "Copa Mundial de Fútbol de 1970",
+     "quien": "El Mundial de México, ganado por el Brasil de Pelé.",
+     "wiki": "Copa Mundial de Fútbol de 1970"
+    },
+    {
+     "nombre": "Telstar (satélite)",
+     "quien": "El satélite de 1962 que transmitió la primera señal de TV en vivo entre América y Europa.",
+     "wiki": "Telstar (satélite)"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Por qué el balón Telstar de 1970 tenía paneles negros y blancos?",
+    "respuesta": "Para que se viera bien en las transmisiones de televisión en blanco y negro."
+   }
+  },
+  {
+   "materia": "Música",
+   "pilar": "cultura",
+   "epoca": "1818",
+   "titulo": "«Noche de paz» se estrenó con una guitarra, y los ratones son leyenda",
+   "dato": "El villancico más cantado del mundo se estrenó el 24 de diciembre de 1818 en un pueblo austriaco, con guitarra. La historia de los ratones que rompieron el órgano no tiene fuente seria.",
+   "explicacion": "El sacerdote Joseph Mohr escribió la letra en 1816, en Mariapfarr. Dos años después, en Oberndorf, le pidió al maestro de escuela [[Franz Xaver Gruber|Maestro y organista austriaco (1787–1863), autor de la música de Noche de paz.]] una melodía para dos voces y guitarra. La cantaron en la misa de Nochebuena de la iglesia de San Nicolás (UNESCO Austria).\n\n¿Por qué guitarra? Se dice que el órgano no servía: unos culpan a los ratones; otras fuentes, a la humedad del río. Ninguna prueba lo confirma. Hoy está traducido a unos 300 idiomas y desde 2011 es patrimonio cultural inmaterial de Austria.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stille-Nacht-Kapelle-Oberndorf_bei_Salzburg.JPG?width=900",
+    "alt": "Capilla de Noche de paz en Oberndorf",
+    "pie": "La capilla de Noche de paz, levantada donde estaba la iglesia de San Nicolás de Oberndorf.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Comisión Austriaca de la UNESCO: Noche de paz",
+    "url": "https://www.unesco.at/en/culture/intangible-cultural-heritage/national-inventory/news-1/article/silent-night-the-christmas-carol"
+   },
+   "wiki": "Noche de paz",
+   "claves": [
+    {
+     "nombre": "Joseph Mohr",
+     "quien": "El sacerdote que escribió la letra en 1816.",
+     "wiki": "Joseph Mohr"
+    },
+    {
+     "nombre": "Oberndorf bei Salzburg",
+     "quien": "El pueblo junto al río Salzach donde se estrenó en 1818.",
+     "wiki": "Oberndorf bei Salzburg"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Con qué instrumento se estrenó «Noche de paz» en 1818?",
+    "respuesta": "Con guitarra, en la misa de Nochebuena de Oberndorf (Austria)."
+   }
+  },
+  {
+   "materia": "Ciudades del mundo",
+   "pilar": "mundo",
+   "epoca": "1974",
+   "titulo": "La Ciclovía de Bogotá cumple 52 años el martes y ya mide 141 km",
+   "dato": "El 15 de diciembre de 1974, unos estudiantes cerraron calles de Bogotá en bicicleta. Hoy, cada domingo, la ciudad cierra más de 141 km de avenidas a los coches.",
+   "explicacion": "La primera fue una protesta: la «Gran Manifestación del Pedal», organizada por el colectivo Procicla de Jaime Ortiz Mariño. En 1976, dos decretos la volvieron oficial. Hoy funciona domingos y festivos de 7 a 14 horas, y en abril de 2026 llegó a 141.46 km (Alcaldía de Bogotá).\n\nEl 25 de enero de 2026 registró su récord: 2,426,363 participaciones en un día. La idea se copió en cientos de ciudades, Guadalajara incluida con su Vía RecreActiva. Lo notable es lo barato: no construye nada, solo cambia quién usa la calle unas horas.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ciclovia_Bogotana_en_Avenida_Chile.JPG?width=900",
+    "alt": "Ciclovía de Bogotá en la Avenida Chile",
+    "pie": "Un domingo de Ciclovía en la Avenida Chile, en Bogotá.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Alcaldía de Bogotá: la Ciclovía alcanzó 141 kilómetros",
+    "url": "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/ciclovia-de-bogota-alcanzo-141-kilometros-nuevo-tramo-localidad-suba"
+   },
+   "wiki": "Ciclovía",
+   "claves": [
+    {
+     "nombre": "Bogotá",
+     "quien": "La capital de Colombia, donde nació la ciclovía dominical.",
+     "wiki": "Bogotá"
+    },
+    {
+     "nombre": "Instituto Distrital de Recreación y Deporte",
+     "quien": "El organismo que hoy opera la Ciclovía.",
+     "wiki": "Instituto Distrital de Recreación y Deporte"
+    }
+   ],
+   "profundizar": {
+    "titulo": "El Tiempo: hace 50 años dos decretos bautizaron la Ciclovía",
+    "url": "https://www.eltiempo.com/bogota/hace-50-anos-gracias-a-dos-decretos-bogota-bautizo-a-la-ciclovia-que-hoy-suma-141-46-kilometros-para-el-disfrute-de-la-ciudadania-3565549"
+   },
+   "repaso": {
+    "pregunta": "¿Cómo empezó la Ciclovía de Bogotá en 1974?",
+    "respuesta": "Como una manifestación estudiantil en bicicleta, la «Gran Manifestación del Pedal», el 15 de diciembre."
+   }
+  },
+  {
+   "materia": "Productos digitales escalables",
+   "pilar": "patrimonio",
+   "epoca": "2000",
+   "titulo": "Stephen King vendió 400,000 ebooks en un día y luego probó el pago voluntario",
+   "dato": "En marzo de 2000, un cuento digital de Stephen King a 2.50 dólares tuvo más de 400,000 descargas en 24 horas. Meses después, King probó vender una novela por entregas con pago voluntario. No llegó al final.",
+   "explicacion": "*Riding the Bullet* salió el 14 de marzo de 2000, solo en formato electrónico. Los servidores no aguantaron la demanda (CNN). Animado, King lanzó *The Plant*: cada entrega costaba 1 dólar, por sistema de honor, y prometió seguir solo si pagaba al menos 75% de los lectores.\n\nLa primera entrega la pagó cerca de 76%. La cuarta, 46%. Tras seis entregas, King la dejó en pausa. Ganó unos 463,000 dólares netos, pero aprendió algo que hoy sigue vigente: el entusiasmo inicial no se sostiene solo. Sin un empujón para pagar, la mayoría deja de hacerlo.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stephen_King_-_2011_(cropped).jpg?width=900",
+    "alt": "Stephen King",
+    "pie": "Stephen King en 2011.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "CNN Money: King lanza un libro solo electrónico (2000)",
+    "url": "https://money.cnn.com/2000/03/08/bizbuzz/king_ebook/index.htm"
+   },
+   "wiki": "Montando la bala",
+   "claves": [
+    {
+     "nombre": "Stephen King",
+     "quien": "El autor de terror que en 2000 experimentó con ventas digitales directas.",
+     "wiki": "Stephen King"
+    },
+    {
+     "nombre": "Libro electrónico",
+     "quien": "El formato que King ayudó a popularizar antes del Kindle.",
+     "wiki": "Libro electrónico"
+    }
+   ],
+   "profundizar": {
+    "titulo": "Computerworld: The Plant se marchita para Stephen King",
+    "url": "https://www.computerworld.com/article/1572647/the-plant-withers-for-stephen-king.html"
+   },
+   "repaso": {
+    "pregunta": "¿Qué umbral puso Stephen King para seguir publicando *The Plant*?",
+    "respuesta": "Que al menos 75% de los lectores pagara el dólar por entrega; en la cuarta entrega solo pagó 46%."
+   }
+  },
+  {
+   "materia": "Ciencia y tecnología",
+   "pilar": "futuro",
+   "epoca": "2029",
+   "titulo": "IBM promete para 2029 una computadora cuántica con 200 qubits «lógicos»",
+   "dato": "IBM planea entregar Starling en 2029 en Poughkeepsie, Nueva York. Será capaz de 100 millones de operaciones cuánticas, unas 20,000 veces más que las máquinas actuales.",
+   "explicacion": "El problema de la computación cuántica no es la cantidad de [[cúbits|Unidad de información cuántica; puede estar en una superposición de 0 y 1.]], sino los errores: se alteran con cualquier ruido. Por eso IBM cuenta qubits **lógicos**: cada uno se arma con muchos qubits físicos que se vigilan entre sí. Su esquema actual guarda 12 qubits lógicos en 288 físicos (IBM, 2025).\n\nStarling tendría 200 qubits lógicos. En noviembre de 2026, IBM mantuvo la fecha de 2029. Su siguiente meta, Blue Jay, con 2,000 qubits lógicos, es para 2033 o después. Cuando leas «récord de qubits», pregunta: ¿físicos o lógicos?",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/IBM_Q_system_(27274387309).jpg?width=900",
+    "alt": "Sistema de computación cuántica IBM Q",
+    "pie": "Un sistema IBM Q: el chip vive dentro de un refrigerador a temperaturas cercanas al cero absoluto.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "IBM Newsroom: Starling, la primera computadora cuántica tolerante a fallos (2025)",
+    "url": "https://newsroom.ibm.com/2025-06-10-IBM-Sets-the-Course-to-Build-Worlds-First-Large-Scale,-Fault-Tolerant-Quantum-Computer-at-New-IBM-Quantum-Data-Center"
+   },
+   "wiki": "Computación cuántica",
+   "claves": [
+    {
+     "nombre": "Cúbit",
+     "quien": "El «bit» cuántico; frágil ante el ruido.",
+     "wiki": "Cúbit"
+    },
+    {
+     "nombre": "Corrección de errores cuántica",
+     "quien": "La técnica que junta muchos qubits físicos para formar uno lógico.",
+     "wiki": "Corrección de errores cuántica"
+    },
+    {
+     "nombre": "IBM",
+     "quien": "La empresa que publica su hoja de ruta cuántica año por año.",
+     "wiki": "IBM"
+    }
+   ],
+   "profundizar": {
+    "titulo": "IBM Quantum blog: el camino a la computación tolerante a fallos",
+    "url": "https://www.ibm.com/quantum/blog/large-scale-ftqc"
+   },
+   "repaso": {
+    "pregunta": "¿Qué es un qubit lógico?",
+    "respuesta": "Un qubit formado por muchos qubits físicos que se vigilan entre sí para corregir errores."
+   }
+  },
+  {
+   "materia": "Etiqueta y protocolo",
+   "pilar": "gusto",
+   "epoca": "1917",
+   "titulo": "El papel de regalo moderno nació porque se acabó el papel de seda",
+   "dato": "En la Navidad de 1917, una papelería de Kansas City se quedó sin papel de seda para envolver. Vendió unos forros de sobre franceses decorados. Así nació el papel de regalo comercial.",
+   "explicacion": "Los regalos se envolvían en papel de seda blanco, rojo o verde. En 1917, en la tienda de los hermanos Hall (la futura Hallmark), se agotó. Rollie Hall trajo de la bodega unos forros de sobre importados de Francia y los vendieron a 10 centavos la hoja. Se agotaron. En 1918 los ofrecieron a 3 por 25 centavos y volvieron a agotarse (Hallmark).\n\nLa costumbre de envolver es más antigua, pero un regalo envuelto en papel estampado es un invento comercial del siglo XX. El papel no es solo protección: anuncia que el objeto fue elegido para alguien, y alarga el momento de dar.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Crown_Center_5_Kansas_City_MO.jpg?width=900",
+    "alt": "Crown Center en Kansas City",
+    "pie": "Crown Center, en Kansas City, junto a la sede de Hallmark.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Hallmark: historia del papel de regalo",
+    "url": "https://corporate.hallmark.com/Product/Gift-Wrap-Overview"
+   },
+   "wiki": "Regalo",
+   "claves": [
+    {
+     "nombre": "Kansas City (Misuri)",
+     "quien": "La ciudad donde los hermanos Hall vendieron las primeras hojas.",
+     "wiki": "Kansas City (Misuri)"
+    },
+    {
+     "nombre": "Tarjeta de felicitación",
+     "quien": "El negocio principal de Hallmark, que nació junto con el papel de regalo.",
+     "wiki": "Tarjeta de felicitación"
+    }
+   ],
+   "profundizar": {
+    "titulo": "KCUR: hace 100 años los regalos no siempre se veían bien",
+    "url": "https://www.kcur.org/arts-life/2017-12-15/100-years-ago-holiday-presents-didnt-always-look-great-but-kansas-citys-hallmark-fixed-that"
+   },
+   "repaso": {
+    "pregunta": "¿Qué vendieron los hermanos Hall en 1917 cuando se les acabó el papel de seda?",
+    "respuesta": "Forros de sobre decorados importados de Francia, a 10 centavos la hoja."
+   }
+  }
+ ],
+ "lectura": {
+  "libro": "Cándido",
+  "autor": "Voltaire",
+  "capitulo": {
+   "numero": 4,
+   "total": 6,
+   "titulo": "El Dorado y Surinam: el paraíso que nadie quiere y el precio del azúcar"
+  },
+  "minutos": 9,
+  "imagen": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Voltaire_-_Candide_-_Baquoy_-_Moreau.jpg?width=900",
+   "alt": "Grabado de Moreau para Cándido",
+   "pie": "Las ilustraciones de Moreau acompañaron las ediciones de Voltaire de finales del siglo XVIII.",
+   "credito": "Wikimedia Commons"
+  },
+  "secciones": [
+   {
+    "tipo": "texto",
+    "texto": "¿Qué harías si llegaras a un país donde los niños juegan con oro en la calle, no hay cárceles y nadie pleitea?\n\nEn el capítulo anterior, Cándido mató a dos hombres en una noche, cruzó el Atlántico con Cunegunda y la anciana, y tuvo que huir de Buenos Aires con su criado [[Cacambo|Personaje de Cándido: criado mestizo, práctico y leal; es el que resuelve los problemas mientras Cándido filosofa.]]. Hoy, en los capítulos XIV a XIX, Voltaire hace su experimento más atrevido: le da a Cándido el mundo perfecto que Pangloss prometía. Y Cándido se va."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Paraguay: un reino de los padres"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Cacambo propone huir a Paraguay, donde los [[jesuitas|Orden religiosa católica fundada en 1540; en los siglos XVII y XVIII administró «reducciones» de indígenas guaraníes en Sudamérica.]] gobiernan sus misiones. Allá, dice, Cándido puede ofrecerse como soldado. Cacambo describe el lugar con una frase que es pura ironía de Voltaire:"
+   },
+   {
+    "tipo": "cita",
+    "texto": "«Los padres lo tienen todo, y los pueblos nada: es la obra maestra de la razón y de la justicia.»",
+    "fuente": "Voltaire, Cándido, capítulo XIV"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Voltaire no tenía simpatía por los jesuitas, que lo habían educado. Aquí los pinta como dueños de un reino que predican pobreza para otros. Los historiadores discuten hoy cómo eran de verdad las misiones guaraníes; lo que importa en el libro es el blanco de la burla: el poder que se llama a sí mismo virtud.\n\nEl comandante resulta ser el hermano de Cunegunda, el joven barón, al que Cándido creía muerto. Lo abraza. Pero cuando Cándido le dice que piensa casarse con su hermana, el barón lo golpea con la espada: un hombre sin suficientes títulos de nobleza no puede aspirar a ella. Cándido, otra vez, mata a alguien. Ya van tres."
+   },
+   {
+    "tipo": "pregunta",
+    "pregunta": "¿Por qué el barón se niega a que Cándido se case con Cunegunda?",
+    "opciones": [
+     "Porque Cándido es pobre",
+     "Porque a Cándido le faltan títulos de nobleza",
+     "Porque Cunegunda ya está casada"
+    ],
+    "correcta": 1,
+    "explicacion": "El barón exige linaje. Voltaire se burla del orgullo nobiliario: después de todo lo que vivieron, al barón solo le importan los antepasados."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Los Orejones y una lección de relativismo"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Cándido y Cacambo escapan disfrazados de jesuitas. En la selva, Cándido mata a dos monos que perseguían a dos mujeres, creyendo salvarlas. Resulta que las mujeres eran sus amantes. Los habitantes del lugar, los Orejones, capturan a los viajeros y se preparan para comérselos, porque los creen jesuitas.\n\nCacambo los salva con un argumento práctico: no somos jesuitas, acabamos de matar a uno. Los Orejones comprueban la historia y los liberan con cortesía. Cándido saca una conclusión que habría escandalizado a su maestro: la [[ley natural|Idea de que hay normas morales que la razón descubre por sí misma, sin necesidad de leyes escritas.]] enseña a matar jesuitas, y en vez de comerlos, los Orejones los tratan con honor. Lo que en Europa era bárbaro aquí es razonable, y al revés."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "El Dorado: el país donde todo está bien"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Sin caballos y sin rumbo, los dos se dejan llevar por un río en una canoa. Pasan bajo rocas y llegan a un valle aislado por montañas. Lo primero que ven es a unos niños jugando en la calle:"
+   },
+   {
+    "tipo": "cita",
+    "texto": "«Sus tejos eran unas piezas redondas bastante grandes, amarillas, rojas, verdes, que despedían un brillo singular. […] Era oro, eran esmeraldas, rubíes, el menor de los cuales habría sido el mayor adorno del trono del Mogol.»",
+    "fuente": "Voltaire, Cándido, capítulo XVII"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Es [[El Dorado|Leyenda de una ciudad o reino lleno de oro en Sudamérica; atrajo a exploradores europeos durante los siglos XVI y XVII.]]. Ahí el oro es «lodo amarillo» y las piedras preciosas son grava. En las posadas no se cobra: el gobierno las paga. La religión no tiene sacerdotes que persigan a nadie: todos rezan igual y solo dan gracias, no piden nada.\n\nCándido hace las preguntas de un europeo. ¿Dónde están los tribunales? No hay: nadie pleitea. ¿Y las prisiones? Tampoco. Lo que más lo asombra es el palacio de las ciencias, con una galería de dos mil pasos llena de instrumentos de matemáticas y física. Voltaire dibuja su sueño ilustrado: un país sin fanatismo, gobernado por la razón y la ciencia."
+   },
+   {
+    "tipo": "imagen",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Voltaire_-_Candide_-_Delignon_-_Moreau.jpg?width=900",
+    "alt": "Grabado de Moreau para Cándido",
+    "pie": "Grabado de Jean-Michel Moreau para una edición de Cándido del siglo XVIII.",
+    "credito": "Wikimedia Commons"
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "¿Por qué se van del paraíso?"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Después de un mes, Cándido quiere irse. Extraña a Cunegunda. Y tiene otra razón, menos noble: si salen con unos cuantos carneros cargados de piedras de El Dorado, serán más ricos que todos los reyes juntos. El rey, amable, le advierte:"
+   },
+   {
+    "tipo": "cita",
+    "texto": "«Hacen una tontería —les dijo el rey—. Bien sé que mi país es poca cosa; pero cuando uno está pasablemente en algún lugar, hay que quedarse ahí.»",
+    "fuente": "Voltaire, Cándido, capítulo XVIII"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Es una de las frases más sabias del libro, y Cándido no la escucha. El rey no le ofrece la felicidad perfecta; le ofrece un lugar donde se vive «pasablemente», sin guerras ni inquisidores. Cándido lo cambia por la ilusión de comprar su felicidad. Voltaire nos enseña algo incómodo: el ser humano no sabe quedarse donde está bien, sobre todo si cree que puede presumirlo en otra parte.\n\nEl rey los ayuda: ordena construir una máquina para subirlos por las montañas, con cien carneros cargados de oro y joyas. En el camino, casi todos los carneros mueren en pantanos y precipicios. De cien, llegan dos.\n\nFíjate en la ironía. En El Dorado, el oro no valía nada porque sobraba. Fuera de ahí, vale tanto que la gente miente, roba y mata por él. Cándido sale del único lugar donde su riqueza no le servía y entra a un mundo donde esa misma riqueza lo vuelve presa. Voltaire juega con una idea que hoy estudian los economistas: el valor de algo depende de su escasez y de lo que los demás creen que vale, no de la cosa en sí."
+   },
+   {
+    "tipo": "pregunta",
+    "pregunta": "¿Qué le aconseja el rey de El Dorado a Cándido?",
+    "opciones": [
+     "Que se lleve todo el oro que pueda cargar",
+     "Que vuelva por Cunegunda y regrese a vivir ahí",
+     "Que cuando uno está pasablemente en un lugar, conviene quedarse"
+    ],
+    "correcta": 2,
+    "explicacion": "El rey no promete un paraíso: dice que su país es «poca cosa», pero que estar «pasablemente» bien es razón suficiente para quedarse."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Surinam: el precio del azúcar"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Llegan a Surinam, colonia holandesa. Junto al camino hay un hombre negro tirado en el suelo, con solo medio vestido. Le falta la pierna izquierda y la mano derecha. Cándido le pregunta qué le pasó. El esclavo explica las reglas de su amo:"
+   },
+   {
+    "tipo": "cita",
+    "texto": "«Cuando trabajamos en los ingenios y la piedra del molino nos atrapa un dedo, nos cortan la mano; cuando queremos escapar, nos cortan la pierna: me ha pasado lo uno y lo otro. A este precio comen ustedes azúcar en Europa.»",
+    "fuente": "Voltaire, Cándido, capítulo XIX"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Es la página más dura del libro, y la más actual. Voltaire obliga al lector europeo, que endulza su café, a mirar quién paga el costo. El dulce de la mesa está hecho de mutilaciones. No hay ironía aquí: el esclavo habla claro.\n\nY Cándido, por primera vez, rompe con su maestro:"
+   },
+   {
+    "tipo": "cita",
+    "texto": "«—¿Qué es el optimismo? —decía Cacambo. —¡Ay! —dijo Cándido—, es la manía de sostener que todo está bien cuando uno está mal.»",
+    "fuente": "Voltaire, Cándido, capítulo XIX"
+   },
+   {
+    "tipo": "nota",
+    "titulo": "Voltaire y la esclavitud",
+    "texto": "Cándido se publicó en 1759, décadas antes de que Francia aboliera la esclavitud por primera vez (1794). El capítulo de Surinam es uno de los textos más citados de la Ilustración contra la [[trata atlántica|Comercio de personas africanas esclavizadas hacia América, entre los siglos XVI y XIX.]]."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Lo que deja este capítulo: el paraíso existe en el libro, pero nadie se queda en él. Y la frase de Pangloss, «todo está bien», se derrumba frente a un hombre mutilado. A partir de aquí, Cándido buscará otra forma de vivir con el mal."
+   }
+  ],
+  "paraLlevar": [
+   "Cuando uno está pasablemente bien en un lugar, vale la pena pensarlo dos veces antes de irse por más.",
+   "Detrás de cada comodidad hay alguien que paga el costo; el buen juicio empieza por preguntar quién.",
+   "El optimismo ciego es sostener que todo está bien cuando uno está mal."
+  ],
+  "repaso": [
+   {
+    "pregunta": "¿Qué encuentra Cándido en El Dorado que no existe en Europa?",
+    "respuesta": "Un país sin tribunales ni prisiones, donde el oro no vale nada y hay un palacio de las ciencias."
+   },
+   {
+    "pregunta": "¿Qué le dice el esclavo de Surinam a Cándido?",
+    "respuesta": "Que a los esclavos les cortan la mano o la pierna, y que «a este precio» se come azúcar en Europa."
+   }
+  ],
+  "proximo": "Capítulo 5 de 6: Martin, el pesimista, y el viaje por Europa: París, Venecia y los que lo tienen todo.",
+  "fuentes": [
+   {
+    "nombre": "Proyecto Gutenberg: Candide, de Voltaire (texto francés, #4650)",
+    "url": "https://www.gutenberg.org/cache/epub/4650/pg4650-images.html"
+   },
+   {
+    "nombre": "Universidad de Ferrara: texto francés de Candide (PDF)",
+    "url": "https://www.unife.it/stum/lingue/insegnamenti/letteratura-francese-i/materiale-didattico/candide.pdf"
+   }
+  ],
+  "nota": "Citas traducidas por AUXO a partir de la edición francesa de dominio público de Candide (1759; Proyecto Gutenberg #4650)."
+ },
+ "palabra": {
+  "palabra": "Catarsis",
+  "categoria": "Sustantivo femenino",
+  "pronunciacion": "ca-TAR-sis",
+  "definicion": "Liberación o purificación de emociones intensas, como el miedo o la compasión, al vivirlas a través de una obra o una experiencia.",
+  "origen": "Del griego *kátharsis*, «purificación». Aristóteles la usó en la *Poética* para explicar el efecto de la tragedia en el público.",
+  "ejemplo": "El grito colectivo de la sala en la escena de la regadera era una catarsis: el público soltaba de golpe la tensión acumulada.",
+  "repaso": {
+   "pregunta": "¿Qué significa «catarsis»?",
+   "respuesta": "La liberación de emociones intensas al vivirlas a través de una obra o una experiencia."
+  }
+ },
+ "frances": {
+  "frase": "Ça fait froid dans le dos.",
+  "traduccion": "Eso da escalofríos (literal: «Eso da frío en la espalda»).",
+  "pronunciacion": "sa fe FRUA dan le DO",
+  "uso": "Cultura y conversación. Se dice ante algo que da miedo o inquieta: una película de terror, una noticia, una cifra alarmante. «Cette scène de la douche, ça fait froid dans le dos.»",
+  "variante": "Más intensa: « J'en ai la chair de poule. » («Se me pone la piel de gallina.»)",
+  "repaso": {
+   "pregunta": "¿Cómo dices en francés que algo te da escalofríos?",
+   "respuesta": "« Ça fait froid dans le dos. »"
+  }
+ },
+ "microexamen": [
+  {
+   "origen": "Historia",
+   "pregunta": "¿Cómo protegió Hitchcock el secreto de la muerte de la protagonista de *Psicosis*?",
+   "opciones": [
+    "Prohibió entrar al cine después de empezada la función",
+    "Cambió el final en cada ciudad",
+    "Nunca mostró a Janet Leigh en la publicidad"
+   ],
+   "correcta": 0,
+   "explicacion": "Nadie podía entrar tarde; guardias de Pinkerton hacían cumplir la regla, también en autocines."
+  },
+  {
+   "origen": "Noticias",
+   "pregunta": "¿Por qué cayó 6% el petróleo el 11 de diciembre?",
+   "opciones": [
+    "Porque se reabrió por completo el estrecho de Ormuz",
+    "Por el voto de la Cámara de EE. UU. para frenar la guerra con Irán y el relevo de Netanyahu",
+    "Porque la OPEP anunció un aumento récord de producción"
+   ],
+   "correcta": 1,
+   "explicacion": "El mercado descontó «la posibilidad de la paz, no la paz misma»; en Ormuz siguen los ataques."
+  },
+  {
+   "origen": "Facts",
+   "pregunta": "¿Qué cayó más en 2025 según el informe de Gallup de 2026?",
+   "opciones": [
+    "El compromiso de los empleados sin personal a cargo",
+    "Los salarios de los gerentes",
+    "El compromiso de los gerentes, de 27% a 22%"
+   ],
+   "correcta": 2,
+   "explicacion": "El promedio global bajó a 20%, pero la caída fuerte fue la de los jefes, que explican gran parte del compromiso de sus equipos."
+  }
+ ],
+ "libro": null,
+ "proximo": "Síntesis: cómo mirar una película como un director"
+}

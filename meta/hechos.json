@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12",
+ "actualizado": "2026-12-13",
  "materias": {
   "Arquitectura y diseño": [
    {
@@ -296,6 +296,51 @@
   ],
   "Ciencia y tecnología": [
    {
+    "materia": "Ciencia y tecnología",
+    "pilar": "futuro",
+    "epoca": "2029",
+    "titulo": "IBM promete para 2029 una computadora cuántica con 200 qubits «lógicos»",
+    "dato": "IBM planea entregar Starling en 2029 en Poughkeepsie, Nueva York. Será capaz de 100 millones de operaciones cuánticas, unas 20,000 veces más que las máquinas actuales.",
+    "explicacion": "El problema de la computación cuántica no es la cantidad de [[cúbits|Unidad de información cuántica; puede estar en una superposición de 0 y 1.]], sino los errores: se alteran con cualquier ruido. Por eso IBM cuenta qubits **lógicos**: cada uno se arma con muchos qubits físicos que se vigilan entre sí. Su esquema actual guarda 12 qubits lógicos en 288 físicos (IBM, 2025).\n\nStarling tendría 200 qubits lógicos. En noviembre de 2026, IBM mantuvo la fecha de 2029. Su siguiente meta, Blue Jay, con 2,000 qubits lógicos, es para 2033 o después. Cuando leas «récord de qubits», pregunta: ¿físicos o lógicos?",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/IBM_Q_system_(27274387309).jpg?width=900",
+     "alt": "Sistema de computación cuántica IBM Q",
+     "pie": "Un sistema IBM Q: el chip vive dentro de un refrigerador a temperaturas cercanas al cero absoluto.",
+     "credito": "Wikimedia Commons"
+    },
+    "fuente": {
+     "nombre": "IBM Newsroom: Starling, la primera computadora cuántica tolerante a fallos (2025)",
+     "url": "https://newsroom.ibm.com/2025-06-10-IBM-Sets-the-Course-to-Build-Worlds-First-Large-Scale,-Fault-Tolerant-Quantum-Computer-at-New-IBM-Quantum-Data-Center"
+    },
+    "wiki": "Computación cuántica",
+    "claves": [
+     {
+      "nombre": "Cúbit",
+      "quien": "El «bit» cuántico; frágil ante el ruido.",
+      "wiki": "Cúbit"
+     },
+     {
+      "nombre": "Corrección de errores cuántica",
+      "quien": "La técnica que junta muchos qubits físicos para formar uno lógico.",
+      "wiki": "Corrección de errores cuántica"
+     },
+     {
+      "nombre": "IBM",
+      "quien": "La empresa que publica su hoja de ruta cuántica año por año.",
+      "wiki": "IBM"
+     }
+    ],
+    "profundizar": {
+     "titulo": "IBM Quantum blog: el camino a la computación tolerante a fallos",
+     "url": "https://www.ibm.com/quantum/blog/large-scale-ftqc"
+    },
+    "repaso": {
+     "pregunta": "¿Qué es un qubit lógico?",
+     "respuesta": "Un qubit formado por muchos qubits físicos que se vigilan entre sí para corregir errores."
+    },
+    "fecha": "2026-12-13"
+   },
+   {
     "claves": [
      {
       "nombre": "Fotolitografía",
@@ -394,42 +439,6 @@
     },
     "titulo": "Desde febrero de 2027, en Europa podrás cambiar tú mismo la batería del celular",
     "wiki": "Obsolescencia programada"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Universal Serial Bus",
-      "quien": "La familia de estándares USB, creada en los años noventa.",
-      "wiki": "Universal Serial Bus"
-     },
-     {
-      "nombre": "Derecho a reparar",
-      "quien": "El movimiento que pide aparatos más fáciles de reparar y reutilizar.",
-      "wiki": "El derecho a reparar"
-     }
-    ],
-    "dato": "Desde el 28 de abril de 2026, las laptops nuevas vendidas en la Unión Europea deben usar el puerto USB-C. Teléfonos, tabletas, audífonos y cámaras ya debían hacerlo desde el 28 de diciembre de 2024.",
-    "epoca": "2026",
-    "explicacion": "La Directiva (UE) 2022/2380 obliga a usar un mismo conector y permite comprar el aparato sin cargador. La Comisión Europea calcula un ahorro de unos 250 millones de euros al año para los consumidores y unas 11,000 toneladas menos de basura electrónica al año.\n\nPor eso el iPhone cambió su conector Lightning por USB-C en 2023. Es un caso de lo que se llama el [[efecto Bruselas|Cuando una regla europea se vuelve estándar mundial porque a las empresas les conviene fabricar un solo modelo.]]: las marcas cambian el producto para todos, también para quien lo compra en Guadalajara.",
-    "fecha": "2026-12-01",
-    "fuente": {
-     "nombre": "Comisión Europea: EU common charger rules",
-     "url": "https://commission.europa.eu/news/eu-common-charger-rules-power-all-your-devices-single-charger-2024-12-28_en"
-    },
-    "imagen": {
-     "alt": "Primer plano de un conector USB-C plateado",
-     "credito": "Wikimedia Commons",
-     "pie": "Un conector USB-C, el estándar común en la Unión Europea.",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/USB_Type-C_Plug_03.jpg?width=900"
-    },
-    "materia": "Ciencia y tecnología",
-    "pilar": "futuro",
-    "repaso": {
-     "pregunta": "¿Desde cuándo deben usar USB-C las laptops nuevas en la UE?",
-     "respuesta": "Desde el 28 de abril de 2026."
-    },
-    "titulo": "Desde abril, toda laptop nueva en Europa debe cargarse por USB-C",
-    "wiki": "USB-C"
    }
   ],
   "Cine y fotografía": [
@@ -579,6 +588,46 @@
   ],
   "Ciudades del mundo": [
    {
+    "materia": "Ciudades del mundo",
+    "pilar": "mundo",
+    "epoca": "1974",
+    "titulo": "La Ciclovía de Bogotá cumple 52 años el martes y ya mide 141 km",
+    "dato": "El 15 de diciembre de 1974, unos estudiantes cerraron calles de Bogotá en bicicleta. Hoy, cada domingo, la ciudad cierra más de 141 km de avenidas a los coches.",
+    "explicacion": "La primera fue una protesta: la «Gran Manifestación del Pedal», organizada por el colectivo Procicla de Jaime Ortiz Mariño. En 1976, dos decretos la volvieron oficial. Hoy funciona domingos y festivos de 7 a 14 horas, y en abril de 2026 llegó a 141.46 km (Alcaldía de Bogotá).\n\nEl 25 de enero de 2026 registró su récord: 2,426,363 participaciones en un día. La idea se copió en cientos de ciudades, Guadalajara incluida con su Vía RecreActiva. Lo notable es lo barato: no construye nada, solo cambia quién usa la calle unas horas.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ciclovia_Bogotana_en_Avenida_Chile.JPG?width=900",
+     "alt": "Ciclovía de Bogotá en la Avenida Chile",
+     "pie": "Un domingo de Ciclovía en la Avenida Chile, en Bogotá.",
+     "credito": "Wikimedia Commons"
+    },
+    "fuente": {
+     "nombre": "Alcaldía de Bogotá: la Ciclovía alcanzó 141 kilómetros",
+     "url": "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/ciclovia-de-bogota-alcanzo-141-kilometros-nuevo-tramo-localidad-suba"
+    },
+    "wiki": "Ciclovía",
+    "claves": [
+     {
+      "nombre": "Bogotá",
+      "quien": "La capital de Colombia, donde nació la ciclovía dominical.",
+      "wiki": "Bogotá"
+     },
+     {
+      "nombre": "Instituto Distrital de Recreación y Deporte",
+      "quien": "El organismo que hoy opera la Ciclovía.",
+      "wiki": "Instituto Distrital de Recreación y Deporte"
+     }
+    ],
+    "profundizar": {
+     "titulo": "El Tiempo: hace 50 años dos decretos bautizaron la Ciclovía",
+     "url": "https://www.eltiempo.com/bogota/hace-50-anos-gracias-a-dos-decretos-bogota-bautizo-a-la-ciclovia-que-hoy-suma-141-46-kilometros-para-el-disfrute-de-la-ciudadania-3565549"
+    },
+    "repaso": {
+     "pregunta": "¿Cómo empezó la Ciclovía de Bogotá en 1974?",
+     "respuesta": "Como una manifestación estudiantil en bicicleta, la «Gran Manifestación del Pedal», el 15 de diciembre."
+    },
+    "fecha": "2026-12-13"
+   },
+   {
     "claves": [
      {
       "nombre": "Shinjuku",
@@ -689,45 +738,45 @@
     },
     "titulo": "35,000 personas vivían en 2.6 hectáreas de Hong Kong",
     "wiki": "Ciudad amurallada de Kowloon"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Río Han",
-      "quien": "El gran río de Seúl, al que desemboca el Cheonggyecheon.",
-      "wiki": "Río Han"
-     },
-     {
-      "nombre": "Río subterráneo",
-      "quien": "Los ríos que las ciudades entubaron y hoy algunas recuperan.",
-      "wiki": "Río subterráneo"
-     }
-    ],
-    "dato": "Sobre el arroyo Cheonggyecheon, en el centro de Seúl, pasaba una autopista elevada con unos 169,000 coches al día. En 2003 la demolieron y en 2005 el río volvió a ver la luz.",
-    "epoca": "2005",
-    "explicacion": "El alcalde Lee Myung-bak lo prometió en campaña. Las obras duraron de julio de 2003 a octubre de 2005 y recuperaron 5.8 km de río, con un costo que las fuentes ubican entre 300 y 380 millones de dólares. Hoy recibe unos 64,000 visitantes al día.\n\nLo sorprendente es que el tráfico no colapsó: parte de los viajes se pasó al transporte público. A la orilla del río, la temperatura es de 3.3 a 5.9 °C menor que en una avenida paralela. Es el ejemplo más citado de una idea contraintuitiva: quitar carriles a veces reduce el tráfico.",
-    "fecha": "2026-12-01",
-    "fuente": {
-     "nombre": "Landscape Architecture Foundation: Cheonggyecheon Stream Restoration",
-     "url": "https://landscapeperformance.org/case-study-briefs/cheonggyecheon-stream-restoration"
-    },
-    "imagen": {
-     "alt": "Arroyo urbano con andadores de piedra entre edificios al atardecer",
-     "credito": "Wikimedia Commons",
-     "pie": "El Cheonggyecheon, en el centro de Seúl.",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cheonggyecheon_Stream_in_sunset.jpg?width=900"
-    },
-    "materia": "Ciudades del mundo",
-    "pilar": "mundo",
-    "repaso": {
-     "pregunta": "¿Qué hizo Seúl con la autopista sobre el Cheonggyecheon?",
-     "respuesta": "La demolió (2003–2005) y recuperó 5.8 km de río."
-    },
-    "titulo": "Seúl tiró una autopista para recuperar un río",
-    "wiki": "Seúl"
    }
   ],
   "Deporte y aire libre": [
+   {
+    "materia": "Deporte y aire libre",
+    "pilar": "cuerpo",
+    "epoca": "1970",
+    "titulo": "El balón blanco y negro se diseñó para la televisión de México 70",
+    "dato": "El balón clásico de pentágonos negros y hexágonos blancos debutó en un Mundial en México 1970. Era así para que se viera en las televisiones en blanco y negro.",
+    "explicacion": "El Mundial de 1970 fue el primero transmitido en vivo a medio mundo. Adidas hizo su primer balón oficial: el Telstar, de 32 paneles de cuero, 12 pentágonos negros y 20 hexágonos blancos, un [[icosaedro truncado|Figura de 32 caras (12 pentágonos y 20 hexágonos) que se acerca mucho a una esfera.]]. Fue el primer balón mundialista con paneles negros (FIFA).\n\nEl contraste dejaba seguir el giro y la trayectoria en pantallas sin color. El nombre se explica de dos maneras: «la estrella de la televisión», según la FIFA, o el satélite Telstar de 1962. El diseño no era nuevo, pero el Mundial de México lo volvió el dibujo universal del balón de futbol.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Adidas_Telstar_Mexico_1970_Official_ball.jpg?width=900",
+     "alt": "Balón Adidas Telstar de México 1970",
+     "pie": "El Telstar, balón oficial de México 1970.",
+     "credito": "Wikimedia Commons"
+    },
+    "fuente": {
+     "nombre": "FIFA: la historia del Telstar",
+     "url": "https://inside.fifa.com/en/news/telstar-story-fifa-world-cup-ball-3073424"
+    },
+    "wiki": "Adidas Telstar",
+    "claves": [
+     {
+      "nombre": "Copa Mundial de Fútbol de 1970",
+      "quien": "El Mundial de México, ganado por el Brasil de Pelé.",
+      "wiki": "Copa Mundial de Fútbol de 1970"
+     },
+     {
+      "nombre": "Telstar (satélite)",
+      "quien": "El satélite de 1962 que transmitió la primera señal de TV en vivo entre América y Europa.",
+      "wiki": "Telstar (satélite)"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Por qué el balón Telstar de 1970 tenía paneles negros y blancos?",
+     "respuesta": "Para que se viera bien en las transmisiones de televisión en blanco y negro."
+    },
+    "fecha": "2026-12-13"
+   },
    {
     "claves": [
      {
@@ -844,36 +893,6 @@
     },
     "titulo": "El golf tiene 18 hoyos porque St Andrews juntó cuatro",
     "wiki": "Old Course de St Andrews"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Juegos de Milán-Cortina 2026",
-      "quien": "Los Juegos Olímpicos de invierno de febrero de 2026, en Italia.",
-      "wiki": "Juegos Olímpicos de Milán-Cortina d'Ampezzo 2026"
-     },
-     {
-      "nombre": "Esquí de montaña olímpico",
-      "quien": "La historia del deporte en los Juegos, aprobado por el COI en 2021.",
-      "wiki": "Esquí de montaña en los Juegos Olímpicos"
-     }
-    ],
-    "dato": "El 19 de febrero de 2026, en Bormio, debutó en los Juegos Olímpicos el esquí de montaña. Cada carrera dura poco más de tres minutos: se sube, se escala una escalera a pie y se baja.",
-    "epoca": "2026",
-    "explicacion": "En el sprint, los atletas suben 60 metros de desnivel con [[pieles|Tiras adhesivas bajo los esquís que agarran la nieve y permiten subir sin resbalar.]], suben una escalera de 10 metros en botas con los esquís a la espalda, se quitan las pieles y bajan en eslalon. La transición rápida vale tanto como la fuerza.\n\nLa suiza Marianne Fatton ganó el primer oro femenino en 2:59.77. El español Oriol Cardona Coll ganó el masculino: el primer oro de invierno para España en 54 años, desde Francisco Fernández Ochoa en Sapporo 1972. Su compatriota Ana Alonso ganó bronce con un ligamento cruzado roto.",
-    "fecha": "2026-12-05",
-    "fuente": {
-     "nombre": "Reuters vía The Star (19 feb 2026)",
-     "url": "https://www.thestar.com.my/sport/others/2026/02/19/olympics-skimo-spain039s-cardona-coll-wins-inaugural-men039s-sprint-gold"
-    },
-    "materia": "Deporte y aire libre",
-    "pilar": "cuerpo",
-    "repaso": {
-     "pregunta": "¿Qué hacen los atletas a mitad del sprint de esquí de montaña?",
-     "respuesta": "Suben una escalera de 10 metros a pie, con los esquís en la espalda."
-    },
-    "titulo": "El deporte olímpico más nuevo se gana subiendo, con esquís y por una escalera",
-    "wiki": "Esquí de montaña en los Juegos Olímpicos de Milán-Cortina d'Ampezzo 2026"
    }
   ],
   "Derecho y poder": [
@@ -1439,6 +1458,46 @@
   ],
   "Etiqueta y protocolo": [
    {
+    "materia": "Etiqueta y protocolo",
+    "pilar": "gusto",
+    "epoca": "1917",
+    "titulo": "El papel de regalo moderno nació porque se acabó el papel de seda",
+    "dato": "En la Navidad de 1917, una papelería de Kansas City se quedó sin papel de seda para envolver. Vendió unos forros de sobre franceses decorados. Así nació el papel de regalo comercial.",
+    "explicacion": "Los regalos se envolvían en papel de seda blanco, rojo o verde. En 1917, en la tienda de los hermanos Hall (la futura Hallmark), se agotó. Rollie Hall trajo de la bodega unos forros de sobre importados de Francia y los vendieron a 10 centavos la hoja. Se agotaron. En 1918 los ofrecieron a 3 por 25 centavos y volvieron a agotarse (Hallmark).\n\nLa costumbre de envolver es más antigua, pero un regalo envuelto en papel estampado es un invento comercial del siglo XX. El papel no es solo protección: anuncia que el objeto fue elegido para alguien, y alarga el momento de dar.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Crown_Center_5_Kansas_City_MO.jpg?width=900",
+     "alt": "Crown Center en Kansas City",
+     "pie": "Crown Center, en Kansas City, junto a la sede de Hallmark.",
+     "credito": "Wikimedia Commons"
+    },
+    "fuente": {
+     "nombre": "Hallmark: historia del papel de regalo",
+     "url": "https://corporate.hallmark.com/Product/Gift-Wrap-Overview"
+    },
+    "wiki": "Regalo",
+    "claves": [
+     {
+      "nombre": "Kansas City (Misuri)",
+      "quien": "La ciudad donde los hermanos Hall vendieron las primeras hojas.",
+      "wiki": "Kansas City (Misuri)"
+     },
+     {
+      "nombre": "Tarjeta de felicitación",
+      "quien": "El negocio principal de Hallmark, que nació junto con el papel de regalo.",
+      "wiki": "Tarjeta de felicitación"
+     }
+    ],
+    "profundizar": {
+     "titulo": "KCUR: hace 100 años los regalos no siempre se veían bien",
+     "url": "https://www.kcur.org/arts-life/2017-12-15/100-years-ago-holiday-presents-didnt-always-look-great-but-kansas-citys-hallmark-fixed-that"
+    },
+    "repaso": {
+     "pregunta": "¿Qué vendieron los hermanos Hall en 1917 cuando se les acabó el papel de seda?",
+     "respuesta": "Forros de sobre decorados importados de Francia, a 10 centavos la hoja."
+    },
+    "fecha": "2026-12-13"
+   },
+   {
     "claves": [
      {
       "nombre": "Ayuntamiento de Estocolmo",
@@ -1548,63 +1607,10 @@
     },
     "titulo": "En Rusia, un ramo con número par de flores es para un funeral",
     "wiki": "Cultura de Rusia"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Museo de Victoria y Alberto",
-      "quien": "Museo de Londres que Henry Cole dirigió por primera vez.",
-      "wiki": "Museo de Victoria y Alberto"
-     },
-     {
-      "nombre": "A Christmas Carol",
-      "quien": "La novela de Dickens, publicada el mismo diciembre de 1843.",
-      "wiki": "A Christmas Carol"
-     }
-    ],
-    "dato": "En 1843, Henry Cole, futuro primer director del museo Victoria y Alberto, encargó una tarjeta impresa para no escribir a mano tantas felicitaciones. Imprimió 1,000, a un chelín cada una, y fue un fracaso comercial.",
-    "epoca": "1843",
-    "explicacion": "La diseñó el pintor John Callcott Horsley: una familia brindando en el centro, y a los lados, actos de caridad. Los grupos que combatían el alcohol criticaron que un niño apareciera bebiendo vino. Y un chelín era caro para la época.\n\nCon el correo barato de Inglaterra, la costumbre creció en las décadas siguientes. Así nació una regla de cortesía que sigue viva: en diciembre se agradece por escrito a quien te acompañó en el año. Hoy quedan pocas de esas tarjetas; en 2001 una se vendió en 20,000 libras.",
-    "fecha": "2026-12-01",
-    "fuente": {
-     "nombre": "Victoria and Albert Museum: The first Christmas card",
-     "url": "https://www.vam.ac.uk/articles/the-first-christmas-card"
-    },
-    "imagen": {
-     "alt": "Tarjeta antigua con una familia brindando en el centro y escenas de caridad a los lados",
-     "credito": "Wikimedia Commons",
-     "pie": "La tarjeta de Henry Cole y John Callcott Horsley, 1843.",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Firstchristmascard.jpg?width=900"
-    },
-    "materia": "Etiqueta y protocolo",
-    "pilar": "gusto",
-    "repaso": {
-     "pregunta": "¿Por qué criticaron la tarjeta navideña de 1843?",
-     "respuesta": "Porque mostraba a un niño bebiendo vino; además, a un chelín, era cara."
-    },
-    "titulo": "La tarjeta de Navidad de 1843 escandalizó por un niño bebiendo vino",
-    "wiki": "Tarjeta navideña"
    }
   ],
   "Filosofía para vivir": [
    {
-    "materia": "Filosofía para vivir",
-    "pilar": "mente",
-    "epoca": "415",
-    "titulo": "Hipatia no murió por la ciencia: murió por la política",
-    "dato": "La filósofa de Alejandría suele presentarse como mártir de la ciencia frente a la religión. Los historiadores cuentan otra historia: la mató una turba en medio de una pelea de poder entre dos cristianos.",
-    "explicacion": "[[Hipatia|Filósofa y matemática de Alejandría (c. 355/370–415); enseñó filosofía neoplatónica a paganos y cristianos.]] era consejera de Orestes, el prefecto romano. Su rival era Cirilo, el obispo. Para el bando de Cirilo, ella era el obstáculo entre los dos. En 415 una turba la asesinó; no hay prueba de que Cirilo lo ordenara (National Geographic).\n\nTampoco es cierto que con ella ardiera la Biblioteca de Alejandría: lo que quedaba se destruyó en 391, 24 años antes. Lo que su caso enseña es otra cosa: quien media entre dos poderosos puede volverse el blanco de ambos.",
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hypatia_(Charles_William_Mitchell).jpg?width=900",
-     "alt": "Hipatia según Charles William Mitchell",
-     "pie": "Hipatia imaginada por Charles William Mitchell en 1885.",
-     "credito": "Wikimedia Commons"
-    },
-    "fuente": {
-     "nombre": "National Geographic: el asesinato de Hipatia",
-     "url": "https://www.nationalgeographic.com/premium/article/murder-hypatia-philosopher-alexandria"
-    },
-    "wiki": "Hipatia",
     "claves": [
      {
       "nombre": "Cirilo de Alejandría",
@@ -1617,6 +1623,22 @@
       "wiki": "Orestes (prefecto)"
      }
     ],
+    "dato": "La filósofa de Alejandría suele presentarse como mártir de la ciencia frente a la religión. Los historiadores cuentan otra historia: la mató una turba en medio de una pelea de poder entre dos cristianos.",
+    "epoca": "415",
+    "explicacion": "[[Hipatia|Filósofa y matemática de Alejandría (c. 355/370–415); enseñó filosofía neoplatónica a paganos y cristianos.]] era consejera de Orestes, el prefecto romano. Su rival era Cirilo, el obispo. Para el bando de Cirilo, ella era el obstáculo entre los dos. En 415 una turba la asesinó; no hay prueba de que Cirilo lo ordenara (National Geographic).\n\nTampoco es cierto que con ella ardiera la Biblioteca de Alejandría: lo que quedaba se destruyó en 391, 24 años antes. Lo que su caso enseña es otra cosa: quien media entre dos poderosos puede volverse el blanco de ambos.",
+    "fecha": "2026-12-12",
+    "fuente": {
+     "nombre": "National Geographic: el asesinato de Hipatia",
+     "url": "https://www.nationalgeographic.com/premium/article/murder-hypatia-philosopher-alexandria"
+    },
+    "imagen": {
+     "alt": "Hipatia según Charles William Mitchell",
+     "credito": "Wikimedia Commons",
+     "pie": "Hipatia imaginada por Charles William Mitchell en 1885.",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hypatia_(Charles_William_Mitchell).jpg?width=900"
+    },
+    "materia": "Filosofía para vivir",
+    "pilar": "mente",
     "profundizar": {
      "titulo": "World History Encyclopedia: Hipatia de Alejandría",
      "url": "https://www.worldhistory.org/article/76/hypatia-of-alexandria-the-passing-of-philosophy-to/"
@@ -1625,7 +1647,8 @@
      "pregunta": "¿En qué conflicto murió Hipatia en 415?",
      "respuesta": "En la pelea de poder entre el prefecto Orestes y el obispo Cirilo, no en una guerra entre ciencia y religión."
     },
-    "fecha": "2026-12-12"
+    "titulo": "Hipatia no murió por la ciencia: murió por la política",
+    "wiki": "Hipatia"
    },
    {
     "claves": [
@@ -1884,23 +1907,6 @@
   ],
   "Historia y geopolítica": [
    {
-    "materia": "Historia y geopolítica",
-    "pilar": "mundo",
-    "epoca": "1917",
-    "titulo": "Alemania le ofreció a México recuperar Texas",
-    "dato": "En enero de 1917, el canciller alemán Arthur Zimmermann envió un telegrama cifrado: si México se aliaba con Alemania, recuperaría Texas, Nuevo México y Arizona.",
-    "explicacion": "El plan era distraer a Estados Unidos con una guerra en su frontera. Pero los británicos de la [[Habitación 40|Oficina de criptografía de la Marina británica que descifró códigos alemanes en la Primera Guerra Mundial.]] lo descifraron. El 1 de marzo de 1917 apareció en la prensa estadounidense y empujó a EE. UU. a entrar a la guerra.\n\nVenustiano Carranza pidió un estudio a sus militares: México no tenía fuerza para pelear con su vecino. Rechazó la oferta. Un telegrama pensado para usar a México terminó acelerando la derrota de quien lo envió.",
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Zimmermann_Telegram.jpeg?width=900",
-     "alt": "El telegrama Zimmermann cifrado",
-     "pie": "El telegrama cifrado de Zimmermann, enero de 1917.",
-     "credito": "Wikimedia Commons"
-    },
-    "fuente": {
-     "nombre": "Archivos Nacionales de EE. UU.: el telegrama Zimmermann",
-     "url": "https://www.archives.gov/milestone-documents/zimmermann-telegram"
-    },
-    "wiki": "México durante la Primera Guerra Mundial",
     "claves": [
      {
       "nombre": "Venustiano Carranza",
@@ -1913,6 +1919,22 @@
       "wiki": "Habitación 40"
      }
     ],
+    "dato": "En enero de 1917, el canciller alemán Arthur Zimmermann envió un telegrama cifrado: si México se aliaba con Alemania, recuperaría Texas, Nuevo México y Arizona.",
+    "epoca": "1917",
+    "explicacion": "El plan era distraer a Estados Unidos con una guerra en su frontera. Pero los británicos de la [[Habitación 40|Oficina de criptografía de la Marina británica que descifró códigos alemanes en la Primera Guerra Mundial.]] lo descifraron. El 1 de marzo de 1917 apareció en la prensa estadounidense y empujó a EE. UU. a entrar a la guerra.\n\nVenustiano Carranza pidió un estudio a sus militares: México no tenía fuerza para pelear con su vecino. Rechazó la oferta. Un telegrama pensado para usar a México terminó acelerando la derrota de quien lo envió.",
+    "fecha": "2026-12-12",
+    "fuente": {
+     "nombre": "Archivos Nacionales de EE. UU.: el telegrama Zimmermann",
+     "url": "https://www.archives.gov/milestone-documents/zimmermann-telegram"
+    },
+    "imagen": {
+     "alt": "El telegrama Zimmermann cifrado",
+     "credito": "Wikimedia Commons",
+     "pie": "El telegrama cifrado de Zimmermann, enero de 1917.",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Zimmermann_Telegram.jpeg?width=900"
+    },
+    "materia": "Historia y geopolítica",
+    "pilar": "mundo",
     "profundizar": {
      "titulo": "Prologue (NARA): el telegrama que cambió la guerra",
      "url": "https://www.archives.gov/publications/prologue/2016/winter/zimmermann-telegram.html"
@@ -1921,7 +1943,8 @@
      "pregunta": "¿Qué le ofrecía a México el telegrama Zimmermann?",
      "respuesta": "Recuperar Texas, Nuevo México y Arizona si se aliaba con Alemania; Carranza lo rechazó."
     },
-    "fecha": "2026-12-12"
+    "titulo": "Alemania le ofreció a México recuperar Texas",
+    "wiki": "México durante la Primera Guerra Mundial"
    },
    {
     "claves": [
@@ -2042,17 +2065,6 @@
   ],
   "IA y el futuro": [
    {
-    "materia": "IA y el futuro",
-    "pilar": "futuro",
-    "epoca": "2023",
-    "titulo": "«300 millones de empleos expuestos» no quiere decir 300 millones de despidos",
-    "dato": "En 2023, Goldman Sachs calculó que la IA generativa podría exponer a la automatización el equivalente a 300 millones de empleos de tiempo completo. Muchos titulares lo tradujeron como «300 millones de empleos perdidos».",
-    "explicacion": "«Expuesto» significa que parte de las tareas de un puesto las podría hacer una IA. El propio informe dice que no todo ese trabajo se traducirá en despidos: la mayoría de los empleos serían complementados, no sustituidos. Calcula además que podría subir el PIB mundial 7% en diez años.\n\nCerca de dos tercios de las ocupaciones de EE. UU. tienen alguna tarea expuesta. La pregunta útil no es «¿mi puesto desaparece?», sino «¿qué parte de mi trabajo hará una máquina y qué haré con ese tiempo?». Es una proyección, no una certeza.",
-    "fuente": {
-     "nombre": "Goldman Sachs: la IA generativa podría elevar el PIB global 7%",
-     "url": "https://www.goldmansachs.com/insights/articles/generative-ai-could-raise-global-gdp-by-7-percent"
-    },
-    "wiki": "Inteligencia artificial generativa",
     "claves": [
      {
       "nombre": "Goldman Sachs",
@@ -2065,11 +2077,22 @@
       "wiki": "Automatización"
      }
     ],
+    "dato": "En 2023, Goldman Sachs calculó que la IA generativa podría exponer a la automatización el equivalente a 300 millones de empleos de tiempo completo. Muchos titulares lo tradujeron como «300 millones de empleos perdidos».",
+    "epoca": "2023",
+    "explicacion": "«Expuesto» significa que parte de las tareas de un puesto las podría hacer una IA. El propio informe dice que no todo ese trabajo se traducirá en despidos: la mayoría de los empleos serían complementados, no sustituidos. Calcula además que podría subir el PIB mundial 7% en diez años.\n\nCerca de dos tercios de las ocupaciones de EE. UU. tienen alguna tarea expuesta. La pregunta útil no es «¿mi puesto desaparece?», sino «¿qué parte de mi trabajo hará una máquina y qué haré con ese tiempo?». Es una proyección, no una certeza.",
+    "fecha": "2026-12-12",
+    "fuente": {
+     "nombre": "Goldman Sachs: la IA generativa podría elevar el PIB global 7%",
+     "url": "https://www.goldmansachs.com/insights/articles/generative-ai-could-raise-global-gdp-by-7-percent"
+    },
+    "materia": "IA y el futuro",
+    "pilar": "futuro",
     "repaso": {
      "pregunta": "¿Qué significa que un empleo esté «expuesto» a la IA, según Goldman Sachs?",
      "respuesta": "Que parte de sus tareas podría automatizarse; la mayoría se complementaría, no se perdería."
     },
-    "fecha": "2026-12-12"
+    "titulo": "«300 millones de empleos expuestos» no quiere decir 300 millones de despidos",
+    "wiki": "Inteligencia artificial generativa"
    },
    {
     "claves": [
@@ -2304,6 +2327,35 @@
   ],
   "Liderazgo e influencia": [
    {
+    "materia": "Liderazgo e influencia",
+    "pilar": "caracter",
+    "epoca": "2026",
+    "titulo": "Solo 20% de los empleados del mundo está comprometido, y los jefes cayeron más",
+    "dato": "El informe de Gallup de abril de 2026 encontró que el compromiso laboral bajó a 20% en 2025. El de los gerentes se desplomó de 27% a 22%.",
+    "explicacion": "Gallup encuesta cada año a trabajadores de más de 100 países. En 2025, el compromiso global bajó por segundo año seguido, algo que nunca había registrado. Ninguna región mejoró. Y los gerentes ya no están más comprometidos que la gente sin personal a cargo (Gallup, 2026).\n\nImporta porque el jefe es la palanca. Un estudio de Gallup de 2015 encontró que los gerentes explican al menos 70% de la variación del compromiso entre unidades de negocio. Si el jefe se apaga, se apaga el equipo. Gallup calcula el costo del bajo compromiso en unos 10 billones de dólares de productividad perdida, cerca de 9% del PIB mundial.",
+    "fuente": {
+     "nombre": "Gallup: State of the Global Workplace 2026 (comunicado)",
+     "url": "https://www.gallup.com/file/workplace/712607/SOGW_Global-Press-Release-2026-04.pdf"
+    },
+    "wiki": "Gallup (empresa)",
+    "claves": [
+     {
+      "nombre": "Compromiso organizacional",
+      "quien": "El vínculo de una persona con su trabajo y su empresa; lo que mide Gallup.",
+      "wiki": "Compromiso organizacional"
+     }
+    ],
+    "profundizar": {
+     "titulo": "Gallup: los gerentes explican el 70% de la variación del compromiso (2015)",
+     "url": "https://news.gallup.com/businessjournal/182792/managers-account-variance-employee-engagement.aspx"
+    },
+    "repaso": {
+     "pregunta": "¿Qué grupo cayó más en el compromiso laboral de 2025, según Gallup?",
+     "respuesta": "Los gerentes: de 27% a 22%. El promedio global bajó a 20%."
+    },
+    "fecha": "2026-12-13"
+   },
+   {
     "claves": [
      {
       "nombre": "Hermann Hesse",
@@ -2404,36 +2456,6 @@
     },
     "titulo": "Google buscó al equipo perfecto y encontró que importa más el cómo que el quién",
     "wiki": "Trabajo en equipo"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "César Ritz",
-      "quien": "Hotelero suizo cuyo nombre se volvió sinónimo de lujo.",
-      "wiki": "César Ritz"
-     },
-     {
-      "nombre": "Marriott International",
-      "quien": "Grupo hotelero dueño de Ritz-Carlton.",
-      "wiki": "Marriott International"
-     }
-    ],
-    "dato": "Según Horst Schulze, cofundador y primer presidente de Ritz-Carlton, cualquier empleado puede gastar hasta unos 2,000 dólares para resolver el problema de un huésped sin pedir permiso. Y casi nunca hace falta usarlos.",
-    "epoca": "Siglo XX–hoy",
-    "explicacion": "La idea no es regalar dinero, sino quitar la espera. Si un huésped tiene un problema, quien lo ve primero lo resuelve en ese momento, sin subir la queja por tres jefes. Schulze cuenta que basta con un plato de galletas o una comida, y que ese cliente puede gastar 200,000 dólares en su vida.\n\nCircula la versión de «2,000 dólares por huésped por día»; las fuentes serias solo confirman la cifra general. La lección es de [[empoderamiento|Dar a cada persona autoridad real para decidir en su ámbito.]]: la confianza vale más cuando tiene una cifra y un límite claros.",
-    "fecha": "2026-12-01",
-    "fuente": {
-     "nombre": "Chief Executive: Ritz-Carlton's Schulze on empowering employees",
-     "url": "https://chiefexecutive.net/part-ii-ritz-carltons-schulze-on-empowering-employees-to-think-like-owners/"
-    },
-    "materia": "Liderazgo e influencia",
-    "pilar": "caracter",
-    "repaso": {
-     "pregunta": "¿Para qué sirve el presupuesto de 2,000 dólares de Ritz-Carlton?",
-     "respuesta": "Para que cualquier empleado resuelva el problema de un huésped en el momento, sin pedir permiso."
-    },
-    "titulo": "En el Ritz-Carlton, hasta quien lava platos puede gastar 2,000 dólares",
-    "wiki": "Ritz-Carlton"
    }
   ],
   "Literatura y mitología": [
@@ -2716,6 +2738,42 @@
   ],
   "Música": [
    {
+    "materia": "Música",
+    "pilar": "cultura",
+    "epoca": "1818",
+    "titulo": "«Noche de paz» se estrenó con una guitarra, y los ratones son leyenda",
+    "dato": "El villancico más cantado del mundo se estrenó el 24 de diciembre de 1818 en un pueblo austriaco, con guitarra. La historia de los ratones que rompieron el órgano no tiene fuente seria.",
+    "explicacion": "El sacerdote Joseph Mohr escribió la letra en 1816, en Mariapfarr. Dos años después, en Oberndorf, le pidió al maestro de escuela [[Franz Xaver Gruber|Maestro y organista austriaco (1787–1863), autor de la música de Noche de paz.]] una melodía para dos voces y guitarra. La cantaron en la misa de Nochebuena de la iglesia de San Nicolás (UNESCO Austria).\n\n¿Por qué guitarra? Se dice que el órgano no servía: unos culpan a los ratones; otras fuentes, a la humedad del río. Ninguna prueba lo confirma. Hoy está traducido a unos 300 idiomas y desde 2011 es patrimonio cultural inmaterial de Austria.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stille-Nacht-Kapelle-Oberndorf_bei_Salzburg.JPG?width=900",
+     "alt": "Capilla de Noche de paz en Oberndorf",
+     "pie": "La capilla de Noche de paz, levantada donde estaba la iglesia de San Nicolás de Oberndorf.",
+     "credito": "Wikimedia Commons"
+    },
+    "fuente": {
+     "nombre": "Comisión Austriaca de la UNESCO: Noche de paz",
+     "url": "https://www.unesco.at/en/culture/intangible-cultural-heritage/national-inventory/news-1/article/silent-night-the-christmas-carol"
+    },
+    "wiki": "Noche de paz",
+    "claves": [
+     {
+      "nombre": "Joseph Mohr",
+      "quien": "El sacerdote que escribió la letra en 1816.",
+      "wiki": "Joseph Mohr"
+     },
+     {
+      "nombre": "Oberndorf bei Salzburg",
+      "quien": "El pueblo junto al río Salzach donde se estrenó en 1818.",
+      "wiki": "Oberndorf bei Salzburg"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Con qué instrumento se estrenó «Noche de paz» en 1818?",
+     "respuesta": "Con guitarra, en la misa de Nochebuena de Oberndorf (Austria)."
+    },
+    "fecha": "2026-12-13"
+   },
+   {
     "claves": [
      {
       "nombre": "Johann Pachelbel",
@@ -2816,57 +2874,10 @@
     },
     "titulo": "Francia fijó por decreto la nota La en 1859",
     "wiki": "Tono de concierto"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Dominio público",
-      "quien": "La situación de una obra que ya no tiene derechos de autor y que cualquiera puede usar.",
-      "wiki": "Dominio público"
-     },
-     {
-      "nombre": "Derecho de autor",
-      "quien": "La protección legal sobre obras creativas; el caso mostró que un registro no prueba todo.",
-      "wiki": "Derecho de autor"
-     }
-    ],
-    "dato": "La canción más cantada del mundo generó licencias por más de 50 millones de dólares para sus supuestos dueños. En 2015, un juez de Estados Unidos decidió que su derecho de autor sobre la letra no era válido.",
-    "epoca": "2015",
-    "explicacion": "La melodía viene de «Good Morning to All», una canción infantil de 1893 de las hermanas Mildred y Patty Hill. Warner/Chappell compró los derechos en 1988 y cobraba por usar «Happy Birthday» en películas y series. La cineasta Jennifer Nelson demandó cuando le pidieron 1,500 dólares por usarla en un documental.\n\nEn septiembre de 2015, el juez George H. King resolvió que el registro de 1935 cubría solo un arreglo para piano, no la letra. Warner/Chappell pagó 14 millones de dólares para cerrar el caso y en 2016 la canción quedó en dominio público. Para un abogado: poseer un registro no es lo mismo que poseer la obra.",
-    "fecha": "2026-11-18",
-    "fuente": {
-     "nombre": "Rolling Stone: Warner Music Settles 'Happy Birthday' Lawsuit for $14 Million (feb 2016)",
-     "url": "https://www.rollingstone.com/music/music-news/warner-music-settles-happy-birthday-lawsuit-for-14-million-182584/"
-    },
-    "materia": "Música",
-    "pilar": "cultura",
-    "repaso": {
-     "pregunta": "¿Qué resolvió el juez King en 2015 sobre «Happy Birthday»?",
-     "respuesta": "Que el registro de 1935 de Warner/Chappell cubría solo un arreglo para piano, no la letra. En 2016 la canción quedó en dominio público."
-    },
-    "titulo": "«Cumpleaños feliz» cobró regalías durante décadas sin derecho válido",
-    "wiki": "Cumpleaños feliz"
    }
   ],
   "Negocios y estrategia": [
    {
-    "materia": "Negocios y estrategia",
-    "pilar": "patrimonio",
-    "epoca": "578",
-    "titulo": "Una constructora japonesa duró 1,428 años como empresa independiente",
-    "dato": "Kongō Gumi se fundó en el año 578 para construir el templo Shitennō-ji, en Osaka. Funcionó por su cuenta hasta 2006, cuando pasó a ser filial de Takamatsu Construction.",
-    "explicacion": "El príncipe Shōtoku trajo artesanos del reino coreano de [[Baekje|Uno de los Tres Reinos de Corea (18 a. C.–660 d. C.), que llevó el budismo y técnicas de construcción a Japón.]] para levantar el templo. Uno de ellos fundó la empresa. Durante unas 40 generaciones se especializó en lo mismo: construir y reparar templos budistas.\n\nLa estrategia fue la paciencia: un nicho estrecho y clientes que existen por siglos. Pero en los años 80 se endeudó para entrar a bienes raíces. La crisis inmobiliaria japonesa la dejó sin salida. Catorce siglos de enfoque los deshizo una sola diversificación.",
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shitennoji_-_pagoda.jpg?width=900",
-     "alt": "Pagoda del templo Shitennō-ji en Osaka",
-     "pie": "El Shitennō-ji, en Osaka, el templo para el que nació Kongō Gumi.",
-     "credito": "Wikimedia Commons"
-    },
-    "fuente": {
-     "nombre": "Al Jazeera (2003): la empresa más antigua del mundo",
-     "url": "https://www.aljazeera.com/news/2003/5/25/japan-firm-is-worlds-oldest"
-    },
-    "wiki": "Kongō Gumi",
     "claves": [
      {
       "nombre": "Shitennō-ji",
@@ -2879,6 +2890,22 @@
       "wiki": "Burbuja económica japonesa"
      }
     ],
+    "dato": "Kongō Gumi se fundó en el año 578 para construir el templo Shitennō-ji, en Osaka. Funcionó por su cuenta hasta 2006, cuando pasó a ser filial de Takamatsu Construction.",
+    "epoca": "578",
+    "explicacion": "El príncipe Shōtoku trajo artesanos del reino coreano de [[Baekje|Uno de los Tres Reinos de Corea (18 a. C.–660 d. C.), que llevó el budismo y técnicas de construcción a Japón.]] para levantar el templo. Uno de ellos fundó la empresa. Durante unas 40 generaciones se especializó en lo mismo: construir y reparar templos budistas.\n\nLa estrategia fue la paciencia: un nicho estrecho y clientes que existen por siglos. Pero en los años 80 se endeudó para entrar a bienes raíces. La crisis inmobiliaria japonesa la dejó sin salida. Catorce siglos de enfoque los deshizo una sola diversificación.",
+    "fecha": "2026-12-12",
+    "fuente": {
+     "nombre": "Al Jazeera (2003): la empresa más antigua del mundo",
+     "url": "https://www.aljazeera.com/news/2003/5/25/japan-firm-is-worlds-oldest"
+    },
+    "imagen": {
+     "alt": "Pagoda del templo Shitennō-ji en Osaka",
+     "credito": "Wikimedia Commons",
+     "pie": "El Shitennō-ji, en Osaka, el templo para el que nació Kongō Gumi.",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shitennoji_-_pagoda.jpg?width=900"
+    },
+    "materia": "Negocios y estrategia",
+    "pilar": "patrimonio",
     "profundizar": {
      "titulo": "Works That Work: Kongō Gumi",
      "url": "https://worksthatwork.com/3/kongo-gumi"
@@ -2887,7 +2914,8 @@
      "pregunta": "¿Qué llevó a Kongō Gumi a perder su independencia en 2006?",
      "respuesta": "Las deudas por diversificarse a bienes raíces en los años 80, tras siglos construyendo templos."
     },
-    "fecha": "2026-12-12"
+    "titulo": "Una constructora japonesa duró 1,428 años como empresa independiente",
+    "wiki": "Kongō Gumi"
    },
    {
     "claves": [
@@ -2986,23 +3014,6 @@
   ],
   "Oficios del lujo y estilo": [
    {
-    "materia": "Oficios del lujo y estilo",
-    "pilar": "gusto",
-    "epoca": "Siglo XX",
-    "titulo": "La lana más fina del mundo estuvo a punto de desaparecer",
-    "dato": "La fibra de vicuña mide unas 12 micras, más fina que la cachemira. A mediados de los años 60 quedaban entre 6,000 y 10,000 vicuñas; hoy son unas 350,000.",
-    "explicacion": "La vicuña es salvaje: no se cría, se captura y se suelta. Los incas la esquilaban en el [[chaccu|Captura comunitaria andina: se arrea a las vicuñas a un corral, se esquilan y se liberan.]], cada pocos años. Con la Colonia y la caza con armas de fuego, se mataba al animal para quitarle la lana, y casi se extinguió.\n\nLa salvó volver a la regla antigua: el chaccu, con comercio regulado por CITES y ganancias para las comunidades. Cada animal da unos 200 gramos cada dos años. Por eso un saco de vicuña cuesta miles de dólares: no hay forma de producir más rápido.",
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vicuña_-_Chimborazo,_Ecuador.jpg?width=900",
-     "alt": "Vicuña en el Chimborazo, Ecuador",
-     "pie": "Una vicuña en las faldas del Chimborazo, en Ecuador.",
-     "credito": "Wikimedia Commons"
-    },
-    "fuente": {
-     "nombre": "Smithsonian: la ceremonia andina que salva a la vicuña",
-     "url": "https://www.smithsonianmag.com/travel/how-an-ancestral-peruvian-ceremony-is-saving-the-once-endangered-vicuna-180986933/"
-    },
-    "wiki": "Vicugna vicugna",
     "claves": [
      {
       "nombre": "Chaccu",
@@ -3015,6 +3026,22 @@
       "wiki": "Convención sobre el Comercio Internacional de Especies Amenazadas de Fauna y Flora Silvestres"
      }
     ],
+    "dato": "La fibra de vicuña mide unas 12 micras, más fina que la cachemira. A mediados de los años 60 quedaban entre 6,000 y 10,000 vicuñas; hoy son unas 350,000.",
+    "epoca": "Siglo XX",
+    "explicacion": "La vicuña es salvaje: no se cría, se captura y se suelta. Los incas la esquilaban en el [[chaccu|Captura comunitaria andina: se arrea a las vicuñas a un corral, se esquilan y se liberan.]], cada pocos años. Con la Colonia y la caza con armas de fuego, se mataba al animal para quitarle la lana, y casi se extinguió.\n\nLa salvó volver a la regla antigua: el chaccu, con comercio regulado por CITES y ganancias para las comunidades. Cada animal da unos 200 gramos cada dos años. Por eso un saco de vicuña cuesta miles de dólares: no hay forma de producir más rápido.",
+    "fecha": "2026-12-12",
+    "fuente": {
+     "nombre": "Smithsonian: la ceremonia andina que salva a la vicuña",
+     "url": "https://www.smithsonianmag.com/travel/how-an-ancestral-peruvian-ceremony-is-saving-the-once-endangered-vicuna-180986933/"
+    },
+    "imagen": {
+     "alt": "Vicuña en el Chimborazo, Ecuador",
+     "credito": "Wikimedia Commons",
+     "pie": "Una vicuña en las faldas del Chimborazo, en Ecuador.",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vicuña_-_Chimborazo,_Ecuador.jpg?width=900"
+    },
+    "materia": "Oficios del lujo y estilo",
+    "pilar": "gusto",
     "profundizar": {
      "titulo": "ITC (ONU): cómo el comercio salvó a la vicuña",
      "url": "https://intracen.org/news-and-events/news/how-trade-helped-save-the-andean-vicuna-from-extinction"
@@ -3023,7 +3050,8 @@
      "pregunta": "¿Qué salvó a la vicuña de la extinción?",
      "respuesta": "Volver al chaccu inca (capturar, esquilar y soltar) con comercio regulado que beneficia a las comunidades."
     },
-    "fecha": "2026-12-12"
+    "titulo": "La lana más fina del mundo estuvo a punto de desaparecer",
+    "wiki": "Vicugna vicugna"
    },
    {
     "claves": [
@@ -3122,6 +3150,46 @@
   ],
   "Productos digitales escalables": [
    {
+    "materia": "Productos digitales escalables",
+    "pilar": "patrimonio",
+    "epoca": "2000",
+    "titulo": "Stephen King vendió 400,000 ebooks en un día y luego probó el pago voluntario",
+    "dato": "En marzo de 2000, un cuento digital de Stephen King a 2.50 dólares tuvo más de 400,000 descargas en 24 horas. Meses después, King probó vender una novela por entregas con pago voluntario. No llegó al final.",
+    "explicacion": "*Riding the Bullet* salió el 14 de marzo de 2000, solo en formato electrónico. Los servidores no aguantaron la demanda (CNN). Animado, King lanzó *The Plant*: cada entrega costaba 1 dólar, por sistema de honor, y prometió seguir solo si pagaba al menos 75% de los lectores.\n\nLa primera entrega la pagó cerca de 76%. La cuarta, 46%. Tras seis entregas, King la dejó en pausa. Ganó unos 463,000 dólares netos, pero aprendió algo que hoy sigue vigente: el entusiasmo inicial no se sostiene solo. Sin un empujón para pagar, la mayoría deja de hacerlo.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stephen_King_-_2011_(cropped).jpg?width=900",
+     "alt": "Stephen King",
+     "pie": "Stephen King en 2011.",
+     "credito": "Wikimedia Commons"
+    },
+    "fuente": {
+     "nombre": "CNN Money: King lanza un libro solo electrónico (2000)",
+     "url": "https://money.cnn.com/2000/03/08/bizbuzz/king_ebook/index.htm"
+    },
+    "wiki": "Montando la bala",
+    "claves": [
+     {
+      "nombre": "Stephen King",
+      "quien": "El autor de terror que en 2000 experimentó con ventas digitales directas.",
+      "wiki": "Stephen King"
+     },
+     {
+      "nombre": "Libro electrónico",
+      "quien": "El formato que King ayudó a popularizar antes del Kindle.",
+      "wiki": "Libro electrónico"
+     }
+    ],
+    "profundizar": {
+     "titulo": "Computerworld: The Plant se marchita para Stephen King",
+     "url": "https://www.computerworld.com/article/1572647/the-plant-withers-for-stephen-king.html"
+    },
+    "repaso": {
+     "pregunta": "¿Qué umbral puso Stephen King para seguir publicando *The Plant*?",
+     "respuesta": "Que al menos 75% de los lectores pagara el dólar por entrega; en la cuarta entrega solo pagó 46%."
+    },
+    "fecha": "2026-12-13"
+   },
+   {
     "claves": [
      {
       "nombre": "App Store",
@@ -3210,55 +3278,10 @@
     },
     "titulo": "La primera compra segura en internet fue un disco de Sting",
     "wiki": "Comercio electrónico"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Propiedad intelectual",
-      "quien": "Los derechos sobre una creación, que determinan quién cobra por ella.",
-      "wiki": "Propiedad intelectual"
-     },
-     {
-      "nombre": "Game Boy",
-      "quien": "La consola de Nintendo (1989) que convirtió a Tetris en un éxito mundial.",
-      "wiki": "Game Boy"
-     }
-    ],
-    "dato": "Alekséi Pázhitnov creó Tetris en Moscú a mediados de los años ochenta. El juego vendió millones de copias en todo el mundo, pero él no recibió regalías hasta que fundó The Tetris Company en 1996.",
-    "epoca": "1984",
-    "explicacion": "Pázhitnov trabajaba en un centro de computación de la Academia de Ciencias de la URSS. Como empleado del Estado soviético, lo que programaba no era suyo. Los derechos los gestionó **Elorg**, la empresa estatal que tenía el monopolio de exportar software. Durante años, distintas compañías occidentales, entre ellas Nintendo, se pelearon por las licencias mientras el autor seguía cobrando su sueldo.\n\nCon la caída de la URSS, los derechos volvieron a él. En 1996 fundó The Tetris Company con **Henk Rogers**, el empresario que había llevado el juego al Game Boy. La lección para cualquier creador: un producto digital puede copiarse infinitamente, pero el dinero sigue a quien es dueño de la propiedad intelectual. Antes de crear para otro, lee quién se queda con los derechos.",
-    "fecha": "2026-11-27",
-    "fuente": {
-     "nombre": "Wikipedia (inglés): Alexey Pajitnov",
-     "url": "https://en.wikipedia.org/wiki/Alexey_Pajitnov"
-    },
-    "materia": "Productos digitales escalables",
-    "pilar": "patrimonio",
-    "profundizar": {
-     "titulo": "Xataka: Pázhitnov tardó una década en recibir la fortuna de Tetris",
-     "url": "https://www.xataka.com/videojuegos/aleksei-pazhitnov-tardo-decada-recibir-fortuna-que-estaba-generando-videojuego-que-habia-creado-tetris/amp"
-    },
-    "repaso": {
-     "pregunta": "¿Por qué Pázhitnov no cobró regalías de Tetris durante años?",
-     "respuesta": "Era empleado de la Academia de Ciencias soviética; los derechos los gestionaba la empresa estatal Elorg. Cobró desde que fundó The Tetris Company en 1996."
-    },
-    "titulo": "El creador de Tetris no cobró regalías durante más de una década",
-    "wiki": "Tetris"
    }
   ],
   "Relaciones y vida social": [
    {
-    "materia": "Relaciones y vida social",
-    "pilar": "caracter",
-    "epoca": "1973",
-    "titulo": "El trabajo te lo consigue el conocido, no el amigo",
-    "dato": "En 1973, Mark Granovetter preguntó a personas que habían conseguido empleo por un contacto cuánto veían a esa persona. Solo 16.7% lo veía seguido; 55.6%, de vez en cuando, y 27.8%, casi nunca.",
-    "explicacion": "Granovetter lo llamó «la fuerza de los [[lazos débiles|Relaciones con conocidos que vemos poco; conectan con círculos distintos al nuestro.]]». Tus amigos cercanos se mueven en tus mismos círculos y saben lo mismo que tú. El conocido lejano tiene información que no te llega por ningún otro lado.\n\nEn 2022, un experimento en LinkedIn con más de 20 millones de personas durante cinco años lo confirmó (Science). Los lazos moderadamente débiles generaron más cambios de empleo que los fuertes. Cuidar a los conocidos no es superficial: es una red de información.",
-    "fuente": {
-     "nombre": "PubMed: Rajkumar et al. (2022), Science, experimento de LinkedIn",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/36107999/"
-    },
-    "wiki": "LinkedIn",
     "claves": [
      {
       "nombre": "Mark Granovetter",
@@ -3271,6 +3294,16 @@
       "wiki": "Red social"
      }
     ],
+    "dato": "En 1973, Mark Granovetter preguntó a personas que habían conseguido empleo por un contacto cuánto veían a esa persona. Solo 16.7% lo veía seguido; 55.6%, de vez en cuando, y 27.8%, casi nunca.",
+    "epoca": "1973",
+    "explicacion": "Granovetter lo llamó «la fuerza de los [[lazos débiles|Relaciones con conocidos que vemos poco; conectan con círculos distintos al nuestro.]]». Tus amigos cercanos se mueven en tus mismos círculos y saben lo mismo que tú. El conocido lejano tiene información que no te llega por ningún otro lado.\n\nEn 2022, un experimento en LinkedIn con más de 20 millones de personas durante cinco años lo confirmó (Science). Los lazos moderadamente débiles generaron más cambios de empleo que los fuertes. Cuidar a los conocidos no es superficial: es una red de información.",
+    "fecha": "2026-12-12",
+    "fuente": {
+     "nombre": "PubMed: Rajkumar et al. (2022), Science, experimento de LinkedIn",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36107999/"
+    },
+    "materia": "Relaciones y vida social",
+    "pilar": "caracter",
     "profundizar": {
      "titulo": "Granovetter (1973), The Strength of Weak Ties (copia del MIT)",
      "url": "https://smg.media.mit.edu/classes/library/granovetter.weak.ties/granovetter.html"
@@ -3279,7 +3312,8 @@
      "pregunta": "¿Qué tipo de contacto ayuda más a conseguir empleo, según Granovetter?",
      "respuesta": "Los lazos débiles: conocidos que vemos poco, porque traen información nueva."
     },
-    "fecha": "2026-12-12"
+    "titulo": "El trabajo te lo consigue el conocido, no el amigo",
+    "wiki": "LinkedIn"
    },
    {
     "claves": [
@@ -3374,17 +3408,6 @@
   ],
   "Religiones y grandes textos": [
    {
-    "materia": "Religiones y grandes textos",
-    "pilar": "cultura",
-    "epoca": "2035",
-    "titulo": "Hacia 2035 el islam sería la religión con más fieles del mundo",
-    "dato": "Una proyección de Pew publicada en noviembre de 2026 calcula que los musulmanes superarán en número a los cristianos hacia 2035. En 2015, Pew todavía proyectaba que en 2050 solo estarían casi igualados.",
-    "explicacion": "La razón no es principalmente que la gente cambie de religión. Es [[demografía|Estudio de la población: nacimientos, muertes, edades y migraciones.]]: los musulmanes son, en promedio, la población más joven y con más hijos por mujer. El crecimiento depende de cuántos jóvenes están por formar familia.\n\nEl cristianismo también seguirá creciendo, sobre todo en África. Las proyecciones son escenarios, no destinos: cambian si cambian la fecundidad o la migración. Por eso la fecha se adelantó de una proyección a otra.",
-    "fuente": {
-     "nombre": "Pew Research Center (18 nov 2026): el islam pronto será la religión más grande",
-     "url": "https://www.pewresearch.org/short-reads/2026-11-18/islam-will-soon-be-the-worlds-largest-religion-but-christianity-will-keep-growing-too/"
-    },
-    "wiki": "Islam",
     "claves": [
      {
       "nombre": "Pew Research Center",
@@ -3397,6 +3420,16 @@
       "wiki": "Cristianismo"
      }
     ],
+    "dato": "Una proyección de Pew publicada en noviembre de 2026 calcula que los musulmanes superarán en número a los cristianos hacia 2035. En 2015, Pew todavía proyectaba que en 2050 solo estarían casi igualados.",
+    "epoca": "2035",
+    "explicacion": "La razón no es principalmente que la gente cambie de religión. Es [[demografía|Estudio de la población: nacimientos, muertes, edades y migraciones.]]: los musulmanes son, en promedio, la población más joven y con más hijos por mujer. El crecimiento depende de cuántos jóvenes están por formar familia.\n\nEl cristianismo también seguirá creciendo, sobre todo en África. Las proyecciones son escenarios, no destinos: cambian si cambian la fecundidad o la migración. Por eso la fecha se adelantó de una proyección a otra.",
+    "fecha": "2026-12-12",
+    "fuente": {
+     "nombre": "Pew Research Center (18 nov 2026): el islam pronto será la religión más grande",
+     "url": "https://www.pewresearch.org/short-reads/2026-11-18/islam-will-soon-be-the-worlds-largest-religion-but-christianity-will-keep-growing-too/"
+    },
+    "materia": "Religiones y grandes textos",
+    "pilar": "cultura",
     "profundizar": {
      "titulo": "Pew (2015): proyecciones religiosas 2010–2050",
      "url": "https://www.pewresearch.org/religion/2015/04/02/number-of-muslims-worldwide-expected-to-nearly-equal-number-of-christians-by-2050-religiously-unaffiliated-will-make-up-declining-share-of-worlds-population/"
@@ -3405,7 +3438,8 @@
      "pregunta": "¿Por qué crece más rápido la población musulmana, según Pew?",
      "respuesta": "Sobre todo por demografía: es más joven y tiene más hijos por mujer, no tanto por conversiones."
     },
-    "fecha": "2026-12-12"
+    "titulo": "Hacia 2035 el islam sería la religión con más fieles del mundo",
+    "wiki": "Islam"
    },
    {
     "claves": [
@@ -3505,6 +3539,46 @@
    }
   ],
   "Retórica y oratoria": [
+   {
+    "materia": "Retórica y oratoria",
+    "pilar": "mente",
+    "epoca": "1912",
+    "titulo": "Roosevelt dio su discurso con una bala en el pecho",
+    "dato": "En 1912, a Theodore Roosevelt le dispararon antes de un mitin en Milwaukee. El discurso doblado en su bolsillo frenó la bala, y él subió a pronunciarlo.",
+    "explicacion": "El 14 de octubre de 1912, John Schrank le disparó a [[Theodore Roosevelt|Presidente de EE. UU. de 1901 a 1909; en 1912 buscaba volver como candidato del Partido Progresista.]] frente a su hotel. La bala atravesó un discurso de 50 páginas doblado en dos y un estuche de acero para anteojos. Quedó alojada junto a su pulmón derecho por el resto de su vida (History.com, Smithsonian).\n\nRoosevelt tosió, vio que no escupía sangre y decidió hablar. «Hace falta más que eso para matar a un alce macho», dijo, por el apodo de su partido. Habló más de una hora; las fuentes no coinciden en la duración exacta. El discurso que lo salvó también fue su mejor argumento.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/TR_Assassination_Bullet_Damage.jpg?width=900",
+     "alt": "El discurso perforado por la bala",
+     "pie": "El discurso y el estuche de anteojos que frenaron la bala en Milwaukee.",
+     "credito": "Wikimedia Commons"
+    },
+    "fuente": {
+     "nombre": "Smithsonian: un discurso en el bolsillo frenó la bala",
+     "url": "https://www.smithsonianmag.com/history/theodore-roosevelt-survived-an-assassination-attempt-because-a-speech-tucked-inside-his-pocket-slowed-the-bullet-he-insisted-on-delivering-his-remarks-anyway-180988911/"
+    },
+    "wiki": "Intento de asesinato de Theodore Roosevelt",
+    "claves": [
+     {
+      "nombre": "John Schrank",
+      "quien": "El tabernero que disparó; fue declarado demente y recluido.",
+      "wiki": "John Schrank"
+     },
+     {
+      "nombre": "Partido Progresista (1912)",
+      "quien": "El partido del «alce macho» con el que Roosevelt quiso volver a la presidencia.",
+      "wiki": "Partido Progresista (Estados Unidos, 1912)"
+     }
+    ],
+    "profundizar": {
+     "titulo": "History.com: le dispararon en el pecho y siguió hablando",
+     "url": "https://www.history.com/news/shot-in-the-chest-100-years-ago-teddy-roosevelt-kept-on-talking"
+    },
+    "repaso": {
+     "pregunta": "¿Qué frenó la bala que le dispararon a Theodore Roosevelt en 1912?",
+     "respuesta": "Su discurso de 50 páginas doblado y un estuche de acero para anteojos."
+    },
+    "fecha": "2026-12-13"
+   },
    {
     "claves": [
      {
@@ -3610,63 +3684,10 @@
     },
     "titulo": "«El 93% de la comunicación no son palabras» es un mal uso de un estudio",
     "wiki": "Comunicación no verbal"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Investidura presidencial de Estados Unidos",
-      "quien": "La ceremonia en la que un presidente jura el cargo y da su discurso.",
-      "wiki": "Investidura presidencial de Estados Unidos"
-     },
-     {
-      "nombre": "Fiebre tifoidea",
-      "quien": "La causa probable de su muerte según el estudio de 2014.",
-      "wiki": "Fiebre tifoidea"
-     }
-    ],
-    "dato": "William Henry Harrison dio el discurso de investidura más largo de Estados Unidos: 8,445 palabras, casi dos horas, bajo el frío y sin abrigo. Murió un mes después, y por eso se repite que el discurso lo mató. Probablemente no fue así.",
-    "epoca": "1841",
-    "explicacion": "Harrison juró el 4 de marzo de 1841 y murió el 4 de abril; la causa oficial fue neumonía. Pero se enfermó más de tres semanas después del discurso, demasiado tiempo para culpar al frío de ese día.\n\nEn 2014, Jane McHugh y el médico Philip Mackowiak propusieron otra causa: [[fiebre tifoidea|Infección por bacterias del género Salmonella, transmitida por agua o comida contaminada.]], por agua contaminada. Las aguas negras de Washington se tiraban cerca de la fuente que abastecía la Casa Blanca. La lección retórica sigue en pie: un discurso largo no gana más autoridad, solo más cansancio.",
-    "fecha": "2026-12-01",
-    "fuente": {
-     "nombre": "Smithsonian: Science rewrites the death of America's shortest-serving president",
-     "url": "https://www.smithsonianmag.com/smart-news/science-rewrites-death-americas-shortest-serving-president-180950343/"
-    },
-    "imagen": {
-     "alt": "Daguerrotipo de un hombre mayor de rostro serio y cabello cano",
-     "credito": "Wikimedia Commons",
-     "pie": "William Henry Harrison en un daguerrotipo de 1841.",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/William_Henry_Harrison_daguerreotype.jpg?width=900"
-    },
-    "materia": "Retórica y oratoria",
-    "pilar": "mente",
-    "repaso": {
-     "pregunta": "¿Qué causa propuso el estudio de 2014 para la muerte de Harrison?",
-     "respuesta": "Fiebre entérica (tifoidea) por agua contaminada, no el frío del discurso."
-    },
-    "titulo": "El discurso más largo no mató a quien lo dio",
-    "wiki": "William Henry Harrison"
    }
   ],
   "Salud y longevidad": [
    {
-    "materia": "Salud y longevidad",
-    "pilar": "cuerpo",
-    "epoca": "Hoy",
-    "titulo": "En el espacio, un astronauta pierde en un mes el hueso de un año de vejez",
-    "dato": "Durante misiones de cuatro a seis meses, los astronautas pierden entre 1% y 1.5% de su densidad ósea cada mes, según la NASA. En la Tierra, una persona mayor pierde algo parecido en un año.",
-    "explicacion": "El hueso es tejido vivo: se fabrica y se destruye todo el tiempo. Lo que le dice que se mantenga fuerte es la carga, el peso que soporta. En [[ingravidez|Estado en que un cuerpo no siente su propio peso, como en una nave en órbita.]], la columna y la cadera dejan de cargar y el cuerpo «decide» que ese hueso sobra.\n\nPor eso en la Estación Espacial Internacional se hace ejercicio unas dos horas al día, con caminadoras con arneses y aparatos de resistencia. La lección vale en la Tierra: el hueso responde a la carga, y el sedentarismo es una pequeña ingravidez.",
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ISS-30_André_Kuipers_exercises_on_the_COLBERT_treadmill.jpg?width=900",
-     "alt": "Astronauta en una caminadora de la Estación Espacial",
-     "pie": "André Kuipers corre sujeto con arneses en la Estación Espacial Internacional.",
-     "credito": "Wikimedia Commons"
-    },
-    "fuente": {
-     "nombre": "NASA: riesgo de cambios óseos por vuelo espacial",
-     "url": "https://www.nasa.gov/reference/risk-of-spaceflight-induced-bone-changes/"
-    },
-    "wiki": "Ingravidez",
     "claves": [
      {
       "nombre": "Osteoporosis",
@@ -3679,11 +3700,28 @@
       "wiki": "Estación Espacial Internacional"
      }
     ],
+    "dato": "Durante misiones de cuatro a seis meses, los astronautas pierden entre 1% y 1.5% de su densidad ósea cada mes, según la NASA. En la Tierra, una persona mayor pierde algo parecido en un año.",
+    "epoca": "Hoy",
+    "explicacion": "El hueso es tejido vivo: se fabrica y se destruye todo el tiempo. Lo que le dice que se mantenga fuerte es la carga, el peso que soporta. En [[ingravidez|Estado en que un cuerpo no siente su propio peso, como en una nave en órbita.]], la columna y la cadera dejan de cargar y el cuerpo «decide» que ese hueso sobra.\n\nPor eso en la Estación Espacial Internacional se hace ejercicio unas dos horas al día, con caminadoras con arneses y aparatos de resistencia. La lección vale en la Tierra: el hueso responde a la carga, y el sedentarismo es una pequeña ingravidez.",
+    "fecha": "2026-12-12",
+    "fuente": {
+     "nombre": "NASA: riesgo de cambios óseos por vuelo espacial",
+     "url": "https://www.nasa.gov/reference/risk-of-spaceflight-induced-bone-changes/"
+    },
+    "imagen": {
+     "alt": "Astronauta en una caminadora de la Estación Espacial",
+     "credito": "Wikimedia Commons",
+     "pie": "André Kuipers corre sujeto con arneses en la Estación Espacial Internacional.",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ISS-30_André_Kuipers_exercises_on_the_COLBERT_treadmill.jpg?width=900"
+    },
+    "materia": "Salud y longevidad",
+    "pilar": "cuerpo",
     "repaso": {
      "pregunta": "¿Cuánta densidad ósea pierden los astronautas por mes, según la NASA?",
      "respuesta": "Entre 1% y 1.5% en misiones de cuatro a seis meses."
     },
-    "fecha": "2026-12-12"
+    "titulo": "En el espacio, un astronauta pierde en un mes el hueso de un año de vejez",
+    "wiki": "Ingravidez"
    },
    {
     "claves": [
