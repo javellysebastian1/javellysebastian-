@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13",
+ "actualizado": "2026-12-14",
  "lista": [
   {
    "episodios": [
@@ -247,14 +247,15 @@
      "titulo": "1950: Los olvidados, Buñuel mira a México"
     },
     {
-     "titulo": "1960: Psicosis, Hitchcock mata a la protagonista a la mitad",
-     "fecha": "2026-12-13"
+     "fecha": "2026-12-13",
+     "titulo": "1960: Psicosis, Hitchcock mata a la protagonista a la mitad"
     },
     {
-     "titulo": "Síntesis: cómo mirar una película como un director"
+     "titulo": "Síntesis: cómo mirar una película como un director",
+     "fecha": "2026-12-14"
     }
    ],
-   "estado": "en_curso",
+   "estado": "terminada",
    "id": "t08",
    "nota": "Empezó el 2026-12-09, después de t09 (mente). El episodio 1 se retituló para no repetir el mito del tren (ya contado como fact el 2026-11-15). El episodio 2 se retituló (antes «1925: Eisenstein y la escalera de Odesa…») para no repetir el mito de la escalera, ya contado como materia el 2026-11-05; se centra en Kuleshov y el montaje.",
    "numero": 8,
@@ -296,12 +297,32 @@
    "titulo": "Cómo te manipulan"
   },
   {
-   "episodios": [],
-   "estado": "pendiente",
+   "episodios": [
+    {
+     "titulo": "1692: Salem, cuando un sueño bastaba como prueba"
+    },
+    {
+     "titulo": "1925: Scopes, el «juicio del mono» que se perdió para ganar"
+    },
+    {
+     "titulo": "1927: Sacco y Vanzetti, la duda que dio la vuelta al mundo"
+    },
+    {
+     "titulo": "1945: Núremberg, juzgar a los vencidos con reglas"
+    },
+    {
+     "titulo": "1954: Brown contra el Consejo de Educación, el fin de «separados pero iguales»"
+    },
+    {
+     "titulo": "Síntesis: lo que un juicio puede (y no puede) cambiar"
+    }
+   ],
+   "estado": "en_curso",
    "id": "t10",
    "numero": 10,
    "para": "Derecho con historia y consecuencias.",
-   "titulo": "Juicios que cambiaron el mundo"
+   "titulo": "Juicios que cambiaron el mundo",
+   "nota": "Empieza el 2026-12-15, después de t08 (cultura). Se evitaron el juicio de Galileo (Galileo salió en ediciones del 15 y 19 nov) y el de Eichmann (citado el 5 dic)."
   },
   {
    "episodios": [],

@@ -1,7 +1,48 @@
 {
- "actualizado": "2026-12-13",
+ "actualizado": "2026-12-14",
  "materias": {
   "Arquitectura y diseño": [
+   {
+    "materia": "Arquitectura y diseño",
+    "pilar": "cultura",
+    "epoca": "1929",
+    "titulo": "La aguja del Chrysler se armó en secreto y se subió en 90 minutos",
+    "dato": "Para ganar la carrera por el edificio más alto del mundo, el arquitecto del Chrysler armó la aguja dentro del edificio y la sacó por arriba en unos 90 minutos, el 23 de octubre de 1929.",
+    "explicacion": "William van Alen competía con su exsocio H. Craig Severance, que construía el 40 de Wall Street. Severance creía haber ganado con 283 metros. Van Alen armó en secreto, dentro del cubo del edificio, una aguja de acero de unos 56 metros y 27 toneladas. La izó de golpe y el Chrysler llegó a 319 metros.\n\nFue el edificio más alto del mundo solo once meses: el 1 de mayo de 1931 se inauguró el Empire State. Pero ganó algo más duradero: su corona escalonada de acero inoxidable es el emblema del [[art déco|Estilo de los años veinte y treinta: geometría, metales brillantes y lujo moderno.]]. Dato curioso: la aguja subió un día antes del «jueves negro» que inició el crac de 1929.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chrysler_Building_by_David_Shankbone_Retouched.jpg?width=900",
+     "alt": "El edificio Chrysler en Nueva York",
+     "pie": "La corona art déco del Chrysler, coronada por la aguja que se armó en secreto.",
+     "credito": "Wikimedia Commons"
+    },
+    "fuente": {
+     "nombre": "The Skyscraper Museum: Chrysler Building",
+     "url": "https://skyscraper.org/tallest-towers/chrysler-building/"
+    },
+    "wiki": "Edificio Chrysler",
+    "claves": [
+     {
+      "nombre": "William van Alen",
+      "quien": "El arquitecto que escondió la aguja dentro del edificio.",
+      "wiki": "William van Alen"
+     },
+     {
+      "nombre": "The Trump Building",
+      "quien": "El 40 de Wall Street, el rival que perdió la carrera por la altura.",
+      "wiki": "The Trump Building"
+     },
+     {
+      "nombre": "Art déco",
+      "quien": "El estilo del que el Chrysler es emblema.",
+      "wiki": "Art déco"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Cómo ganó el edificio Chrysler la carrera de altura en 1929?",
+     "respuesta": "Armó en secreto una aguja de unos 56 m dentro del edificio y la subió en unos 90 minutos, hasta 319 m."
+    },
+    "fecha": "2026-12-14"
+   },
    {
     "claves": [
      {
@@ -107,46 +148,6 @@
     },
     "titulo": "La pirámide del Louvre no tiene 666 vidrios",
     "wiki": "Pirámide del Museo del Louvre"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Antoni Gaudí",
-      "quien": "Arquitecto catalán que dedicó a la Sagrada Familia sus últimos 43 años.",
-      "wiki": "Antoni Gaudí"
-     },
-     {
-      "nombre": "Barcelona",
-      "quien": "La ciudad que absorbió al pueblo de Sant Martí de Provençals y heredó el trámite pendiente.",
-      "wiki": "Barcelona"
-     }
-    ],
-    "dato": "Las obras de la Sagrada Familia de Barcelona empezaron en 1882. El permiso de construcción llegó en junio de 2019: 137 años después.",
-    "epoca": "2019",
-    "explicacion": "En 1885 se pidió la licencia al ayuntamiento de Sant Martí de Provençals, entonces un pueblo aparte de Barcelona. Nunca hubo respuesta. Cuando el pueblo se integró a la ciudad, el trámite quedó en el limbo, y la obra de Antoni Gaudí siguió durante más de un siglo sin papeles en regla.\n\nEn 2019, el ayuntamiento y la fundación del templo llegaron a un acuerdo: unos 4.6 millones de euros por la licencia y 36 millones en diez años para mejorar el transporte y los accesos del barrio. Es un recordatorio útil para cualquier abogado: lo informal puede durar mucho, pero tarde o temprano se paga.",
-    "fecha": "2026-11-17",
-    "fuente": {
-     "nombre": "Catalan News: Sagrada Família finally gets building permit 134 years since applying",
-     "url": "https://www.catalannews.com/life-style/item/sagrada-familia-finally-gets-building-permit-134-years-since-applying"
-    },
-    "imagen": {
-     "alt": "Basílica con torres altas y grúas de construcción",
-     "credito": "Wikimedia Commons",
-     "pie": "La Sagrada Familia en 2019, el año en que por fin obtuvo su licencia de obras.",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sagrada_Fam%C3%ADlia_(2019).jpg?width=900"
-    },
-    "materia": "Arquitectura y diseño",
-    "pilar": "cultura",
-    "profundizar": {
-     "titulo": "Dezeen: Antoni Gaudí's Sagrada Familia gets building permit after 137 years (2019)",
-     "url": "https://www.dezeen.com/2019/06/10/sagrada-familia-antoni-gaudi-building-permit-barcelona/"
-    },
-    "repaso": {
-     "pregunta": "¿Cuándo obtuvo la Sagrada Familia su licencia de obras?",
-     "respuesta": "En junio de 2019, 137 años después de empezar la obra. El permiso se había pedido en 1885."
-    },
-    "titulo": "La Sagrada Familia se construyó 137 años sin permiso",
-    "wiki": "Templo Expiatorio de la Sagrada Familia"
    }
   ],
   "Arte y pintura": [
@@ -296,23 +297,6 @@
   ],
   "Ciencia y tecnología": [
    {
-    "materia": "Ciencia y tecnología",
-    "pilar": "futuro",
-    "epoca": "2029",
-    "titulo": "IBM promete para 2029 una computadora cuántica con 200 qubits «lógicos»",
-    "dato": "IBM planea entregar Starling en 2029 en Poughkeepsie, Nueva York. Será capaz de 100 millones de operaciones cuánticas, unas 20,000 veces más que las máquinas actuales.",
-    "explicacion": "El problema de la computación cuántica no es la cantidad de [[cúbits|Unidad de información cuántica; puede estar en una superposición de 0 y 1.]], sino los errores: se alteran con cualquier ruido. Por eso IBM cuenta qubits **lógicos**: cada uno se arma con muchos qubits físicos que se vigilan entre sí. Su esquema actual guarda 12 qubits lógicos en 288 físicos (IBM, 2025).\n\nStarling tendría 200 qubits lógicos. En noviembre de 2026, IBM mantuvo la fecha de 2029. Su siguiente meta, Blue Jay, con 2,000 qubits lógicos, es para 2033 o después. Cuando leas «récord de qubits», pregunta: ¿físicos o lógicos?",
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/IBM_Q_system_(27274387309).jpg?width=900",
-     "alt": "Sistema de computación cuántica IBM Q",
-     "pie": "Un sistema IBM Q: el chip vive dentro de un refrigerador a temperaturas cercanas al cero absoluto.",
-     "credito": "Wikimedia Commons"
-    },
-    "fuente": {
-     "nombre": "IBM Newsroom: Starling, la primera computadora cuántica tolerante a fallos (2025)",
-     "url": "https://newsroom.ibm.com/2025-06-10-IBM-Sets-the-Course-to-Build-Worlds-First-Large-Scale,-Fault-Tolerant-Quantum-Computer-at-New-IBM-Quantum-Data-Center"
-    },
-    "wiki": "Computación cuántica",
     "claves": [
      {
       "nombre": "Cúbit",
@@ -330,6 +314,22 @@
       "wiki": "IBM"
      }
     ],
+    "dato": "IBM planea entregar Starling en 2029 en Poughkeepsie, Nueva York. Será capaz de 100 millones de operaciones cuánticas, unas 20,000 veces más que las máquinas actuales.",
+    "epoca": "2029",
+    "explicacion": "El problema de la computación cuántica no es la cantidad de [[cúbits|Unidad de información cuántica; puede estar en una superposición de 0 y 1.]], sino los errores: se alteran con cualquier ruido. Por eso IBM cuenta qubits **lógicos**: cada uno se arma con muchos qubits físicos que se vigilan entre sí. Su esquema actual guarda 12 qubits lógicos en 288 físicos (IBM, 2025).\n\nStarling tendría 200 qubits lógicos. En noviembre de 2026, IBM mantuvo la fecha de 2029. Su siguiente meta, Blue Jay, con 2,000 qubits lógicos, es para 2033 o después. Cuando leas «récord de qubits», pregunta: ¿físicos o lógicos?",
+    "fecha": "2026-12-13",
+    "fuente": {
+     "nombre": "IBM Newsroom: Starling, la primera computadora cuántica tolerante a fallos (2025)",
+     "url": "https://newsroom.ibm.com/2025-06-10-IBM-Sets-the-Course-to-Build-Worlds-First-Large-Scale,-Fault-Tolerant-Quantum-Computer-at-New-IBM-Quantum-Data-Center"
+    },
+    "imagen": {
+     "alt": "Sistema de computación cuántica IBM Q",
+     "credito": "Wikimedia Commons",
+     "pie": "Un sistema IBM Q: el chip vive dentro de un refrigerador a temperaturas cercanas al cero absoluto.",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/IBM_Q_system_(27274387309).jpg?width=900"
+    },
+    "materia": "Ciencia y tecnología",
+    "pilar": "futuro",
     "profundizar": {
      "titulo": "IBM Quantum blog: el camino a la computación tolerante a fallos",
      "url": "https://www.ibm.com/quantum/blog/large-scale-ftqc"
@@ -338,7 +338,8 @@
      "pregunta": "¿Qué es un qubit lógico?",
      "respuesta": "Un qubit formado por muchos qubits físicos que se vigilan entre sí para corregir errores."
     },
-    "fecha": "2026-12-13"
+    "titulo": "IBM promete para 2029 una computadora cuántica con 200 qubits «lógicos»",
+    "wiki": "Computación cuántica"
    },
    {
     "claves": [
@@ -588,23 +589,6 @@
   ],
   "Ciudades del mundo": [
    {
-    "materia": "Ciudades del mundo",
-    "pilar": "mundo",
-    "epoca": "1974",
-    "titulo": "La Ciclovía de Bogotá cumple 52 años el martes y ya mide 141 km",
-    "dato": "El 15 de diciembre de 1974, unos estudiantes cerraron calles de Bogotá en bicicleta. Hoy, cada domingo, la ciudad cierra más de 141 km de avenidas a los coches.",
-    "explicacion": "La primera fue una protesta: la «Gran Manifestación del Pedal», organizada por el colectivo Procicla de Jaime Ortiz Mariño. En 1976, dos decretos la volvieron oficial. Hoy funciona domingos y festivos de 7 a 14 horas, y en abril de 2026 llegó a 141.46 km (Alcaldía de Bogotá).\n\nEl 25 de enero de 2026 registró su récord: 2,426,363 participaciones en un día. La idea se copió en cientos de ciudades, Guadalajara incluida con su Vía RecreActiva. Lo notable es lo barato: no construye nada, solo cambia quién usa la calle unas horas.",
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ciclovia_Bogotana_en_Avenida_Chile.JPG?width=900",
-     "alt": "Ciclovía de Bogotá en la Avenida Chile",
-     "pie": "Un domingo de Ciclovía en la Avenida Chile, en Bogotá.",
-     "credito": "Wikimedia Commons"
-    },
-    "fuente": {
-     "nombre": "Alcaldía de Bogotá: la Ciclovía alcanzó 141 kilómetros",
-     "url": "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/ciclovia-de-bogota-alcanzo-141-kilometros-nuevo-tramo-localidad-suba"
-    },
-    "wiki": "Ciclovía",
     "claves": [
      {
       "nombre": "Bogotá",
@@ -617,6 +601,22 @@
       "wiki": "Instituto Distrital de Recreación y Deporte"
      }
     ],
+    "dato": "El 15 de diciembre de 1974, unos estudiantes cerraron calles de Bogotá en bicicleta. Hoy, cada domingo, la ciudad cierra más de 141 km de avenidas a los coches.",
+    "epoca": "1974",
+    "explicacion": "La primera fue una protesta: la «Gran Manifestación del Pedal», organizada por el colectivo Procicla de Jaime Ortiz Mariño. En 1976, dos decretos la volvieron oficial. Hoy funciona domingos y festivos de 7 a 14 horas, y en abril de 2026 llegó a 141.46 km (Alcaldía de Bogotá).\n\nEl 25 de enero de 2026 registró su récord: 2,426,363 participaciones en un día. La idea se copió en cientos de ciudades, Guadalajara incluida con su Vía RecreActiva. Lo notable es lo barato: no construye nada, solo cambia quién usa la calle unas horas.",
+    "fecha": "2026-12-13",
+    "fuente": {
+     "nombre": "Alcaldía de Bogotá: la Ciclovía alcanzó 141 kilómetros",
+     "url": "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/ciclovia-de-bogota-alcanzo-141-kilometros-nuevo-tramo-localidad-suba"
+    },
+    "imagen": {
+     "alt": "Ciclovía de Bogotá en la Avenida Chile",
+     "credito": "Wikimedia Commons",
+     "pie": "Un domingo de Ciclovía en la Avenida Chile, en Bogotá.",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ciclovia_Bogotana_en_Avenida_Chile.JPG?width=900"
+    },
+    "materia": "Ciudades del mundo",
+    "pilar": "mundo",
     "profundizar": {
      "titulo": "El Tiempo: hace 50 años dos decretos bautizaron la Ciclovía",
      "url": "https://www.eltiempo.com/bogota/hace-50-anos-gracias-a-dos-decretos-bogota-bautizo-a-la-ciclovia-que-hoy-suma-141-46-kilometros-para-el-disfrute-de-la-ciudadania-3565549"
@@ -625,7 +625,8 @@
      "pregunta": "¿Cómo empezó la Ciclovía de Bogotá en 1974?",
      "respuesta": "Como una manifestación estudiantil en bicicleta, la «Gran Manifestación del Pedal», el 15 de diciembre."
     },
-    "fecha": "2026-12-13"
+    "titulo": "La Ciclovía de Bogotá cumple 52 años el martes y ya mide 141 km",
+    "wiki": "Ciclovía"
    },
    {
     "claves": [
@@ -742,23 +743,6 @@
   ],
   "Deporte y aire libre": [
    {
-    "materia": "Deporte y aire libre",
-    "pilar": "cuerpo",
-    "epoca": "1970",
-    "titulo": "El balón blanco y negro se diseñó para la televisión de México 70",
-    "dato": "El balón clásico de pentágonos negros y hexágonos blancos debutó en un Mundial en México 1970. Era así para que se viera en las televisiones en blanco y negro.",
-    "explicacion": "El Mundial de 1970 fue el primero transmitido en vivo a medio mundo. Adidas hizo su primer balón oficial: el Telstar, de 32 paneles de cuero, 12 pentágonos negros y 20 hexágonos blancos, un [[icosaedro truncado|Figura de 32 caras (12 pentágonos y 20 hexágonos) que se acerca mucho a una esfera.]]. Fue el primer balón mundialista con paneles negros (FIFA).\n\nEl contraste dejaba seguir el giro y la trayectoria en pantallas sin color. El nombre se explica de dos maneras: «la estrella de la televisión», según la FIFA, o el satélite Telstar de 1962. El diseño no era nuevo, pero el Mundial de México lo volvió el dibujo universal del balón de futbol.",
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Adidas_Telstar_Mexico_1970_Official_ball.jpg?width=900",
-     "alt": "Balón Adidas Telstar de México 1970",
-     "pie": "El Telstar, balón oficial de México 1970.",
-     "credito": "Wikimedia Commons"
-    },
-    "fuente": {
-     "nombre": "FIFA: la historia del Telstar",
-     "url": "https://inside.fifa.com/en/news/telstar-story-fifa-world-cup-ball-3073424"
-    },
-    "wiki": "Adidas Telstar",
     "claves": [
      {
       "nombre": "Copa Mundial de Fútbol de 1970",
@@ -771,11 +755,28 @@
       "wiki": "Telstar (satélite)"
      }
     ],
+    "dato": "El balón clásico de pentágonos negros y hexágonos blancos debutó en un Mundial en México 1970. Era así para que se viera en las televisiones en blanco y negro.",
+    "epoca": "1970",
+    "explicacion": "El Mundial de 1970 fue el primero transmitido en vivo a medio mundo. Adidas hizo su primer balón oficial: el Telstar, de 32 paneles de cuero, 12 pentágonos negros y 20 hexágonos blancos, un [[icosaedro truncado|Figura de 32 caras (12 pentágonos y 20 hexágonos) que se acerca mucho a una esfera.]]. Fue el primer balón mundialista con paneles negros (FIFA).\n\nEl contraste dejaba seguir el giro y la trayectoria en pantallas sin color. El nombre se explica de dos maneras: «la estrella de la televisión», según la FIFA, o el satélite Telstar de 1962. El diseño no era nuevo, pero el Mundial de México lo volvió el dibujo universal del balón de futbol.",
+    "fecha": "2026-12-13",
+    "fuente": {
+     "nombre": "FIFA: la historia del Telstar",
+     "url": "https://inside.fifa.com/en/news/telstar-story-fifa-world-cup-ball-3073424"
+    },
+    "imagen": {
+     "alt": "Balón Adidas Telstar de México 1970",
+     "credito": "Wikimedia Commons",
+     "pie": "El Telstar, balón oficial de México 1970.",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Adidas_Telstar_Mexico_1970_Official_ball.jpg?width=900"
+    },
+    "materia": "Deporte y aire libre",
+    "pilar": "cuerpo",
     "repaso": {
      "pregunta": "¿Por qué el balón Telstar de 1970 tenía paneles negros y blancos?",
      "respuesta": "Para que se viera bien en las transmisiones de televisión en blanco y negro."
     },
-    "fecha": "2026-12-13"
+    "titulo": "El balón blanco y negro se diseñó para la televisión de México 70",
+    "wiki": "Adidas Telstar"
    },
    {
     "claves": [
@@ -897,6 +898,45 @@
   ],
   "Derecho y poder": [
    {
+    "materia": "Derecho y poder",
+    "pilar": "mundo",
+    "epoca": "2025",
+    "titulo": "27 estudiantes de Derecho llevaron el clima a la Corte Internacional",
+    "dato": "En 2019, 27 estudiantes de Derecho en Vanuatu tuvieron una idea: preguntarle a la Corte Internacional de Justicia qué deben hacer los países contra el cambio climático. En julio de 2025 la Corte respondió por unanimidad.",
+    "explicacion": "Los estudiantes de la Universidad del Pacífico Sur, en Port Vila, formaron un grupo y convencieron a su gobierno. Vanuatu llevó la propuesta a la Asamblea General de la ONU, que la aprobó por consenso en marzo de 2023. Participaron 96 Estados y 11 organizaciones en las audiencias.\n\nEl 23 de julio de 2025 la Corte emitió su [[opinión consultiva|Respuesta de un tribunal internacional a una pregunta jurídica; no obliga como una sentencia, pero tiene gran peso legal.]]: los Estados tienen obligaciones de prevenir daños graves al clima y de cooperar, que vienen del derecho consuetudinario, los derechos humanos y el Acuerdo de París. Incumplirlas puede ser un hecho ilícito que obliga a reparar, si se demuestra la relación causal. No es vinculante, pero ya se cita en litigios climáticos.",
+    "fuente": {
+     "nombre": "UNRIC (ONU): la opinión histórica de la CIJ sobre las obligaciones de los Estados",
+     "url": "https://unric.org/en/climate-historic-icj-opinion-on-the-obligations-of-states/"
+    },
+    "wiki": "Corte Internacional de Justicia",
+    "claves": [
+     {
+      "nombre": "Vanuatu",
+      "quien": "El archipiélago del Pacífico que llevó la petición a la ONU.",
+      "wiki": "Vanuatu"
+     },
+     {
+      "nombre": "Acuerdo de París",
+      "quien": "El tratado climático de 2015 que la Corte usó como base.",
+      "wiki": "Acuerdo de París"
+     },
+     {
+      "nombre": "Litigio climático",
+      "quien": "Los juicios contra gobiernos y empresas por el clima, que ahora citan la opinión.",
+      "wiki": "Litigio climático"
+     }
+    ],
+    "profundizar": {
+     "titulo": "RNZ: cómo unos estudiantes del Pacífico llevaron el clima a la corte más alta del mundo",
+     "url": "https://www.rnz.co.nz/news/pacific/568334/how-pacific-students-took-their-climate-fight-to-the-world-s-highest-court-and-won"
+    },
+    "repaso": {
+     "pregunta": "¿Quiénes impulsaron la opinión de la Corte Internacional de Justicia sobre el clima de 2025?",
+     "respuesta": "27 estudiantes de Derecho de la Universidad del Pacífico Sur, en Vanuatu; su gobierno llevó la petición a la ONU."
+    },
+    "fecha": "2026-12-14"
+   },
+   {
     "claves": [
      {
       "nombre": "Ramsés II",
@@ -1001,50 +1041,39 @@
     },
     "titulo": "«Boicot» era el apellido de un administrador inglés en Irlanda",
     "wiki": "Charles Cunningham Boycott"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Petición del sufragio femenino de 1893 en Nueva Zelanda",
-      "quien": "Las casi 32,000 firmas que empujaron la ley.",
-      "wiki": "Petición del sufragio femenino de 1893 en Nueva Zelanda"
-     },
-     {
-      "nombre": "Unión Cristiana de Mujeres por la Templanza",
-      "quien": "El movimiento desde el que Sheppard organizó la campaña.",
-      "wiki": "Unión Cristiana de Mujeres por la Templanza"
-     },
-     {
-      "nombre": "Sufragio femenino en México",
-      "quien": "El camino mexicano: reforma de 1953 y primer voto federal en 1955.",
-      "wiki": "Sufragio femenino en México"
-     }
-    ],
-    "dato": "El 19 de septiembre de 1893, Nueva Zelanda aprobó el voto de las mujeres en elecciones nacionales. Pero ellas no pudieron ser candidatas al Parlamento hasta 1919.",
-    "epoca": "1893",
-    "explicacion": "La ley la firmó el gobernador Lord Glasgow tras una petición de casi 32,000 firmas, cerca de una cuarta parte de las mujeres adultas de origen europeo del país. La campaña la encabezó Kate Sheppard desde la Unión Cristiana de Mujeres por la Templanza, que veía en el voto femenino un arma contra el alcoholismo.\n\nEl caso muestra que un derecho suele llegar por partes: votar y ser votado son cosas distintas. En México, la reforma que dio a las mujeres el voto federal se publicó el 17 de octubre de 1953, y votaron por primera vez en una elección federal el 3 de julio de 1955.",
-    "fecha": "2026-12-02",
-    "fuente": {
-     "nombre": "NZHistory: Brief history of women's suffrage",
-     "url": "https://nzhistory.govt.nz/politics/womens-suffrage/brief-history"
-    },
-    "imagen": {
-     "alt": "Retrato de una mujer de la época victoriana con el cabello recogido",
-     "credito": "Wikimedia Commons",
-     "pie": "Kate Sheppard, líder de la campaña por el voto femenino en Nueva Zelanda.",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kate_Sheppard.jpg?width=900"
-    },
-    "materia": "Derecho y poder",
-    "pilar": "mundo",
-    "repaso": {
-     "pregunta": "¿Desde cuándo pudieron las neozelandesas ser candidatas al Parlamento?",
-     "respuesta": "Desde 1919; votaban desde 1893."
-    },
-    "titulo": "Las neozelandesas votaron en 1893, pero no podían ser votadas",
-    "wiki": "Sufragio femenino en Nueva Zelanda"
    }
   ],
   "Disciplina y hábitos": [
+   {
+    "materia": "Disciplina y hábitos",
+    "pilar": "caracter",
+    "epoca": "2012",
+    "titulo": "Los que tienen más autocontrol no resisten más: se tientan menos",
+    "dato": "Un estudio siguió a 205 adultos con un aviso en el celular siete veces al día durante una semana. Quienes tenían más autocontrol no resistían mejor las tentaciones: tenían menos tentaciones que resistir.",
+    "explicacion": "Wilhelm Hofmann, Roy Baumeister y sus colegas reunieron 7,827 reportes de deseos en Würzburg, Alemania, y lo publicaron en 2012 en el *Journal of Personality and Social Psychology*. Las personas con más [[autocontrol|Capacidad de regular impulsos y conductas para cumplir metas de largo plazo.]] reportaban deseos más débiles, menos conflicto y menos intentos de resistir. No cedían menos que los demás cuando ya estaban frente a la tentación.\n\nLos autores sugieren que el autocontrol funciona sobre todo **antes**: organizando la vida para no encontrarse con la tentación. No es heroísmo en el momento; es diseño del entorno. Es una interpretación de los datos, no una prueba definitiva, pero coincide con otros estudios: la gente disciplinada tiene rutinas que hacen innecesaria la fuerza de voluntad.",
+    "fuente": {
+     "nombre": "Hofmann, Baumeister, Förster y Vohs (2012), JPSP (PDF)",
+     "url": "https://carlsonschool-d8.prd.umn.edu/sites/carlsonschool.umn.edu/files/2019-04/hofmann_baumeister_forster_vohs_2012_jpsp.pdf"
+    },
+    "wiki": "Autocontrol (habilidad)",
+    "claves": [
+     {
+      "nombre": "Roy Baumeister",
+      "quien": "Psicólogo coautor del estudio y uno de los grandes investigadores del autocontrol.",
+      "wiki": "Roy Baumeister"
+     },
+     {
+      "nombre": "Agotamiento del ego",
+      "quien": "La teoría de la voluntad como músculo que se cansa, hoy muy cuestionada.",
+      "wiki": "Agotamiento del ego"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Qué encontró el estudio de Hofmann (2012) sobre las personas con más autocontrol?",
+     "respuesta": "Que no resistían mejor: tenían menos tentaciones y deseos más débiles. El autocontrol parece funcionar evitando la tentación."
+    },
+    "fecha": "2026-12-14"
+   },
    {
     "claves": [
      {
@@ -1144,36 +1173,6 @@
     },
     "titulo": "Murakami se levanta a las 4 y corre 10 km: la repetición es su método",
     "wiki": "Haruki Murakami"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Año Nuevo",
-      "quien": "La frontera temporal más fuerte: ahí las búsquedas de «dieta» suben 82.1%.",
-      "wiki": "Año Nuevo"
-     },
-     {
-      "nombre": "Sesgo cognitivo",
-      "quien": "Atajo mental que desvía el juicio; aquí, sentir que una fecha nos vuelve otros.",
-      "wiki": "Sesgo cognitivo"
-     }
-    ],
-    "dato": "Las búsquedas de «dieta» en Google suben 82.1% al inicio de un año y 14.4% al inicio de una semana. La probabilidad de ir al gimnasio sube 33.4% al empezar la semana.",
-    "epoca": "2014",
-    "explicacion": "Hengchen Dai, Katherine Milkman y Jason Riis lo publicaron en 2014 en *Management Science*. Lo llamaron el efecto del nuevo comienzo: las fechas que marcan un antes y un después, como un lunes, un cumpleaños o un semestre, nos hacen sentir que el «yo» del pasado fracasó y el nuevo puede empezar limpio.\n\nLa lección práctica no es esperar al 1 de enero. Es usar a propósito esas fronteras: elegir una fecha simbólica para empezar un hábito y prepararlo antes, para aprovechar el impulso cuando llega.",
-    "fecha": "2026-12-02",
-    "fuente": {
-     "nombre": "Dai, Milkman y Riis (2014), Management Science",
-     "url": "https://faculty.wharton.upenn.edu/wp-content/uploads/2014/06/Dai_Fresh_Start_2014_Mgmt_Sci.pdf"
-    },
-    "materia": "Disciplina y hábitos",
-    "pilar": "caracter",
-    "repaso": {
-     "pregunta": "¿Cuánto sube la probabilidad de ir al gimnasio al inicio de una semana, según Dai, Milkman y Riis?",
-     "respuesta": "33.4%."
-    },
-    "titulo": "Los lunes sí tienen poder: el efecto del nuevo comienzo",
-    "wiki": "Resolución de año nuevo"
    }
   ],
   "Economía y mercados": [
@@ -1314,6 +1313,42 @@
   ],
   "El cosmos": [
    {
+    "materia": "El cosmos",
+    "pilar": "futuro",
+    "epoca": "2025",
+    "titulo": "Un cometa de otra estrella cruzó el sistema solar en 2025",
+    "dato": "El 1 de julio de 2025 un telescopio en Chile descubrió 3I/ATLAS, el tercer objeto conocido que viene de fuera del sistema solar. Viajaba a unos 221,000 km/h, demasiado rápido para quedarse.",
+    "explicacion": "Lo detectó el telescopio ATLAS de Río Hurtado, financiado por la NASA. Antes solo se conocían ʻOumuamua (2017) y 2I/Borisov (2019). Su órbita es [[hiperbólica|Trayectoria abierta: el objeto pasa una vez cerca del Sol y se va para siempre.]]: llegó, rodeó el Sol y se va. Pasó por su punto más cercano al Sol el 30 de octubre de 2025, a unos 210 millones de km, y nunca estuvo a menos de 270 millones de km de la Tierra.\n\nCircularon teorías de que era una nave extraterrestre. Las observaciones mostraron lo contrario: Hubble estimó su núcleo entre 440 metros y 5.6 km, y sus cambios de trayectoria eran los de un cometa normal que suelta gas. Lo extraordinario es real: es material formado alrededor de otra estrella, quizá más antigua que el Sol.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/3I-ATLAS_Hubble_heic2509a.jpg?width=900",
+     "alt": "El cometa 3I/ATLAS visto por el Hubble",
+     "pie": "3I/ATLAS fotografiado por el telescopio espacial Hubble en 2025.",
+     "credito": "Wikimedia Commons"
+    },
+    "fuente": {
+     "nombre": "NASA: 3I/ATLAS, datos y preguntas frecuentes",
+     "url": "https://science.nasa.gov/solar-system/comets/3i-atlas/3i-atlas-facts-and-faqs/"
+    },
+    "wiki": "Objeto interestelar",
+    "claves": [
+     {
+      "nombre": "ATLAS",
+      "quien": "El sistema de telescopios de alerta de asteroides que lo descubrió.",
+      "wiki": "Sistema ATLAS"
+     },
+     {
+      "nombre": "Río Hurtado",
+      "quien": "La comuna chilena donde está el telescopio que lo vio primero.",
+      "wiki": "Río Hurtado (comuna)"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Qué es 3I/ATLAS?",
+     "respuesta": "El tercer objeto interestelar conocido: un cometa de otra estrella descubierto en Chile el 1 de julio de 2025."
+    },
+    "fecha": "2026-12-14"
+   },
+   {
     "claves": [
      {
       "nombre": "Tiempo terrestre",
@@ -1418,63 +1453,10 @@
     },
     "titulo": "BepiColombo llegó a Mercurio en una órbita que nadie planeó",
     "wiki": "Mercurio (planeta)"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "(16) Psique",
-      "quien": "El asteroide metálico que la nave estudiará desde 2029.",
-      "wiki": "(16) Psique"
-     },
-     {
-      "nombre": "Núcleo planetario",
-      "quien": "La capa más interna de un planeta, que Psique podría ayudar a entender.",
-      "wiki": "Núcleo planetario"
-     }
-    ],
-    "dato": "La nave Psyche de la NASA llegará en agosto de 2029 al asteroide del mismo nombre. Su supuesto valor de miles de billones de dólares es, según la científica que dirige la misión, una cifra sin sentido.",
-    "epoca": "2029",
-    "explicacion": "Psyche despegó el 13 de octubre de 2023 en un Falcon Heavy y pasó junto a Marte el 15 de mayo de 2026, a 4,609 km, para tomar impulso. Va al asteroide (16) Psique, que podría ser parte del núcleo metálico de un planeta en formación. Estudiarlo es como ver por dentro el centro de la Tierra, que nunca podremos visitar.\n\nLa investigadora principal, Lindy Elkins-Tanton, llamó a esa valuación «sin sentido en todos los sentidos»: no hay tecnología para traerlo, y vender tanto metal hundiría su precio. Además, las mejores estimaciones de densidad dicen que no es metal puro: tiene más roca de lo que se creía.",
-    "fecha": "2026-12-02",
-    "fuente": {
-     "nombre": "NASA JPL: Psyche aces Mars flyby",
-     "url": "https://www.jpl.nasa.gov/news/nasas-psyche-mission-aces-mars-flyby-targets-metal-rich-asteroid/"
-    },
-    "imagen": {
-     "alt": "Cohete despegando con columnas de fuego y humo",
-     "credito": "Wikimedia Commons",
-     "pie": "Despegue de la misión Psyche en un Falcon Heavy, 13 de octubre de 2023.",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Psyche_Launch_(KSC-20231013-PH-KED10_0005).jpg?width=900"
-    },
-    "materia": "El cosmos",
-    "pilar": "futuro",
-    "repaso": {
-     "pregunta": "¿Cuándo llegará la nave Psyche a su asteroide?",
-     "respuesta": "En agosto de 2029."
-    },
-    "titulo": "El asteroide de metal que «vale» más que la economía mundial no vale nada",
-    "wiki": "Psyche (nave espacial)"
    }
   ],
   "Etiqueta y protocolo": [
    {
-    "materia": "Etiqueta y protocolo",
-    "pilar": "gusto",
-    "epoca": "1917",
-    "titulo": "El papel de regalo moderno nació porque se acabó el papel de seda",
-    "dato": "En la Navidad de 1917, una papelería de Kansas City se quedó sin papel de seda para envolver. Vendió unos forros de sobre franceses decorados. Así nació el papel de regalo comercial.",
-    "explicacion": "Los regalos se envolvían en papel de seda blanco, rojo o verde. En 1917, en la tienda de los hermanos Hall (la futura Hallmark), se agotó. Rollie Hall trajo de la bodega unos forros de sobre importados de Francia y los vendieron a 10 centavos la hoja. Se agotaron. En 1918 los ofrecieron a 3 por 25 centavos y volvieron a agotarse (Hallmark).\n\nLa costumbre de envolver es más antigua, pero un regalo envuelto en papel estampado es un invento comercial del siglo XX. El papel no es solo protección: anuncia que el objeto fue elegido para alguien, y alarga el momento de dar.",
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Crown_Center_5_Kansas_City_MO.jpg?width=900",
-     "alt": "Crown Center en Kansas City",
-     "pie": "Crown Center, en Kansas City, junto a la sede de Hallmark.",
-     "credito": "Wikimedia Commons"
-    },
-    "fuente": {
-     "nombre": "Hallmark: historia del papel de regalo",
-     "url": "https://corporate.hallmark.com/Product/Gift-Wrap-Overview"
-    },
-    "wiki": "Regalo",
     "claves": [
      {
       "nombre": "Kansas City (Misuri)",
@@ -1487,6 +1469,22 @@
       "wiki": "Tarjeta de felicitación"
      }
     ],
+    "dato": "En la Navidad de 1917, una papelería de Kansas City se quedó sin papel de seda para envolver. Vendió unos forros de sobre franceses decorados. Así nació el papel de regalo comercial.",
+    "epoca": "1917",
+    "explicacion": "Los regalos se envolvían en papel de seda blanco, rojo o verde. En 1917, en la tienda de los hermanos Hall (la futura Hallmark), se agotó. Rollie Hall trajo de la bodega unos forros de sobre importados de Francia y los vendieron a 10 centavos la hoja. Se agotaron. En 1918 los ofrecieron a 3 por 25 centavos y volvieron a agotarse (Hallmark).\n\nLa costumbre de envolver es más antigua, pero un regalo envuelto en papel estampado es un invento comercial del siglo XX. El papel no es solo protección: anuncia que el objeto fue elegido para alguien, y alarga el momento de dar.",
+    "fecha": "2026-12-13",
+    "fuente": {
+     "nombre": "Hallmark: historia del papel de regalo",
+     "url": "https://corporate.hallmark.com/Product/Gift-Wrap-Overview"
+    },
+    "imagen": {
+     "alt": "Crown Center en Kansas City",
+     "credito": "Wikimedia Commons",
+     "pie": "Crown Center, en Kansas City, junto a la sede de Hallmark.",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Crown_Center_5_Kansas_City_MO.jpg?width=900"
+    },
+    "materia": "Etiqueta y protocolo",
+    "pilar": "gusto",
     "profundizar": {
      "titulo": "KCUR: hace 100 años los regalos no siempre se veían bien",
      "url": "https://www.kcur.org/arts-life/2017-12-15/100-years-ago-holiday-presents-didnt-always-look-great-but-kansas-citys-hallmark-fixed-that"
@@ -1495,7 +1493,8 @@
      "pregunta": "¿Qué vendieron los hermanos Hall en 1917 cuando se les acabó el papel de seda?",
      "respuesta": "Forros de sobre decorados importados de Francia, a 10 centavos la hoja."
     },
-    "fecha": "2026-12-13"
+    "titulo": "El papel de regalo moderno nació porque se acabó el papel de seda",
+    "wiki": "Regalo"
    },
    {
     "claves": [
@@ -1758,6 +1757,41 @@
   ],
   "Gastronomía, vino y destilados": [
    {
+    "materia": "Gastronomía, vino y destilados",
+    "pilar": "gusto",
+    "epoca": "Siglo XVIII",
+    "titulo": "El kétchup empezó como una salsa de pescado fermentado",
+    "dato": "La palabra «kétchup» viene de *kê-tsiap*, una salsa de pescado fermentado del sureste de Asia y el sur de China. Durante más de un siglo, el kétchup inglés se hizo con hongos, nueces u ostiones, no con tomate.",
+    "explicacion": "Los comerciantes británicos conocieron la salsa en Asia y trataron de copiarla en casa. La primera receta inglesa es de Eliza Smith, en 1727, y llevaba anchoas. Se popularizó la de hongos. La primera receta de kétchup de tomate la publicó el científico estadounidense James Mease en 1812.\n\nHeinz empezó a fabricarlo en Pittsburgh en 1876 y lo volvió el condimento que conocemos: más dulce, más ácido y en botella. El lingüista Dan Jurafsky usa esta historia para mostrar cómo una palabra viaja y su contenido cambia por completo. Del [[garum|Salsa romana de pescado fermentado, pariente lejana de la salsa asiática.]] romano a la salsa de pescado vietnamita, las salsas fermentadas de pescado son de las más antiguas de la cocina.",
+    "fuente": {
+     "nombre": "National Geographic: cómo se inventó el kétchup",
+     "url": "https://www.nationalgeographic.com/culture/article/how-was-ketchup-invented"
+    },
+    "wiki": "Kétchup",
+    "claves": [
+     {
+      "nombre": "Heinz",
+      "quien": "La empresa de Pittsburgh que desde 1876 convirtió el kétchup de tomate en estándar.",
+      "wiki": "Heinz (compañía)"
+     },
+     {
+      "nombre": "Chino min nan",
+      "quien": "El idioma (hokkien) del que viene la palabra *kê-tsiap*.",
+      "wiki": "Chino min nan"
+     },
+     {
+      "nombre": "Salsa de pescado",
+      "quien": "La familia de salsas fermentadas de donde nació el kétchup.",
+      "wiki": "Salsa de pescado"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿De qué estaba hecho originalmente el «kétchup»?",
+     "respuesta": "De pescado fermentado (kê-tsiap); en Inglaterra se hizo con hongos, nueces u ostiones. El de tomate aparece en 1812."
+    },
+    "fecha": "2026-12-14"
+   },
+   {
     "claves": [
      {
       "nombre": "William Hogarth",
@@ -1862,47 +1896,6 @@
     },
     "titulo": "La ensalada César nació en Tijuana, no en Roma",
     "wiki": "Ensalada César"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Gastronomía de México",
-      "quien": "Inscrita por la UNESCO en 2010.",
-      "wiki": "Gastronomía de México"
-     },
-     {
-      "nombre": "Gastronomía de Francia",
-      "quien": "Su «comida gastronómica» también entró en 2010.",
-      "wiki": "Gastronomía de Francia"
-     },
-     {
-      "nombre": "Patrimonio cultural inmaterial de la Humanidad",
-      "quien": "La lista de la UNESCO para tradiciones vivas, no monumentos.",
-      "wiki": "Patrimonio Cultural Inmaterial de la Humanidad"
-     }
-    ],
-    "dato": "En diciembre de 2025, la UNESCO inscribió la cocina italiana como patrimonio cultural inmaterial. El gobierno italiano dijo ser el primero del mundo en lograrlo. La cocina tradicional mexicana entró en 2010.",
-    "epoca": "2025",
-    "explicacion": "La inscripción se decidió en la 20.ª sesión del Comité, en Nueva Delhi, con el nombre oficial «La cocina italiana, entre sostenibilidad y diversidad biocultural». La primera ministra Giorgia Meloni la presentó como el primer reconocimiento a una cocina nacional completa.\n\nEl matiz importa. En 2010 entraron «La cocina tradicional mexicana», presentada a través del paradigma de Michoacán, y «la comida gastronómica de los franceses». Lo de «primera» es la lectura de Italia: reconoce su cocina como un todo, no un plato ni una región. La UNESCO no premia lo más rico: protege prácticas vivas que una comunidad transmite.",
-    "fecha": "2026-12-02",
-    "fuente": {
-     "nombre": "UNESCO: decisión 20.COM 7.b.27",
-     "url": "https://ich.unesco.org/en/decisions/20.COM/7.b.27"
-    },
-    "imagen": {
-     "alt": "Plato de espaguetis con salsa de tomate",
-     "credito": "Wikimedia Commons",
-     "pie": "Espaguetis al pomodoro, un emblema de la cocina italiana.",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Spaghetti_al_Pomodoro.JPG?width=900"
-    },
-    "materia": "Gastronomía, vino y destilados",
-    "pilar": "gusto",
-    "repaso": {
-     "pregunta": "¿En qué año inscribió la UNESCO la cocina tradicional mexicana?",
-     "respuesta": "En 2010; la italiana entró en diciembre de 2025."
-    },
-    "titulo": "Italia celebró ser «la primera» cocina en la UNESCO; México ya estaba desde 2010",
-    "wiki": "Gastronomía de Italia"
    }
   ],
   "Historia y geopolítica": [
@@ -2193,6 +2186,36 @@
   ],
   "Inversión y finanzas personales": [
    {
+    "materia": "Inversión y finanzas personales",
+    "pilar": "patrimonio",
+    "epoca": "1997",
+    "titulo": "David Bowie vendió sus canciones futuras como un bono",
+    "dato": "En 1997, David Bowie recibió 55 millones de dólares a cambio de las regalías futuras de 25 de sus discos. Fue la primera vez que el catálogo de un músico se convirtió en un bono.",
+    "explicacion": "El banquero David Pullman armó la operación: los ingresos de 287 canciones grabadas antes de 1990 pagarían intereses de 7.9% durante 10 años. Prudential compró toda la emisión. Bowie recibió el dinero por adelantado y recuperó sus derechos cuando se pagó la deuda, en 2007, sin un solo incumplimiento.\n\nEs un ejemplo de [[titulización|Convertir ingresos futuros, como regalías o hipotecas, en valores que se venden hoy a inversionistas.]]. También tuvo su susto: con la piratería digital las ventas de discos cayeron, y en 2004 Moody's bajó la calificación al borde del bono basura. La idea sobrevivió: hoy los fondos que compran catálogos musicales son un negocio de miles de millones.",
+    "fuente": {
+     "nombre": "NPR: David Bowie también dejó su huella en Wall Street (2016)",
+     "url": "https://www.npr.org/sections/thetwo-way/2016/01/12/462815115/david-bowie-also-left-his-mark-on-wall-street"
+    },
+    "wiki": "Titulización",
+    "claves": [
+     {
+      "nombre": "David Bowie",
+      "quien": "El músico británico que vendió sus regalías futuras en 1997.",
+      "wiki": "David Bowie"
+     },
+     {
+      "nombre": "Bono (finanzas)",
+      "quien": "El instrumento de deuda en que se convirtieron sus canciones.",
+      "wiki": "Bono (finanzas)"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Qué fueron los «bonos Bowie» de 1997?",
+     "respuesta": "Bonos por 55 millones de dólares respaldados por las regalías futuras de 25 discos de Bowie, a 10 años y 7.9% de interés."
+    },
+    "fecha": "2026-12-14"
+   },
+   {
     "claves": [
      {
       "nombre": "Bolsa de Toronto",
@@ -2293,51 +2316,10 @@
     },
     "titulo": "Tu NIP tiene cuatro dígitos por la memoria de una esposa",
     "wiki": "Cajero automático"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Autoridad Europea de Valores y Mercados",
-      "quien": "La ESMA, el regulador de los mercados de valores de la Unión Europea.",
-      "wiki": "Autoridad Europea de Valores y Mercados"
-     },
-     {
-      "nombre": "Bolsa de valores",
-      "quien": "El mercado donde se compran y venden acciones y bonos.",
-      "wiki": "Bolsa de valores"
-     }
-    ],
-    "dato": "El 11 de octubre de 2027, la Unión Europea pasará a liquidar las compraventas de acciones y bonos en un día hábil (T+1) en lugar de dos. El 16 de octubre de 2026 la autoridad europea de valores anunció que el marco legal ya está completo.",
-    "epoca": "2027",
-    "explicacion": "Cuando compras una acción, la operación se pacta al instante, pero el intercambio real del dinero y el título, la [[liquidación|Momento en que el comprador recibe los valores y el vendedor el dinero; antes de eso, la operación está pactada pero no cumplida.]], tarda. «T+2» significa dos días después de la operación. Mientras tanto, ambas partes corren el riesgo de que la otra no cumpla.\n\nAcortar el plazo reduce ese riesgo y el dinero que los intermediarios deben tener inmovilizado como garantía. Pero exige que todo funcione más rápido: la autoridad europea fijó desde el 7 de diciembre de 2026 los primeros plazos para que los participantes confirmen sus operaciones. Estados Unidos ya hizo ese cambio antes.",
-    "fecha": "2026-11-28",
-    "fuente": {
-     "nombre": "ESMA: One year to go for T+1 settlement (16 de octubre de 2026)",
-     "url": "https://esma.europa.eu/press-news/esma-news/one-year-go-t1-settlement-regulatory-framework-complete-now-lets-make-it"
-    },
-    "materia": "Inversión y finanzas personales",
-    "pilar": "patrimonio",
-    "repaso": {
-     "pregunta": "¿Qué significa que Europa pase a T+1 el 11 de octubre de 2027?",
-     "respuesta": "Que las compraventas de valores se liquidarán (dinero y títulos cambiarán de manos) un día hábil después de la operación, no dos."
-    },
-    "titulo": "Desde octubre de 2027, una acción en Europa se pagará en un día",
-    "wiki": "Autoridad Europea de Valores y Mercados"
    }
   ],
   "Liderazgo e influencia": [
    {
-    "materia": "Liderazgo e influencia",
-    "pilar": "caracter",
-    "epoca": "2026",
-    "titulo": "Solo 20% de los empleados del mundo está comprometido, y los jefes cayeron más",
-    "dato": "El informe de Gallup de abril de 2026 encontró que el compromiso laboral bajó a 20% en 2025. El de los gerentes se desplomó de 27% a 22%.",
-    "explicacion": "Gallup encuesta cada año a trabajadores de más de 100 países. En 2025, el compromiso global bajó por segundo año seguido, algo que nunca había registrado. Ninguna región mejoró. Y los gerentes ya no están más comprometidos que la gente sin personal a cargo (Gallup, 2026).\n\nImporta porque el jefe es la palanca. Un estudio de Gallup de 2015 encontró que los gerentes explican al menos 70% de la variación del compromiso entre unidades de negocio. Si el jefe se apaga, se apaga el equipo. Gallup calcula el costo del bajo compromiso en unos 10 billones de dólares de productividad perdida, cerca de 9% del PIB mundial.",
-    "fuente": {
-     "nombre": "Gallup: State of the Global Workplace 2026 (comunicado)",
-     "url": "https://www.gallup.com/file/workplace/712607/SOGW_Global-Press-Release-2026-04.pdf"
-    },
-    "wiki": "Gallup (empresa)",
     "claves": [
      {
       "nombre": "Compromiso organizacional",
@@ -2350,6 +2332,16 @@
       "wiki": "Gerente"
      }
     ],
+    "dato": "El informe de Gallup de abril de 2026 encontró que el compromiso laboral bajó a 20% en 2025. El de los gerentes se desplomó de 27% a 22%.",
+    "epoca": "2026",
+    "explicacion": "Gallup encuesta cada año a trabajadores de más de 100 países. En 2025, el compromiso global bajó por segundo año seguido, algo que nunca había registrado. Ninguna región mejoró. Y los gerentes ya no están más comprometidos que la gente sin personal a cargo (Gallup, 2026).\n\nImporta porque el jefe es la palanca. Un estudio de Gallup de 2015 encontró que los gerentes explican al menos 70% de la variación del compromiso entre unidades de negocio. Si el jefe se apaga, se apaga el equipo. Gallup calcula el costo del bajo compromiso en unos 10 billones de dólares de productividad perdida, cerca de 9% del PIB mundial.",
+    "fecha": "2026-12-13",
+    "fuente": {
+     "nombre": "Gallup: State of the Global Workplace 2026 (comunicado)",
+     "url": "https://www.gallup.com/file/workplace/712607/SOGW_Global-Press-Release-2026-04.pdf"
+    },
+    "materia": "Liderazgo e influencia",
+    "pilar": "caracter",
     "profundizar": {
      "titulo": "Gallup: los gerentes explican el 70% de la variación del compromiso (2015)",
      "url": "https://news.gallup.com/businessjournal/182792/managers-account-variance-employee-engagement.aspx"
@@ -2358,7 +2350,8 @@
      "pregunta": "¿Qué grupo cayó más en el compromiso laboral de 2025, según Gallup?",
      "respuesta": "Los gerentes: de 27% a 22%. El promedio global bajó a 20%."
     },
-    "fecha": "2026-12-13"
+    "titulo": "Solo 20% de los empleados del mundo está comprometido, y los jefes cayeron más",
+    "wiki": "Gallup (empresa)"
    },
    {
     "claves": [
@@ -2615,6 +2608,47 @@
   ],
   "Mente y decisiones": [
    {
+    "materia": "Mente y decisiones",
+    "pilar": "mente",
+    "epoca": "1881",
+    "titulo": "Casi un tercio de los números reales empieza con 1",
+    "dato": "En muchas listas de cifras reales, como poblaciones, facturas o áreas de ríos, cerca de 30% de los números empieza con 1 y menos de 5% con 9. Los auditores lo usan para detectar cifras inventadas.",
+    "explicacion": "En 1881 el astrónomo Simon Newcomb notó que las primeras páginas de las tablas de logaritmos estaban más gastadas que las últimas. En 1938 el físico Frank Benford lo comprobó con unos 20,000 datos de fuentes muy distintas. La proporción exacta es 30.1% para el 1 y 4.6% para el 9: es la [[ley de Benford|Distribución de los primeros dígitos en muchos conjuntos de datos reales: el 1 aparece mucho más que el 9.]].\n\nPasa con datos que crecen de forma multiplicativa y abarcan varios órdenes de magnitud: para pasar de 1,000 a 2,000 hay que duplicar, pero de 9,000 a 10,000 basta 11%. Quien inventa números suele repartir los dígitos de forma pareja, y ese patrón «demasiado limpio» lo delata en una auditoría forense o fiscal.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Benford_frequency_of_digits_1_and_9.svg?width=900",
+     "alt": "Gráfica de la ley de Benford",
+     "pie": "Frecuencia del primer dígito según la ley de Benford: el 1 domina, el 9 casi no aparece.",
+     "credito": "Wikimedia Commons"
+    },
+    "fuente": {
+     "nombre": "Leemis et al., The American Statistician (2000): la ley de Benford",
+     "url": "https://www.math.wm.edu/~leemis/2000amstat.pdf"
+    },
+    "wiki": "Ley de Benford",
+    "claves": [
+     {
+      "nombre": "Simon Newcomb",
+      "quien": "Astrónomo que en 1881 notó las páginas gastadas de las tablas de logaritmos.",
+      "wiki": "Simon Newcomb"
+     },
+     {
+      "nombre": "Frank Benford",
+      "quien": "Físico que en 1938 comprobó la ley con unos 20,000 datos y le dio nombre.",
+      "wiki": "Frank Benford"
+     },
+     {
+      "nombre": "Logaritmo",
+      "quien": "La herramienta matemática que explica por qué el 1 aparece tanto.",
+      "wiki": "Logaritmo"
+     }
+    ],
+    "repaso": {
+     "pregunta": "Según la ley de Benford, ¿qué proporción de números reales empieza con 1?",
+     "respuesta": "Cerca de 30% (30.1%), contra 4.6% que empieza con 9."
+    },
+    "fecha": "2026-12-14"
+   },
+   {
     "claves": [
      {
       "nombre": "Memoria implícita",
@@ -2703,63 +2737,10 @@
     },
     "titulo": "El chimpancé con dardos no ganó: los «zorros» sí predicen mejor",
     "wiki": "Superforecasting: El arte y ciencia de la predicción"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Psicología de la Gestalt",
-      "quien": "La escuela alemana en la que se formó Zeigárnik.",
-      "wiki": "Psicología de la Gestalt"
-     },
-     {
-      "nombre": "Rumiación",
-      "quien": "Pensar una y otra vez en lo pendiente o lo que salió mal.",
-      "wiki": "Rumiación (psicología)"
-     }
-    ],
-    "dato": "Se repite que recordamos mejor las tareas inconclusas que las terminadas: el «efecto Zeigarnik». Un metaanálisis de 2025 no encontró esa ventaja de memoria. Lo que sí se sostiene es otra cosa: la tendencia a retomar lo interrumpido.",
-    "epoca": "1927",
-    "explicacion": "En 1927, la psicóloga [[Bliuma Zeigárnik|Psicóloga soviética (1900–1988) que trabajó con Kurt Lewin en Berlín.]] publicó experimentos donde las personas recordaban mejor las tareas cortadas a medias. La idea se volvió popular en libros de productividad y en las series que terminan en suspenso.\n\nEn 2025, Ghibellini y Meier, de la Universidad de Berna, revisaron décadas de estudios: no hay ventaja general de memoria para lo inconcluso. Sí hay una tendencia sólida a volver a lo interrumpido, el llamado efecto Ovsiankina. No es que lo recuerdes mejor: es que te jala a terminarlo.",
-    "fecha": "2026-12-02",
-    "fuente": {
-     "nombre": "Ghibellini y Meier (2025), Humanities and Social Sciences Communications",
-     "url": "https://ideas.repec.org/a/pal/palcom/v12y2025i1d10.1057_s41599-025-05000-w.html"
-    },
-    "imagen": {
-     "alt": "Retrato en blanco y negro de una mujer joven",
-     "credito": "Wikimedia Commons",
-     "pie": "Bliuma Zeigárnik en 1921.",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bluma_Zeigarnik,_April_3,_1921.jpg?width=900"
-    },
-    "materia": "Mente y decisiones",
-    "pilar": "mente",
-    "repaso": {
-     "pregunta": "¿Qué encontró el metaanálisis de 2025 sobre el efecto Zeigarnik?",
-     "respuesta": "No hay ventaja general de memoria para lo inconcluso; sí una tendencia a retomarlo (efecto Ovsiankina)."
-    },
-    "titulo": "El famoso efecto Zeigarnik no pasó la prueba de 2025",
-    "wiki": "Bliuma Zeigárnik"
    }
   ],
   "Música": [
    {
-    "materia": "Música",
-    "pilar": "cultura",
-    "epoca": "1818",
-    "titulo": "«Noche de paz» se estrenó con una guitarra, y los ratones son leyenda",
-    "dato": "El villancico más cantado del mundo se estrenó el 24 de diciembre de 1818 en un pueblo austriaco, con guitarra. La historia de los ratones que rompieron el órgano no tiene fuente seria.",
-    "explicacion": "El sacerdote Joseph Mohr escribió la letra en 1816, en Mariapfarr. Dos años después, en Oberndorf, le pidió al maestro de escuela [[Franz Xaver Gruber|Maestro y organista austriaco (1787–1863), autor de la música de Noche de paz.]] una melodía para dos voces y guitarra. La cantaron en la misa de Nochebuena de la iglesia de San Nicolás (UNESCO Austria).\n\n¿Por qué guitarra? Se dice que el órgano no servía: unos culpan a los ratones; otras fuentes, a la humedad del río. Ninguna prueba lo confirma. Hoy está traducido a unos 300 idiomas y desde 2011 es patrimonio cultural inmaterial de Austria.",
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stille-Nacht-Kapelle-Oberndorf_bei_Salzburg.JPG?width=900",
-     "alt": "Capilla de Noche de paz en Oberndorf",
-     "pie": "La capilla de Noche de paz, levantada donde estaba la iglesia de San Nicolás de Oberndorf.",
-     "credito": "Wikimedia Commons"
-    },
-    "fuente": {
-     "nombre": "Comisión Austriaca de la UNESCO: Noche de paz",
-     "url": "https://www.unesco.at/en/culture/intangible-cultural-heritage/national-inventory/news-1/article/silent-night-the-christmas-carol"
-    },
-    "wiki": "Noche de paz",
     "claves": [
      {
       "nombre": "Joseph Mohr",
@@ -2772,11 +2753,28 @@
       "wiki": "Oberndorf bei Salzburg"
      }
     ],
+    "dato": "El villancico más cantado del mundo se estrenó el 24 de diciembre de 1818 en un pueblo austriaco, con guitarra. La historia de los ratones que rompieron el órgano no tiene fuente seria.",
+    "epoca": "1818",
+    "explicacion": "El sacerdote Joseph Mohr escribió la letra en 1816, en Mariapfarr. Dos años después, en Oberndorf, le pidió al maestro de escuela [[Franz Xaver Gruber|Maestro y organista austriaco (1787–1863), autor de la música de Noche de paz.]] una melodía para dos voces y guitarra. La cantaron en la misa de Nochebuena de la iglesia de San Nicolás (UNESCO Austria).\n\n¿Por qué guitarra? Se dice que el órgano no servía: unos culpan a los ratones; otras fuentes, a la humedad del río. Ninguna prueba lo confirma. Hoy está traducido a unos 300 idiomas y desde 2011 es patrimonio cultural inmaterial de Austria.",
+    "fecha": "2026-12-13",
+    "fuente": {
+     "nombre": "Comisión Austriaca de la UNESCO: Noche de paz",
+     "url": "https://www.unesco.at/en/culture/intangible-cultural-heritage/national-inventory/news-1/article/silent-night-the-christmas-carol"
+    },
+    "imagen": {
+     "alt": "Capilla de Noche de paz en Oberndorf",
+     "credito": "Wikimedia Commons",
+     "pie": "La capilla de Noche de paz, levantada donde estaba la iglesia de San Nicolás de Oberndorf.",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stille-Nacht-Kapelle-Oberndorf_bei_Salzburg.JPG?width=900"
+    },
+    "materia": "Música",
+    "pilar": "cultura",
     "repaso": {
      "pregunta": "¿Con qué instrumento se estrenó «Noche de paz» en 1818?",
      "respuesta": "Con guitarra, en la misa de Nochebuena de Oberndorf (Austria)."
     },
-    "fecha": "2026-12-13"
+    "titulo": "«Noche de paz» se estrenó con una guitarra, y los ratones son leyenda",
+    "wiki": "Noche de paz"
    },
    {
     "claves": [
@@ -3155,23 +3153,6 @@
   ],
   "Productos digitales escalables": [
    {
-    "materia": "Productos digitales escalables",
-    "pilar": "patrimonio",
-    "epoca": "2000",
-    "titulo": "Stephen King vendió 400,000 ebooks en un día y luego probó el pago voluntario",
-    "dato": "En marzo de 2000, un cuento digital de Stephen King a 2.50 dólares tuvo más de 400,000 descargas en 24 horas. Meses después, King probó vender una novela por entregas con pago voluntario. No llegó al final.",
-    "explicacion": "*Riding the Bullet* salió el 14 de marzo de 2000, solo en formato electrónico. Los servidores no aguantaron la demanda (CNN). Animado, King lanzó *The Plant*: cada entrega costaba 1 dólar, por sistema de honor, y prometió seguir solo si pagaba al menos 75% de los lectores.\n\nLa primera entrega la pagó cerca de 76%. La cuarta, 46%. Tras seis entregas, King la dejó en pausa. Ganó unos 463,000 dólares netos, pero aprendió algo que hoy sigue vigente: el entusiasmo inicial no se sostiene solo. Sin un empujón para pagar, la mayoría deja de hacerlo.",
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stephen_King_-_2011_(cropped).jpg?width=900",
-     "alt": "Stephen King",
-     "pie": "Stephen King en 2011.",
-     "credito": "Wikimedia Commons"
-    },
-    "fuente": {
-     "nombre": "CNN Money: King lanza un libro solo electrónico (2000)",
-     "url": "https://money.cnn.com/2000/03/08/bizbuzz/king_ebook/index.htm"
-    },
-    "wiki": "Montando la bala",
     "claves": [
      {
       "nombre": "Stephen King",
@@ -3184,6 +3165,22 @@
       "wiki": "Libro electrónico"
      }
     ],
+    "dato": "En marzo de 2000, un cuento digital de Stephen King a 2.50 dólares tuvo más de 400,000 descargas en 24 horas. Meses después, King probó vender una novela por entregas con pago voluntario. No llegó al final.",
+    "epoca": "2000",
+    "explicacion": "*Riding the Bullet* salió el 14 de marzo de 2000, solo en formato electrónico. Los servidores no aguantaron la demanda (CNN). Animado, King lanzó *The Plant*: cada entrega costaba 1 dólar, por sistema de honor, y prometió seguir solo si pagaba al menos 75% de los lectores.\n\nLa primera entrega la pagó cerca de 76%. La cuarta, 46%. Tras seis entregas, King la dejó en pausa. Ganó unos 463,000 dólares netos, pero aprendió algo que hoy sigue vigente: el entusiasmo inicial no se sostiene solo. Sin un empujón para pagar, la mayoría deja de hacerlo.",
+    "fecha": "2026-12-13",
+    "fuente": {
+     "nombre": "CNN Money: King lanza un libro solo electrónico (2000)",
+     "url": "https://money.cnn.com/2000/03/08/bizbuzz/king_ebook/index.htm"
+    },
+    "imagen": {
+     "alt": "Stephen King",
+     "credito": "Wikimedia Commons",
+     "pie": "Stephen King en 2011.",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stephen_King_-_2011_(cropped).jpg?width=900"
+    },
+    "materia": "Productos digitales escalables",
+    "pilar": "patrimonio",
     "profundizar": {
      "titulo": "Computerworld: The Plant se marchita para Stephen King",
      "url": "https://www.computerworld.com/article/1572647/the-plant-withers-for-stephen-king.html"
@@ -3192,7 +3189,8 @@
      "pregunta": "¿Qué umbral puso Stephen King para seguir publicando *The Plant*?",
      "respuesta": "Que al menos 75% de los lectores pagara el dólar por entrega; en la cuarta entrega solo pagó 46%."
     },
-    "fecha": "2026-12-13"
+    "titulo": "Stephen King vendió 400,000 ebooks en un día y luego probó el pago voluntario",
+    "wiki": "Montando la bala"
    },
    {
     "claves": [
@@ -3545,23 +3543,6 @@
   ],
   "Retórica y oratoria": [
    {
-    "materia": "Retórica y oratoria",
-    "pilar": "mente",
-    "epoca": "1912",
-    "titulo": "Roosevelt dio su discurso con una bala en el pecho",
-    "dato": "En 1912, a Theodore Roosevelt le dispararon antes de un mitin en Milwaukee. El discurso doblado en su bolsillo frenó la bala, y él subió a pronunciarlo.",
-    "explicacion": "El 14 de octubre de 1912, John Schrank le disparó a [[Theodore Roosevelt|Presidente de EE. UU. de 1901 a 1909; en 1912 buscaba volver como candidato del Partido Progresista.]] frente a su hotel. La bala atravesó un discurso de 50 páginas doblado en dos y un estuche de acero para anteojos. Quedó alojada junto a su pulmón derecho por el resto de su vida (History.com, Smithsonian).\n\nRoosevelt tosió, vio que no escupía sangre y decidió hablar. «Hace falta más que eso para matar a un alce macho», dijo, por el apodo de su partido. Habló más de una hora; las fuentes no coinciden en la duración exacta. El discurso que lo salvó también fue su mejor argumento.",
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/TR_Assassination_Bullet_Damage.jpg?width=900",
-     "alt": "El discurso perforado por la bala",
-     "pie": "El discurso y el estuche de anteojos que frenaron la bala en Milwaukee.",
-     "credito": "Wikimedia Commons"
-    },
-    "fuente": {
-     "nombre": "Smithsonian: un discurso en el bolsillo frenó la bala",
-     "url": "https://www.smithsonianmag.com/history/theodore-roosevelt-survived-an-assassination-attempt-because-a-speech-tucked-inside-his-pocket-slowed-the-bullet-he-insisted-on-delivering-his-remarks-anyway-180988911/"
-    },
-    "wiki": "Intento de asesinato de Theodore Roosevelt",
     "claves": [
      {
       "nombre": "John Schrank",
@@ -3574,6 +3555,22 @@
       "wiki": "Partido Progresista (Estados Unidos, 1912)"
      }
     ],
+    "dato": "En 1912, a Theodore Roosevelt le dispararon antes de un mitin en Milwaukee. El discurso doblado en su bolsillo frenó la bala, y él subió a pronunciarlo.",
+    "epoca": "1912",
+    "explicacion": "El 14 de octubre de 1912, John Schrank le disparó a [[Theodore Roosevelt|Presidente de EE. UU. de 1901 a 1909; en 1912 buscaba volver como candidato del Partido Progresista.]] frente a su hotel. La bala atravesó un discurso de 50 páginas doblado en dos y un estuche de acero para anteojos. Quedó alojada junto a su pulmón derecho por el resto de su vida (History.com, Smithsonian).\n\nRoosevelt tosió, vio que no escupía sangre y decidió hablar. «Hace falta más que eso para matar a un alce macho», dijo, por el apodo de su partido. Habló más de una hora; las fuentes no coinciden en la duración exacta. El discurso que lo salvó también fue su mejor argumento.",
+    "fecha": "2026-12-13",
+    "fuente": {
+     "nombre": "Smithsonian: un discurso en el bolsillo frenó la bala",
+     "url": "https://www.smithsonianmag.com/history/theodore-roosevelt-survived-an-assassination-attempt-because-a-speech-tucked-inside-his-pocket-slowed-the-bullet-he-insisted-on-delivering-his-remarks-anyway-180988911/"
+    },
+    "imagen": {
+     "alt": "El discurso perforado por la bala",
+     "credito": "Wikimedia Commons",
+     "pie": "El discurso y el estuche de anteojos que frenaron la bala en Milwaukee.",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/TR_Assassination_Bullet_Damage.jpg?width=900"
+    },
+    "materia": "Retórica y oratoria",
+    "pilar": "mente",
     "profundizar": {
      "titulo": "History.com: le dispararon en el pecho y siguió hablando",
      "url": "https://www.history.com/news/shot-in-the-chest-100-years-ago-teddy-roosevelt-kept-on-talking"
@@ -3582,7 +3579,8 @@
      "pregunta": "¿Qué frenó la bala que le dispararon a Theodore Roosevelt en 1912?",
      "respuesta": "Su discurso de 50 páginas doblado y un estuche de acero para anteojos."
     },
-    "fecha": "2026-12-13"
+    "titulo": "Roosevelt dio su discurso con una bala en el pecho",
+    "wiki": "Intento de asesinato de Theodore Roosevelt"
    },
    {
     "claves": [
@@ -3693,6 +3691,40 @@
   ],
   "Salud y longevidad": [
    {
+    "materia": "Salud y longevidad",
+    "pilar": "cuerpo",
+    "epoca": "2025",
+    "titulo": "Dos inyecciones al año dieron 100% de protección contra el VIH en un ensayo",
+    "dato": "En el ensayo PURPOSE 1, ninguna de las 2,134 mujeres que recibieron lenacapavir cada seis meses se infectó de VIH. La FDA lo aprobó en junio de 2025 y la OMS lo recomendó un mes después.",
+    "explicacion": "El lenacapavir, de Gilead, se vende en Estados Unidos como Yeztugo y se aprobó el 18 de junio de 2025 como la primera [[profilaxis preexposición|Medicamento que toma una persona sin VIH para evitar infectarse.]] que basta aplicar dos veces al año. En un segundo ensayo, PURPOSE 2, hubo 2 infecciones entre 2,179 participantes: 99.9% no se infectó. La OMS lo recomendó el 14 de julio de 2025.\n\nLa clave es la adherencia: una pastilla diaria se olvida; una inyección semestral, casi no. En septiembre de 2025 la Fundación Gates y otros socios anunciaron versiones genéricas a unos 40 dólares por persona al año para países de ingresos bajos, con suministro a gran escala desde 2027. No es una vacuna ni una cura: es prevención que hay que renovar.",
+    "fuente": {
+     "nombre": "OMS: recomienda el lenacapavir inyectable para prevenir el VIH (14 jul 2025)",
+     "url": "https://who.int/news/item/14-07-2025-who-recommends-injectable-lenacapavir-for-hiv-prevention"
+    },
+    "wiki": "Profilaxis preexposición para el VIH",
+    "claves": [
+     {
+      "nombre": "Truvada",
+      "quien": "La pastilla diaria con la que empezó la profilaxis contra el VIH en 2012.",
+      "wiki": "Truvada"
+     },
+     {
+      "nombre": "Organización Mundial de la Salud",
+      "quien": "Recomendó el lenacapavir en julio de 2025.",
+      "wiki": "Organización Mundial de la Salud"
+     }
+    ],
+    "profundizar": {
+     "titulo": "Gilead: Yeztugo, la primera prevención aprobada cada seis meses",
+     "url": "https://www.gilead.com/news/news-details/2025/yeztugo-lenacapavir-is-now-the-first-and-only-fda-approved-hiv-prevention-option-offering-6-months-of-protection"
+    },
+    "repaso": {
+     "pregunta": "¿Qué resultado tuvo el lenacapavir en el ensayo PURPOSE 1?",
+     "respuesta": "Cero infecciones de VIH entre 2,134 mujeres que lo recibieron cada seis meses."
+    },
+    "fecha": "2026-12-14"
+   },
+   {
     "claves": [
      {
       "nombre": "Osteoporosis",
@@ -3792,45 +3824,6 @@
     },
     "titulo": "El fármaco para bajar de peso ya viene en pastilla",
     "wiki": "Semaglutida"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Premio Ig Nobel",
-      "quien": "Premio a investigaciones que primero hacen reír y luego hacen pensar.",
-      "wiki": "Premio Ig Nobel"
-     },
-     {
-      "nombre": "Supercentenario",
-      "quien": "Persona de 110 años o más; la categoría más afectada por errores de registro.",
-      "wiki": "Supercentenario"
-     },
-     {
-      "nombre": "Okinawa",
-      "quien": "Isla japonesa célebre por su longevidad; hoy con problemas de sobrepeso.",
-      "wiki": "Okinawa"
-     }
-    ],
-    "dato": "El demógrafo Saul Justin Newman encontró que los récords de vida extrema se concentran donde faltan actas de nacimiento y hay pobreza. Su trabajo ganó el Ig Nobel de Demografía en 2024.",
-    "epoca": "2024",
-    "explicacion": "Las [[zonas azules|Regiones famosas por tener muchos centenarios, como Okinawa, Cerdeña o Icaria.]] se volvieron un éxito editorial. Newman revisó los datos y vio otra cosa: en esos lugares abundan registros mal llevados y fraudes de pensión. En Japón, en 2010, se descubrió que 234,354 centenarios registrados como vivos no podían ser localizados. Okinawa, además, tiene hoy el índice de masa corporal más alto de Japón.\n\nEso no quiere decir que dieta y ejercicio no importen: la evidencia sobre ellos viene de otros estudios. Quiere decir que una edad récord sin papeles es una afirmación, no un dato. Su artículo sobre supercentenarios es un preprint, aún sin revisión por pares.",
-    "fecha": "2026-12-06",
-    "fuente": {
-     "nombre": "UCL: Debunking blue zones wins Ig Nobel (sep 2024)",
-     "url": "https://www.ucl.ac.uk/ioe/news/2024/sep/ucl-demographers-work-debunking-blue-zone-regions-exceptional-lifespans-wins-ig-nobel-prize"
-    },
-    "materia": "Salud y longevidad",
-    "pilar": "cuerpo",
-    "profundizar": {
-     "titulo": "CBS News: más de 230,000 centenarios desaparecidos en Japón (2010)",
-     "url": "https://www.cbsnews.com/news/more-than-230000-centenarians-missing-in-japan"
-    },
-    "repaso": {
-     "pregunta": "¿Qué encontró Saul Newman sobre los récords de longevidad?",
-     "respuesta": "Que se concentran donde faltan actas de nacimiento y hay pobreza: muchos son errores o fraudes de registro."
-    },
-    "titulo": "Muchos centenarios de las «zonas azules» quizá no tenían acta de nacimiento",
-    "wiki": "Zona azul (longevidad)"
    }
   ]
  }

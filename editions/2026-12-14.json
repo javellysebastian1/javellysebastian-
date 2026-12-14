@@ -1,0 +1,910 @@
+{
+ "schemaVersion": 6,
+ "id": "auxo-2026-12-14",
+ "numero": 53,
+ "fecha": "2026-12-14",
+ "disponibleDesde": "2026-12-14T08:00:00-06:00",
+ "titulo": "Síntesis: cómo mirar una película como un director",
+ "temporada": {
+  "id": "t08",
+  "numero": 8,
+  "titulo": "Cine: los directores que cambiaron la mirada",
+  "episodio": 6,
+  "totalEpisodios": 6
+ },
+ "portada": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Walter_Murch_2008_(cropped).jpg?width=900",
+  "alt": "Retrato de Walter Murch",
+  "pie": "Walter Murch, el editor de Apocalypse Now y El paciente inglés, que convirtió el corte en una teoría.",
+  "credito": "Wikimedia Commons"
+ },
+ "calentamiento": [
+  {
+   "pregunta": "¿Cómo se quedó Hitchcock con gran parte de las ganancias de *Psicosis*?",
+   "respuesta": "Renunció a su sueldo de director a cambio del 60% de la película, y la produjo con su propia compañía.",
+   "origen": "Edición #52"
+  },
+  {
+   "pregunta": "¿Qué frenó la bala que le dispararon a Theodore Roosevelt en 1912?",
+   "respuesta": "Su discurso de 50 páginas doblado y un estuche de acero para anteojos.",
+   "origen": "Edición #52"
+  },
+  {
+   "pregunta": "En el metaanálisis de 2017, ¿quiénes tenían menos artrosis de rodilla o cadera?",
+   "respuesta": "Los corredores recreativos (3.5%), frente a los sedentarios (10.2%) y los de élite (13.3%).",
+   "origen": "Edición #52"
+  }
+ ],
+ "libro": null,
+ "proximo": "1692: Salem, cuando un sueño bastaba como prueba",
+ "noticias": [
+  {
+   "id": "n1",
+   "ambito": "jalisco",
+   "ambitoTexto": "Guadalajara",
+   "fecha": "2026-12-14",
+   "historiaEnCurso": {
+    "id": "agua-gdl",
+    "titulo": "Crisis del agua en Guadalajara",
+    "capitulo": 29,
+    "dondeIbamos": "El sábado y el domingo siguieron los tandeos en 627 colonias, y el 15 de diciembre se acercaba sin un calendario oficial de reducción por zonas."
+   },
+   "titular": "Lemus: los tandeos bajan desde mañana, pero el servicio completo llegaría entre el 15 de enero y el 15 de febrero",
+   "quePaso": "El gobernador Pablo Lemus dijo que la reducción de tandeos empieza «mañana, 15 de diciembre» y será paulatina. Prometió dar a conocer el calendario «el lunes o el martes». El servicio completo, dijo, llegaría entre el 15 de enero y el 15 de febrero de 2027 (El Informador, 14 de diciembre).\n\nAñadió que desde el viernes 11 operan todos los sistemas de bombeo de la presa Las Pintas. También anunció que el próximo año propondrá una bolsa constitucional para agua de 2% a 3% del presupuesto estatal, unos 4,000 millones de pesos al año, con horizonte a 2046.",
+   "aMiQue": "Hecho: la fecha prometida llega, pero el calendario por zonas todavía no se publica, y el servicio completo se aleja hasta enero o febrero.\n\nInterpretación: si tienes oficina, bodega o personal en alguna de las 627 colonias, planea enero con tandeos. Una bolsa fija para agua en la Constitución sería una buena señal para quien invierte en Jalisco a largo plazo, pero todavía es solo una propuesta.",
+   "contexto": "Según Lemus, el cierre del sistema antiguo Chapala–Guadalajara redujo cerca de 30% el agua de la ciudad. Sobre la calidad, afirmó: «Hemos mejorado 80% la calidad del agua. De los reportes que teníamos, solo queda 5%». Es su dato; no hay una medición independiente publicada.\n\nLas licitaciones federales de los acueductos Chapala–Guadalajara y El Zapotillo se esperan ahora para febrero o marzo, y las obras empezarían entre septiembre y octubre de 2027. En noviembre se hablaba de licitar ese mismo mes: el plan se corrió varios meses.",
+   "queVigilar": "Que el calendario por zonas se publique hoy o mañana, con días y colonias. Y qué pasa con el descuento de 80% y la condonación, que vencían el 15 de diciembre.",
+   "fuentes": [
+    {
+     "nombre": "El Informador: Lemus impulsa bolsa anual para agua (14 dic)",
+     "url": "https://informador.mx/jalisco/jalisco-lemus-impulsa-bolsa-anual-para-agua-20261214-0020.html"
+    },
+    {
+     "nombre": "El Informador: colonias con cortes el 12 y 13 de diciembre",
+     "url": "https://www.informador.mx/jalisco/siapa-lista-de-colonias-con-cortes-de-agua-este-sabado-12-y-domingo-13-de-diciembre-en-el-amg-por-los-tandeos-20261212-0042.html"
+    }
+   ]
+  },
+  {
+   "id": "n2",
+   "ambito": "mexico",
+   "ambitoTexto": "México",
+   "fecha": "2026-12-13",
+   "historiaEnCurso": {
+    "id": "aranceles-mx-eeuu",
+    "titulo": "Acuerdo arancelario México–EE. UU.",
+    "capitulo": 4,
+    "dondeIbamos": "La Casa Blanca había dicho que no preveía anunciar un acuerdo comercial con México durante la cumbre del G20 en Miami."
+   },
+   "titular": "Sheinbaum llega al G20 de Miami sin acuerdo arancelario y sin reunión confirmada con Trump",
+   "quePaso": "La cumbre del G20 se celebra hoy y mañana en el Trump National Doral, en Miami. Claudia Sheinbaum llegó el domingo con el secretario de Economía, Marcelo Ebrard, y parte de su gabinete. Al preguntarle si tenía confirmada una reunión bilateral con Trump, respondió: «Todavía no» (EFE).\n\nSobre los aranceles dijo que «todavía no llegamos a un acuerdo», pero que las pláticas no están detenidas. «No puede ser un acuerdo en el que alguien salga perjudicado a costa de otro país», había dicho antes.",
+   "aMiQue": "Hecho: siguen los aranceles de 25% a los autos mexicanos y de 50% al acero y al aluminio. Más de 80% de lo que México exporta va a Estados Unidos.\n\nInterpretación: mientras no haya acuerdo, el peso puede moverse con cada declaración. Si importas envases, latas o insumos con acero o aluminio, o vendes en dólares, conviene revisar precios y coberturas antes de cerrar presupuestos de 2027.",
+   "contexto": "México busca que el arancel a sus autos baje a 15%, como el que tienen Japón, Corea del Sur y la Unión Europea. Cualquier acuerdo sería provisional mientras sigue la revisión del T-MEC: en julio Trump se negó a respaldar su renovación. Su gobierno insiste en que el acuerdo debe reducir el déficit de Estados Unidos con México.\n\nEn la agenda de Trump para la cumbre figuran la firma de un acuerdo con Vietnam y una reunión con el presidente turco Erdogan.",
+   "queVigilar": "Si hay un encuentro breve entre Sheinbaum y Trump hoy o mañana, lo que diga Ebrard al cierre y cómo reacciona el peso.",
+   "fuentes": [
+    {
+     "nombre": "EFE vía Unitel: Sheinbaum llega a Miami sin reunión confirmada con Trump",
+     "url": "https://unitel.bo/noticias/agencias/sheinbaum-llega-a-miami-para-el-g20-pero-no-tiene-confirmada-una-reunion-con-trump-GK25497001"
+    },
+    {
+     "nombre": "EFE vía Infobae: Sheinbaum viaja a Miami en busca de un acuerdo",
+     "url": "https://www.infobae.com/america/agencias/2026/12/13/sheinbaum-viaja-a-miami-en-busca-de-un-acuerdo-con-trump-que-alivie-tensiones-arancelarias/"
+    }
+   ]
+  },
+  {
+   "id": "n3",
+   "ambito": "mundo",
+   "ambitoTexto": "Mundo",
+   "fecha": "2026-12-14",
+   "historiaEnCurso": {
+    "id": "golfo-petroleo",
+    "titulo": "Tensión en el Golfo y precio del petróleo",
+    "capitulo": 45,
+    "dondeIbamos": "El petróleo había caído más de 7% en la semana, tras el voto de la Cámara de EE. UU. para frenar la guerra con Irán y el relevo de Netanyahu."
+   },
+   "titular": "El petróleo rebota: los hutíes dicen haber atacado instalaciones saudíes y Irán reporta buques tanque minados en Ormuz",
+   "quePaso": "Esta mañana, en Asia, el Brent subió 0.8%, a 85.5 dólares, y el WTI 0.7%, a 77.7 dólares. La semana pasada ambos habían caído más de 7%, a mínimos de cuatro meses (HDFC Sky).\n\nEl sábado, los hutíes de Yemen se atribuyeron cinco ataques contra objetivos saudíes, entre ellos el puerto de Yeda y una estación del oleoducto Este–Oeste. No están verificados. La Guardia Revolucionaria de Irán afirma que tres buques tanque chocaron con minas en el estrecho de Ormuz; Estados Unidos lo disputa.",
+   "aMiQue": "Hecho: el precio rebota, pero sigue lejos de los máximos de las semanas pasadas.\n\nInterpretación: para una marca que importa o distribuye, el combustible y los fletes reaccionan a estos sobresaltos con unas semanas de retraso. Una baja sostenida ayudaría a los costos de 2027; un ataque confirmado a la infraestructura saudí la borraría.",
+   "contexto": "Las cifras no cuadran entre fuentes: Irán habla de tres buques, el propio Gulf News tituló «cinco» y su verificación recoge que EE. UU. niega el ataque. Tómalo como no confirmado.\n\nEn Israel, el nuevo primer ministro, Gadi Eisenkot, llevará hoy al gabinete la creación de una comisión de investigación sobre el 7 de octubre. Analistas citados por HDFC Sky creen que su gobierno será más contenido frente a Irán; es una interpretación. La Agencia Internacional de Energía, además, recortó en más de un tercio el excedente de petróleo que esperaba para 2027.",
+   "queVigilar": "Que Arabia Saudita confirme o niegue daños en el oleoducto, y que Estados Unidos aclare lo de las minas en Ormuz.",
+   "fuentes": [
+    {
+     "nombre": "HDFC Sky: el Brent sube 0.8% tras mínimos de cuatro meses (14 dic)",
+     "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-14-2026-brent-rises-0-8percent-to-85-5-after-four-month-low-houthi-attacks-stoke-supply-concerns"
+    },
+    {
+     "nombre": "Gulf News: blog en vivo del conflicto",
+     "url": "https://gulfnews.com/world/gulf/middle-east-conflict-irgc-warns-us-after-downing-another-drone-houthis-claim-saudi-attacks-1.500781835"
+    },
+    {
+     "nombre": "AP vía KSAT: los hutíes y otras noticias de Medio Oriente (13 dic)",
+     "url": "https://www.ksat.com/news/world/2026/12/13/houthis-say-saudi-strike-killed-6-children-and-other-mideast-news/"
+    }
+   ]
+  }
+ ],
+ "historia": {
+  "tarjetas": [
+   {
+    "tipo": "adivina",
+    "gancho": "El editor de Apocalypse Now ordenó en una lista las seis razones para cortar una escena. A la que casi todos creen la más importante le dio 4%.",
+    "contexto": "Durante cinco episodios vimos a directores que cambiaron la forma de mirar: los Lumière, Kuleshov, Welles, Buñuel y Hitchcock. Hoy cerramos con alguien que no dirige, pero decide qué vemos: el editor.\n\nWalter Murch editó *Apocalypse Now* y *El paciente inglés*. En 1995 escribió un librito, *En el momento del parpadeo* (*In the Blink of an Eye*). Ahí propone seis criterios para decidir dónde cortar un plano, y les pone un peso a cada uno.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Moviola_Model_D_with_Gaertner_microscope_attachment_(MOMI).jpg?width=900",
+     "alt": "Una moviola de edición",
+     "pie": "Una Moviola, la máquina con la que se cortó película durante buena parte del siglo XX.",
+     "credito": "Wikimedia Commons"
+    },
+    "pregunta": "¿Qué criterio puso Murch hasta arriba, con 51% del peso?",
+    "opciones": [
+     "La continuidad: que nada salte entre un plano y otro",
+     "La historia: que el corte haga avanzar la trama",
+     "La emoción: lo que el público siente en ese instante"
+    ]
+   },
+   {
+    "tipo": "historia",
+    "titulo": "El hombre que cortaba en el parpadeo",
+    "texto": "San Francisco, principios de los años setenta. Walter Murch edita *La conversación*, de Francis Ford Coppola. Trabaja con una [[moviola|Máquina de edición de película inventada en 1924; permite ver la cinta cuadro por cuadro y cortarla a mano.]] y miles de metros de cinta.\n\nUn día nota algo raro. Los cortes que se le ocurren de manera intuitiva caen casi siempre en el mismo momento: cuando el actor Gene Hackman parpadea. Murch empieza a sospechar que el parpadeo y el corte son la misma cosa.\n\nSu idea, contada después a *The Paris Review*: parpadeamos cuando cambia nuestra «vista interior», cuando terminamos de entender una idea. Un parpadeo es «una especie de retorno de carro», dice. El director John Huston lo resumía así: «Cuando cambiabas de tema, parpadeabas. Eso es un corte».\n\nMurch siguió con Coppola. En *El padrino II* hizo el montaje de sonido y la mezcla. En *Apocalypse Now* (1979) editó la imagen y diseñó el sonido; ganó el Óscar al sonido y lo nominaron por edición. Se le atribuye haber inventado el término [[diseñador de sonido|Persona que crea y organiza todos los sonidos de una película, no solo los graba.]].\n\nEn 1997 ganó dos Óscar por *El paciente inglés*: edición y mezcla de sonido. Es la única persona que ha ganado en ambas categorías. Y fue la primera película premiada por edición que se cortó en una computadora, un [[Avid|Sistema de edición digital no lineal que reemplazó a la moviola en los años noventa.]].\n\nEn medio de todo eso escribió *En el momento del parpadeo*. Lo que estaba en juego era una pregunta muy práctica: cuando tienes dos planos buenos, ¿dónde se corta?",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Walter_Murch.jpg?width=900",
+     "alt": "Walter Murch",
+     "pie": "Walter Murch ganó tres Óscar de nueve nominaciones, en edición y en sonido.",
+     "credito": "Wikimedia Commons"
+    }
+   },
+   {
+    "tipo": "giro",
+    "titulo": "Primero lo que sientes; al final, dónde está la taza",
+    "texto": "Murch pone la **emoción** hasta arriba, con 51%. Después vienen la historia (23%), el ritmo (10%), el recorrido del ojo (7%), el plano de la pantalla (5%) y el espacio en tres dimensiones (4%).\n\nLa sorpresa está abajo. La [[continuidad|Regla de que nada cambie de un plano a otro: la taza en la misma mano, la luz igual, el actor en el mismo lugar.]] espacial, lo que más obsesiona a los principiantes, vale apenas 4%. «La emoción, en lo alto de la lista, es lo que debes intentar preservar a toda costa», escribe. Si hay que sacrificar algo, nunca la emoción antes que la historia.\n\nSu razón: el público no recuerda la edición, ni la cámara, ni las actuaciones, ni siquiera la historia. Recuerda cómo se sintió. Un corte con un error de continuidad que conserva la emoción es mejor que uno perfecto que la mata.\n\nCon eso se cierra la temporada. Cada director que vimos decidió algo distinto: qué entra en el cuadro, qué se pone al lado, dónde está el espectador, a quién se mira y qué sabe el público. Murch añade la regla que lo ordena todo: cada decisión sirve a lo que la sala debe sentir."
+   },
+   {
+    "tipo": "herramienta",
+    "nombre": "Las seis preguntas del director",
+    "texto": "La próxima vez que veas una escena que te mueve, haz estas seis preguntas, una por cada episodio de la temporada:\n\n1. **¿Qué entra en el cuadro y qué se queda fuera?** (Lumière: el encuadre ya es una decisión).\n2. **¿Qué se puso junto a qué?** (Kuleshov: el sentido nace del corte, no del plano).\n3. **¿Dónde me pusieron a mí?** (Welles: la [[profundidad de campo|Zona de la imagen que se ve nítida, de lo más cercano a lo más lejano.]] te obliga a elegir qué mirar).\n4. **¿A quién decidieron mirar?** (Buñuel: mostrar a los que nadie mira es una postura).\n5. **¿Qué sé yo que el personaje no sabe?** (Hitchcock: el suspenso es información repartida).\n6. **¿Qué querían que sintiera, y lo logró?** (Murch: la emoción manda).\n\nSirve igual para una película, un comercial o la presentación de un competidor. Primero sientes; luego desarmas cómo te lo hicieron sentir."
+   },
+   {
+    "tipo": "dondeMas",
+    "titulo": "Un video de marca, un pitch y una junta",
+    "texto": "**En un video de tu marca.** Antes de revisar si el logo sale en todos los planos, pregunta qué debe sentir quien lo ve a los tres segundos. Si la respuesta es «antojo» o «frescura», cualquier corte que distraiga de eso sobra, aunque sea bonito.\n\n**En una presentación a inversionistas.** Cada diapositiva es un plano y cada transición, un corte. El orden de Murch también funciona aquí: primero la emoción (por qué importa), luego la historia (qué pasó y qué sigue), al final los detalles de forma.\n\n**En una junta.** Murch dice que parpadeamos al terminar una idea. En una conversación, una pausa o un cambio de diapositiva marca ese momento. Cambia de tema cuando la sala ya «parpadeó», no a mitad de una idea."
+   },
+   {
+    "tipo": "llevaloATuVida",
+    "pregunta": "De las seis preguntas del director, ¿cuál vas a usar con el próximo video o presentación de tu empresa?",
+    "texto": "Elige una escena que recuerdes de esta temporada y pásala por las seis preguntas. Lo que descubras te servirá la próxima vez que revises un comercial."
+   },
+   {
+    "tipo": "paraRecordar",
+    "frase": "El público olvida el corte, la cámara y hasta la historia; recuerda cómo se sintió."
+   }
+  ],
+  "paraProfundizar": {
+   "titulo": "The Paris Review: Walter Murch y el parpadeo como corte (en inglés)",
+   "url": "https://www.theparisreview.org/blog/?p=25943",
+   "minutos": 10
+  },
+  "repaso": [
+   {
+    "pregunta": "¿Qué criterio tiene más peso en la «regla de seis» de Walter Murch?",
+    "respuesta": "La emoción, con 51%. La continuidad espacial vale apenas 4%."
+   },
+   {
+    "pregunta": "¿Qué descubrió Murch al editar *La conversación*?",
+    "respuesta": "Que sus cortes intuitivos coincidían con los parpadeos de Gene Hackman: parpadeamos al terminar una idea, como en un corte."
+   }
+  ],
+  "fuentes": [
+   {
+    "nombre": "Walter Murch, In the Blink of an Eye (2001), extracto pp. 5–26",
+    "url": "https://sciencepolicy.colorado.edu/students/fysm1000-01/murch_2001_pp5-26.pdf"
+   },
+   {
+    "nombre": "Wikipedia: Walter Murch",
+    "url": "https://en.wikipedia.org/wiki/Walter_Murch"
+   },
+   {
+    "nombre": "The Paris Review: Murch sobre el parpadeo",
+    "url": "https://www.theparisreview.org/blog/?p=25943"
+   },
+   {
+    "nombre": "UT Austin: Murch's Rule of Six",
+    "url": "https://cloud.wikis.utexas.edu/wiki/spaces/rtf318/pages/80022510/Murch+s+Rule+of+Six"
+   }
+  ]
+ },
+ "materias": [
+  {
+   "materia": "Mente y decisiones",
+   "pilar": "mente",
+   "formato": "mitoRealidad",
+   "titulo": "¿Salir en la portada de Sports Illustrated trae mala suerte?",
+   "contexto": "En Estados Unidos circula desde hace décadas una superstición: el atleta que sale en la portada de *Sports Illustrated* empieza a ir peor. Pierde, se lesiona o baja su promedio. En enero de 2002 la revista hasta publicó una portada con un gato negro sobre la «maldición».\n\nLos datos parecen darle la razón: muchos atletas sí rinden menos después de su portada. ¿Hay algo en la fama que los hunde?",
+   "pregunta": "¿Qué explica mejor la «maldición de la portada»?",
+   "opciones": [
+    "Una ilusión estadística: llegan a la portada en su mejor racha",
+    "La presión de la fama: la atención los pone nerviosos",
+    "La envidia de los rivales, que juegan más duro contra ellos"
+   ],
+   "correcta": 0,
+   "revelacion": "**Mito.** Un atleta llega a la portada después de un desempeño excepcional, que casi siempre mezcla talento y buena suerte. La suerte no se repite a voluntad. Lo esperable es que su siguiente temporada se acerque más a su nivel normal. A eso se le llama [[regresión a la media|Tendencia de un resultado extremo a ser seguido por uno más cercano al promedio, cuando interviene el azar.]].\n\nLo descubrió Francis Galton en 1886. Midió a unos 930 hijos adultos de 205 parejas. Los padres muy altos tenían hijos altos, pero menos altos que ellos: en promedio, la diferencia del hijo era dos tercios de la de sus padres. Galton lo llamó «regresión hacia la mediocridad».\n\nLa trampa mental es inventar una causa para algo que es puro azar. Pasa con el empleado del mes que «se duerme en sus laureles», el mal trimestre después de uno récord o el remedio que «funcionó» justo cuando el dolor estaba en su peor punto.",
+   "idea": "Después de un extremo viene casi siempre algo más normal: no le busques una causa antes de descartar el azar.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Galton-height-regress.png?width=900",
+    "alt": "Gráfica de Galton sobre estaturas de padres e hijos",
+    "pie": "La gráfica de Galton de 1886: los hijos de padres extremos se acercan al promedio.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Universidad de York: Galton, «Regression towards mediocrity» (1886)",
+    "url": "https://www.york.ac.uk/depts/maths/histstat/galton_reg.htm"
+   },
+   "wiki": "Regresión a la media",
+   "claves": [
+    {
+     "nombre": "Francis Galton",
+     "quien": "Científico británico (1822–1911) que descubrió la regresión a la media midiendo estaturas.",
+     "wiki": "Francis Galton"
+    },
+    {
+     "nombre": "Máquina de Galton",
+     "quien": "Tablero de clavos que Galton usó para mostrar cómo el azar produce la curva normal.",
+     "wiki": "Máquina de Galton"
+    },
+    {
+     "nombre": "Análisis de la regresión",
+     "quien": "La herramienta estadística que nació de la palabra de Galton y hoy se usa en todo.",
+     "wiki": "Análisis de la regresión"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Por qué los atletas suelen rendir menos después de salir en una portada?",
+    "respuesta": "Por regresión a la media: llegaron ahí en una racha excepcional, con parte de suerte, y luego vuelven a su nivel normal."
+   }
+  },
+  {
+   "materia": "Relaciones y vida social",
+   "pilar": "caracter",
+   "formato": "elCaso",
+   "titulo": "La camiseta de Barry Manilow: nadie te mira tanto como crees",
+   "contexto": "Universidad de Cornell, finales de los años noventa. El psicólogo Thomas Gilovich le pide a un estudiante que se ponga una camiseta con la cara de Barry Manilow, un cantante que a esa edad se considera vergonzoso. Luego lo hace entrar a un salón lleno de compañeros.\n\nAl salir, le preguntan al estudiante cuántos de sus compañeros creía que habían notado la camiseta. Después se lo preguntan a los compañeros.",
+   "pregunta": "El estudiante calculó que la mitad lo había notado. ¿Cuántos lo notaron de verdad?",
+   "opciones": [
+    "Casi todos, alrededor de 75%",
+    "Menos de una cuarta parte, alrededor de 23%",
+    "Exactamente la mitad, como él pensaba"
+   ],
+   "correcta": 1,
+   "revelacion": "Los estudiantes con la camiseta calcularon que 50% de sus compañeros la había notado. En realidad, solo 23% la recordaba. Gilovich, Victoria Medvec y Kenneth Savitsky lo publicaron en 2000 en el *Journal of Personality and Social Psychology* y le pusieron nombre: el **efecto reflector**.\n\nLa causa es [[egocéntrica|Que parte de la propia perspectiva; aquí, sin mala intención: cada quien vive en el centro de su experiencia.]]. Tú vives toda tu experiencia desde dentro, así que sobrestimas cuánto se fijan los demás. Ellos están ocupados con su propio reflector, pensando en su camisa, su comentario o su error.\n\nEn lo social la lección libera. El chiste que salió mal, la mancha en la camisa o la pregunta «tonta» en la junta pesan mucho más en tu memoria que en la de los otros. Eso no da permiso para el descuido, pero sí para arriesgarte más a hablar, preguntar o presentarte.",
+   "idea": "Los demás se fijan en ti mucho menos de lo que crees: casi todos están bajo su propio reflector.",
+   "fuente": {
+    "nombre": "Psychology Today: atrapados en nuestro propio reflector (2022)",
+    "url": "https://www.psychologytoday.com/us/blog/decisions-that-matter/202206/stuck-in-your-own-spotlight-misery"
+   },
+   "wiki": "Sesgo cognitivo",
+   "claves": [
+    {
+     "nombre": "Egocentrismo",
+     "quien": "La tendencia a ver todo desde la propia perspectiva; base del efecto reflector.",
+     "wiki": "Egocentrismo"
+    },
+    {
+     "nombre": "Efecto del falso consenso",
+     "quien": "Otro sesgo vecino: creer que los demás piensan como uno más de lo que en realidad ocurre.",
+     "wiki": "Efecto del falso consenso"
+    }
+   ],
+   "repaso": {
+    "pregunta": "En el experimento de la camiseta de Barry Manilow, ¿cuántos compañeros la notaron frente a lo que esperaba el estudiante?",
+    "respuesta": "Unos 23%, cuando el estudiante esperaba 50%. Es el «efecto reflector»."
+   }
+  },
+  {
+   "materia": "Inversión y finanzas personales",
+   "pilar": "patrimonio",
+   "formato": "adivinaNumero",
+   "titulo": "La regla del 4%: planear con el peor momento de la historia",
+   "contexto": "En 1994, un asesor financiero de California, William Bengen, se hizo una pregunta que le hacían sus clientes: si me retiro con mis ahorros invertidos, ¿cuánto puedo sacar cada año sin quedarme sin dinero?\n\nEn lugar de usar un promedio, revisó la historia. Simuló retiros que empezaban en cada año desde 1926, con una cartera de acciones y bonos, y subió el retiro cada año con la inflación. Buscó el porcentaje que hubiera sobrevivido 30 años incluso en el peor momento para jubilarse.",
+   "pregunta": "¿Qué porcentaje del ahorro inicial, retirado el primer año y ajustado por inflación, aguantó 30 años en todos los casos históricos?",
+   "opciones": [
+    "7%",
+    "10%",
+    "4%"
+   ],
+   "correcta": 2,
+   "revelacion": "**4%.** Bengen lo publicó en octubre de 1994 en el *Journal of Financial Planning*. Con un retiro inicial de 4%, ajustado después por inflación, ninguna cartera de su estudio se agotaba antes de 30 años. Con 4.25%, algunas se acababan en 28. Su cartera tenía entre 50% y 75% en acciones.\n\nEn 1998 tres profesores de la Universidad Trinity, en Texas, llegaron a una conclusión parecida: retiros de 3% y 4% eran «extremadamente improbables» de agotar una cartera. Así nació la «regla del 4%». En su libro de 2025, *A Richer Retirement*, Bengen la revisó: con más tipos de activos, su cifra ronda 4.7%.\n\nLo importante no es el número, sino la idea: planear con el **peor caso histórico**, no con el promedio. Es un concepto de planeación, no una recomendación. Supone el mercado de Estados Unidos, comisiones bajas y un horizonte de 30 años, y el pasado no garantiza el futuro.",
+   "idea": "Un plan serio se prueba contra el peor momento de la historia, no contra el promedio.",
+   "fuente": {
+    "nombre": "Bengen (1994), Determining Withdrawal Rates Using Historical Data (reimpresión FPA)",
+    "url": "https://www.financialplanningassociation.org/sites/default/files/2021-04/MAR04%20Determining%20Withdrawal%20Rates%20Using%20Historical%20Data.pdf"
+   },
+   "wiki": "Jubilación",
+   "claves": [
+    {
+     "nombre": "Inflación",
+     "quien": "La subida general de precios; por eso Bengen ajusta el retiro cada año.",
+     "wiki": "Inflación"
+    },
+    {
+     "nombre": "Bono (finanzas)",
+     "quien": "Deuda que paga intereses; la parte estable de la cartera del estudio.",
+     "wiki": "Bono (finanzas)"
+    },
+    {
+     "nombre": "Acción (finanzas)",
+     "quien": "Una parte de la propiedad de una empresa; la parte que hace crecer la cartera.",
+     "wiki": "Acción (finanzas)"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué propuso William Bengen en 1994?",
+    "respuesta": "Que un retiro inicial de 4%, ajustado por inflación, había aguantado 30 años incluso en el peor momento histórico. En 2025 lo subió a cerca de 4.7%."
+   }
+  },
+  {
+   "materia": "Productos digitales escalables",
+   "pilar": "patrimonio",
+   "formato": "sigueDinero",
+   "titulo": "Epidemic Sound: comprar la canción una vez y rentarla a millones de creadores",
+   "contexto": "Estocolmo, 2009. Cinco socios, entre ellos los productores Peer Åström y David Stenmarck, ven un problema: los videos en internet necesitan música, y licenciar una canción comercial es caro y lento. Además, YouTube borra o desmonetiza videos con música ajena.\n\nFundan Epidemic Sound con una idea simple: ser dueños de toda su música para poder dar una sola licencia, sin trámites.",
+   "pregunta": "¿Cómo le paga Epidemic Sound a sus compositores?",
+   "opciones": [
+    "Les paga una cantidad fija por canción y se queda con los derechos",
+    "Les da regalías cada vez que alguien usa la canción en un video",
+    "No les paga: los compositores suben su música gratis a cambio de difusión"
+   ],
+   "correcta": 0,
+   "revelacion": "**Sigue el dinero.** Epidemic paga una tarifa fija por canción, entre 1,500 y 8,000 dólares según Music Business Worldwide, y se queda con los derechos para siempre. Por el uso en videos no paga regalías. Desde 2015 sí reparte 50/50 lo que la canción genera en plataformas de *streaming*, y tiene un bono anual (2.9 millones de dólares en 2024).\n\nA los creadores les vende una suscripción. Una canción comprada una vez se renta a miles de youtubers, podcasters y marcas al mismo tiempo, sin costo extra por cada licencia. En 2021 recaudó 450 millones de dólares de Blackstone y EQT con una valuación de 1,400 millones. En 2024 vendió unos 181.6 millones de dólares, 29% más, y dijo haber llegado a flujo positivo.\n\nEl modelo tiene críticos. En 2019 una alianza europea de compositores (ECSA) cuestionó sus contratos de «compra total». Y en 2022 demandó a Meta por usar su música sin licencia; en julio de 2026 un juez confirmó su propiedad sobre 869 obras, pero rechazó buena parte de lo que reclamaba.",
+   "idea": "Quien es dueño del catálogo puede vender la misma pieza infinitas veces; quien la creó decide si le conviene cobrar una vez o para siempre.",
+   "fuente": {
+    "nombre": "Music Business Worldwide: cómo paga Epidemic Sound a sus artistas",
+    "url": "https://www.musicbusinessworldwide.com/epidemic-sound-has-courted-controversy-over-its-buy-out-deals-heres-exactly-how-the-company-pays-artists"
+   },
+   "wiki": "Derecho de autor",
+   "claves": [
+    {
+     "nombre": "Regalía",
+     "quien": "El pago periódico por usar una obra; justo lo que Epidemic cambia por una tarifa fija.",
+     "wiki": "Regalía"
+    },
+    {
+     "nombre": "YouTube",
+     "quien": "La plataforma cuyos reclamos de derechos crearon el mercado de música sin trámites.",
+     "wiki": "YouTube"
+    },
+    {
+     "nombre": "Problemas de derechos de autor de YouTube",
+     "quien": "El historial de bloqueos y reclamos que empujó a los creadores a buscar música con licencia.",
+     "wiki": "Problemas de derechos de autor de YouTube"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Por qué el modelo de Epidemic Sound escala?",
+    "respuesta": "Compra cada canción una vez con una tarifa fija y la renta por suscripción a miles de creadores sin costo extra por cada uso."
+   }
+  }
+ ],
+ "hechos": [
+  {
+   "materia": "Mente y decisiones",
+   "pilar": "mente",
+   "epoca": "1881",
+   "titulo": "Casi un tercio de los números reales empieza con 1",
+   "dato": "En muchas listas de cifras reales, como poblaciones, facturas o áreas de ríos, cerca de 30% de los números empieza con 1 y menos de 5% con 9. Los auditores lo usan para detectar cifras inventadas.",
+   "explicacion": "En 1881 el astrónomo Simon Newcomb notó que las primeras páginas de las tablas de logaritmos estaban más gastadas que las últimas. En 1938 el físico Frank Benford lo comprobó con unos 20,000 datos de fuentes muy distintas. La proporción exacta es 30.1% para el 1 y 4.6% para el 9: es la [[ley de Benford|Distribución de los primeros dígitos en muchos conjuntos de datos reales: el 1 aparece mucho más que el 9.]].\n\nPasa con datos que crecen de forma multiplicativa y abarcan varios órdenes de magnitud: para pasar de 1,000 a 2,000 hay que duplicar, pero de 9,000 a 10,000 basta 11%. Quien inventa números suele repartir los dígitos de forma pareja, y ese patrón «demasiado limpio» lo delata en una auditoría forense o fiscal.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Benford_frequency_of_digits_1_and_9.svg?width=900",
+    "alt": "Gráfica de la ley de Benford",
+    "pie": "Frecuencia del primer dígito según la ley de Benford: el 1 domina, el 9 casi no aparece.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Leemis et al., The American Statistician (2000): la ley de Benford",
+    "url": "https://www.math.wm.edu/~leemis/2000amstat.pdf"
+   },
+   "wiki": "Ley de Benford",
+   "claves": [
+    {
+     "nombre": "Simon Newcomb",
+     "quien": "Astrónomo que en 1881 notó las páginas gastadas de las tablas de logaritmos.",
+     "wiki": "Simon Newcomb"
+    },
+    {
+     "nombre": "Frank Benford",
+     "quien": "Físico que en 1938 comprobó la ley con unos 20,000 datos y le dio nombre.",
+     "wiki": "Frank Benford"
+    },
+    {
+     "nombre": "Logaritmo",
+     "quien": "La herramienta matemática que explica por qué el 1 aparece tanto.",
+     "wiki": "Logaritmo"
+    }
+   ],
+   "repaso": {
+    "pregunta": "Según la ley de Benford, ¿qué proporción de números reales empieza con 1?",
+    "respuesta": "Cerca de 30% (30.1%), contra 4.6% que empieza con 9."
+   }
+  },
+  {
+   "materia": "Disciplina y hábitos",
+   "pilar": "caracter",
+   "epoca": "2012",
+   "titulo": "Los que tienen más autocontrol no resisten más: se tientan menos",
+   "dato": "Un estudio siguió a 205 adultos con un aviso en el celular siete veces al día durante una semana. Quienes tenían más autocontrol no resistían mejor las tentaciones: tenían menos tentaciones que resistir.",
+   "explicacion": "Wilhelm Hofmann, Roy Baumeister y sus colegas reunieron 7,827 reportes de deseos en Würzburg, Alemania, y lo publicaron en 2012 en el *Journal of Personality and Social Psychology*. Las personas con más [[autocontrol|Capacidad de regular impulsos y conductas para cumplir metas de largo plazo.]] reportaban deseos más débiles, menos conflicto y menos intentos de resistir. No cedían menos que los demás cuando ya estaban frente a la tentación.\n\nLos autores sugieren que el autocontrol funciona sobre todo **antes**: organizando la vida para no encontrarse con la tentación. No es heroísmo en el momento; es diseño del entorno. Es una interpretación de los datos, no una prueba definitiva, pero coincide con otros estudios: la gente disciplinada tiene rutinas que hacen innecesaria la fuerza de voluntad.",
+   "fuente": {
+    "nombre": "Hofmann, Baumeister, Förster y Vohs (2012), JPSP (PDF)",
+    "url": "https://carlsonschool-d8.prd.umn.edu/sites/carlsonschool.umn.edu/files/2019-04/hofmann_baumeister_forster_vohs_2012_jpsp.pdf"
+   },
+   "wiki": "Autocontrol (habilidad)",
+   "claves": [
+    {
+     "nombre": "Roy Baumeister",
+     "quien": "Psicólogo coautor del estudio y uno de los grandes investigadores del autocontrol.",
+     "wiki": "Roy Baumeister"
+    },
+    {
+     "nombre": "Agotamiento del ego",
+     "quien": "La teoría de la voluntad como músculo que se cansa, hoy muy cuestionada.",
+     "wiki": "Agotamiento del ego"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué encontró el estudio de Hofmann (2012) sobre las personas con más autocontrol?",
+    "respuesta": "Que no resistían mejor: tenían menos tentaciones y deseos más débiles. El autocontrol parece funcionar evitando la tentación."
+   }
+  },
+  {
+   "materia": "Salud y longevidad",
+   "pilar": "cuerpo",
+   "epoca": "2025",
+   "titulo": "Dos inyecciones al año dieron 100% de protección contra el VIH en un ensayo",
+   "dato": "En el ensayo PURPOSE 1, ninguna de las 2,134 mujeres que recibieron lenacapavir cada seis meses se infectó de VIH. La FDA lo aprobó en junio de 2025 y la OMS lo recomendó un mes después.",
+   "explicacion": "El lenacapavir, de Gilead, se vende en Estados Unidos como Yeztugo y se aprobó el 18 de junio de 2025 como la primera [[profilaxis preexposición|Medicamento que toma una persona sin VIH para evitar infectarse.]] que basta aplicar dos veces al año. En un segundo ensayo, PURPOSE 2, hubo 2 infecciones entre 2,179 participantes: 99.9% no se infectó. La OMS lo recomendó el 14 de julio de 2025.\n\nLa clave es la adherencia: una pastilla diaria se olvida; una inyección semestral, casi no. En septiembre de 2025 la Fundación Gates y otros socios anunciaron versiones genéricas a unos 40 dólares por persona al año para países de ingresos bajos, con suministro a gran escala desde 2027. No es una vacuna ni una cura: es prevención que hay que renovar.",
+   "fuente": {
+    "nombre": "OMS: recomienda el lenacapavir inyectable para prevenir el VIH (14 jul 2025)",
+    "url": "https://who.int/news/item/14-07-2025-who-recommends-injectable-lenacapavir-for-hiv-prevention"
+   },
+   "wiki": "Profilaxis preexposición para el VIH",
+   "claves": [
+    {
+     "nombre": "Truvada",
+     "quien": "La pastilla diaria con la que empezó la profilaxis contra el VIH en 2012.",
+     "wiki": "Truvada"
+    },
+    {
+     "nombre": "Organización Mundial de la Salud",
+     "quien": "Recomendó el lenacapavir en julio de 2025.",
+     "wiki": "Organización Mundial de la Salud"
+    }
+   ],
+   "profundizar": {
+    "titulo": "Gilead: Yeztugo, la primera prevención aprobada cada seis meses",
+    "url": "https://www.gilead.com/news/news-details/2025/yeztugo-lenacapavir-is-now-the-first-and-only-fda-approved-hiv-prevention-option-offering-6-months-of-protection"
+   },
+   "repaso": {
+    "pregunta": "¿Qué resultado tuvo el lenacapavir en el ensayo PURPOSE 1?",
+    "respuesta": "Cero infecciones de VIH entre 2,134 mujeres que lo recibieron cada seis meses."
+   }
+  },
+  {
+   "materia": "Arquitectura y diseño",
+   "pilar": "cultura",
+   "epoca": "1929",
+   "titulo": "La aguja del Chrysler se armó en secreto y se subió en 90 minutos",
+   "dato": "Para ganar la carrera por el edificio más alto del mundo, el arquitecto del Chrysler armó la aguja dentro del edificio y la sacó por arriba en unos 90 minutos, el 23 de octubre de 1929.",
+   "explicacion": "William van Alen competía con su exsocio H. Craig Severance, que construía el 40 de Wall Street. Severance creía haber ganado con 283 metros. Van Alen armó en secreto, dentro del cubo del edificio, una aguja de acero de unos 56 metros y 27 toneladas. La izó de golpe y el Chrysler llegó a 319 metros.\n\nFue el edificio más alto del mundo solo once meses: el 1 de mayo de 1931 se inauguró el Empire State. Pero ganó algo más duradero: su corona escalonada de acero inoxidable es el emblema del [[art déco|Estilo de los años veinte y treinta: geometría, metales brillantes y lujo moderno.]]. Dato curioso: la aguja subió un día antes del «jueves negro» que inició el crac de 1929.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chrysler_Building_by_David_Shankbone_Retouched.jpg?width=900",
+    "alt": "El edificio Chrysler en Nueva York",
+    "pie": "La corona art déco del Chrysler, coronada por la aguja que se armó en secreto.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "The Skyscraper Museum: Chrysler Building",
+    "url": "https://skyscraper.org/tallest-towers/chrysler-building/"
+   },
+   "wiki": "Edificio Chrysler",
+   "claves": [
+    {
+     "nombre": "William van Alen",
+     "quien": "El arquitecto que escondió la aguja dentro del edificio.",
+     "wiki": "William van Alen"
+    },
+    {
+     "nombre": "The Trump Building",
+     "quien": "El 40 de Wall Street, el rival que perdió la carrera por la altura.",
+     "wiki": "The Trump Building"
+    },
+    {
+     "nombre": "Art déco",
+     "quien": "El estilo del que el Chrysler es emblema.",
+     "wiki": "Art déco"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Cómo ganó el edificio Chrysler la carrera de altura en 1929?",
+    "respuesta": "Armó en secreto una aguja de unos 56 m dentro del edificio y la subió en unos 90 minutos, hasta 319 m."
+   }
+  },
+  {
+   "materia": "Derecho y poder",
+   "pilar": "mundo",
+   "epoca": "2025",
+   "titulo": "27 estudiantes de Derecho llevaron el clima a la Corte Internacional",
+   "dato": "En 2019, 27 estudiantes de Derecho en Vanuatu tuvieron una idea: preguntarle a la Corte Internacional de Justicia qué deben hacer los países contra el cambio climático. En julio de 2025 la Corte respondió por unanimidad.",
+   "explicacion": "Los estudiantes de la Universidad del Pacífico Sur, en Port Vila, formaron un grupo y convencieron a su gobierno. Vanuatu llevó la propuesta a la Asamblea General de la ONU, que la aprobó por consenso en marzo de 2023. Participaron 96 Estados y 11 organizaciones en las audiencias.\n\nEl 23 de julio de 2025 la Corte emitió su [[opinión consultiva|Respuesta de un tribunal internacional a una pregunta jurídica; no obliga como una sentencia, pero tiene gran peso legal.]]: los Estados tienen obligaciones de prevenir daños graves al clima y de cooperar, que vienen del derecho consuetudinario, los derechos humanos y el Acuerdo de París. Incumplirlas puede ser un hecho ilícito que obliga a reparar, si se demuestra la relación causal. No es vinculante, pero ya se cita en litigios climáticos.",
+   "fuente": {
+    "nombre": "UNRIC (ONU): la opinión histórica de la CIJ sobre las obligaciones de los Estados",
+    "url": "https://unric.org/en/climate-historic-icj-opinion-on-the-obligations-of-states/"
+   },
+   "wiki": "Corte Internacional de Justicia",
+   "claves": [
+    {
+     "nombre": "Vanuatu",
+     "quien": "El archipiélago del Pacífico que llevó la petición a la ONU.",
+     "wiki": "Vanuatu"
+    },
+    {
+     "nombre": "Acuerdo de París",
+     "quien": "El tratado climático de 2015 que la Corte usó como base.",
+     "wiki": "Acuerdo de París"
+    },
+    {
+     "nombre": "Litigio climático",
+     "quien": "Los juicios contra gobiernos y empresas por el clima, que ahora citan la opinión.",
+     "wiki": "Litigio climático"
+    }
+   ],
+   "profundizar": {
+    "titulo": "RNZ: cómo unos estudiantes del Pacífico llevaron el clima a la corte más alta del mundo",
+    "url": "https://www.rnz.co.nz/news/pacific/568334/how-pacific-students-took-their-climate-fight-to-the-world-s-highest-court-and-won"
+   },
+   "repaso": {
+    "pregunta": "¿Quiénes impulsaron la opinión de la Corte Internacional de Justicia sobre el clima de 2025?",
+    "respuesta": "27 estudiantes de Derecho de la Universidad del Pacífico Sur, en Vanuatu; su gobierno llevó la petición a la ONU."
+   }
+  },
+  {
+   "materia": "Inversión y finanzas personales",
+   "pilar": "patrimonio",
+   "epoca": "1997",
+   "titulo": "David Bowie vendió sus canciones futuras como un bono",
+   "dato": "En 1997, David Bowie recibió 55 millones de dólares a cambio de las regalías futuras de 25 de sus discos. Fue la primera vez que el catálogo de un músico se convirtió en un bono.",
+   "explicacion": "El banquero David Pullman armó la operación: los ingresos de 287 canciones grabadas antes de 1990 pagarían intereses de 7.9% durante 10 años. Prudential compró toda la emisión. Bowie recibió el dinero por adelantado y recuperó sus derechos cuando se pagó la deuda, en 2007, sin un solo incumplimiento.\n\nEs un ejemplo de [[titulización|Convertir ingresos futuros, como regalías o hipotecas, en valores que se venden hoy a inversionistas.]]. También tuvo su susto: con la piratería digital las ventas de discos cayeron, y en 2004 Moody's bajó la calificación al borde del bono basura. La idea sobrevivió: hoy los fondos que compran catálogos musicales son un negocio de miles de millones.",
+   "fuente": {
+    "nombre": "NPR: David Bowie también dejó su huella en Wall Street (2016)",
+    "url": "https://www.npr.org/sections/thetwo-way/2016/01/12/462815115/david-bowie-also-left-his-mark-on-wall-street"
+   },
+   "wiki": "Titulización",
+   "claves": [
+    {
+     "nombre": "David Bowie",
+     "quien": "El músico británico que vendió sus regalías futuras en 1997.",
+     "wiki": "David Bowie"
+    },
+    {
+     "nombre": "Bono (finanzas)",
+     "quien": "El instrumento de deuda en que se convirtieron sus canciones.",
+     "wiki": "Bono (finanzas)"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué fueron los «bonos Bowie» de 1997?",
+    "respuesta": "Bonos por 55 millones de dólares respaldados por las regalías futuras de 25 discos de Bowie, a 10 años y 7.9% de interés."
+   }
+  },
+  {
+   "materia": "El cosmos",
+   "pilar": "futuro",
+   "epoca": "2025",
+   "titulo": "Un cometa de otra estrella cruzó el sistema solar en 2025",
+   "dato": "El 1 de julio de 2025 un telescopio en Chile descubrió 3I/ATLAS, el tercer objeto conocido que viene de fuera del sistema solar. Viajaba a unos 221,000 km/h, demasiado rápido para quedarse.",
+   "explicacion": "Lo detectó el telescopio ATLAS de Río Hurtado, financiado por la NASA. Antes solo se conocían ʻOumuamua (2017) y 2I/Borisov (2019). Su órbita es [[hiperbólica|Trayectoria abierta: el objeto pasa una vez cerca del Sol y se va para siempre.]]: llegó, rodeó el Sol y se va. Pasó por su punto más cercano al Sol el 30 de octubre de 2025, a unos 210 millones de km, y nunca estuvo a menos de 270 millones de km de la Tierra.\n\nCircularon teorías de que era una nave extraterrestre. Las observaciones mostraron lo contrario: Hubble estimó su núcleo entre 440 metros y 5.6 km, y sus cambios de trayectoria eran los de un cometa normal que suelta gas. Lo extraordinario es real: es material formado alrededor de otra estrella, quizá más antigua que el Sol.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/3I-ATLAS_Hubble_heic2509a.jpg?width=900",
+    "alt": "El cometa 3I/ATLAS visto por el Hubble",
+    "pie": "3I/ATLAS fotografiado por el telescopio espacial Hubble en 2025.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "NASA: 3I/ATLAS, datos y preguntas frecuentes",
+    "url": "https://science.nasa.gov/solar-system/comets/3i-atlas/3i-atlas-facts-and-faqs/"
+   },
+   "wiki": "Objeto interestelar",
+   "claves": [
+    {
+     "nombre": "ATLAS",
+     "quien": "El sistema de telescopios de alerta de asteroides que lo descubrió.",
+     "wiki": "Sistema ATLAS"
+    },
+    {
+     "nombre": "Río Hurtado",
+     "quien": "La comuna chilena donde está el telescopio que lo vio primero.",
+     "wiki": "Río Hurtado (comuna)"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué es 3I/ATLAS?",
+    "respuesta": "El tercer objeto interestelar conocido: un cometa de otra estrella descubierto en Chile el 1 de julio de 2025."
+   }
+  },
+  {
+   "materia": "Gastronomía, vino y destilados",
+   "pilar": "gusto",
+   "epoca": "Siglo XVIII",
+   "titulo": "El kétchup empezó como una salsa de pescado fermentado",
+   "dato": "La palabra «kétchup» viene de *kê-tsiap*, una salsa de pescado fermentado del sureste de Asia y el sur de China. Durante más de un siglo, el kétchup inglés se hizo con hongos, nueces u ostiones, no con tomate.",
+   "explicacion": "Los comerciantes británicos conocieron la salsa en Asia y trataron de copiarla en casa. La primera receta inglesa es de Eliza Smith, en 1727, y llevaba anchoas. Se popularizó la de hongos. La primera receta de kétchup de tomate la publicó el científico estadounidense James Mease en 1812.\n\nHeinz empezó a fabricarlo en Pittsburgh en 1876 y lo volvió el condimento que conocemos: más dulce, más ácido y en botella. El lingüista Dan Jurafsky usa esta historia para mostrar cómo una palabra viaja y su contenido cambia por completo. Del [[garum|Salsa romana de pescado fermentado, pariente lejana de la salsa asiática.]] romano a la salsa de pescado vietnamita, las salsas fermentadas de pescado son de las más antiguas de la cocina.",
+   "fuente": {
+    "nombre": "National Geographic: cómo se inventó el kétchup",
+    "url": "https://www.nationalgeographic.com/culture/article/how-was-ketchup-invented"
+   },
+   "wiki": "Kétchup",
+   "claves": [
+    {
+     "nombre": "Heinz",
+     "quien": "La empresa de Pittsburgh que desde 1876 convirtió el kétchup de tomate en estándar.",
+     "wiki": "Heinz (compañía)"
+    },
+    {
+     "nombre": "Chino min nan",
+     "quien": "El idioma (hokkien) del que viene la palabra *kê-tsiap*.",
+     "wiki": "Chino min nan"
+    },
+    {
+     "nombre": "Salsa de pescado",
+     "quien": "La familia de salsas fermentadas de donde nació el kétchup.",
+     "wiki": "Salsa de pescado"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿De qué estaba hecho originalmente el «kétchup»?",
+    "respuesta": "De pescado fermentado (kê-tsiap); en Inglaterra se hizo con hongos, nueces u ostiones. El de tomate aparece en 1812."
+   }
+  }
+ ],
+ "palabra": {
+  "palabra": "Elipsis",
+  "categoria": "Sustantivo femenino",
+  "pronunciacion": "e-LIP-sis",
+  "definicion": "Omisión de algo que se sobrentiende. En una frase, se calla una palabra que el lector completa; en el cine, se salta un tramo de tiempo que el espectador reconstruye solo.",
+  "origen": "Del latín *ellipsis*, y este del griego *élleipsis*, «falta, omisión». Es pariente de «elipse», la curva que «se queda corta» frente al círculo.",
+  "ejemplo": "Con una sola elipsis, el editor pasó del niño que lanza un hueso al aire a una nave en el espacio, y se ahorró millones de años.",
+  "repaso": {
+   "pregunta": "¿Qué es una elipsis en el cine?",
+   "respuesta": "Un salto de tiempo que se omite y que el espectador completa por su cuenta."
+  }
+ },
+ "frances": {
+  "frase": "Je n'en crois pas mes yeux.",
+  "traduccion": "No puedo creer lo que veo (literal: «No le creo a mis ojos»).",
+  "pronunciacion": "zhe nan CRUA pa me SIÖ",
+  "uso": "Cultura y conversación. Se dice ante algo sorprendente que tienes enfrente: un final de película, una vista, un precio. «Le twist à la fin ? Je n'en crois pas mes yeux !»",
+  "variante": "Más coloquial: « C'est dingue ! » («¡Es una locura!»).",
+  "repaso": {
+   "pregunta": "¿Cómo dices en francés «no puedo creer lo que veo»?",
+   "respuesta": "« Je n'en crois pas mes yeux. »"
+  }
+ },
+ "microexamen": [
+  {
+   "origen": "Historia",
+   "pregunta": "En la «regla de seis» de Walter Murch para editar, ¿cuánto pesa la continuidad espacial?",
+   "opciones": [
+    "51%, es lo más importante",
+    "23%, igual que la historia",
+    "4%, es lo último de la lista"
+   ],
+   "correcta": 2,
+   "explicacion": "La emoción vale 51% y la historia 23%. La continuidad en el espacio, que obsesiona a los principiantes, apenas 4%."
+  },
+  {
+   "origen": "Noticias",
+   "pregunta": "Según Pablo Lemus, ¿cuándo volvería el servicio completo de agua en Guadalajara?",
+   "opciones": [
+    "Entre el 15 de enero y el 15 de febrero de 2027",
+    "El 15 de diciembre de 2026",
+    "Hasta que terminen los acueductos, en 2028"
+   ],
+   "correcta": 0,
+   "explicacion": "La reducción de tandeos empieza el 15 de diciembre, pero el servicio completo lo prevé entre el 15 de enero y el 15 de febrero."
+  },
+  {
+   "origen": "Facts del día",
+   "pregunta": "¿Por qué la ley de Benford ayuda a detectar cifras inventadas?",
+   "opciones": [
+    "Porque los números inventados suelen ser muy grandes",
+    "Porque quien inventa reparte los dígitos de forma pareja, y en datos reales el 1 aparece cerca de 30% de las veces",
+    "Porque los números reales nunca empiezan con 9"
+   ],
+   "correcta": 1,
+   "explicacion": "En muchos datos reales el 1 inicia cerca de 30.1% de las cifras y el 9 solo 4.6%. Los datos inventados suelen salir «demasiado parejos»."
+  }
+ ],
+ "lectura": {
+  "libro": "Cándido",
+  "autor": "Voltaire",
+  "capitulo": {
+   "numero": 5,
+   "total": 6,
+   "titulo": "Martin, el pesimista: París, Inglaterra, Venecia y el hombre que lo tenía todo"
+  },
+  "minutos": 9,
+  "imagen": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Michel_Moreau_illustration_Candide_Voltaire_édition_de_Kehl_1787.jpg?width=900",
+   "alt": "Ilustración de Moreau para Cándido, edición de Kehl",
+   "pie": "Ilustración de Jean-Michel Moreau para la edición de Kehl de las obras de Voltaire (1787).",
+   "credito": "Wikimedia Commons"
+  },
+  "secciones": [
+   {
+    "tipo": "texto",
+    "texto": "¿Qué le preguntarías a alguien que lo ha visto todo y no cree en nada?\n\nEn el capítulo anterior, Cándido salió de El Dorado con carneros cargados de oro y piedras preciosas. En Surinam conoció el costo del azúcar y perdió buena parte de su tesoro a manos de un comerciante holandés. Ahora tiene dinero para buscar a Cunegunda, pero necesita un compañero de viaje.\n\nPublica un anuncio: pagará el pasaje a Europa al hombre más desgraciado de la provincia. Se presentan multitudes. Elige a un viejo sabio llamado **Martin**, que ha sido robado por su mujer, golpeado por su hijo y abandonado por su hija. Martin será, hasta el final del libro, la voz contraria a Pangloss."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Un pesimista a bordo"
+   },
+   {
+    "tipo": "texto",
+    "texto": "En el barco, Cándido le pregunta a Martin qué piensa del mundo. La respuesta es seca. Martin se define con una palabra que en el siglo XVIII sonaba a herejía antigua: [[maniqueo|Seguidor de Mani (siglo III), que veía el mundo como una lucha entre un principio del bien y uno del mal, igual de poderosos.]]."
+   },
+   {
+    "tipo": "cita",
+    "texto": "«Señor —respondió Martin—, mis sacerdotes me acusaron de ser sociniano; pero la verdad del asunto es que soy maniqueo.»",
+    "fuente": "Voltaire, Cándido, capítulo XX"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Cándido se ríe: ya no quedan maniqueos en el mundo. «Quedo yo», viene a decir Martin. Ha visto tanto y sufrido tanto que no puede creer que un Dios bueno gobierne la Tierra sin oposición.\n\nPara probarlo, el mar les ofrece un espectáculo. Dos barcos combaten frente a ellos y uno se hunde con toda su tripulación. Entre las olas, Cándido ve flotar uno de sus carneros de El Dorado: el barco hundido era el del comerciante que lo había estafado. Cándido ve en eso justicia divina. Martin pregunta por qué entonces se ahogaron también los pasajeros inocentes.\n\nVoltaire hace algo inteligente. No le da la razón a Martin. Le da a Cándido un nuevo maestro, tan rígido como el anterior. Pangloss dice que todo está bien; Martin, que todo está mal. Ninguno mira los hechos antes de opinar."
+   },
+   {
+    "tipo": "pregunta",
+    "pregunta": "¿Qué papel cumple Martin en el libro?",
+    "opciones": [
+     "Es un nuevo Pangloss que repite que todo está bien",
+     "Es el contrapeso pesimista de Pangloss, igual de rígido en sentido opuesto",
+     "Es un villano que intenta robarle el oro a Cándido"
+    ],
+    "correcta": 1,
+    "explicacion": "Martin cree que todo está mal, igual que Pangloss cree que todo está bien. Voltaire usa a los dos para mostrar que ambas posturas fallan si no se mira la realidad."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "París: la capital que cobra todo"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Llegan a Francia. Cándido pregunta a Martin para qué fue creado el mundo. La respuesta es una de las líneas más cortas y famosas del libro."
+   },
+   {
+    "tipo": "cita",
+    "texto": "«—Pero ¿con qué fin fue creado entonces este mundo? —dijo Cándido. —Para hacernos rabiar —respondió Martin.»",
+    "fuente": "Voltaire, Cándido, capítulo XXI"
+   },
+   {
+    "tipo": "texto",
+    "texto": "En París, Cándido cae enfermo y lo rodean médicos que lo hacen empeorar y curas que quieren cobrarle un certificado de confesión. Lo llevan al teatro, donde los críticos destrozan las obras que el público aplaude. Lo invitan a jugar cartas con aristócratas que hacen trampa. Una falsa marquesa lo seduce y le saca dos diamantes.\n\nVoltaire, que conocía bien esa ciudad, la pinta como un mercado de apariencias. Todo tiene precio, y el más hábil para fingir es el que gana. Al final, unos estafadores le hacen creer a Cándido que Cunegunda lo espera en París, y él paga casi todo lo que le queda para salir libre de una trampa policial."
+   },
+   {
+    "tipo": "imagen",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Voltaire_-_Candide_-_Delignon_-_Moreau.jpg?width=900",
+    "alt": "Grabado de Moreau para Cándido",
+    "pie": "Grabado de Jean-Michel Moreau para una edición de Cándido de finales del siglo XVIII.",
+    "credito": "Wikimedia Commons"
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Inglaterra: matar a un almirante «para animar a los demás»"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Cruzan el canal. En el puerto de Portsmouth ven a una multitud que mira cómo cuatro soldados le disparan a un hombre arrodillado en la cubierta de un barco. Cándido pregunta quién era. Un almirante, le dicen, ejecutado por no haber matado a suficientes enemigos: no se acercó lo bastante al almirante francés."
+   },
+   {
+    "tipo": "cita",
+    "texto": "«Es indiscutible —le respondieron—; pero en este país es bueno matar de vez en cuando a un almirante para animar a los demás.»",
+    "fuente": "Voltaire, Cándido, capítulo XXIII"
+   },
+   {
+    "tipo": "nota",
+    "titulo": "Esto pasó de verdad",
+    "texto": "El almirante es John Byng, fusilado el 14 de marzo de 1757 en la cubierta del HMS *Monarch*, en Portsmouth. Lo condenaron por no hacer «todo lo posible» en la [[batalla de Menorca|Combate naval de 1756 entre Gran Bretaña y Francia; los británicos se retiraron y perdieron la isla.]] de 1756. Voltaire había intercedido por él. Su frase, «pour encourager les autres», sigue usándose para criticar los castigos ejemplares."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Cándido ni siquiera baja del barco. Le paga al capitán para que lo lleve directo a Venecia, donde espera encontrar a Cacambo y a Cunegunda."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Venecia: la apuesta sobre la felicidad"
+   },
+   {
+    "tipo": "texto",
+    "texto": "En Venecia no hay rastro de Cunegunda. En la plaza de San Marcos, Cándido ve pasar a una pareja feliz: un fraile [[teatino|Miembro de una orden religiosa católica fundada en 1524 en Roma.]] llamado Giroflée, del brazo de una muchacha bonita. Cándido está seguro de que al menos ellos son dichosos."
+   },
+   {
+    "tipo": "cita",
+    "texto": "«—Pero en cuanto a esta muchacha y este teatino, apuesto a que son criaturas muy felices. —Apuesto a que no —dijo Martin.»",
+    "fuente": "Voltaire, Cándido, capítulo XXIV"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Los invita a cenar. La muchacha resulta ser **Paquette**, la antigua sirvienta del castillo del barón, la que contagió a Pangloss en el primer capítulo. Ahora vive de la prostitución y cuenta una vida de abusos. Giroflée odia su convento: lo metieron ahí sus padres para dejarle la herencia a un hermano mayor. Martin gana la apuesta. Cándido les regala dinero, y Martin pronostica que eso los hará todavía más infelices."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Pococurante: el hombre que lo tenía todo"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Cándido quiere conocer a alguien que nunca haya sufrido. Le hablan del senador **Pococurante**, un noble rico que vive en un palacio sobre el río Brenta. Su nombre en italiano quiere decir «al que poco le importa».\n\nPococurante tiene cuadros de Rafael, una biblioteca enorme, una orquesta y dos muchachas que le sirven chocolate. Y nada le gusta. Los Rafael le aburren. Homero le parece repetitivo. Virgilio, frío. La ópera, ruido caro. Desprecia a Milton y le cansan los libros de ciencia. Cándido sale deslumbrado."
+   },
+   {
+    "tipo": "cita",
+    "texto": "«¡Oh, qué hombre superior! […] ¡Qué gran genio este Pococurante! Nada puede gustarle.»",
+    "fuente": "Voltaire, Cándido, capítulo XXV"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Martin le hace ver lo que no vio: «¿No ve usted que está asqueado de todo lo que posee?». Pococurante es el retrato del rico [[hastiado|Cansado y aburrido de algo por exceso, hasta no sentir placer.]]: tiene lo mejor y no disfruta nada. Criticarlo todo le da una sensación de superioridad, pero lo deja vacío.\n\nEs uno de los capítulos más modernos del libro. Pococurante no sufre hambre ni guerra; sufre de no saber disfrutar. Voltaire sugiere que el gusto no es despreciarlo todo, sino saber apreciar algo."
+   },
+   {
+    "tipo": "pregunta",
+    "pregunta": "¿Qué muestra el senador Pococurante?",
+    "opciones": [
+     "Que la riqueza garantiza la felicidad si se tiene buen gusto",
+     "Que el sabio debe criticarlo todo para no dejarse engañar",
+     "Que se puede tenerlo todo y no disfrutar nada, por exceso de desdén"
+    ],
+    "correcta": 2,
+    "explicacion": "Pococurante posee obras de Rafael, una gran biblioteca y una orquesta, pero nada le gusta. Martin señala que está asqueado de todo lo que tiene."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Seis reyes en el carnaval"
+   },
+   {
+    "tipo": "texto",
+    "texto": "En Venecia, Cacambo reaparece por fin, convertido en esclavo de un antiguo sultán. Esa noche, Cándido y Martin cenan en una posada con seis extranjeros. Al final de la cena, cada uno se presenta. Todos son reyes destronados: un sultán turco, un zar ruso, un pretendiente al trono de Inglaterra, un rey de Polonia, otro más de Polonia y el rey de Córcega. Cada discurso termina igual: «y he venido a pasar el carnaval en Venecia»."
+   },
+   {
+    "tipo": "cita",
+    "texto": "«No soy ningún bromista; me llamo Ahmed III.»",
+    "fuente": "Voltaire, Cándido, capítulo XXVI"
+   },
+   {
+    "tipo": "texto",
+    "texto": "La escena parece un chiste, pero varios de esos reyes existieron, como Ahmed III de Turquía, depuesto en 1730. Voltaire junta en una mesa de hotel a los hombres más poderosos de su siglo, ya sin poder. Cándido, el único sin corona, es el más generoso con el más pobre de ellos: le regala un diamante.\n\nLo que deja este capítulo: ni el pesimismo de Martin ni el optimismo de Pangloss explican el mundo; hay que mirar caso por caso. Y la felicidad no depende de la riqueza (Pococurante) ni del poder (los reyes). Cándido ya casi lo sabe. Le falta el último viaje: Constantinopla, donde lo esperan Cunegunda, Pangloss y un jardín."
+   }
+  ],
+  "paraLlevar": [
+   "El pesimista sistemático se equivoca tanto como el optimista sistemático: ninguno mira los hechos antes de opinar.",
+   "Tenerlo todo y despreciarlo todo no es buen gusto: es no saber disfrutar.",
+   "Ni el dinero ni el poder garantizan la felicidad; los seis reyes del carnaval lo tuvieron todo."
+  ],
+  "repaso": [
+   {
+    "pregunta": "¿Qué significa la frase de Cándido sobre Inglaterra, «matar de vez en cuando a un almirante para animar a los demás»?",
+    "respuesta": "Una burla de los castigos ejemplares: alude al almirante John Byng, fusilado en 1757 por no hacer «todo lo posible» en batalla."
+   },
+   {
+    "pregunta": "¿Quién es Pococurante y qué le pasa?",
+    "respuesta": "Un senador veneciano rico que lo tiene todo (Rafael, libros, música) y nada le gusta: está asqueado de lo que posee."
+   }
+  ],
+  "proximo": "Capítulo 6 de 6: Constantinopla y el jardín: el final de Cándido y la lección de trabajar la tierra.",
+  "fuentes": [
+   {
+    "nombre": "Proyecto Gutenberg: Candide, de Voltaire (texto francés, #4650)",
+    "url": "https://www.gutenberg.org/cache/epub/4650/pg4650-images.html"
+   },
+   {
+    "nombre": "Royal Museums Greenwich: la ejecución del almirante Byng (1757)",
+    "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-11872"
+   }
+  ],
+  "nota": "Citas traducidas por AUXO a partir de la edición francesa de dominio público de Candide (1759; Proyecto Gutenberg #4650)."
+ }
+}
