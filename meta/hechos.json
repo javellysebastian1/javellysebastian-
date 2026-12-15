@@ -1,25 +1,8 @@
 {
- "actualizado": "2026-12-14",
+ "actualizado": "2026-12-15",
  "materias": {
   "Arquitectura y diseño": [
    {
-    "materia": "Arquitectura y diseño",
-    "pilar": "cultura",
-    "epoca": "1929",
-    "titulo": "La aguja del Chrysler se armó en secreto y se subió en 90 minutos",
-    "dato": "Para ganar la carrera por el edificio más alto del mundo, el arquitecto del Chrysler armó la aguja dentro del edificio y la sacó por arriba en unos 90 minutos, el 23 de octubre de 1929.",
-    "explicacion": "William van Alen competía con su exsocio H. Craig Severance, que construía el 40 de Wall Street. Severance creía haber ganado con 283 metros. Van Alen armó en secreto, dentro del cubo del edificio, una aguja de acero de unos 56 metros y 27 toneladas. La izó de golpe y el Chrysler llegó a 319 metros.\n\nFue el edificio más alto del mundo solo once meses: el 1 de mayo de 1931 se inauguró el Empire State. Pero ganó algo más duradero: su corona escalonada de acero inoxidable es el emblema del [[art déco|Estilo de los años veinte y treinta: geometría, metales brillantes y lujo moderno.]]. Dato curioso: la aguja subió un día antes del «jueves negro» que inició el crac de 1929.",
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chrysler_Building_by_David_Shankbone_Retouched.jpg?width=900",
-     "alt": "El edificio Chrysler en Nueva York",
-     "pie": "La corona art déco del Chrysler, coronada por la aguja que se armó en secreto.",
-     "credito": "Wikimedia Commons"
-    },
-    "fuente": {
-     "nombre": "The Skyscraper Museum: Chrysler Building",
-     "url": "https://skyscraper.org/tallest-towers/chrysler-building/"
-    },
-    "wiki": "Edificio Chrysler",
     "claves": [
      {
       "nombre": "William van Alen",
@@ -37,11 +20,28 @@
       "wiki": "Art déco"
      }
     ],
+    "dato": "Para ganar la carrera por el edificio más alto del mundo, el arquitecto del Chrysler armó la aguja dentro del edificio y la sacó por arriba en unos 90 minutos, el 23 de octubre de 1929.",
+    "epoca": "1929",
+    "explicacion": "William van Alen competía con su exsocio H. Craig Severance, que construía el 40 de Wall Street. Severance creía haber ganado con 283 metros. Van Alen armó en secreto, dentro del cubo del edificio, una aguja de acero de unos 56 metros y 27 toneladas. La izó de golpe y el Chrysler llegó a 319 metros.\n\nFue el edificio más alto del mundo solo once meses: el 1 de mayo de 1931 se inauguró el Empire State. Pero ganó algo más duradero: su corona escalonada de acero inoxidable es el emblema del [[art déco|Estilo de los años veinte y treinta: geometría, metales brillantes y lujo moderno.]]. Dato curioso: la aguja subió un día antes del «jueves negro» que inició el crac de 1929.",
+    "fecha": "2026-12-14",
+    "fuente": {
+     "nombre": "The Skyscraper Museum: Chrysler Building",
+     "url": "https://skyscraper.org/tallest-towers/chrysler-building/"
+    },
+    "imagen": {
+     "alt": "El edificio Chrysler en Nueva York",
+     "credito": "Wikimedia Commons",
+     "pie": "La corona art déco del Chrysler, coronada por la aguja que se armó en secreto.",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chrysler_Building_by_David_Shankbone_Retouched.jpg?width=900"
+    },
+    "materia": "Arquitectura y diseño",
+    "pilar": "cultura",
     "repaso": {
      "pregunta": "¿Cómo ganó el edificio Chrysler la carrera de altura en 1929?",
      "respuesta": "Armó en secreto una aguja de unos 56 m dentro del edificio y la subió en unos 90 minutos, hasta 319 m."
     },
-    "fecha": "2026-12-14"
+    "titulo": "La aguja del Chrysler se armó en secreto y se subió en 90 minutos",
+    "wiki": "Edificio Chrysler"
    },
    {
     "claves": [
@@ -743,6 +743,36 @@
   ],
   "Deporte y aire libre": [
    {
+    "materia": "Deporte y aire libre",
+    "pilar": "cuerpo",
+    "epoca": "1960",
+    "titulo": "El maratón olímpico que se ganó descalzo",
+    "dato": "En Roma 1960, el etíope Abebe Bikila corrió el maratón descalzo y ganó con récord mundial: 2:15:16.2. Fue el primer campeón olímpico de la África subsahariana.",
+    "explicacion": "Bikila compró tenis nuevos en Roma, pero no le quedaban y le sacaban ampollas. Decidió correr como entrenaba en Etiopía: sin zapatos. La carrera terminó de noche, junto al Arco de Constantino, con soldados iluminando la Vía Apia con antorchas.\n\nCuatro años después ganó en Tokio, ya con zapatos, apenas unas cinco semanas después de una operación de apendicitis. Fue el primero en ganar dos maratones olímpicos seguidos.",
+    "fuente": {
+     "nombre": "Olympics.com: Bikila, descalzo, gana el maratón",
+     "url": "https://olympics.com/en/news/barefooted-bikila-steps-in-for-heroic-marathon-triumph"
+    },
+    "wiki": "Abebe Bikila",
+    "claves": [
+     {
+      "nombre": "Juegos Olímpicos de Roma 1960",
+      "quien": "Los Juegos donde Bikila corrió descalzo.",
+      "wiki": "Juegos Olímpicos de Roma 1960"
+     },
+     {
+      "nombre": "Maratón en los Juegos Olímpicos",
+      "quien": "La prueba que Bikila ganó dos veces seguidas, 1960 y 1964.",
+      "wiki": "Maratón en los Juegos Olímpicos"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Por qué Bikila corrió descalzo en Roma 1960?",
+     "respuesta": "Los tenis que compró en Roma no le quedaban; decidió correr como entrenaba en Etiopía."
+    },
+    "fecha": "2026-12-15"
+   },
+   {
     "claves": [
      {
       "nombre": "Copa Mundial de Fútbol de 1970",
@@ -858,57 +888,10 @@
     },
     "titulo": "Los Juegos de Invierno de 2030 tendrán hockey en una ciudad sin pistas de esquí",
     "wiki": "Juegos Olímpicos de Alpes Franceses 2030"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Historia del golf",
-      "quien": "De los campos escoceses del siglo XV al deporte moderno.",
-      "wiki": "Historia del golf"
-     },
-     {
-      "nombre": "Abierto Británico de Golf",
-      "quien": "El torneo más antiguo; St Andrews lo recibe con frecuencia.",
-      "wiki": "Abierto Británico de Golf"
-     }
-    ],
-    "dato": "Hasta 1764, la cancha más famosa del golf tenía 22 hoyos. Ese año, los golfistas de St Andrews fusionaron los cuatro primeros en dos, y la vuelta quedó en 18.",
-    "epoca": "1764",
-    "explicacion": "El campo se jugaba de ida y vuelta por los mismos *greens*: al quitar dos hoyos de ida, se quitaban dos de vuelta. El 4 de octubre de 1764, la sociedad de golfistas que hoy es el R&A aprobó el cambio. Quedaron 10 greens, ocho de ellos compartidos.\n\nEl 18 no se volvió estándar de inmediato. Lo hizo hacia mediados del siglo XIX, cuando otros clubes copiaron al campo de referencia. No hay nada mágico en el número: es una decisión práctica que se volvió tradición.",
-    "fecha": "2026-12-07",
-    "fuente": {
-     "nombre": "Golf Business News: 250 años de los 18 hoyos del Old Course",
-     "url": "https://golfbusinessnews.com/news/management-topics/st-andrews-links-celebrates-250th-anniversary-of-18-holes-at-the-old-course/"
-    },
-    "imagen": {
-     "alt": "Club del R&A y el puente sobre el arroyo Swilcan en St Andrews",
-     "credito": "Wikimedia Commons",
-     "pie": "El Old Course de St Andrews, Escocia, con el club del R&A al fondo.",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/R%26A_Clubhouse,_Old_Course,_Swilcan_Burn_bridge.jpg?width=900"
-    },
-    "materia": "Deporte y aire libre",
-    "pilar": "cuerpo",
-    "repaso": {
-     "pregunta": "¿Por qué el golf tiene 18 hoyos?",
-     "respuesta": "Porque en 1764 St Andrews fusionó sus cuatro primeros hoyos en dos y pasó de 22 a 18; otros clubes lo copiaron después."
-    },
-    "titulo": "El golf tiene 18 hoyos porque St Andrews juntó cuatro",
-    "wiki": "Old Course de St Andrews"
    }
   ],
   "Derecho y poder": [
    {
-    "materia": "Derecho y poder",
-    "pilar": "mundo",
-    "epoca": "2025",
-    "titulo": "27 estudiantes de Derecho llevaron el clima a la Corte Internacional",
-    "dato": "En 2019, 27 estudiantes de Derecho en Vanuatu tuvieron una idea: preguntarle a la Corte Internacional de Justicia qué deben hacer los países contra el cambio climático. En julio de 2025 la Corte respondió por unanimidad.",
-    "explicacion": "Los estudiantes de la Universidad del Pacífico Sur, en Port Vila, formaron un grupo y convencieron a su gobierno. Vanuatu llevó la propuesta a la Asamblea General de la ONU, que la aprobó por consenso en marzo de 2023. Participaron 96 Estados y 11 organizaciones en las audiencias.\n\nEl 23 de julio de 2025 la Corte emitió su [[opinión consultiva|Respuesta de un tribunal internacional a una pregunta jurídica; no obliga como una sentencia, pero tiene gran peso legal.]]: los Estados tienen obligaciones de prevenir daños graves al clima y de cooperar, que vienen del derecho consuetudinario, los derechos humanos y el Acuerdo de París. Incumplirlas puede ser un hecho ilícito que obliga a reparar, si se demuestra la relación causal. No es vinculante, pero ya se cita en litigios climáticos.",
-    "fuente": {
-     "nombre": "UNRIC (ONU): la opinión histórica de la CIJ sobre las obligaciones de los Estados",
-     "url": "https://unric.org/en/climate-historic-icj-opinion-on-the-obligations-of-states/"
-    },
-    "wiki": "Corte Internacional de Justicia",
     "claves": [
      {
       "nombre": "Vanuatu",
@@ -926,6 +909,16 @@
       "wiki": "Litigio climático"
      }
     ],
+    "dato": "En 2019, 27 estudiantes de Derecho en Vanuatu tuvieron una idea: preguntarle a la Corte Internacional de Justicia qué deben hacer los países contra el cambio climático. En julio de 2025 la Corte respondió por unanimidad.",
+    "epoca": "2025",
+    "explicacion": "Los estudiantes de la Universidad del Pacífico Sur, en Port Vila, formaron un grupo y convencieron a su gobierno. Vanuatu llevó la propuesta a la Asamblea General de la ONU, que la aprobó por consenso en marzo de 2023. Participaron 96 Estados y 11 organizaciones en las audiencias.\n\nEl 23 de julio de 2025 la Corte emitió su [[opinión consultiva|Respuesta de un tribunal internacional a una pregunta jurídica; no obliga como una sentencia, pero tiene gran peso legal.]]: los Estados tienen obligaciones de prevenir daños graves al clima y de cooperar, que vienen del derecho consuetudinario, los derechos humanos y el Acuerdo de París. Incumplirlas puede ser un hecho ilícito que obliga a reparar, si se demuestra la relación causal. No es vinculante, pero ya se cita en litigios climáticos.",
+    "fecha": "2026-12-14",
+    "fuente": {
+     "nombre": "UNRIC (ONU): la opinión histórica de la CIJ sobre las obligaciones de los Estados",
+     "url": "https://unric.org/en/climate-historic-icj-opinion-on-the-obligations-of-states/"
+    },
+    "materia": "Derecho y poder",
+    "pilar": "mundo",
     "profundizar": {
      "titulo": "RNZ: cómo unos estudiantes del Pacífico llevaron el clima a la corte más alta del mundo",
      "url": "https://www.rnz.co.nz/news/pacific/568334/how-pacific-students-took-their-climate-fight-to-the-world-s-highest-court-and-won"
@@ -934,7 +927,8 @@
      "pregunta": "¿Quiénes impulsaron la opinión de la Corte Internacional de Justicia sobre el clima de 2025?",
      "respuesta": "27 estudiantes de Derecho de la Universidad del Pacífico Sur, en Vanuatu; su gobierno llevó la petición a la ONU."
     },
-    "fecha": "2026-12-14"
+    "titulo": "27 estudiantes de Derecho llevaron el clima a la Corte Internacional",
+    "wiki": "Corte Internacional de Justicia"
    },
    {
     "claves": [
@@ -1045,17 +1039,6 @@
   ],
   "Disciplina y hábitos": [
    {
-    "materia": "Disciplina y hábitos",
-    "pilar": "caracter",
-    "epoca": "2012",
-    "titulo": "Los que tienen más autocontrol no resisten más: se tientan menos",
-    "dato": "Un estudio siguió a 205 adultos con un aviso en el celular siete veces al día durante una semana. Quienes tenían más autocontrol no resistían mejor las tentaciones: tenían menos tentaciones que resistir.",
-    "explicacion": "Wilhelm Hofmann, Roy Baumeister y sus colegas reunieron 7,827 reportes de deseos en Würzburg, Alemania, y lo publicaron en 2012 en el *Journal of Personality and Social Psychology*. Las personas con más [[autocontrol|Capacidad de regular impulsos y conductas para cumplir metas de largo plazo.]] reportaban deseos más débiles, menos conflicto y menos intentos de resistir. No cedían menos que los demás cuando ya estaban frente a la tentación.\n\nLos autores sugieren que el autocontrol funciona sobre todo **antes**: organizando la vida para no encontrarse con la tentación. No es heroísmo en el momento; es diseño del entorno. Es una interpretación de los datos, no una prueba definitiva, pero coincide con otros estudios: la gente disciplinada tiene rutinas que hacen innecesaria la fuerza de voluntad.",
-    "fuente": {
-     "nombre": "Hofmann, Baumeister, Förster y Vohs (2012), JPSP (PDF)",
-     "url": "https://carlsonschool-d8.prd.umn.edu/sites/carlsonschool.umn.edu/files/2019-04/hofmann_baumeister_forster_vohs_2012_jpsp.pdf"
-    },
-    "wiki": "Autocontrol (habilidad)",
     "claves": [
      {
       "nombre": "Roy Baumeister",
@@ -1068,11 +1051,22 @@
       "wiki": "Agotamiento del ego"
      }
     ],
+    "dato": "Un estudio siguió a 205 adultos con un aviso en el celular siete veces al día durante una semana. Quienes tenían más autocontrol no resistían mejor las tentaciones: tenían menos tentaciones que resistir.",
+    "epoca": "2012",
+    "explicacion": "Wilhelm Hofmann, Roy Baumeister y sus colegas reunieron 7,827 reportes de deseos en Würzburg, Alemania, y lo publicaron en 2012 en el *Journal of Personality and Social Psychology*. Las personas con más [[autocontrol|Capacidad de regular impulsos y conductas para cumplir metas de largo plazo.]] reportaban deseos más débiles, menos conflicto y menos intentos de resistir. No cedían menos que los demás cuando ya estaban frente a la tentación.\n\nLos autores sugieren que el autocontrol funciona sobre todo **antes**: organizando la vida para no encontrarse con la tentación. No es heroísmo en el momento; es diseño del entorno. Es una interpretación de los datos, no una prueba definitiva, pero coincide con otros estudios: la gente disciplinada tiene rutinas que hacen innecesaria la fuerza de voluntad.",
+    "fecha": "2026-12-14",
+    "fuente": {
+     "nombre": "Hofmann, Baumeister, Förster y Vohs (2012), JPSP (PDF)",
+     "url": "https://carlsonschool-d8.prd.umn.edu/sites/carlsonschool.umn.edu/files/2019-04/hofmann_baumeister_forster_vohs_2012_jpsp.pdf"
+    },
+    "materia": "Disciplina y hábitos",
+    "pilar": "caracter",
     "repaso": {
      "pregunta": "¿Qué encontró el estudio de Hofmann (2012) sobre las personas con más autocontrol?",
      "respuesta": "Que no resistían mejor: tenían menos tentaciones y deseos más débiles. El autocontrol parece funcionar evitando la tentación."
     },
-    "fecha": "2026-12-14"
+    "titulo": "Los que tienen más autocontrol no resisten más: se tientan menos",
+    "wiki": "Autocontrol (habilidad)"
    },
    {
     "claves": [
@@ -1177,6 +1171,36 @@
   ],
   "Economía y mercados": [
    {
+    "materia": "Economía y mercados",
+    "pilar": "patrimonio",
+    "epoca": "2026",
+    "titulo": "El Nobel de Economía 2026 decide cuándo empiezan las recesiones",
+    "dato": "Robert Hall, Nobel de Economía 2026 junto con Michael Woodford, presidió por más de tres décadas el comité que fecha las recesiones de Estados Unidos.",
+    "explicacion": "En Estados Unidos no hay una regla automática de «dos trimestres en caída». Un comité de la Oficina Nacional de Investigación Económica (NBER) revisa empleo, ingreso y producción, y decide después: la recesión que empezó en diciembre de 2007 se anunció hasta diciembre de 2008.\n\nEl Nobel premió a Hall y Woodford por construir las bases microeconómicas de la política de estabilización: cómo los bancos centrales pueden suavizar los ciclos. Una recesión no se reconoce al entrar, sino al mirar atrás.",
+    "fuente": {
+     "nombre": "NBER: Robert Hall y Michael Woodford reciben el Nobel 2026",
+     "url": "https://www.nber.org/news/robert-hall-and-michael-woodford-awarded-2026-nobel-prize"
+    },
+    "wiki": "Recesión",
+    "claves": [
+     {
+      "nombre": "Premio Nobel de Economía",
+      "quien": "Premio del Banco de Suecia en memoria de Nobel; en 2026 fue para Hall y Woodford.",
+      "wiki": "Premio de Economía Conmemorativo de Alfred Nobel"
+     },
+     {
+      "nombre": "Macroeconomía",
+      "quien": "Estudia la economía en conjunto: crecimiento, inflación, desempleo.",
+      "wiki": "Macroeconomía"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Qué comité presidió Robert Hall, Nobel 2026?",
+     "respuesta": "El comité de la NBER que fecha el inicio y el fin de las recesiones en Estados Unidos."
+    },
+    "fecha": "2026-12-15"
+   },
+   {
     "claves": [
      {
       "nombre": "Salario mínimo",
@@ -1279,57 +1303,10 @@
     },
     "titulo": "Estados Unidos dejó de fabricar el centavo porque costaba casi 4 centavos",
     "wiki": "Moneda de 1 centavo de Estados Unidos"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Economía de Japón",
-      "quien": "Cuarta economía del mundo en dólares hasta ahora; el yen débil reduce su tamaño medido en dólares.",
-      "wiki": "Economía de Japón"
-     },
-     {
-      "nombre": "Fondo Monetario Internacional",
-      "quien": "Publica dos veces al año las Perspectivas de la Economía Mundial con estas proyecciones.",
-      "wiki": "Fondo Monetario Internacional"
-     }
-    ],
-    "dato": "En diciembre de 2025, el gobierno de India anunció que ya era la cuarta economía del mundo, por encima de Japón. En octubre de 2026, el FMI proyectó que eso ocurrirá apenas en 2027.",
-    "epoca": "2027",
-    "explicacion": "Ambas cosas pueden parecer ciertas porque el PIB se compara en dólares, y los dólares se mueven. Entre una estimación y otra, la rupia se debilitó de unos 84.6 a 88.5 por dólar y los datos se revisaron. Según el FMI de octubre de 2026, Japón tendrá un PIB de unos 4.47 billones de dólares en 2027 y la India, 4.52.\n\nLa lección: el tamaño de una economía no es lo mismo que la riqueza de su gente. El PIB por persona de la India es unas 12 veces menor que el de Japón. Y cualquier titular de «país X supera a país Y» depende del tipo de cambio del día.",
-    "fecha": "2026-11-30",
-    "fuente": {
-     "nombre": "Nippon.com (Jiji): FMI proyecta que India supere a Japón en 2027",
-     "url": "https://www.nippon.com/en/news/yjj2026101700307/"
-    },
-    "materia": "Economía y mercados",
-    "pilar": "patrimonio",
-    "repaso": {
-     "pregunta": "¿Por qué cambió la fecha en que India supera a Japón?",
-     "respuesta": "Porque el PIB se compara en dólares: la rupia se debilitó y los datos se revisaron; el FMI ahora lo proyecta para 2027."
-    },
-    "titulo": "India dijo en 2025 que ya había superado a Japón; el FMI dice que será en 2027",
-    "wiki": "Economía de la India"
    }
   ],
   "El cosmos": [
    {
-    "materia": "El cosmos",
-    "pilar": "futuro",
-    "epoca": "2025",
-    "titulo": "Un cometa de otra estrella cruzó el sistema solar en 2025",
-    "dato": "El 1 de julio de 2025 un telescopio en Chile descubrió 3I/ATLAS, el tercer objeto conocido que viene de fuera del sistema solar. Viajaba a unos 221,000 km/h, demasiado rápido para quedarse.",
-    "explicacion": "Lo detectó el telescopio ATLAS de Río Hurtado, financiado por la NASA. Antes solo se conocían ʻOumuamua (2017) y 2I/Borisov (2019). Su órbita es [[hiperbólica|Trayectoria abierta: el objeto pasa una vez cerca del Sol y se va para siempre.]]: llegó, rodeó el Sol y se va. Pasó por su punto más cercano al Sol el 30 de octubre de 2025, a unos 210 millones de km, y nunca estuvo a menos de 270 millones de km de la Tierra.\n\nCircularon teorías de que era una nave extraterrestre. Las observaciones mostraron lo contrario: Hubble estimó su núcleo entre 440 metros y 5.6 km, y sus cambios de trayectoria eran los de un cometa normal que suelta gas. Lo extraordinario es real: es material formado alrededor de otra estrella, quizá más antigua que el Sol.",
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/3I-ATLAS_Hubble_heic2509a.jpg?width=900",
-     "alt": "El cometa 3I/ATLAS visto por el Hubble",
-     "pie": "3I/ATLAS fotografiado por el telescopio espacial Hubble en 2025.",
-     "credito": "Wikimedia Commons"
-    },
-    "fuente": {
-     "nombre": "NASA: 3I/ATLAS, datos y preguntas frecuentes",
-     "url": "https://science.nasa.gov/solar-system/comets/3i-atlas/3i-atlas-facts-and-faqs/"
-    },
-    "wiki": "Objeto interestelar",
     "claves": [
      {
       "nombre": "ATLAS",
@@ -1342,11 +1319,28 @@
       "wiki": "Río Hurtado (comuna)"
      }
     ],
+    "dato": "El 1 de julio de 2025 un telescopio en Chile descubrió 3I/ATLAS, el tercer objeto conocido que viene de fuera del sistema solar. Viajaba a unos 221,000 km/h, demasiado rápido para quedarse.",
+    "epoca": "2025",
+    "explicacion": "Lo detectó el telescopio ATLAS de Río Hurtado, financiado por la NASA. Antes solo se conocían ʻOumuamua (2017) y 2I/Borisov (2019). Su órbita es [[hiperbólica|Trayectoria abierta: el objeto pasa una vez cerca del Sol y se va para siempre.]]: llegó, rodeó el Sol y se va. Pasó por su punto más cercano al Sol el 30 de octubre de 2025, a unos 210 millones de km, y nunca estuvo a menos de 270 millones de km de la Tierra.\n\nCircularon teorías de que era una nave extraterrestre. Las observaciones mostraron lo contrario: Hubble estimó su núcleo entre 440 metros y 5.6 km, y sus cambios de trayectoria eran los de un cometa normal que suelta gas. Lo extraordinario es real: es material formado alrededor de otra estrella, quizá más antigua que el Sol.",
+    "fecha": "2026-12-14",
+    "fuente": {
+     "nombre": "NASA: 3I/ATLAS, datos y preguntas frecuentes",
+     "url": "https://science.nasa.gov/solar-system/comets/3i-atlas/3i-atlas-facts-and-faqs/"
+    },
+    "imagen": {
+     "alt": "El cometa 3I/ATLAS visto por el Hubble",
+     "credito": "Wikimedia Commons",
+     "pie": "3I/ATLAS fotografiado por el telescopio espacial Hubble en 2025.",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/3I-ATLAS_Hubble_heic2509a.jpg?width=900"
+    },
+    "materia": "El cosmos",
+    "pilar": "futuro",
     "repaso": {
      "pregunta": "¿Qué es 3I/ATLAS?",
      "respuesta": "El tercer objeto interestelar conocido: un cometa de otra estrella descubierto en Chile el 1 de julio de 2025."
     },
-    "fecha": "2026-12-14"
+    "titulo": "Un cometa de otra estrella cruzó el sistema solar en 2025",
+    "wiki": "Objeto interestelar"
    },
    {
     "claves": [
@@ -1610,6 +1604,42 @@
   ],
   "Filosofía para vivir": [
    {
+    "materia": "Filosofía para vivir",
+    "pilar": "mente",
+    "epoca": "1820",
+    "titulo": "Schopenhauer puso su clase a la misma hora que Hegel",
+    "dato": "En 1820, Arthur Schopenhauer pidió dar su curso en Berlín a la misma hora que Hegel, el filósofo más famoso de Alemania. Cientos iban con Hegel; con él se inscribieron cinco.",
+    "explicacion": "Schopenhauer despreciaba a Hegel y quiso competir de frente. Al semestre siguiente no tuvo alumnos y el curso se canceló: fue la primera y única vez que enseñó en una universidad.\n\nLa ironía llegó tarde: décadas después, su pesimismo influyó en Nietzsche, Wagner y Freud. Su obra principal había vendido muy poco. La fama no siempre llega cuando uno la busca, ni contra quien uno elige pelear.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Arthur_Schopenhauer_by_J_Sch%C3%A4fer,_1859b.jpg?width=900",
+     "alt": "Retrato fotográfico de Arthur Schopenhauer en 1859",
+     "pie": "Schopenhauer en 1859, cuando por fin empezaba a ser leído.",
+     "credito": "Wikimedia Commons"
+    },
+    "fuente": {
+     "nombre": "IAI: Schopenhauer vs Hegel (Joshua Foa Dienstag, 2023)",
+     "url": "https://iai.tv/articles/schopenhauer-vs-hegel-progress-or-pessimism-joshua-dienstag-auid-2416"
+    },
+    "wiki": "Arthur Schopenhauer",
+    "claves": [
+     {
+      "nombre": "Georg Wilhelm Friedrich Hegel",
+      "quien": "El filósofo dominante en Berlín en 1820; su sistema veía progreso en la historia.",
+      "wiki": "Georg Wilhelm Friedrich Hegel"
+     },
+     {
+      "nombre": "El mundo como voluntad y representación",
+      "quien": "La obra principal de Schopenhauer (1819), casi ignorada al publicarse.",
+      "wiki": "El mundo como voluntad y representación"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Cuántos estudiantes se inscribieron al curso de Schopenhauer en 1820?",
+     "respuesta": "Cinco, frente a cientos que asistían a Hegel a la misma hora."
+    },
+    "fecha": "2026-12-15"
+   },
+   {
     "claves": [
      {
       "nombre": "Cirilo de Alejandría",
@@ -1723,51 +1753,10 @@
     },
     "titulo": "Bentham pidió que lo disecaran, y sigue sentado en Londres",
     "wiki": "Jeremy Bentham"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Tratado de la naturaleza humana",
-      "quien": "La obra de 1739–1740 que nadie leyó y hoy es un clásico.",
-      "wiki": "Tratado de la naturaleza humana"
-     },
-     {
-      "nombre": "Empirismo",
-      "quien": "La corriente que sostiene que todo conocimiento nace de la experiencia; Hume la llevó al límite.",
-      "wiki": "Empirismo"
-     }
-    ],
-    "dato": "David Hume publicó su *Tratado de la naturaleza humana* a los 28 años. Casi nadie lo leyó. Él escribió después que «nació muerto de la imprenta».",
-    "epoca": "1739",
-    "explicacion": "Hume lo escribió en Francia, primero en Reims y sobre todo en La Flèche, un pueblo de Anjou. Salió en 1739 y 1740. En su breve autobiografía de 1776 recordó que no causó ni un murmullo entre los fanáticos. No se rindió: reescribió sus ideas en ensayos más cortos y claros.\n\nEn vida, la fama le llegó por otro lado: su *Historia de Inglaterra*, publicada entre 1754 y 1762. Hoy el *Tratado* se considera una de las grandes obras de la filosofía. La lección es incómoda y útil: un fracaso inicial puede ser un problema de forma, no de fondo.",
-    "fecha": "2026-12-03",
-    "fuente": {
-     "nombre": "Hume Texts Online: My Own Life (1776)",
-     "url": "https://davidhume.org/texts/mol/"
-    },
-    "materia": "Filosofía para vivir",
-    "pilar": "mente",
-    "repaso": {
-     "pregunta": "¿Qué dijo Hume del destino de su *Tratado de la naturaleza humana*?",
-     "respuesta": "Que «nació muerto de la imprenta»: casi nadie lo leyó."
-    },
-    "titulo": "La obra maestra de Hume «nació muerta», según él mismo",
-    "wiki": "David Hume"
    }
   ],
   "Gastronomía, vino y destilados": [
    {
-    "materia": "Gastronomía, vino y destilados",
-    "pilar": "gusto",
-    "epoca": "Siglo XVIII",
-    "titulo": "El kétchup empezó como una salsa de pescado fermentado",
-    "dato": "La palabra «kétchup» viene de *kê-tsiap*, una salsa de pescado fermentado del sureste de Asia y el sur de China. Durante más de un siglo, el kétchup inglés se hizo con hongos, nueces u ostiones, no con tomate.",
-    "explicacion": "Los comerciantes británicos conocieron la salsa en Asia y trataron de copiarla en casa. La primera receta inglesa es de Eliza Smith, en 1727, y llevaba anchoas. Se popularizó la de hongos. La primera receta de kétchup de tomate la publicó el científico estadounidense James Mease en 1812.\n\nHeinz empezó a fabricarlo en Pittsburgh en 1876 y lo volvió el condimento que conocemos: más dulce, más ácido y en botella. El lingüista Dan Jurafsky usa esta historia para mostrar cómo una palabra viaja y su contenido cambia por completo. Del [[garum|Salsa romana de pescado fermentado, pariente lejana de la salsa asiática.]] romano a la salsa de pescado vietnamita, las salsas fermentadas de pescado son de las más antiguas de la cocina.",
-    "fuente": {
-     "nombre": "National Geographic: cómo se inventó el kétchup",
-     "url": "https://www.nationalgeographic.com/culture/article/how-was-ketchup-invented"
-    },
-    "wiki": "Kétchup",
     "claves": [
      {
       "nombre": "Heinz",
@@ -1785,11 +1774,22 @@
       "wiki": "Salsa de pescado"
      }
     ],
+    "dato": "La palabra «kétchup» viene de *kê-tsiap*, una salsa de pescado fermentado del sureste de Asia y el sur de China. Durante más de un siglo, el kétchup inglés se hizo con hongos, nueces u ostiones, no con tomate.",
+    "epoca": "Siglo XVIII",
+    "explicacion": "Los comerciantes británicos conocieron la salsa en Asia y trataron de copiarla en casa. La primera receta inglesa es de Eliza Smith, en 1727, y llevaba anchoas. Se popularizó la de hongos. La primera receta de kétchup de tomate la publicó el científico estadounidense James Mease en 1812.\n\nHeinz empezó a fabricarlo en Pittsburgh en 1876 y lo volvió el condimento que conocemos: más dulce, más ácido y en botella. El lingüista Dan Jurafsky usa esta historia para mostrar cómo una palabra viaja y su contenido cambia por completo. Del [[garum|Salsa romana de pescado fermentado, pariente lejana de la salsa asiática.]] romano a la salsa de pescado vietnamita, las salsas fermentadas de pescado son de las más antiguas de la cocina.",
+    "fecha": "2026-12-14",
+    "fuente": {
+     "nombre": "National Geographic: cómo se inventó el kétchup",
+     "url": "https://www.nationalgeographic.com/culture/article/how-was-ketchup-invented"
+    },
+    "materia": "Gastronomía, vino y destilados",
+    "pilar": "gusto",
     "repaso": {
      "pregunta": "¿De qué estaba hecho originalmente el «kétchup»?",
      "respuesta": "De pescado fermentado (kê-tsiap); en Inglaterra se hizo con hongos, nueces u ostiones. El de tomate aparece en 1812."
     },
-    "fecha": "2026-12-14"
+    "titulo": "El kétchup empezó como una salsa de pescado fermentado",
+    "wiki": "Kétchup"
    },
    {
     "claves": [
@@ -1899,6 +1899,42 @@
    }
   ],
   "Historia y geopolítica": [
+   {
+    "materia": "Historia y geopolítica",
+    "pilar": "mundo",
+    "epoca": "1931",
+    "titulo": "México perdió una isla por el fallo de un rey italiano",
+    "dato": "El 28 de enero de 1931, el rey Víctor Manuel III de Italia, como árbitro, decidió que la isla Clipperton era de Francia y no de México.",
+    "explicacion": "Francia la había reclamado en 1858 como tierra sin dueño. México alegaba el descubrimiento español y su cercanía, y desde 1905 tuvo ahí una guarnición. Con la Revolución dejaron de llegar barcos de abasto, y para 1917 muchos habían muerto de escorbuto.\n\nEl árbitro concluyó que no había razón para pensar que Francia hubiera perdido su derecho. Es una lección de derecho internacional: no basta estar cerca; importa quién reclamó primero y cómo lo hizo.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Clippertonisland.jpg?width=900",
+     "alt": "Vista de la isla Clipperton",
+     "pie": "La isla Clipperton, un atolón del Pacífico a más de 1,000 km de la costa de México.",
+     "credito": "Wikimedia Commons"
+    },
+    "fuente": {
+     "nombre": "UnoTV: Clipperton, la isla que México perdió con Francia",
+     "url": "https://www.unotv.com/turismo/clipperton-donde-esta-la-isla-que-mexico-perdio-con-francia/"
+    },
+    "wiki": "Isla de Clipperton",
+    "claves": [
+     {
+      "nombre": "Víctor Manuel III de Italia",
+      "quien": "Rey de Italia que firmó el laudo arbitral de 1931.",
+      "wiki": "Víctor Manuel III de Italia"
+     },
+     {
+      "nombre": "Porfirio Díaz",
+      "quien": "Su gobierno mandó la guarnición mexicana y aceptó el arbitraje en 1909.",
+      "wiki": "Porfirio Díaz"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Quién decidió en 1931 que Clipperton era de Francia?",
+     "respuesta": "El rey Víctor Manuel III de Italia, como árbitro aceptado por México y Francia."
+    },
+    "fecha": "2026-12-15"
+   },
    {
     "claves": [
      {
@@ -2013,50 +2049,45 @@
     },
     "titulo": "La humanidad dejará de crecer en esta vida: la ONU calcula el techo en los 2080",
     "wiki": "Población mundial"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Marco alemán",
-      "quien": "La moneda a la que Bulgaria ató la suya en 1997.",
-      "wiki": "Marco alemán"
-     },
-     {
-      "nombre": "Ampliación de la eurozona",
-      "quien": "El proceso por el que nuevos países adoptan el euro.",
-      "wiki": "Ampliación de la eurozona"
-     },
-     {
-      "nombre": "Caja de conversión",
-      "quien": "El régimen monetario búlgaro de 1997 a 2025.",
-      "wiki": "Caja de conversión"
-     }
-    ],
-    "dato": "El 1 de enero de 2026, Bulgaria se volvió el miembro 21 de la eurozona. Su tipo de cambio, 1.95583 leva por euro, es idéntico al del marco alemán.",
-    "epoca": "2026",
-    "explicacion": "En 1997, tras una crisis con hiperinflación, Bulgaria creó una [[caja de conversión|Régimen en el que cada billete emitido está respaldado por reservas en una moneda extranjera, a un tipo fijo.]] y ató su moneda al marco alemán. Desde la redenominación de 1999, un lev valía un marco. Cuando el marco se convirtió en euro, a 1.95583, el lev heredó esa misma cifra.\n\nLa leva circuló junto al euro hasta el 31 de enero de 2026. Bulgaria llevaba casi 30 años usando, en la práctica, la política monetaria alemana y luego la europea. El cambio final fue más simbólico que económico: pasó a tener voto en el Banco Central Europeo.",
-    "fecha": "2026-12-03",
-    "fuente": {
-     "nombre": "Banco Central Europeo: Bulgaria adopta el euro (1 ene 2026)",
-     "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260101~c830245e42.en.html"
-    },
-    "imagen": {
-     "alt": "Moneda búlgara de una stotinka",
-     "credito": "Wikimedia Commons",
-     "pie": "Una stotinka búlgara de 2000, la centésima parte de un lev.",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bulgaria_1_Stotinka_2000.jpg?width=900"
-    },
-    "materia": "Historia y geopolítica",
-    "pilar": "mundo",
-    "repaso": {
-     "pregunta": "¿Por qué el euro búlgaro se cambió a 1.95583 leva?",
-     "respuesta": "Porque desde 1999 un lev valía un marco alemán, y esa era la tasa de conversión del marco al euro."
-    },
-    "titulo": "Bulgaria entró al euro con el tipo de cambio del marco alemán",
-    "wiki": "Leva búlgara"
    }
   ],
   "IA y el futuro": [
+   {
+    "materia": "IA y el futuro",
+    "pilar": "futuro",
+    "epoca": "2026",
+    "titulo": "Los taxis sin conductor ya hacen medio millón de viajes por semana",
+    "dato": "En marzo de 2026, Waymo anunció 500,000 viajes pagados por semana en 10 ciudades de Estados Unidos. Un año antes eran 250,000.",
+    "explicacion": "En dos años pasó de 50,000 a 500,000 viajes semanales, diez veces más (TechCrunch). Su codirectora, Tekedra Mawakana, se puso como meta superar el millón por semana a finales de 2026.\n\nEs la paradoja de Moravec en la vida real: manejar en una ciudad, algo que hace cualquier adulto, tardó más de 15 años de desarrollo. Ahora la pregunta ya no es si funciona, sino cuánto cuesta cada viaje y en qué ciudades lo permiten las leyes.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Waymo_Jaguar_I-Pace_in_San_Francisco.jpg?width=900",
+     "alt": "Auto autónomo de Waymo en San Francisco",
+     "pie": "Un Jaguar I-Pace de Waymo en San Francisco, con sus sensores en el techo.",
+     "credito": "Wikimedia Commons"
+    },
+    "fuente": {
+     "nombre": "TechCrunch: el crecimiento de Waymo en una gráfica (27 mar 2026)",
+     "url": "https://techcrunch.com/2026/03/27/waymo-skyrocketing-ridership-in-one-chart/"
+    },
+    "wiki": "Waymo",
+    "claves": [
+     {
+      "nombre": "Vehículo autónomo",
+      "quien": "Vehículo que se maneja solo con sensores y software.",
+      "wiki": "Vehículo autónomo"
+     },
+     {
+      "nombre": "Movilidad como un servicio",
+      "quien": "Pagar por viaje en lugar de tener auto propio.",
+      "wiki": "Movilidad como un servicio"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Cuántos viajes pagados por semana anunció Waymo en marzo de 2026?",
+     "respuesta": "500,000 en 10 ciudades de Estados Unidos, el doble que un año antes."
+    },
+    "fecha": "2026-12-15"
+   },
    {
     "claves": [
      {
@@ -2146,57 +2177,10 @@
     },
     "titulo": "El cómputo para entrenar las IA más grandes crece unas cinco veces cada año",
     "wiki": "Historia de la inteligencia artificial"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Garri Kaspárov",
-      "quien": "Campeón mundial de ajedrez que perdió el duelo de 1997.",
-      "wiki": "Garri Kaspárov"
-     },
-     {
-      "nombre": "Ajedrez entre humanos y computadoras",
-      "quien": "La historia de los duelos hombre contra máquina.",
-      "wiki": "Torneos de ajedrez entre hombres y computadoras"
-     }
-    ],
-    "dato": "En la primera partida de 1997, Deep Blue hizo una jugada extraña que hizo pensar en una inteligencia profunda. Uno de sus creadores dijo años después que fue un error: el programa eligió una jugada al azar.",
-    "epoca": "1997",
-    "explicacion": "Kaspárov ganó esa partida, pero la máquina tenía la partida perdida y jugó algo que nadie esperaba. Murray Campbell, del equipo de IBM, le contó a Nate Silver en 2012 que un fallo hizo que Deep Blue moviera sin cálculo. Su hipótesis: Kaspárov sobrevaloró a la máquina por esa jugada.\n\nEl entorno de Kaspárov lo niega: dicen que el golpe psicológico llegó en la segunda partida. El propio Campbell admitió que solo Kaspárov podría saberlo. La lección vale hoy: ante una IA, solemos ver genio donde a veces solo hay ruido.",
-    "fecha": "2026-12-03",
-    "fuente": {
-     "nombre": "NBC News: Glitch may have helped supercomputer beat chess champ",
-     "url": "https://www.nbcnews.com/tech/tech-news/glitch-may-have-helped-supercomputer-beat-chess-champ-historic-match-flna6206532"
-    },
-    "imagen": {
-     "alt": "Gabinete negro de una supercomputadora en un museo",
-     "credito": "Wikimedia Commons",
-     "pie": "Uno de los gabinetes de Deep Blue, la computadora de IBM.",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Deep_Blue.jpg?width=900"
-    },
-    "materia": "IA y el futuro",
-    "pilar": "futuro",
-    "repaso": {
-     "pregunta": "Según Murray Campbell, ¿qué causó la jugada extraña de Deep Blue en la primera partida de 1997?",
-     "respuesta": "Un error del programa que le hizo elegir una jugada al azar (Kaspárov lo discute)."
-    },
-    "titulo": "La jugada de Deep Blue que inquietó a Kaspárov pudo ser un error de programa",
-    "wiki": "Deep Blue (computadora)"
    }
   ],
   "Inversión y finanzas personales": [
    {
-    "materia": "Inversión y finanzas personales",
-    "pilar": "patrimonio",
-    "epoca": "1997",
-    "titulo": "David Bowie vendió sus canciones futuras como un bono",
-    "dato": "En 1997, David Bowie recibió 55 millones de dólares a cambio de las regalías futuras de 25 de sus discos. Fue la primera vez que el catálogo de un músico se convirtió en un bono.",
-    "explicacion": "El banquero David Pullman armó la operación: los ingresos de 287 canciones grabadas antes de 1990 pagarían intereses de 7.9% durante 10 años. Prudential compró toda la emisión. Bowie recibió el dinero por adelantado y recuperó sus derechos cuando se pagó la deuda, en 2007, sin un solo incumplimiento.\n\nEs un ejemplo de [[titulización|Convertir ingresos futuros, como regalías o hipotecas, en valores que se venden hoy a inversionistas.]]. También tuvo su susto: con la piratería digital las ventas de discos cayeron, y en 2004 Moody's bajó la calificación al borde del bono basura. La idea sobrevivió: hoy los fondos que compran catálogos musicales son un negocio de miles de millones.",
-    "fuente": {
-     "nombre": "NPR: David Bowie también dejó su huella en Wall Street (2016)",
-     "url": "https://www.npr.org/sections/thetwo-way/2016/01/12/462815115/david-bowie-also-left-his-mark-on-wall-street"
-    },
-    "wiki": "Titulización",
     "claves": [
      {
       "nombre": "David Bowie",
@@ -2209,11 +2193,22 @@
       "wiki": "Bono (finanzas)"
      }
     ],
+    "dato": "En 1997, David Bowie recibió 55 millones de dólares a cambio de las regalías futuras de 25 de sus discos. Fue la primera vez que el catálogo de un músico se convirtió en un bono.",
+    "epoca": "1997",
+    "explicacion": "El banquero David Pullman armó la operación: los ingresos de 287 canciones grabadas antes de 1990 pagarían intereses de 7.9% durante 10 años. Prudential compró toda la emisión. Bowie recibió el dinero por adelantado y recuperó sus derechos cuando se pagó la deuda, en 2007, sin un solo incumplimiento.\n\nEs un ejemplo de [[titulización|Convertir ingresos futuros, como regalías o hipotecas, en valores que se venden hoy a inversionistas.]]. También tuvo su susto: con la piratería digital las ventas de discos cayeron, y en 2004 Moody's bajó la calificación al borde del bono basura. La idea sobrevivió: hoy los fondos que compran catálogos musicales son un negocio de miles de millones.",
+    "fecha": "2026-12-14",
+    "fuente": {
+     "nombre": "NPR: David Bowie también dejó su huella en Wall Street (2016)",
+     "url": "https://www.npr.org/sections/thetwo-way/2016/01/12/462815115/david-bowie-also-left-his-mark-on-wall-street"
+    },
+    "materia": "Inversión y finanzas personales",
+    "pilar": "patrimonio",
     "repaso": {
      "pregunta": "¿Qué fueron los «bonos Bowie» de 1997?",
      "respuesta": "Bonos por 55 millones de dólares respaldados por las regalías futuras de 25 discos de Bowie, a 10 años y 7.9% de interés."
     },
-    "fecha": "2026-12-14"
+    "titulo": "David Bowie vendió sus canciones futuras como un bono",
+    "wiki": "Titulización"
    },
    {
     "claves": [
@@ -2458,6 +2453,42 @@
   ],
   "Literatura y mitología": [
    {
+    "materia": "Literatura y mitología",
+    "pilar": "cultura",
+    "epoca": "1908",
+    "titulo": "Sherlock Holmes nunca dijo «Elemental, querido Watson»",
+    "dato": "La frase no aparece en ninguno de los 56 cuentos ni las cuatro novelas de Conan Doyle. La coincidencia exacta más antigua conocida es de un periódico londinense de 1908.",
+    "explicacion": "Holmes sí dice «Elemental» en *El jorobado* (1893), pero nunca junto a «querido Watson». La frase completa la popularizaron imitadores: P. G. Wodehouse la usó en 1915 y la película *The Return of Sherlock Holmes* (1929) la puso al final.\n\nPasa con muchas citas célebres: la versión más memorable no es la original, sino la que pulieron los demás. Antes de citar, conviene buscar la fuente.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paget_holmes.png?width=900",
+     "alt": "Sherlock Holmes dibujado por Sidney Paget",
+     "pie": "Sherlock Holmes según Sidney Paget, el ilustrador que fijó su imagen en *The Strand Magazine*.",
+     "credito": "Wikimedia Commons"
+    },
+    "fuente": {
+     "nombre": "Quote Investigator: Elementary, My Dear Watson (2016)",
+     "url": "https://quoteinvestigator.com/2016/07/14/watson/"
+    },
+    "wiki": "Sherlock Holmes",
+    "claves": [
+     {
+      "nombre": "Arthur Conan Doyle",
+      "quien": "Creador de Holmes; escribió 56 cuentos y 4 novelas del detective.",
+      "wiki": "Arthur Conan Doyle"
+     },
+     {
+      "nombre": "P. G. Wodehouse",
+      "quien": "Humorista británico que usó la frase en Psmith, Journalist (1915).",
+      "wiki": "P. G. Wodehouse"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Dónde aparece la frase «Elemental, querido Watson» en las obras de Conan Doyle?",
+     "respuesta": "En ninguna. Holmes dice «Elemental», pero la frase completa vino de imitadores y del cine."
+    },
+    "fecha": "2026-12-15"
+   },
+   {
     "claves": [
      {
       "nombre": "Herman Melville",
@@ -2563,68 +2594,10 @@
     },
     "titulo": "El Nobel de 2026 fue para una profesora de griego que descubrió a Safo a los 15 años",
     "wiki": "Anne Carson"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Los tres mosqueteros",
-      "quien": "La novela de 1844 que salió por entregas en un periódico de París.",
-      "wiki": "Los tres mosqueteros"
-     },
-     {
-      "nombre": "El conde de Montecristo",
-      "quien": "La otra gran novela escrita con Maquet (1844–1846).",
-      "wiki": "El conde de Montecristo"
-     },
-     {
-      "nombre": "Veinte años después",
-      "quien": "La continuación de los mosqueteros, también con Maquet.",
-      "wiki": "Veinte años después"
-     }
-    ],
-    "dato": "Alejandro Dumas firmó *Los tres mosqueteros* y *El conde de Montecristo*. Ambos los escribió con Auguste Maquet, un exprofesor de historia cuyo nombre no salía en la portada.",
-    "epoca": "1844",
-    "explicacion": "Maquet investigaba, armaba la trama y redactaba borradores; Dumas daba ritmo, diálogo y vida a los personajes. Juntos hicieron más de una docena de novelas. En 1845, un panfletista publicó *Fabrique de romans: Maison Alexandre Dumas et Compagnie*, «Fábrica de novelas». Dumas lo demandó y ganó.\n\nEn 1858 Maquet demandó para que lo reconocieran como coautor y perdió en apelación en 1859. El caso abrió una pregunta vigente: ¿quién es el autor cuando uno pone el trabajo y otro el estilo y la marca?",
-    "fecha": "2026-11-20",
-    "fuente": {
-     "nombre": "The New York Review of Books: The Pens of the Musketeer (2008)",
-     "url": "https://www.nybooks.com/articles/2008/03/20/the-pens-of-the-musketeer/"
-    },
-    "imagen": {
-     "alt": "Retrato de un hombre del siglo XIX con barba",
-     "credito": "Wikimedia Commons",
-     "pie": "Auguste Maquet hacia 1847, el colaborador detrás de las grandes novelas de Dumas.",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Auguste_Maquet_1847.jpg?width=900"
-    },
-    "materia": "Literatura y mitología",
-    "pilar": "cultura",
-    "repaso": {
-     "pregunta": "¿Quién fue Auguste Maquet?",
-     "respuesta": "El colaborador de Alejandro Dumas en Los tres mosqueteros y El conde de Montecristo; demandó para ser reconocido como coautor y perdió en 1859."
-    },
-    "titulo": "Los tres mosqueteros tenían un autor más",
-    "wiki": "Alejandro Dumas"
    }
   ],
   "Mente y decisiones": [
    {
-    "materia": "Mente y decisiones",
-    "pilar": "mente",
-    "epoca": "1881",
-    "titulo": "Casi un tercio de los números reales empieza con 1",
-    "dato": "En muchas listas de cifras reales, como poblaciones, facturas o áreas de ríos, cerca de 30% de los números empieza con 1 y menos de 5% con 9. Los auditores lo usan para detectar cifras inventadas.",
-    "explicacion": "En 1881 el astrónomo Simon Newcomb notó que las primeras páginas de las tablas de logaritmos estaban más gastadas que las últimas. En 1938 el físico Frank Benford lo comprobó con unos 20,000 datos de fuentes muy distintas. La proporción exacta es 30.1% para el 1 y 4.6% para el 9: es la [[ley de Benford|Distribución de los primeros dígitos en muchos conjuntos de datos reales: el 1 aparece mucho más que el 9.]].\n\nPasa con datos que crecen de forma multiplicativa y abarcan varios órdenes de magnitud: para pasar de 1,000 a 2,000 hay que duplicar, pero de 9,000 a 10,000 basta 11%. Quien inventa números suele repartir los dígitos de forma pareja, y ese patrón «demasiado limpio» lo delata en una auditoría forense o fiscal.",
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Benford_frequency_of_digits_1_and_9.svg?width=900",
-     "alt": "Gráfica de la ley de Benford",
-     "pie": "Frecuencia del primer dígito según la ley de Benford: el 1 domina, el 9 casi no aparece.",
-     "credito": "Wikimedia Commons"
-    },
-    "fuente": {
-     "nombre": "Leemis et al., The American Statistician (2000): la ley de Benford",
-     "url": "https://www.math.wm.edu/~leemis/2000amstat.pdf"
-    },
-    "wiki": "Ley de Benford",
     "claves": [
      {
       "nombre": "Simon Newcomb",
@@ -2642,11 +2615,28 @@
       "wiki": "Logaritmo"
      }
     ],
+    "dato": "En muchas listas de cifras reales, como poblaciones, facturas o áreas de ríos, cerca de 30% de los números empieza con 1 y menos de 5% con 9. Los auditores lo usan para detectar cifras inventadas.",
+    "epoca": "1881",
+    "explicacion": "En 1881 el astrónomo Simon Newcomb notó que las primeras páginas de las tablas de logaritmos estaban más gastadas que las últimas. En 1938 el físico Frank Benford lo comprobó con unos 20,000 datos de fuentes muy distintas. La proporción exacta es 30.1% para el 1 y 4.6% para el 9: es la [[ley de Benford|Distribución de los primeros dígitos en muchos conjuntos de datos reales: el 1 aparece mucho más que el 9.]].\n\nPasa con datos que crecen de forma multiplicativa y abarcan varios órdenes de magnitud: para pasar de 1,000 a 2,000 hay que duplicar, pero de 9,000 a 10,000 basta 11%. Quien inventa números suele repartir los dígitos de forma pareja, y ese patrón «demasiado limpio» lo delata en una auditoría forense o fiscal.",
+    "fecha": "2026-12-14",
+    "fuente": {
+     "nombre": "Leemis et al., The American Statistician (2000): la ley de Benford",
+     "url": "https://www.math.wm.edu/~leemis/2000amstat.pdf"
+    },
+    "imagen": {
+     "alt": "Gráfica de la ley de Benford",
+     "credito": "Wikimedia Commons",
+     "pie": "Frecuencia del primer dígito según la ley de Benford: el 1 domina, el 9 casi no aparece.",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Benford_frequency_of_digits_1_and_9.svg?width=900"
+    },
+    "materia": "Mente y decisiones",
+    "pilar": "mente",
     "repaso": {
      "pregunta": "Según la ley de Benford, ¿qué proporción de números reales empieza con 1?",
      "respuesta": "Cerca de 30% (30.1%), contra 4.6% que empieza con 9."
     },
-    "fecha": "2026-12-14"
+    "titulo": "Casi un tercio de los números reales empieza con 1",
+    "wiki": "Ley de Benford"
    },
    {
     "claves": [
@@ -3017,6 +3007,36 @@
   ],
   "Oficios del lujo y estilo": [
    {
+    "materia": "Oficios del lujo y estilo",
+    "pilar": "gusto",
+    "epoca": "1933",
+    "titulo": "Un reloj de bolsillo de 1933 se vendió en 24 millones de dólares",
+    "dato": "El Patek Philippe hecho para el banquero Henry Graves tiene 24 complicaciones. En 2014 se subastó en Ginebra por 23.2 millones de francos suizos, unos 24 millones de dólares.",
+    "explicacion": "Se diseñó durante tres años y se armó en otros cinco; se entregó en enero de 1933. Tiene unas 900 piezas. Graves competía con el empresario James Ward Packard por tener el reloj más complicado del mundo.\n\nUna [[complicación|cualquier función de un reloj además de dar horas, minutos y segundos: calendario, cronógrafo, mapa de estrellas]] demuestra maestría a mano. Fue el reloj más caro vendido en subasta hasta 2019; sigue siendo el reloj de bolsillo más caro, según Guinness.",
+    "fuente": {
+     "nombre": "Guinness World Records: el reloj de bolsillo más caro vendido en subasta",
+     "url": "https://guinnessworldrecords.com/world-records/752617-most-expensive-pocket-watch-sold-at-auction"
+    },
+    "wiki": "Patek Philippe",
+    "claves": [
+     {
+      "nombre": "Sotheby's",
+      "quien": "La casa de subastas que lo vendió en 1999 y en 2014.",
+      "wiki": "Sotheby's"
+     },
+     {
+      "nombre": "Reloj de bolsillo",
+      "quien": "El formato dominante antes del reloj de pulsera.",
+      "wiki": "Reloj de bolsillo"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Cuántas complicaciones tiene la Supercomplicación Henry Graves de Patek Philippe?",
+     "respuesta": "24. Se vendió en 2014 por unos 24 millones de dólares."
+    },
+    "fecha": "2026-12-15"
+   },
+   {
     "claves": [
      {
       "nombre": "Chaccu",
@@ -3119,36 +3139,6 @@
     },
     "titulo": "Los relojes de los anuncios marcan las 10:10 porque «sonríen»",
     "wiki": "Historia de la relojería"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Roald Amundsen",
-      "quien": "Explorador noruego que llegó primero al Polo Sur, en diciembre de 1911.",
-      "wiki": "Roald Amundsen"
-     },
-     {
-      "nombre": "Ernest Shackleton",
-      "quien": "Explorador británico de la Antártida que también usó gabardina Burberry.",
-      "wiki": "Ernest Shackleton"
-     }
-    ],
-    "dato": "Thomas Burberry inventó la gabardina en 1879, una tela que repelía la lluvia y dejaba respirar. Amundsen llegó al Polo Sur en 1911 con ropa y tienda de gabardina Burberry.",
-    "epoca": "1879",
-    "explicacion": "Las telas impermeables de la época, engomadas, no dejaban salir el sudor. Burberry, un pañero de Basingstoke, impermeabilizó el hilo antes de tejerlo, en una trama muy cerrada. Lo inventó en 1879 y lo patentó en 1888. Shackleton también vistió gabardina en sus expediciones a la Antártida.\n\nEn la Primera Guerra Mundial, la versión militar del abrigo Tielocken se volvió el abrigo de los oficiales, que debían comprarlo ellos mismos. De ahí el nombre en inglés: *trench coat*, abrigo de trinchera. Una prenda de lujo nació como equipo técnico: la calidad se probó en el hielo antes que en la calle.",
-    "fecha": "2026-12-03",
-    "fuente": {
-     "nombre": "Burberry plc: Company history",
-     "url": "https://www.burberryplc.com/company/history"
-    },
-    "materia": "Oficios del lujo y estilo",
-    "pilar": "gusto",
-    "repaso": {
-     "pregunta": "¿Qué expedición llevó gabardina Burberry al Polo Sur en 1911?",
-     "respuesta": "La de Roald Amundsen."
-    },
-    "titulo": "La gabardina viajó al Polo Sur antes de llegar a las pasarelas",
-    "wiki": "Burberry"
    }
   ],
   "Productos digitales escalables": [
@@ -3285,6 +3275,36 @@
   ],
   "Relaciones y vida social": [
    {
+    "materia": "Relaciones y vida social",
+    "pilar": "caracter",
+    "epoca": "2021",
+    "titulo": "Solo 2% de las conversaciones terminan cuando ambos quieren",
+    "dato": "Un estudio de Harvard con 932 conversaciones encontró que solo cerca de 2% terminó cuando las dos personas querían. La diferencia promedio con lo deseado fue de la mitad de lo que duró la charla.",
+    "explicacion": "Adam Mastroianni y Daniel Gilbert preguntaron a cada persona cuándo habría querido terminar. Algunos querían más, otros menos, y casi nadie lo dijo. Solo 30% terminó cuando al menos uno quería.\n\nLa causa es la cortesía: nadie da señales claras para no ofender, y tampoco sabemos leer las del otro. La lección práctica: decir con amabilidad «me tengo que ir» o «cuéntame más» le hace un favor a los dos.",
+    "fuente": {
+     "nombre": "Harvard Gazette: las conversaciones no terminan cuando la gente quiere (2021)",
+     "url": "https://news.harvard.edu/gazette/story/2021/03/researchers-find-conversations-dont-end-when-people-want-them-to/"
+    },
+    "wiki": "Conversación",
+    "claves": [
+     {
+      "nombre": "Universidad de Harvard",
+      "quien": "Donde se hizo el estudio, publicado en la revista PNAS en 2021.",
+      "wiki": "Universidad de Harvard"
+     },
+     {
+      "nombre": "Psicología social",
+      "quien": "Estudia cómo pensamos y actuamos frente a los demás.",
+      "wiki": "Psicología social"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Qué porcentaje de conversaciones terminó cuando ambas personas querían, según Mastroianni (2021)?",
+     "respuesta": "Cerca de 2%. Solo 30% terminó cuando al menos una quería."
+    },
+    "fecha": "2026-12-15"
+   },
+   {
     "claves": [
      {
       "nombre": "Mark Granovetter",
@@ -3377,36 +3397,6 @@
     },
     "titulo": "Las parejas que duran discuten, pero con cinco gestos buenos por cada malo",
     "wiki": "Divorcio"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Thomas Jefferson",
-      "quien": "Tercer presidente de EE. UU. y autor principal de la Declaración.",
-      "wiki": "Thomas Jefferson"
-     },
-     {
-      "nombre": "Declaración de Independencia",
-      "quien": "El documento de 1776 que ambos firmaron; murieron en su 50.º aniversario.",
-      "wiki": "Declaración de Independencia de los Estados Unidos"
-     }
-    ],
-    "dato": "John Adams y Thomas Jefferson rompieron por política y dejaron de escribirse. En 1812, el médico Benjamin Rush los convenció de retomar. Murieron el mismo día: el 4 de julio de 1826.",
-    "epoca": "1812",
-    "explicacion": "Fueron aliados en 1776 y rivales feroces después. La elección de 1800, que Jefferson le ganó a Adams, terminó de romperlos. Rush, amigo de ambos, insistió durante años. El 1 de enero de 1812 Adams escribió primero, y la correspondencia duró hasta su muerte.\n\nMurieron con horas de diferencia, a los 50 años exactos de la Declaración de Independencia. Según el diario de su hijo, Adams dijo al final: «Thomas Jefferson sobrevive». No sabía que Jefferson había muerto unas horas antes. A veces una amistad rota no necesita una disculpa, sino a alguien que dé el primer paso de por medio.",
-    "fecha": "2026-12-03",
-    "fuente": {
-     "nombre": "Monticello: Jefferson and Adams",
-     "url": "https://www.monticello.org/jefferson-day/drudging/jefferson-and-adams"
-    },
-    "materia": "Relaciones y vida social",
-    "pilar": "caracter",
-    "repaso": {
-     "pregunta": "¿Quién reconcilió a Adams y Jefferson en 1812?",
-     "respuesta": "El médico Benjamin Rush, amigo de ambos."
-    },
-    "titulo": "Dos presidentes dejaron de hablarse 11 años; un amigo los reconcilió",
-    "wiki": "John Adams"
    }
   ],
   "Religiones y grandes textos": [
@@ -3691,17 +3681,6 @@
   ],
   "Salud y longevidad": [
    {
-    "materia": "Salud y longevidad",
-    "pilar": "cuerpo",
-    "epoca": "2025",
-    "titulo": "Dos inyecciones al año dieron 100% de protección contra el VIH en un ensayo",
-    "dato": "En el ensayo PURPOSE 1, ninguna de las 2,134 mujeres que recibieron lenacapavir cada seis meses se infectó de VIH. La FDA lo aprobó en junio de 2025 y la OMS lo recomendó un mes después.",
-    "explicacion": "El lenacapavir, de Gilead, se vende en Estados Unidos como Yeztugo y se aprobó el 18 de junio de 2025 como la primera [[profilaxis preexposición|Medicamento que toma una persona sin VIH para evitar infectarse.]] que basta aplicar dos veces al año. En un segundo ensayo, PURPOSE 2, hubo 2 infecciones entre 2,179 participantes: 99.9% no se infectó. La OMS lo recomendó el 14 de julio de 2025.\n\nLa clave es la adherencia: una pastilla diaria se olvida; una inyección semestral, casi no. En septiembre de 2025 la Fundación Gates y otros socios anunciaron versiones genéricas a unos 40 dólares por persona al año para países de ingresos bajos, con suministro a gran escala desde 2027. No es una vacuna ni una cura: es prevención que hay que renovar.",
-    "fuente": {
-     "nombre": "OMS: recomienda el lenacapavir inyectable para prevenir el VIH (14 jul 2025)",
-     "url": "https://who.int/news/item/14-07-2025-who-recommends-injectable-lenacapavir-for-hiv-prevention"
-    },
-    "wiki": "Profilaxis preexposición para el VIH",
     "claves": [
      {
       "nombre": "Truvada",
@@ -3714,6 +3693,16 @@
       "wiki": "Organización Mundial de la Salud"
      }
     ],
+    "dato": "En el ensayo PURPOSE 1, ninguna de las 2,134 mujeres que recibieron lenacapavir cada seis meses se infectó de VIH. La FDA lo aprobó en junio de 2025 y la OMS lo recomendó un mes después.",
+    "epoca": "2025",
+    "explicacion": "El lenacapavir, de Gilead, se vende en Estados Unidos como Yeztugo y se aprobó el 18 de junio de 2025 como la primera [[profilaxis preexposición|Medicamento que toma una persona sin VIH para evitar infectarse.]] que basta aplicar dos veces al año. En un segundo ensayo, PURPOSE 2, hubo 2 infecciones entre 2,179 participantes: 99.9% no se infectó. La OMS lo recomendó el 14 de julio de 2025.\n\nLa clave es la adherencia: una pastilla diaria se olvida; una inyección semestral, casi no. En septiembre de 2025 la Fundación Gates y otros socios anunciaron versiones genéricas a unos 40 dólares por persona al año para países de ingresos bajos, con suministro a gran escala desde 2027. No es una vacuna ni una cura: es prevención que hay que renovar.",
+    "fecha": "2026-12-14",
+    "fuente": {
+     "nombre": "OMS: recomienda el lenacapavir inyectable para prevenir el VIH (14 jul 2025)",
+     "url": "https://who.int/news/item/14-07-2025-who-recommends-injectable-lenacapavir-for-hiv-prevention"
+    },
+    "materia": "Salud y longevidad",
+    "pilar": "cuerpo",
     "profundizar": {
      "titulo": "Gilead: Yeztugo, la primera prevención aprobada cada seis meses",
      "url": "https://www.gilead.com/news/news-details/2025/yeztugo-lenacapavir-is-now-the-first-and-only-fda-approved-hiv-prevention-option-offering-6-months-of-protection"
@@ -3722,7 +3711,8 @@
      "pregunta": "¿Qué resultado tuvo el lenacapavir en el ensayo PURPOSE 1?",
      "respuesta": "Cero infecciones de VIH entre 2,134 mujeres que lo recibieron cada seis meses."
     },
-    "fecha": "2026-12-14"
+    "titulo": "Dos inyecciones al año dieron 100% de protección contra el VIH en un ensayo",
+    "wiki": "Profilaxis preexposición para el VIH"
    },
    {
     "claves": [

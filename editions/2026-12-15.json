@@ -1,0 +1,917 @@
+{
+ "schemaVersion": 6,
+ "id": "auxo-2026-12-15",
+ "numero": 54,
+ "fecha": "2026-12-15",
+ "disponibleDesde": "2026-12-15T08:00:00-06:00",
+ "titulo": "1692: Salem, cuando un sueño bastaba como prueba",
+ "temporada": {
+  "id": "t10",
+  "numero": 10,
+  "titulo": "Juicios que cambiaron el mundo",
+  "episodio": 1,
+  "totalEpisodios": 6
+ },
+ "calentamiento": [
+  {
+   "pregunta": "¿Qué criterio tiene más peso en la «regla de seis» de Walter Murch para editar?",
+   "respuesta": "La emoción, con 51%. La continuidad en el espacio vale apenas 4%.",
+   "origen": "Edición #53"
+  },
+  {
+   "pregunta": "Según Hitchcock, ¿qué diferencia hay entre sorpresa y suspenso?",
+   "respuesta": "La sorpresa oculta la bomba y da un golpe breve; el suspenso se la muestra al público y lo tiene tenso todo el tiempo.",
+   "origen": "Edición #52"
+  },
+  {
+   "pregunta": "¿Qué hizo Alan Mulally cuando Mark Fields mostró la primera gráfica en rojo?",
+   "respuesta": "Aplaudió y preguntó quién podía ayudar. Desde entonces aparecieron los problemas reales.",
+   "origen": "Edición #51"
+  }
+ ],
+ "noticias": [
+  {
+   "id": "n1",
+   "ambito": "jalisco",
+   "ambitoTexto": "Guadalajara",
+   "fecha": "2026-12-14",
+   "historiaEnCurso": {
+    "id": "agua-gdl",
+    "titulo": "Crisis del agua en Guadalajara",
+    "capitulo": 30,
+    "dondeIbamos": "El domingo, Lemus prometió que la reducción de tandeos empezaba hoy, 15 de diciembre, y que publicaría el calendario «el lunes o el martes»."
+   },
+   "titular": "Llega el 15 de diciembre y los tandeos siguen: el calendario de hoy aún corta el agua en tres zonas",
+   "quePaso": "Hasta el lunes 14 no se había publicado un calendario oficial de reducción. El calendario vigente del SIAPA sigue con cortes: «Las zonas 2, 4 y 5 tendrán tandeo el martes 15, mientras que el miércoles 16 corresponderá a las zonas 3 y 5» (UnoTV, 14 de diciembre).\n\nEl esquema abarca 627 colonias. El lunes 14 hubo cortes en las zonas 1, 2, 4 y 5 (El Informador).",
+   "aMiQue": "Hecho: hoy todavía hay cortes. Interpretación: si tu oficina, bodega o punto de venta está en las zonas 2, 4 o 5, conviene planear el día con cisterna o tinacos llenos. Y guardar los recibos: el descuento y la condonación dependen de estar en la lista de colonias.",
+   "contexto": "El gobernador Pablo Lemus dijo el domingo que el servicio completo llegaría entre el 15 de enero y el 15 de febrero de 2027. Según el SIAPA, todos los bombeos de la presa Las Pintas operan desde el 11 de diciembre. La red entrega unos 6,000 litros por segundo y el déficit supera los 1,500.",
+   "queVigilar": "Que el SIAPA publique hoy o mañana el calendario de reducción por zonas. Y qué pasa con el descuento de 80% y la condonación, que se diseñaron para octubre, noviembre y diciembre.",
+   "fuentes": [
+    {
+     "nombre": "UnoTV: tandeos del 14 al 16 de diciembre",
+     "url": "https://www.unotv.com/estados/jalisco/tandeo-de-agua-en-jalisco-que-colonias-seran-afectadas-del-14-al-16-de-diciembre/"
+    },
+    {
+     "nombre": "El Informador: colonias con cortes el lunes 14 de diciembre",
+     "url": "https://www.informador.mx/jalisco/siapa-lista-de-colonias-con-cortes-de-agua-hoy-lunes-14-de-diciembre-por-tandeos-en-el-amg-20261214-0031.html"
+    }
+   ]
+  },
+  {
+   "id": "n2",
+   "ambito": "mexico",
+   "ambitoTexto": "México",
+   "fecha": "2026-12-14",
+   "historiaEnCurso": {
+    "id": "aranceles-mx-eeuu",
+    "titulo": "Acuerdo arancelario México–EE. UU.",
+    "capitulo": 5,
+    "dondeIbamos": "Sheinbaum llegó al G20 de Miami sin reunión confirmada con Trump y sin acuerdo sobre aranceles."
+   },
+   "titular": "Sheinbaum y Trump solo cruzan palabras en el G20: el acuerdo de aranceles se aplaza",
+   "quePaso": "No hubo reunión bilateral. «Intercambiamos algunas palabras y quedamos de seguir trabajando», dijo Sheinbaum en Miami (La Jornada, 14 de diciembre).\n\nReconoció que el plan era firmar: «Íbamos a firmar en esta ocasión, pero todavía seguimos trabajando». Añadió que desde el viernes se acordó no firmar ahora y que «la próxima semana va a haber nuevas reuniones» (El Imparcial).",
+   "aMiQue": "Hecho: siguen los aranceles de Estados Unidos a autos, acero y aluminio. Interpretación: para una marca que importa insumos o exporta, diciembre cierra sin certeza; conviene no fijar precios de 2027 como si el acuerdo ya existiera.",
+   "contexto": "México pide bajar el arancel a autos y quitar el de la sección 232 al acero y aluminio. Estados Unidos publicó un señalamiento sobre «sobrecapacidad de producción» que México rechaza; la Secretaría de Economía ya envió su respuesta (La Jornada).",
+   "queVigilar": "Las reuniones de la próxima semana y si hay fecha para un encuentro formal con Trump.",
+   "fuentes": [
+    {
+     "nombre": "La Jornada: Sheinbaum y Trump dialogan brevemente en el G20",
+     "url": "https://www.jornada.com.mx/noticia/2026/12/14/politica/sheinbaum-y-trump-dialogan-brevemente-en-el-g20-quedamos-de-seguir-trabajando"
+    },
+    {
+     "nombre": "El Imparcial: Sheinbaum descarta firmar en el G20",
+     "url": "https://www.elimparcial.com/mexico/2026/12/14/claudia-sheinbaum-descarta-firmar-un-acuerdo-comercial-con-estados-unidos-en-el-g20-y-aplaza-las-negociaciones-sobre-aranceles-hasta-la-proxima-semana/"
+    }
+   ]
+  },
+  {
+   "id": "n3",
+   "ambito": "mundo",
+   "ambitoTexto": "Mundo",
+   "fecha": "2026-12-15",
+   "historiaEnCurso": {
+    "id": "golfo-petroleo",
+    "titulo": "Tensión en el Golfo y precio del petróleo",
+    "capitulo": 46,
+    "dondeIbamos": "El petróleo rebotó el lunes tras caer más de 7% la semana pasada; Irán habló de minas en Ormuz y Estados Unidos lo disputó."
+   },
+   "titular": "El petróleo se queda quieto pese a cinco buques en llamas en Ormuz",
+   "quePaso": "El Brent cerró el lunes 14 en 84.78 dólares (+0.01) y el WTI en 77.52 (+0.4%), según The Nation. Este martes el Brent cotizaba cerca de 84.50 (−0.23%).\n\nEl domingo cinco buques tanque se incendiaron en el estrecho de Ormuz. La marina de Irán lo atribuyó a minas navales; no hay confirmación independiente. Según datos de la OPEP, la producción saudita cayó más de 10% en noviembre.",
+   "aMiQue": "Hecho: el precio casi no se movió. Interpretación: el mercado pesa más el excedente esperado para 2027 que los ataques de hoy. Para un negocio con fletes, el diésel no debería subir por esta noticia, pero el riesgo sigue abierto.",
+   "contexto": "La Agencia Internacional de Energía dijo el 11 de diciembre que el excedente de 2027 será menor de lo que esperaba. Los hutíes se atribuyeron ataques contra objetivos sauditas; Arabia Saudita no ha confirmado daños.",
+   "queVigilar": "Si alguien confirma de forma independiente las minas en Ormuz y si Arabia Saudita reporta daños en su oleoducto Este–Oeste.",
+   "fuentes": [
+    {
+     "nombre": "The Nation (Tailandia): el Brent se mantiene en 84.78 dólares",
+     "url": "https://www.nationthailand.com/news/world/40074640"
+    },
+    {
+     "nombre": "News Karnataka: el Brent cerca de 84 dólares (15 dic)",
+     "url": "https://newskarnataka.com/business/oil-prices-today-brent-crude-near-84/15122026/"
+    }
+   ]
+  }
+ ],
+ "portada": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Examination_of_a_Witch_-_Tompkins_Matteson.jpg?width=900",
+  "alt": "Pintura de T. H. Matteson: examen de una acusada de brujería",
+  "pie": "Examen de una bruja, de Tompkins H. Matteson (1853): así imaginó el siglo XIX los interrogatorios de Salem.",
+  "credito": "Wikimedia Commons"
+ },
+ "historia": {
+  "tarjetas": [
+   {
+    "tipo": "adivina",
+    "gancho": "En 1692, un pueblo de Massachusetts ahorcó a 19 personas con una prueba que nadie podía ver.",
+    "contexto": "Salem, Massachusetts, invierno de 1692. Dos niñas de la casa del pastor Samuel Parris empiezan a gritar y a retorcerse. Pronto acusan a vecinas de embrujarlas. Un tribunal especial juzga los casos durante el verano.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Matteson_Examination_of_a_Witch.jpg?width=900",
+     "alt": "Interrogatorio a una acusada de brujería en Salem",
+     "pie": "Los acusados no podían defenderse de lo que el testigo decía haber visto en un sueño.",
+     "credito": "Wikimedia Commons"
+    },
+    "pregunta": "¿Qué prueba bastó para condenar a muchos acusados en Salem?",
+    "opciones": [
+     "Una confesión obtenida en la plaza pública",
+     "El testimonio de que el «espectro» del acusado había atacado al testigo en un sueño o visión",
+     "Un pacto con el diablo firmado y encontrado en su casa"
+    ]
+   },
+   {
+    "tipo": "historia",
+    "titulo": "El verano en que nadie estaba a salvo",
+    "texto": "En enero de 1692, Betty Parris y su prima Abigail Williams cayeron en ataques que nadie supo explicar. El médico del pueblo dijo que era brujería. Las niñas señalaron a tres mujeres. Después, a muchas más.\n\nEl nuevo gobernador, William Phips, creó un tribunal especial, el [[Tribunal de Oyer and Terminer|«oír y decidir»: un tribunal temporal creado para juzgar casos graves de forma rápida]], con siete jueces. Lo presidió William Stoughton.\n\nEl 10 de junio ahorcaron a la primera condenada, Bridget Bishop. En los meses siguientes hubo más de 150 personas acusadas formalmente, según la Biblioteca del Congreso de Estados Unidos. Diecinueve fueron ahorcadas. Un granjero de edad avanzada, Giles Corey, murió aplastado bajo piedras por negarse a declarar.\n\nLo que estaba en juego no era solo la vida de los acusados. Era una pregunta de derecho: ¿qué cuenta como prueba?"
+   },
+   {
+    "tipo": "giro",
+    "titulo": "La prueba que no se podía refutar",
+    "texto": "La respuesta correcta es la segunda. El tribunal aceptó la [[evidencia espectral|testimonio de que la figura o «espectro» del acusado se le apareció al testigo en un sueño o visión y le hizo daño]]. Si una joven decía que el espíritu de su vecina la pellizcó a medianoche, ¿cómo probaba la vecina que no fue ella? Estaba dormida en su casa, pero eso no importaba: su «espectro» podía viajar solo.\n\nLo sorprendente es quién frenó todo: no un escéptico, sino los propios pastores puritanos. En octubre de 1692, Increase Mather publicó *Cases of Conscience*. Ahí escribió una frase que hoy suena moderna: es mejor que escapen diez brujas sospechosas a que se condene a una sola persona inocente.\n\nEse mismo mes, Phips prohibió la evidencia espectral y disolvió el tribunal. En 1693, un tribunal nuevo, sin esa prueba, casi no logró condenas. En 1697, el juez Samuel Sewall pidió perdón en público por su papel. Y en 2022, Massachusetts exoneró a la última condenada que seguía sin absolver, Elizabeth Johnson Jr."
+   },
+   {
+    "tipo": "herramienta",
+    "nombre": "La prueba de la refutación",
+    "texto": "Antes de aceptar una acusación, pregúntate: **¿qué tendría que pasar para demostrar que es falsa?** Si la respuesta es «nada», no tienes una prueba: tienes una creencia.\n\nLa evidencia espectral fallaba justo ahí. No había forma de refutarla. Una buena prueba se puede revisar, comparar y desmentir. Por eso el derecho moderno pide que quien acusa demuestre, y no que el acusado pruebe que es inocente."
+   },
+   {
+    "tipo": "dondeMas",
+    "titulo": "De Salem a una junta de lunes",
+    "texto": "En México, el artículo 20 de la Constitución reconoce la [[presunción de inocencia|principio según el cual toda persona es inocente mientras no se demuestre lo contrario con pruebas]] desde la reforma penal de 2008. Es la lección de Salem escrita en ley.\n\nEn un negocio pasa algo parecido. «Todos dicen que el gerente de la tienda no sirve» o «los clientes se quejan mucho» son acusaciones espectrales: no se pueden revisar. La pregunta útil es: ¿cuántas quejas, de quién, comparadas con qué?"
+   },
+   {
+    "tipo": "llevaloATuVida",
+    "pregunta": "¿Qué opinión sobre alguien de tu equipo sostienes con pruebas que nadie podría refutar?",
+    "texto": "Piensa si es un dato o un rumor repetido muchas veces."
+   },
+   {
+    "tipo": "paraRecordar",
+    "frase": "Una prueba que no se puede refutar no prueba nada: solo condena."
+   }
+  ],
+  "paraProfundizar": {
+   "titulo": "Biblioteca del Congreso de EE. UU.: la evidencia de mundos invisibles en Salem (en inglés)",
+   "url": "https://blogs.loc.gov/law/2020/08/evidence-from-invisible-worlds-in-salem/",
+   "minutos": 8
+  },
+  "repaso": [
+   {
+    "pregunta": "¿Qué era la «evidencia espectral» en Salem?",
+    "respuesta": "El testimonio de que el espectro del acusado se le apareció al testigo en un sueño o visión y le hizo daño."
+   },
+   {
+    "pregunta": "¿Qué escribió Increase Mather en 1692 sobre condenar inocentes?",
+    "respuesta": "Que era mejor que escaparan diez brujas sospechosas a que se condenara a una sola persona inocente."
+   }
+  ],
+  "fuentes": [
+   {
+    "nombre": "Biblioteca del Congreso de EE. UU.: Evidence from Invisible Worlds in Salem (2020)",
+    "url": "https://blogs.loc.gov/law/2020/08/evidence-from-invisible-worlds-in-salem/"
+   },
+   {
+    "nombre": "Wikipedia: Juicios de Salem",
+    "url": "https://es.wikipedia.org/wiki/Juicios_de_Salem"
+   },
+   {
+    "nombre": "Proyecto Gutenberg: Charles W. Upham, Salem Witchcraft and Cotton Mather",
+    "url": "https://gutenberg.org/files/26978/26978-h/26978-h.htm"
+   }
+  ]
+ },
+ "materias": [
+  {
+   "materia": "Historia y geopolítica",
+   "pilar": "mundo",
+   "formato": "diaQueCambio",
+   "titulo": "28 de junio de 1914: una vuelta equivocada en Sarajevo",
+   "contexto": "El archiduque Francisco Fernando, heredero del Imperio austrohúngaro, visita Sarajevo. En la mañana, un joven lanza una bomba contra su auto y falla. El archiduque decide seguir con su agenda.",
+   "pregunta": "¿Por qué el auto se detuvo justo frente a Gavrilo Princip?",
+   "opciones": [
+    "Los choferes no supieron del cambio de ruta, dieron vuelta en la calle equivocada y frenaron",
+    "Princip bloqueó la calle con una carreta",
+    "El archiduque pidió parar para saludar a la gente"
+   ],
+   "correcta": 0,
+   "revelacion": "Después del primer atentado, se decidió que la comitiva saliera por el muelle Appel y no por la calle Francisco José. Pero a los choferes nadie se los dijo bien. El primer auto dio vuelta en la calle Francisco José y el del archiduque lo siguió.\n\nEl gobernador Potiorek le gritó al chofer que se había equivocado. El auto frenó para corregir y quedó detenido frente a Princip, un bosnio serbio de 19 años. Disparó dos veces. Murieron el archiduque y su esposa, Sofía. Un mes después empezó la [[Primera Guerra Mundial|guerra de 1914 a 1918 entre los Aliados y las Potencias Centrales; murieron millones de personas]].\n\nPrincip no fue ejecutado: tenía menos de 20 años y la ley austrohúngara lo impedía. Murió de tuberculosis en prisión en 1918. Ojo con un mito popular: que se había detenido a comprar un sándwich. Probablemente no es cierto.",
+   "idea": "Las grandes catástrofes casi nunca tienen una sola causa: el azar encuentra un mundo ya listo para estallar.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Franz_Ferdinand_%26_Sophie_Leave_Sarajevo_Guildhall_in_a_Car.jpg?width=900",
+    "alt": "Francisco Fernando y Sofía salen del ayuntamiento de Sarajevo en auto",
+    "pie": "El archiduque y su esposa salen del ayuntamiento de Sarajevo, minutos antes del atentado.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "History: cómo una vuelta equivocada desató la Primera Guerra Mundial",
+    "url": "https://www.history.com/news/how-a-wrong-turn-started-world-war-i"
+   },
+   "wiki": "Atentado de Sarajevo",
+   "claves": [
+    {
+     "nombre": "Gavrilo Princip",
+     "quien": "Estudiante bosnio serbio de 19 años que disparó contra el archiduque.",
+     "wiki": "Gavrilo Princip"
+    },
+    {
+     "nombre": "Francisco Fernando de Austria",
+     "quien": "Heredero del trono austrohúngaro; su asesinato desató la crisis de julio.",
+     "wiki": "Francisco Fernando de Austria"
+    },
+    {
+     "nombre": "Crisis de julio",
+     "quien": "El mes de ultimátums y alianzas que convirtió un asesinato en guerra mundial.",
+     "wiki": "Crisis de julio"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Por qué Gavrilo Princip no fue condenado a muerte?",
+    "respuesta": "Porque tenía menos de 20 años, y la ley austrohúngara no permitía ejecutarlo."
+   }
+  },
+  {
+   "materia": "IA y el futuro",
+   "pilar": "futuro",
+   "formato": "comoFunciona",
+   "titulo": "La paradoja de Moravec: por qué a un robot le cuesta más doblar una camisa que ganar al ajedrez",
+   "contexto": "Las computadoras le ganan a cualquier humano al ajedrez desde hace décadas. Pero un robot que recoja una taza en una cocina desconocida sigue siendo un reto de investigación.",
+   "pregunta": "Para una computadora, ¿qué resultó más difícil de lograr?",
+   "opciones": [
+    "Ganarle al campeón mundial de ajedrez",
+    "Ver, caminar y agarrar objetos como un niño de un año",
+    "Resolver pruebas de inteligencia de adultos"
+   ],
+   "correcta": 1,
+   "revelacion": "En 1988, el robotista Hans Moravec lo escribió así: es «comparativamente fácil» que una computadora rinda como adulto en pruebas de inteligencia o en damas, y difícil o imposible darle las habilidades de un niño de un año en percepción y movimiento.\n\nLa explicación más aceptada es la [[evolución|proceso por el que los seres vivos cambian a lo largo de generaciones por selección natural]]. Ver, equilibrarse y agarrar llevan cientos de millones de años de perfeccionamiento: lo hacemos sin pensar, y por eso no sabemos explicarlo. El razonamiento abstracto es reciente y lo hacemos de forma consciente, paso a paso; eso es más fácil de convertir en reglas.\n\nSteven Pinker lo resumió en 1994: «los problemas difíciles son fáciles y los problemas fáciles son difíciles». Marvin Minsky ya decía que somos menos conscientes de lo que nuestra mente hace mejor.",
+   "idea": "Lo que nos parece fácil suele ser lo más complejo; por eso la IA llega antes a la oficina que a la cocina.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shakey.png?width=900",
+    "alt": "Shakey, el robot de SRI",
+    "pie": "Shakey (1966–1972), uno de los primeros robots que intentó ver y moverse solo: tardaba mucho en cruzar una habitación.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Wikipedia (inglés): Moravec's paradox, con cita de Mind Children (1988)",
+    "url": "https://en.wikipedia.org/wiki/Moravec%27s_paradox"
+   },
+   "wiki": "Paradoja de Moravec",
+   "claves": [
+    {
+     "nombre": "Steven Pinker",
+     "quien": "Psicólogo que en 1994 resumió la paradoja: lo difícil es fácil y lo fácil es difícil.",
+     "wiki": "Steven Pinker"
+    },
+    {
+     "nombre": "Marvin Minsky",
+     "quien": "Pionero de la IA; señaló que somos poco conscientes de lo que la mente hace mejor.",
+     "wiki": "Marvin Minsky"
+    },
+    {
+     "nombre": "Historia de la inteligencia artificial",
+     "quien": "Del optimismo de los años cincuenta a los modelos de lenguaje actuales.",
+     "wiki": "Historia de la inteligencia artificial"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué dice la paradoja de Moravec?",
+    "respuesta": "Que para una computadora es más fácil el razonamiento abstracto (ajedrez, pruebas) que la percepción y el movimiento de un niño de un año."
+   }
+  },
+  {
+   "materia": "Arte y pintura",
+   "pilar": "cultura",
+   "formato": "miraEscucha",
+   "titulo": "La balsa de la Medusa: cómo mirar un cuadro que fue un escándalo político",
+   "contexto": "En 1819, un pintor de 27 años expone en el Salón de París un lienzo de casi 5 por 7 metros. No muestra a un rey ni a un santo: muestra a náufragos desesperados de un barco real, hundido tres años antes.",
+   "pregunta": "Mira el horizonte, arriba a la derecha. ¿Qué hay ahí?",
+   "opciones": [
+    "El barco Argus, tan pequeño que casi no se ve",
+    "Una tormenta que se acerca",
+    "La costa de África"
+   ],
+   "correcta": 0,
+   "revelacion": "La fragata *Méduse* encalló frente a la costa de la actual Mauritania el 2 de julio de 1816. Más de 140 personas quedaron en una balsa improvisada. El 17 de julio, el *Argus* la rescató: solo seguían vivos 15 hombres. El capitán había llegado al mando por favor político, y el caso avergonzó a la monarquía restaurada.\n\nThéodore Géricault entrevistó a dos sobrevivientes, construyó una maqueta de la balsa y estudió cadáveres en la morgue de un hospital. Su amigo Eugène Delacroix posó para una de las figuras. El cuadro mide 491 por 716 centímetros.\n\nCómo mirarlo: busca dos [[composición piramidal|forma de organizar un cuadro en la que las figuras suben hacia un vértice, para guiar la mirada]]. Una la forman el mástil y la vela, que empujan hacia la izquierda. La otra sube por los cuerpos hasta el hombre que agita una tela hacia el *Argus*, un punto diminuto. Toda la esperanza del cuadro cabe en ese punto.",
+   "idea": "Un gran cuadro dirige tu mirada: primero ves la muerte, al final descubres la esperanza.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/JEAN_LOUIS_TH%C3%89ODORE_G%C3%89RICAULT_-_La_Balsa_de_la_Medusa_(Museo_del_Louvre,_1818-19).jpg?width=900",
+    "alt": "La balsa de la Medusa, de Géricault",
+    "pie": "La balsa de la Medusa (1818–1819), Museo del Louvre.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Wikipedia (inglés): The Raft of the Medusa",
+    "url": "https://en.wikipedia.org/wiki/The_Raft_of_the_Medusa"
+   },
+   "wiki": "La balsa de la Medusa",
+   "claves": [
+    {
+     "nombre": "Théodore Géricault",
+     "quien": "Pintor francés; murió en 1824, a los 32 años, poco después de este triunfo.",
+     "wiki": "Théodore Géricault"
+    },
+    {
+     "nombre": "Eugène Delacroix",
+     "quien": "Pintor romántico; posó para una figura del primer plano.",
+     "wiki": "Eugène Delacroix"
+    },
+    {
+     "nombre": "Romanticismo",
+     "quien": "Movimiento que puso la emoción y el drama por encima del orden clásico.",
+     "wiki": "Romanticismo"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué hay en el horizonte de La balsa de la Medusa?",
+    "respuesta": "El barco Argus, diminuto: es el punto hacia el que sube toda la composición."
+   }
+  },
+  {
+   "materia": "Productos digitales escalables",
+   "pilar": "patrimonio",
+   "formato": "sigueDinero",
+   "titulo": "Midjourney: unos 200 millones de dólares al año con unas 40 personas",
+   "contexto": "Midjourney genera imágenes a partir de una frase. Durante años solo se usaba dentro de Discord, una app de chat. No hacía anuncios. Cobraba una suscripción mensual.",
+   "pregunta": "¿Cuántos empleados tenía Midjourney en 2023, cuando se reportaron ingresos de unos 200 millones de dólares al año?",
+   "opciones": [
+    "Unos 40",
+    "Unos 400",
+    "Unos 4,000"
+   ],
+   "correcta": 0,
+   "revelacion": "Según The Information, citado por The Decoder en septiembre de 2023, Midjourney llegó a unos 200 millones de dólares de ingresos con alrededor de 40 empleados y sin recibir dinero de inversionistas. Las cifras no son auditadas: vienen de fuentes cercanas a la empresa.\n\nSigue el dinero: los planes iban de 10 a 120 dólares al mes. Discord le dio la comunidad gratis: cada usuario veía en público lo que otros creaban, y eso era su publicidad.\n\nLa diferencia con un PDF o una plantilla: aquí cada unidad extra **sí cuesta**. Cada imagen consume [[cómputo|tiempo de procesadores especializados (GPU) que se paga por uso]]. Por eso no vende «acceso para siempre», sino suscripción: el precio sigue al costo de uso.",
+   "idea": "En un producto digital con IA, la copia no es gratis: el modelo de precio debe seguir al costo de cada uso.",
+   "fuente": {
+    "nombre": "The Decoder: Midjourney genera 200 millones de dólares (2023)",
+    "url": "https://the-decoder.com/midjourney-generates-200-million-in-revenue-and-adds-web-support-with-v6/"
+   },
+   "wiki": "Arte de inteligencia artificial",
+   "claves": [
+    {
+     "nombre": "Inteligencia artificial generativa",
+     "quien": "Sistemas que crean texto, imágenes o sonido nuevos a partir de ejemplos.",
+     "wiki": "Inteligencia artificial generativa"
+    },
+    {
+     "nombre": "Discord",
+     "quien": "App de chat por comunidades donde Midjourney vivió sus primeros años.",
+     "wiki": "Discord"
+    },
+    {
+     "nombre": "Ingeniería de instrucciones",
+     "quien": "El arte de escribir la frase que guía a un modelo de IA.",
+     "wiki": "Ingeniería de instrucciones"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Por qué Midjourney cobra suscripción y no un pago único?",
+    "respuesta": "Porque cada imagen consume cómputo: a diferencia de un PDF, cada unidad extra cuesta dinero."
+   }
+  }
+ ],
+ "hechos": [
+  {
+   "materia": "Filosofía para vivir",
+   "pilar": "mente",
+   "epoca": "1820",
+   "titulo": "Schopenhauer puso su clase a la misma hora que Hegel",
+   "dato": "En 1820, Arthur Schopenhauer pidió dar su curso en Berlín a la misma hora que Hegel, el filósofo más famoso de Alemania. Cientos iban con Hegel; con él se inscribieron cinco.",
+   "explicacion": "Schopenhauer despreciaba a Hegel y quiso competir de frente. Al semestre siguiente no tuvo alumnos y el curso se canceló: fue la primera y única vez que enseñó en una universidad.\n\nLa ironía llegó tarde: décadas después, su pesimismo influyó en Nietzsche, Wagner y Freud. Su obra principal había vendido muy poco. La fama no siempre llega cuando uno la busca, ni contra quien uno elige pelear.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Arthur_Schopenhauer_by_J_Sch%C3%A4fer,_1859b.jpg?width=900",
+    "alt": "Retrato fotográfico de Arthur Schopenhauer en 1859",
+    "pie": "Schopenhauer en 1859, cuando por fin empezaba a ser leído.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "IAI: Schopenhauer vs Hegel (Joshua Foa Dienstag, 2023)",
+    "url": "https://iai.tv/articles/schopenhauer-vs-hegel-progress-or-pessimism-joshua-dienstag-auid-2416"
+   },
+   "wiki": "Arthur Schopenhauer",
+   "claves": [
+    {
+     "nombre": "Georg Wilhelm Friedrich Hegel",
+     "quien": "El filósofo dominante en Berlín en 1820; su sistema veía progreso en la historia.",
+     "wiki": "Georg Wilhelm Friedrich Hegel"
+    },
+    {
+     "nombre": "El mundo como voluntad y representación",
+     "quien": "La obra principal de Schopenhauer (1819), casi ignorada al publicarse.",
+     "wiki": "El mundo como voluntad y representación"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Cuántos estudiantes se inscribieron al curso de Schopenhauer en 1820?",
+    "respuesta": "Cinco, frente a cientos que asistían a Hegel a la misma hora."
+   }
+  },
+  {
+   "materia": "Relaciones y vida social",
+   "pilar": "caracter",
+   "epoca": "2021",
+   "titulo": "Solo 2% de las conversaciones terminan cuando ambos quieren",
+   "dato": "Un estudio de Harvard con 932 conversaciones encontró que solo cerca de 2% terminó cuando las dos personas querían. La diferencia promedio con lo deseado fue de la mitad de lo que duró la charla.",
+   "explicacion": "Adam Mastroianni y Daniel Gilbert preguntaron a cada persona cuándo habría querido terminar. Algunos querían más, otros menos, y casi nadie lo dijo. Solo 30% terminó cuando al menos uno quería.\n\nLa causa es la cortesía: nadie da señales claras para no ofender, y tampoco sabemos leer las del otro. La lección práctica: decir con amabilidad «me tengo que ir» o «cuéntame más» le hace un favor a los dos.",
+   "fuente": {
+    "nombre": "Harvard Gazette: las conversaciones no terminan cuando la gente quiere (2021)",
+    "url": "https://news.harvard.edu/gazette/story/2021/03/researchers-find-conversations-dont-end-when-people-want-them-to/"
+   },
+   "wiki": "Conversación",
+   "claves": [
+    {
+     "nombre": "Universidad de Harvard",
+     "quien": "Donde se hizo el estudio, publicado en la revista PNAS en 2021.",
+     "wiki": "Universidad de Harvard"
+    },
+    {
+     "nombre": "Psicología social",
+     "quien": "Estudia cómo pensamos y actuamos frente a los demás.",
+     "wiki": "Psicología social"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué porcentaje de conversaciones terminó cuando ambas personas querían, según Mastroianni (2021)?",
+    "respuesta": "Cerca de 2%. Solo 30% terminó cuando al menos una quería."
+   }
+  },
+  {
+   "materia": "Deporte y aire libre",
+   "pilar": "cuerpo",
+   "epoca": "1960",
+   "titulo": "El maratón olímpico que se ganó descalzo",
+   "dato": "En Roma 1960, el etíope Abebe Bikila corrió el maratón descalzo y ganó con récord mundial: 2:15:16.2. Fue el primer campeón olímpico de la África subsahariana.",
+   "explicacion": "Bikila compró tenis nuevos en Roma, pero no le quedaban y le sacaban ampollas. Decidió correr como entrenaba en Etiopía: sin zapatos. La carrera terminó de noche, junto al Arco de Constantino, con soldados iluminando la Vía Apia con antorchas.\n\nCuatro años después ganó en Tokio, ya con zapatos, apenas unas cinco semanas después de una operación de apendicitis. Fue el primero en ganar dos maratones olímpicos seguidos.",
+   "fuente": {
+    "nombre": "Olympics.com: Bikila, descalzo, gana el maratón",
+    "url": "https://olympics.com/en/news/barefooted-bikila-steps-in-for-heroic-marathon-triumph"
+   },
+   "wiki": "Abebe Bikila",
+   "claves": [
+    {
+     "nombre": "Juegos Olímpicos de Roma 1960",
+     "quien": "Los Juegos donde Bikila corrió descalzo.",
+     "wiki": "Juegos Olímpicos de Roma 1960"
+    },
+    {
+     "nombre": "Maratón en los Juegos Olímpicos",
+     "quien": "La prueba que Bikila ganó dos veces seguidas, 1960 y 1964.",
+     "wiki": "Maratón en los Juegos Olímpicos"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Por qué Bikila corrió descalzo en Roma 1960?",
+    "respuesta": "Los tenis que compró en Roma no le quedaban; decidió correr como entrenaba en Etiopía."
+   }
+  },
+  {
+   "materia": "Literatura y mitología",
+   "pilar": "cultura",
+   "epoca": "1908",
+   "titulo": "Sherlock Holmes nunca dijo «Elemental, querido Watson»",
+   "dato": "La frase no aparece en ninguno de los 56 cuentos ni las cuatro novelas de Conan Doyle. La coincidencia exacta más antigua conocida es de un periódico londinense de 1908.",
+   "explicacion": "Holmes sí dice «Elemental» en *El jorobado* (1893), pero nunca junto a «querido Watson». La frase completa la popularizaron imitadores: P. G. Wodehouse la usó en 1915 y la película *The Return of Sherlock Holmes* (1929) la puso al final.\n\nPasa con muchas citas célebres: la versión más memorable no es la original, sino la que pulieron los demás. Antes de citar, conviene buscar la fuente.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paget_holmes.png?width=900",
+    "alt": "Sherlock Holmes dibujado por Sidney Paget",
+    "pie": "Sherlock Holmes según Sidney Paget, el ilustrador que fijó su imagen en *The Strand Magazine*.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Quote Investigator: Elementary, My Dear Watson (2016)",
+    "url": "https://quoteinvestigator.com/2016/07/14/watson/"
+   },
+   "wiki": "Sherlock Holmes",
+   "claves": [
+    {
+     "nombre": "Arthur Conan Doyle",
+     "quien": "Creador de Holmes; escribió 56 cuentos y 4 novelas del detective.",
+     "wiki": "Arthur Conan Doyle"
+    },
+    {
+     "nombre": "P. G. Wodehouse",
+     "quien": "Humorista británico que usó la frase en Psmith, Journalist (1915).",
+     "wiki": "P. G. Wodehouse"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Dónde aparece la frase «Elemental, querido Watson» en las obras de Conan Doyle?",
+    "respuesta": "En ninguna. Holmes dice «Elemental», pero la frase completa vino de imitadores y del cine."
+   }
+  },
+  {
+   "materia": "Historia y geopolítica",
+   "pilar": "mundo",
+   "epoca": "1931",
+   "titulo": "México perdió una isla por el fallo de un rey italiano",
+   "dato": "El 28 de enero de 1931, el rey Víctor Manuel III de Italia, como árbitro, decidió que la isla Clipperton era de Francia y no de México.",
+   "explicacion": "Francia la había reclamado en 1858 como tierra sin dueño. México alegaba el descubrimiento español y su cercanía, y desde 1905 tuvo ahí una guarnición. Con la Revolución dejaron de llegar barcos de abasto, y para 1917 muchos habían muerto de escorbuto.\n\nEl árbitro concluyó que no había razón para pensar que Francia hubiera perdido su derecho. Es una lección de derecho internacional: no basta estar cerca; importa quién reclamó primero y cómo lo hizo.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Clippertonisland.jpg?width=900",
+    "alt": "Vista de la isla Clipperton",
+    "pie": "La isla Clipperton, un atolón del Pacífico a más de 1,000 km de la costa de México.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "UnoTV: Clipperton, la isla que México perdió con Francia",
+    "url": "https://www.unotv.com/turismo/clipperton-donde-esta-la-isla-que-mexico-perdio-con-francia/"
+   },
+   "wiki": "Isla de Clipperton",
+   "claves": [
+    {
+     "nombre": "Víctor Manuel III de Italia",
+     "quien": "Rey de Italia que firmó el laudo arbitral de 1931.",
+     "wiki": "Víctor Manuel III de Italia"
+    },
+    {
+     "nombre": "Porfirio Díaz",
+     "quien": "Su gobierno mandó la guarnición mexicana y aceptó el arbitraje en 1909.",
+     "wiki": "Porfirio Díaz"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Quién decidió en 1931 que Clipperton era de Francia?",
+    "respuesta": "El rey Víctor Manuel III de Italia, como árbitro aceptado por México y Francia."
+   }
+  },
+  {
+   "materia": "Economía y mercados",
+   "pilar": "patrimonio",
+   "epoca": "2026",
+   "titulo": "El Nobel de Economía 2026 decide cuándo empiezan las recesiones",
+   "dato": "Robert Hall, Nobel de Economía 2026 junto con Michael Woodford, presidió por más de tres décadas el comité que fecha las recesiones de Estados Unidos.",
+   "explicacion": "En Estados Unidos no hay una regla automática de «dos trimestres en caída». Un comité de la Oficina Nacional de Investigación Económica (NBER) revisa empleo, ingreso y producción, y decide después: la recesión que empezó en diciembre de 2007 se anunció hasta diciembre de 2008.\n\nEl Nobel premió a Hall y Woodford por construir las bases microeconómicas de la política de estabilización: cómo los bancos centrales pueden suavizar los ciclos. Una recesión no se reconoce al entrar, sino al mirar atrás.",
+   "fuente": {
+    "nombre": "NBER: Robert Hall y Michael Woodford reciben el Nobel 2026",
+    "url": "https://www.nber.org/news/robert-hall-and-michael-woodford-awarded-2026-nobel-prize"
+   },
+   "wiki": "Recesión",
+   "claves": [
+    {
+     "nombre": "Premio Nobel de Economía",
+     "quien": "Premio del Banco de Suecia en memoria de Nobel; en 2026 fue para Hall y Woodford.",
+     "wiki": "Premio de Economía Conmemorativo de Alfred Nobel"
+    },
+    {
+     "nombre": "Macroeconomía",
+     "quien": "Estudia la economía en conjunto: crecimiento, inflación, desempleo.",
+     "wiki": "Macroeconomía"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué comité presidió Robert Hall, Nobel 2026?",
+    "respuesta": "El comité de la NBER que fecha el inicio y el fin de las recesiones en Estados Unidos."
+   }
+  },
+  {
+   "materia": "IA y el futuro",
+   "pilar": "futuro",
+   "epoca": "2026",
+   "titulo": "Los taxis sin conductor ya hacen medio millón de viajes por semana",
+   "dato": "En marzo de 2026, Waymo anunció 500,000 viajes pagados por semana en 10 ciudades de Estados Unidos. Un año antes eran 250,000.",
+   "explicacion": "En dos años pasó de 50,000 a 500,000 viajes semanales, diez veces más (TechCrunch). Su codirectora, Tekedra Mawakana, se puso como meta superar el millón por semana a finales de 2026.\n\nEs la paradoja de Moravec en la vida real: manejar en una ciudad, algo que hace cualquier adulto, tardó más de 15 años de desarrollo. Ahora la pregunta ya no es si funciona, sino cuánto cuesta cada viaje y en qué ciudades lo permiten las leyes.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Waymo_Jaguar_I-Pace_in_San_Francisco.jpg?width=900",
+    "alt": "Auto autónomo de Waymo en San Francisco",
+    "pie": "Un Jaguar I-Pace de Waymo en San Francisco, con sus sensores en el techo.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "TechCrunch: el crecimiento de Waymo en una gráfica (27 mar 2026)",
+    "url": "https://techcrunch.com/2026/03/27/waymo-skyrocketing-ridership-in-one-chart/"
+   },
+   "wiki": "Waymo",
+   "claves": [
+    {
+     "nombre": "Vehículo autónomo",
+     "quien": "Vehículo que se maneja solo con sensores y software.",
+     "wiki": "Vehículo autónomo"
+    },
+    {
+     "nombre": "Movilidad como un servicio",
+     "quien": "Pagar por viaje en lugar de tener auto propio.",
+     "wiki": "Movilidad como un servicio"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Cuántos viajes pagados por semana anunció Waymo en marzo de 2026?",
+    "respuesta": "500,000 en 10 ciudades de Estados Unidos, el doble que un año antes."
+   }
+  },
+  {
+   "materia": "Oficios del lujo y estilo",
+   "pilar": "gusto",
+   "epoca": "1933",
+   "titulo": "Un reloj de bolsillo de 1933 se vendió en 24 millones de dólares",
+   "dato": "El Patek Philippe hecho para el banquero Henry Graves tiene 24 complicaciones. En 2014 se subastó en Ginebra por 23.2 millones de francos suizos, unos 24 millones de dólares.",
+   "explicacion": "Se diseñó durante tres años y se armó en otros cinco; se entregó en enero de 1933. Tiene unas 900 piezas. Graves competía con el empresario James Ward Packard por tener el reloj más complicado del mundo.\n\nUna [[complicación|cualquier función de un reloj además de dar horas, minutos y segundos: calendario, cronógrafo, mapa de estrellas]] demuestra maestría a mano. Fue el reloj más caro vendido en subasta hasta 2019; sigue siendo el reloj de bolsillo más caro, según Guinness.",
+   "fuente": {
+    "nombre": "Guinness World Records: el reloj de bolsillo más caro vendido en subasta",
+    "url": "https://guinnessworldrecords.com/world-records/752617-most-expensive-pocket-watch-sold-at-auction"
+   },
+   "wiki": "Patek Philippe",
+   "claves": [
+    {
+     "nombre": "Sotheby's",
+     "quien": "La casa de subastas que lo vendió en 1999 y en 2014.",
+     "wiki": "Sotheby's"
+    },
+    {
+     "nombre": "Reloj de bolsillo",
+     "quien": "El formato dominante antes del reloj de pulsera.",
+     "wiki": "Reloj de bolsillo"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Cuántas complicaciones tiene la Supercomplicación Henry Graves de Patek Philippe?",
+    "respuesta": "24. Se vendió en 2014 por unos 24 millones de dólares."
+   }
+  }
+ ],
+ "palabra": {
+  "palabra": "Delación",
+  "categoria": "Sustantivo femenino",
+  "pronunciacion": "de-la-CIÓN",
+  "definicion": "Acusación o denuncia contra alguien, muchas veces hecha en secreto o para obtener un beneficio.",
+  "origen": "Del latín *delatio*, «denuncia, acusación», de *deferre*, «llevar ante alguien».",
+  "ejemplo": "En Salem, una delación bastaba para llevar a una vecina ante el tribunal.",
+  "repaso": {
+   "pregunta": "¿Qué significa «delación»?",
+   "respuesta": "Acusación o denuncia contra alguien, a menudo en secreto o por interés."
+  }
+ },
+ "frances": {
+  "frase": "Il ne faut pas jeter le bébé avec l'eau du bain.",
+  "traduccion": "No hay que tirar al bebé con el agua de la bañera.",
+  "pronunciacion": "il ne FO pa yeTÉ le beBÉ avec LO du BAN",
+  "uso": "Negocios y conversación. Se dice cuando alguien quiere desechar un proyecto entero por un defecto que se puede corregir.",
+  "variante": "Más directo: « On garde le bon, on corrige le reste. » («Nos quedamos con lo bueno y corregimos lo demás.»)",
+  "repaso": {
+   "pregunta": "¿Cómo dices en francés «no hay que tirar lo bueno junto con lo malo»?",
+   "respuesta": "« Il ne faut pas jeter le bébé avec l'eau du bain. »"
+  }
+ },
+ "microexamen": [
+  {
+   "origen": "Historia",
+   "pregunta": "¿Qué hizo el gobernador Phips en octubre de 1692?",
+   "opciones": [
+    "Ordenó ejecutar a los acusados restantes",
+    "Prohibió la evidencia espectral y disolvió el tribunal especial",
+    "Pidió ayuda a Inglaterra para juzgar los casos"
+   ],
+   "correcta": 1,
+   "explicacion": "Tras las críticas de pastores como Increase Mather, Phips prohibió la evidencia espectral y disolvió el tribunal de Oyer and Terminer."
+  },
+  {
+   "origen": "Noticias",
+   "pregunta": "¿Qué dijo Sheinbaum tras el G20 de Miami sobre el acuerdo de aranceles?",
+   "opciones": [
+    "Que se firmó y entra en vigor en enero",
+    "Que México se retira de la negociación",
+    "Que no se firmó y habrá nuevas reuniones la próxima semana"
+   ],
+   "correcta": 2,
+   "explicacion": "«Íbamos a firmar en esta ocasión, pero todavía seguimos trabajando», dijo; habrá nuevas reuniones la próxima semana."
+  },
+  {
+   "origen": "Facts",
+   "pregunta": "¿Con qué ganó Abebe Bikila el maratón de Roma 1960?",
+   "opciones": [
+    "Descalzo, con récord mundial",
+    "Con tenis Adidas regalados por el comité",
+    "Con sandalias tradicionales etíopes"
+   ],
+   "correcta": 0,
+   "explicacion": "Los tenis nuevos no le quedaban, así que corrió descalzo y marcó 2:15:16.2, récord mundial."
+  }
+ ],
+ "libro": null,
+ "proximo": "1925: Scopes, el «juicio del mono» que se perdió para ganar",
+ "lectura": {
+  "libro": "Cándido",
+  "autor": "Voltaire",
+  "capitulo": {
+   "numero": 6,
+   "total": 6,
+   "titulo": "Constantinopla y el jardín: el final de Cándido"
+  },
+  "minutos": 9,
+  "imagen": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Voltaire_-_Candide_-_Delignon_-_Moreau.jpg?width=900",
+   "alt": "Grabado de Delignon según Moreau para Cándido",
+   "pie": "Grabado de Delignon según Moreau para Cándido.",
+   "credito": "Wikimedia Commons"
+  },
+  "secciones": [
+   {
+    "tipo": "texto",
+    "texto": "¿Qué harías si por fin consigues todo lo que perseguiste durante años, y descubres que te aburre?"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Ese es el último problema de Cándido. No es la guerra, ni la Inquisición, ni el terremoto de Lisboa. Es el aburrimiento. Y la respuesta de Voltaire, en el capítulo final, se volvió una de las frases más citadas de la literatura francesa."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Una cena con seis reyes sin reino"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Dejamos a Cándido en Venecia, con Martin, el pesimista. En pleno [[carnaval de Venecia|fiesta de máscaras que en el siglo XVIII duraba meses y atraía a viajeros de toda Europa]], cena en una posada con seis extranjeros. Uno por uno confiesan quiénes son: todos fueron reyes y todos perdieron el trono. Uno de ellos fue sultán; otro, emperador de Rusia cuando era bebé; otro, Teodoro, «rey» de Córcega, terminó en una cárcel de deudores en Londres."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Voltaire juega con personajes casi todos reales. El chiste es amargo: si hasta los reyes caen, ¿quién está a salvo? Cándido, que todavía tiene diamantes de El Dorado, le regala dinero al más pobre de ellos."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Cunegunda, por fin, y fea"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Cándido viaja a [[Constantinopla|la actual Estambul, capital del Imperio otomano en tiempos de Voltaire]] con Martin y su criado Cacambo. Ahí sabe que Cunegunda, la mujer por la que cruzó medio mundo, lava platos para un príncipe sin trono a orillas del mar de Mármara. Y algo más: se ha vuelto «horriblemente fea»."
+   },
+   {
+    "tipo": "texto",
+    "texto": "En una galera, entre los remeros encadenados, reconoce a dos hombres que creía muertos: Pangloss, su maestro, ahorcado y diseccionado en Lisboa, y el barón, hermano de Cunegunda, al que Cándido había atravesado con una espada. Los dos sobrevivieron. Cándido paga su rescate."
+   },
+   {
+    "tipo": "pregunta",
+    "pregunta": "¿Qué sigue defendiendo Pangloss después de ser ahorcado, diseccionado y mandado a remar?",
+    "opciones": [
+     "Que el mundo es un error y nada tiene sentido",
+     "Que todo ocurre para bien en el mejor de los mundos posibles",
+     "Que solo el trabajo da sentido a la vida"
+    ],
+    "correcta": 1,
+    "explicacion": "Pangloss no cambia de idea. Dice que, como filósofo, no puede desdecirse, porque Leibniz no puede equivocarse. Voltaire se burla así de quien prefiere su sistema a la realidad."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Pangloss cuenta su historia. El verdugo de Lisboa, que sabía quemar pero no ahorcar, hizo mal el nudo. Un cirujano lo compró para diseccionarlo, y Pangloss despertó con el primer corte. ¿Y su filosofía? Intacta."
+   },
+   {
+    "tipo": "cita",
+    "texto": "«Sigo pensando lo que pensaba al principio. Al fin y al cabo, soy filósofo: no me conviene desdecirme.»",
+    "fuente": "Voltaire, Cándido (1759), cap. XXVIII"
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "La boda que nadie quería"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Cándido compra la libertad de Cunegunda y de la vieja que la acompaña. Cunegunda le recuerda su promesa de matrimonio. Cándido, «en el fondo de su corazón», ya no tiene ganas. Pero la palabra es la palabra."
+   },
+   {
+    "tipo": "texto",
+    "texto": "El barón, otra vez, se niega: su hermana no puede casarse con alguien sin suficientes títulos de nobleza. Ni las galeras le quitaron el orgullo de casta. La solución del grupo es rápida y nada heroica: lo devuelven a las galeras. Cándido se casa con Cunegunda."
+   },
+   {
+    "tipo": "imagen",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Voltaire_-_Candide_-_Baquoy_-_Moreau.jpg?width=900",
+    "alt": "Grabado de Baquoy según Moreau para Cándido",
+    "pie": "Grabado de Baquoy según un dibujo de Jean-Michel Moreau para una edición ilustrada de Cándido.",
+    "credito": "Wikimedia Commons"
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "El problema que nadie esperaba: el aburrimiento"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Con lo que queda de los diamantes, Cándido compra una pequeña [[granja|en el original, *métairie*: una finca pequeña que se trabaja a cambio de parte de la cosecha]] cerca de Constantinopla. Ahí viven todos: Cunegunda, la vieja, Pangloss, Martin, Cacambo. Ya no los persigue nadie. Y se aburren."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Cunegunda está más fea cada día y de mal humor. Cacambo trabaja demasiado y maldice su suerte. Pangloss sufre porque no brilla en ninguna universidad alemana. Martin acepta las cosas con paciencia, porque está convencido de que en todas partes se está igual de mal."
+   },
+   {
+    "tipo": "texto",
+    "texto": "La vieja hace la pregunta que resume el libro: ¿qué es peor, haber pasado por naufragios, esclavitud y guerras, o quedarse aquí sin hacer nada? Nadie sabe responder."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Entonces llegan dos viejos conocidos. Paquette, la criada que había contagiado a Pangloss, y el fraile Giroflée, al que Cándido había dado dinero en Venecia creyendo que lo haría feliz. Llegan más pobres y más tristes que antes. Lo gastaron todo, se pelearon y terminaron en la cárcel."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Martin aprovecha para tener razón: él había apostado que el dinero no los haría felices, y ganó la apuesta. Pero tener razón no le sirve de nada. La granja sigue igual de aburrida. Voltaire deja claro que el pesimista tampoco tiene la respuesta: solo tiene una explicación distinta para no hacer nada."
+   },
+   {
+    "tipo": "nota",
+    "titulo": "Leibniz, el blanco de la sátira",
+    "texto": "Pangloss caricaturiza al filósofo Gottfried Wilhelm Leibniz, que sostuvo que Dios creó «el mejor de los mundos posibles». Voltaire no refuta a Leibniz con un tratado: le opone la realidad. Cada desgracia del libro es un argumento."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "El derviche y el viejo turco"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Buscan respuestas. Van a ver a un [[derviche|religioso musulmán de una orden sufí, que vive con sencillez]], el más sabio de la región. Pangloss le pregunta por qué existe el mal. El derviche responde con otra pregunta:"
+   },
+   {
+    "tipo": "cita",
+    "texto": "«Cuando Su Alteza manda un barco a Egipto, ¿se preocupa de si los ratones del barco van cómodos o no?»",
+    "fuente": "Voltaire, Cándido (1759), cap. XXX"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Y les cierra la puerta en la cara. De regreso, conocen a un viejo turco sentado bajo un emparrado frente a su casa. No sabe nada de las noticias de la capital ni le interesan. Los invita a pasar. Sus hijos sirven frutas, sorbetes y café. Tiene apenas veinte [[arpende|antigua medida francesa de superficie, de alrededor de un tercio a media hectárea]] de tierra, y los trabaja con sus hijos."
+   },
+   {
+    "tipo": "cita",
+    "texto": "«El trabajo aleja de nosotros tres grandes males: el aburrimiento, el vicio y la necesidad.»",
+    "fuente": "Voltaire, Cándido (1759), cap. XXX"
+   },
+   {
+    "tipo": "pregunta",
+    "pregunta": "Según el viejo turco, ¿qué tres males aleja el trabajo?",
+    "opciones": [
+     "La guerra, la peste y el hambre",
+     "El aburrimiento, el vicio y la necesidad",
+     "La envidia, el orgullo y la pereza"
+    ],
+    "correcta": 1,
+    "explicacion": "El aburrimiento, el vicio y la necesidad. Es exactamente lo que sufre el grupo en la granja: les sobra tiempo y les falta propósito."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Hay que cultivar nuestro jardín"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Cada uno empieza a hacer algo según su talento. Cunegunda resulta excelente pastelera. Paquette borda. La vieja cuida la ropa. Hasta el fraile Giroflée, que llega arruinado, se vuelve buen carpintero. Martin lo resume sin filosofía: «Trabajemos sin razonar; es la única manera de hacer la vida soportable»."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Pangloss no puede callarse. Encadena una vez más todos los sucesos: si Cándido no hubiera sido expulsado del castillo a patadas, si no hubiera sufrido la Inquisición, si no hubiera perdido sus carneros de El Dorado, no estaría aquí comiendo cidras confitadas y pistaches. Cándido le contesta con la última línea del libro:"
+   },
+   {
+    "tipo": "cita",
+    "texto": "«Eso está bien dicho, pero hay que cultivar nuestro jardín.»",
+    "fuente": "Voltaire, Cándido (1759), cap. XXX"
+   },
+   {
+    "tipo": "texto",
+    "texto": "La frase no es resignación. Es un cambio de pregunta. Pangloss pregunta por qué el mundo es así; Cándido decide qué hacer en el pedazo de mundo que le toca. Voltaire mismo, cuando escribió el libro, acababa de comprar una finca cerca de Ginebra y pasó sus últimos veinte años administrándola, plantando árboles y dando trabajo a cientos de personas."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Los lectores han discutido la frase durante más de dos siglos. Unos la leen como retirada: olvídate de la política y ocúpate de lo tuyo. Otros, como un programa: cada uno mejora el mundo empezando por lo que tiene a la mano. La segunda lectura encaja mejor con la vida de Voltaire, que siguió escribiendo panfletos y defendiendo a acusados injustamente desde su finca."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Fíjate también en el «nuestro». Cándido no dice «mi jardín». El final no es el de un sabio solitario, sino el de una pequeña comunidad de sobrevivientes que encuentra una tarea común. Cada personaje, por absurdo que haya sido, aporta algo. Hasta el fraile perezoso termina haciendo muebles."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Treinta capítulos de desgracias terminan en una huerta. Ni optimismo ciego ni pesimismo cómodo: trabajo concreto, compartido, a la medida de cada uno."
+   }
+  ],
+  "paraLlevar": [
+   "Ni el optimismo ciego ni el pesimismo cómodo: lo que resuelve es el trabajo concreto.",
+   "El trabajo aleja tres males: el aburrimiento, el vicio y la necesidad.",
+   "Cuando no puedes cambiar el mundo, cambia la pregunta: ¿qué hago con mi parte?"
+  ],
+  "repaso": [
+   {
+    "pregunta": "¿Con qué frase termina Cándido?",
+    "respuesta": "«Hay que cultivar nuestro jardín»: dejar de teorizar sobre el mundo y trabajar lo que nos toca."
+   },
+   {
+    "pregunta": "¿Qué responde el derviche cuando Pangloss le pregunta por el mal?",
+    "respuesta": "Que al sultán no le importa si los ratones de su barco van cómodos: no nos toca entender el plan entero."
+   }
+  ],
+  "proximo": "Nuevo libro: Walden, de Henry David Thoreau. Capítulo 1: Economía, o cuánto cuesta de verdad una vida.",
+  "fuentes": [
+   {
+    "nombre": "Proyecto Gutenberg: Candide, de Voltaire (texto francés, #4650)",
+    "url": "https://www.gutenberg.org/cache/epub/4650/pg4650-images.html"
+   },
+   {
+    "nombre": "Wikipedia: Cándido",
+    "url": "https://es.wikipedia.org/wiki/C%C3%A1ndido"
+   }
+  ],
+  "nota": "Citas traducidas por AUXO a partir de la edición francesa de dominio público de Candide (Proyecto Gutenberg #4650)."
+ }
+}
