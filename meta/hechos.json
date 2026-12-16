@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15",
+ "actualizado": "2026-12-16",
  "materias": {
   "Arquitectura y diseño": [
    {
@@ -297,6 +297,41 @@
   ],
   "Ciencia y tecnología": [
    {
+    "materia": "Ciencia y tecnología",
+    "pilar": "futuro",
+    "epoca": "2026",
+    "titulo": "El Nobel de Física premió un telescopio hecho de hielo",
+    "dato": "Francis Halzen ganó el Nobel de Física 2026 por IceCube: un detector de un kilómetro cúbico de hielo en el Polo Sur, con sensores bajados en agujeros de hasta unos 2,500 metros.",
+    "explicacion": "Los [[neutrinos|partículas casi sin masa y sin carga que atraviesan la materia casi sin chocar]] son difíciles de atrapar. Cuando uno choca dentro del hielo, crea una partícula que emite un destello de luz azul. El hielo antártico es tan transparente que los sensores lo ven. Halzen dibujó la idea en 1988; en 2011 ya estaban perforados 86 agujeros.\n\nEn 2013 IceCube anunció sus primeros neutrinos de alta energía venidos del espacio, y en 2018 identificó una fuente fuera de nuestra galaxia. Es astronomía sin luz visible: mirar el cosmos con otra clase de mensajeros.",
+    "fuente": {
+     "nombre": "Physics Today: Francis Halzen to receive 2026 Nobel Prize in Physics",
+     "url": "https://physicstoday.aip.org/news/francis-halzen-to-receive-2026-nobel-prize-in-physics-for-cosmic-neutrino-detection"
+    },
+    "wiki": "Neutrino",
+    "claves": [
+     {
+      "nombre": "Polo Sur",
+      "quien": "Ahí está IceCube, bajo el hielo antártico.",
+      "wiki": "Polo Sur"
+     },
+     {
+      "nombre": "Radiación de Cherenkov",
+      "quien": "El destello azul que producen las partículas rápidas en el hielo.",
+      "wiki": "Radiación de Cherenkov"
+     },
+     {
+      "nombre": "Rayo cósmico",
+      "quien": "Partículas de alta energía del espacio, ligadas al origen de los neutrinos.",
+      "wiki": "Rayo cósmico"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Qué es IceCube?",
+     "respuesta": "Un detector de neutrinos de un kilómetro cúbico de hielo en el Polo Sur; le valió el Nobel de Física 2026 a Francis Halzen."
+    },
+    "fecha": "2026-12-16"
+   },
+   {
     "claves": [
      {
       "nombre": "Cúbit",
@@ -410,39 +445,45 @@
     },
     "titulo": "El 19 de enero de 2038, muchos relojes de computadora volverán a 1901",
     "wiki": "Problema del año 2038"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Unión Europea",
-      "quien": "El bloque cuyo reglamento obliga el cambio.",
-      "wiki": "Unión Europea"
-     },
-     {
-      "nombre": "Batería de ion de litio",
-      "quien": "El tipo de batería de casi todos los celulares.",
-      "wiki": "Batería de ion de litio"
-     }
-    ],
-    "dato": "Un reglamento europeo exige que, desde el 18 de febrero de 2027, las baterías portátiles de los aparatos puedan ser retiradas y reemplazadas por el usuario, con herramientas comunes.",
-    "epoca": "2027",
-    "explicacion": "Lo dice el artículo 11 del Reglamento de baterías de la UE (2023/1542): la batería debe ser «fácilmente extraíble y reemplazable por el usuario final» durante toda la vida del producto, sin dañarlo. Hay excepciones estrechas, por ejemplo para aparatos hechos para usarse bajo el agua, y la Comisión propuso en 2026 nuevas excepciones.\n\nEs un golpe a la [[obsolescencia programada|Diseñar productos para que duren menos o sean difíciles de reparar.]] por diseño: hoy, una batería gastada suele ser la razón para cambiar de teléfono. Como pasó con el USB-C, una regla europea puede cambiar los productos que se venden en todo el mundo.",
-    "fecha": "2026-12-04",
-    "fuente": {
-     "nombre": "Cooley: guía de la Comisión sobre extracción de baterías (13 feb 2025)",
-     "url": "https://products.cooley.com/2025/02/13/european-commission-publishes-guidance-on-eu-batteries-regulation-removability-requirements/"
-    },
-    "materia": "Ciencia y tecnología",
-    "pilar": "futuro",
-    "repaso": {
-     "pregunta": "¿Desde qué fecha exige la UE baterías reemplazables por el usuario?",
-     "respuesta": "Desde el 18 de febrero de 2027 (artículo 11 del Reglamento 2023/1542)."
-    },
-    "titulo": "Desde febrero de 2027, en Europa podrás cambiar tú mismo la batería del celular",
-    "wiki": "Obsolescencia programada"
    }
   ],
   "Cine y fotografía": [
+   {
+    "materia": "Cine y fotografía",
+    "pilar": "cultura",
+    "epoca": "1968",
+    "titulo": "La foto más famosa de la Tierra no estaba en el plan",
+    "dato": "El 24 de diciembre de 1968, en órbita lunar, el astronauta Bill Anders vio aparecer la Tierra sobre el horizonte de la Luna. Tenía en la cámara un rollo en blanco y negro.",
+    "explicacion": "«¿Tienes un rollo a color, Jim?», le pidió a Jim Lovell. Hubo segundos de prisa y Anders creyó que la habían perdido, pero la nave giró y la Tierra volvió a verse. Así salió *Salida de la Tierra*. Anders contó después que los habían entrenado para ir a la Luna, no para mirar la Tierra.\n\nLa foto se ha reproducido miles de veces y se asocia con el nacimiento del movimiento ambiental. Una lección de fotografía: la mejor imagen a veces es la que nadie planeó, pero solo la toma quien está listo.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/NASA-Apollo8-Dec24-Earthrise.jpg?width=900",
+     "alt": "La Tierra asoma sobre el horizonte de la Luna",
+     "pie": "Salida de la Tierra, tomada por Bill Anders desde el Apolo 8 el 24 de diciembre de 1968.",
+     "credito": "Wikimedia Commons"
+    },
+    "fuente": {
+     "nombre": "NPR: How the Earthrise photo was made (2013)",
+     "url": "https://www.npr.org/sections/thetwo-way/2013/12/23/256605845/on-anniversary-of-apollo-8-how-the-earthrise-photo-was-made"
+    },
+    "wiki": "Salida de la Tierra",
+    "claves": [
+     {
+      "nombre": "Apolo 8",
+      "quien": "Primera misión tripulada que orbitó la Luna, en diciembre de 1968.",
+      "wiki": "Apolo 8"
+     },
+     {
+      "nombre": "Jim Lovell",
+      "quien": "Astronauta del Apolo 8 que le pasó a Anders el rollo a color.",
+      "wiki": "Jim Lovell"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Qué tuvo que pedir Bill Anders para tomar «Salida de la Tierra»?",
+     "respuesta": "Un rollo de película a color; el que tenía en la cámara era en blanco y negro."
+    },
+    "fecha": "2026-12-16"
+   },
    {
     "claves": [
      {
@@ -549,45 +590,50 @@
     },
     "titulo": "La primera foto en color no la hizo un fotógrafo, sino un físico",
     "wiki": "Fotografía en color"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Louis Daguerre",
-      "quien": "Pintor y escenógrafo francés que inventó el daguerrotipo, presentado en 1839.",
-      "wiki": "Louis Daguerre"
-     },
-     {
-      "nombre": "Daguerrotipo",
-      "quien": "La primera técnica fotográfica práctica: una imagen única sobre una placa de plata.",
-      "wiki": "Daguerrotipo"
-     }
-    ],
-    "dato": "En la foto de Daguerre de un bulevar de París no aparecen carruajes ni peatones. Solo un hombre: el único que se quedó quieto.",
-    "epoca": "1838",
-    "explicacion": "En 1838, Louis Daguerre fotografió el Boulevard du Temple desde una ventana, hacia las 8 de la mañana. La exposición duró varios minutos: las estimaciones van de unos 4 a más de 10. Todo lo que se movía desapareció de la placa.\n\nAbajo a la izquierda quedó un hombre con el pie apoyado, mientras un bolero le limpiaba las botas. Por estar inmóvil, es la persona más antigua que se conoce en una fotografía. No es la primera foto de la historia: la de Niépce es unos diez años anterior. Pero es la primera con un ser humano.",
-    "fecha": "2026-11-21",
-    "fuente": {
-     "nombre": "Smarthistory: Daguerre, Paris Boulevard",
-     "url": "https://smarthistory.org/daguerre-paris-boulevard"
-    },
-    "imagen": {
-     "alt": "Fotografía antigua en tonos grises de un bulevar con árboles y edificios, casi vacío",
-     "credito": "Wikimedia Commons",
-     "pie": "Boulevard du Temple, París, por Daguerre (1838). El hombre está abajo a la izquierda.",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Boulevard_du_Temple_by_Daguerre.jpg?width=900"
-    },
-    "materia": "Cine y fotografía",
-    "pilar": "cultura",
-    "repaso": {
-     "pregunta": "¿Por qué el bulevar de la foto de Daguerre se ve casi vacío?",
-     "respuesta": "Porque la exposición duró varios minutos y todo lo que se movía no quedó registrado; solo el hombre que se lustraba las botas."
-    },
-    "titulo": "El primer hombre fotografiado se estaba lustrando las botas",
-    "wiki": "Daguerrotipo"
    }
   ],
   "Ciudades del mundo": [
+   {
+    "materia": "Ciudades del mundo",
+    "pilar": "mundo",
+    "epoca": "c. 532",
+    "titulo": "Bajo Estambul hay un palacio de 336 columnas hecho para guardar agua",
+    "dato": "Hacia el año 532, el emperador Justiniano mandó construir bajo Constantinopla una cisterna de unos 138 por 65 metros. Cabían unos 80,000 metros cúbicos de agua, sostenidos por 336 columnas de mármol.",
+    "explicacion": "Una capital sitiada a menudo necesitaba agua propia. La Cisterna Basílica la recibía por acueductos y la guardaba para palacios y edificios cercanos. Muchas columnas se reciclaron de construcciones más antiguas; dos descansan sobre cabezas de Medusa, una de lado y otra al revés.\n\nAbrió al público en 1987. Es un recordatorio de que las grandes ciudades se sostienen sobre obras que nadie ve: agua, drenaje, cimientos. Guadalajara lo está aprendiendo este año.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Istanbul_-_Basilica_Cistern_-_01.JPG?width=900",
+     "alt": "Columnas iluminadas dentro de la Cisterna Basílica",
+     "pie": "Interior de la Cisterna Basílica de Estambul.",
+     "credito": "Wikimedia Commons"
+    },
+    "fuente": {
+     "nombre": "History Hit: The Basilica Cistern",
+     "url": "https://www.historyhit.com/locations/the-basilica-cistern/"
+    },
+    "wiki": "Cisterna Basílica",
+    "claves": [
+     {
+      "nombre": "Justiniano I",
+      "quien": "Emperador bizantino que mandó construir la cisterna y Santa Sofía.",
+      "wiki": "Justiniano I"
+     },
+     {
+      "nombre": "Medusa",
+      "quien": "Figura mitológica cuyas cabezas sostienen dos columnas de la cisterna.",
+      "wiki": "Medusa (mitología)"
+     },
+     {
+      "nombre": "Constantinopla",
+      "quien": "Capital del Imperio bizantino; hoy Estambul.",
+      "wiki": "Constantinopla"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Cuántas columnas sostienen la Cisterna Basílica de Estambul?",
+     "respuesta": "336 columnas de mármol."
+    },
+    "fecha": "2026-12-16"
+   },
    {
     "claves": [
      {
@@ -703,57 +749,10 @@
     },
     "titulo": "La capital de Bolivia no es La Paz",
     "wiki": "Capital de Bolivia"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Hong Kong",
-      "quien": "La colonia británica, hoy región china, donde estaba el enclave.",
-      "wiki": "Hong Kong"
-     },
-     {
-      "nombre": "Densidad de población",
-      "quien": "Habitantes por unidad de superficie; aquí llegó a un extremo.",
-      "wiki": "Densidad de población"
-     }
-    ],
-    "dato": "A finales de los años ochenta, la Ciudad amurallada de Kowloon tenía unos 35,000 habitantes en 2.6 hectáreas: más de un millón de personas por kilómetro cuadrado.",
-    "epoca": "Década de 1980",
-    "explicacion": "Era una rareza legal. Cuando Gran Bretaña arrendó los Nuevos Territorios en 1898, ese pequeño fuerte quedó como un [[enclave|Territorio rodeado por otro, con un estatus político distinto.]] cuya soberanía ninguno de los dos gobiernos ejercía del todo. Sin reglas de construcción, los edificios crecieron pegados unos a otros hasta formar un solo bloque.\n\nSe demolió entre marzo de 1993 y abril de 1994, y en diciembre de 1995 abrió un parque en su lugar. Para un urbanista es un experimento extremo: muestra lo que la gente construye cuando nadie gobierna el espacio.",
-    "fecha": "2026-12-04",
-    "fuente": {
-     "nombre": "Wikipedia (en): Kowloon Walled City",
-     "url": "https://en.wikipedia.org/wiki/Kowloon_Walled_City"
-    },
-    "imagen": {
-     "alt": "Vista aérea de un bloque compacto de edificios altos y desiguales",
-     "credito": "Wikimedia Commons",
-     "pie": "La Ciudad amurallada de Kowloon vista desde el aire en 1989.",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kowloon_Walled_City_-_1989_Aerial.jpg?width=900"
-    },
-    "materia": "Ciudades del mundo",
-    "pilar": "mundo",
-    "repaso": {
-     "pregunta": "¿Cuántas personas vivían en la Ciudad amurallada de Kowloon y en cuánto espacio?",
-     "respuesta": "Unas 35,000 en 2.6 hectáreas, a finales de los años ochenta."
-    },
-    "titulo": "35,000 personas vivían en 2.6 hectáreas de Hong Kong",
-    "wiki": "Ciudad amurallada de Kowloon"
    }
   ],
   "Deporte y aire libre": [
    {
-    "materia": "Deporte y aire libre",
-    "pilar": "cuerpo",
-    "epoca": "1960",
-    "titulo": "El maratón olímpico que se ganó descalzo",
-    "dato": "En Roma 1960, el etíope Abebe Bikila corrió el maratón descalzo y ganó con récord mundial: 2:15:16.2. Fue el primer campeón olímpico de la África subsahariana.",
-    "explicacion": "Bikila compró tenis nuevos en Roma, pero no le quedaban y le sacaban ampollas. Decidió correr como entrenaba en Etiopía: sin zapatos. La carrera terminó de noche, junto al Arco de Constantino, con soldados iluminando la Vía Apia con antorchas.\n\nCuatro años después ganó en Tokio, ya con zapatos, apenas unas cinco semanas después de una operación de apendicitis. Fue el primero en ganar dos maratones olímpicos seguidos.",
-    "fuente": {
-     "nombre": "Olympics.com: Bikila, descalzo, gana el maratón",
-     "url": "https://olympics.com/en/news/barefooted-bikila-steps-in-for-heroic-marathon-triumph"
-    },
-    "wiki": "Abebe Bikila",
     "claves": [
      {
       "nombre": "Juegos Olímpicos de Roma 1960",
@@ -766,11 +765,22 @@
       "wiki": "Maratón en los Juegos Olímpicos"
      }
     ],
+    "dato": "En Roma 1960, el etíope Abebe Bikila corrió el maratón descalzo y ganó con récord mundial: 2:15:16.2. Fue el primer campeón olímpico de la África subsahariana.",
+    "epoca": "1960",
+    "explicacion": "Bikila compró tenis nuevos en Roma, pero no le quedaban y le sacaban ampollas. Decidió correr como entrenaba en Etiopía: sin zapatos. La carrera terminó de noche, junto al Arco de Constantino, con soldados iluminando la Vía Apia con antorchas.\n\nCuatro años después ganó en Tokio, ya con zapatos, apenas unas cinco semanas después de una operación de apendicitis. Fue el primero en ganar dos maratones olímpicos seguidos.",
+    "fecha": "2026-12-15",
+    "fuente": {
+     "nombre": "Olympics.com: Bikila, descalzo, gana el maratón",
+     "url": "https://olympics.com/en/news/barefooted-bikila-steps-in-for-heroic-marathon-triumph"
+    },
+    "materia": "Deporte y aire libre",
+    "pilar": "cuerpo",
     "repaso": {
      "pregunta": "¿Por qué Bikila corrió descalzo en Roma 1960?",
      "respuesta": "Los tenis que compró en Roma no le quedaban; decidió correr como entrenaba en Etiopía."
     },
-    "fecha": "2026-12-15"
+    "titulo": "El maratón olímpico que se ganó descalzo",
+    "wiki": "Abebe Bikila"
    },
    {
     "claves": [
@@ -1171,17 +1181,6 @@
   ],
   "Economía y mercados": [
    {
-    "materia": "Economía y mercados",
-    "pilar": "patrimonio",
-    "epoca": "2026",
-    "titulo": "El Nobel de Economía 2026 decide cuándo empiezan las recesiones",
-    "dato": "Robert Hall, Nobel de Economía 2026 junto con Michael Woodford, presidió por más de tres décadas el comité que fecha las recesiones de Estados Unidos.",
-    "explicacion": "En Estados Unidos no hay una regla automática de «dos trimestres en caída». Un comité de la Oficina Nacional de Investigación Económica (NBER) revisa empleo, ingreso y producción, y decide después: la recesión que empezó en diciembre de 2007 se anunció hasta diciembre de 2008.\n\nEl Nobel premió a Hall y Woodford por construir las bases microeconómicas de la política de estabilización: cómo los bancos centrales pueden suavizar los ciclos. Una recesión no se reconoce al entrar, sino al mirar atrás.",
-    "fuente": {
-     "nombre": "NBER: Robert Hall y Michael Woodford reciben el Nobel 2026",
-     "url": "https://www.nber.org/news/robert-hall-and-michael-woodford-awarded-2026-nobel-prize"
-    },
-    "wiki": "Recesión",
     "claves": [
      {
       "nombre": "Premio Nobel de Economía",
@@ -1194,11 +1193,22 @@
       "wiki": "Macroeconomía"
      }
     ],
+    "dato": "Robert Hall, Nobel de Economía 2026 junto con Michael Woodford, presidió por más de tres décadas el comité que fecha las recesiones de Estados Unidos.",
+    "epoca": "2026",
+    "explicacion": "En Estados Unidos no hay una regla automática de «dos trimestres en caída». Un comité de la Oficina Nacional de Investigación Económica (NBER) revisa empleo, ingreso y producción, y decide después: la recesión que empezó en diciembre de 2007 se anunció hasta diciembre de 2008.\n\nEl Nobel premió a Hall y Woodford por construir las bases microeconómicas de la política de estabilización: cómo los bancos centrales pueden suavizar los ciclos. Una recesión no se reconoce al entrar, sino al mirar atrás.",
+    "fecha": "2026-12-15",
+    "fuente": {
+     "nombre": "NBER: Robert Hall y Michael Woodford reciben el Nobel 2026",
+     "url": "https://www.nber.org/news/robert-hall-and-michael-woodford-awarded-2026-nobel-prize"
+    },
+    "materia": "Economía y mercados",
+    "pilar": "patrimonio",
     "repaso": {
      "pregunta": "¿Qué comité presidió Robert Hall, Nobel 2026?",
      "respuesta": "El comité de la NBER que fecha el inicio y el fin de las recesiones en Estados Unidos."
     },
-    "fecha": "2026-12-15"
+    "titulo": "El Nobel de Economía 2026 decide cuándo empiezan las recesiones",
+    "wiki": "Recesión"
    },
    {
     "claves": [
@@ -1451,6 +1461,36 @@
   ],
   "Etiqueta y protocolo": [
    {
+    "materia": "Etiqueta y protocolo",
+    "pilar": "gusto",
+    "epoca": "1629",
+    "titulo": "El primer manual para doblar servilletas se publicó en Padua",
+    "dato": "En 1629, Mattia Giegher publicó en Padua un tratado para doblar servilletas almidonadas en forma de peces, faisanes y hasta el león alado de San Marcos.",
+    "explicacion": "Giegher nació hacia 1589 en Baviera como Matthias Jäger y se presentaba como trinchador de la «nación alemana» de Padua. Su obra completa, *Li tre trattati*, enseñaba a trinchar carne, a organizar un banquete y a decorar la mesa.\n\nEn las cortes del Barroco, la mesa era un espectáculo: las servilletas esculpidas competían con figuras de azúcar. Hoy sobrevive una versión mínima del mismo gesto: una servilleta bien doblada le dice al invitado que alguien pensó en él antes de que llegara.",
+    "fuente": {
+     "nombre": "The Public Domain Review: Mattia Giegher's treatise on napkin folding (1629)",
+     "url": "https://publicdomainreview.org/collection/serviette-sculptures-the-forgotten-art-of-napkin-folding/"
+    },
+    "wiki": "Servilleta",
+    "claves": [
+     {
+      "nombre": "Padua",
+      "quien": "Ciudad universitaria de la República de Venecia donde se publicó el tratado.",
+      "wiki": "Padua"
+     },
+     {
+      "nombre": "Barroco",
+      "quien": "Época en que el banquete era también espectáculo.",
+      "wiki": "Barroco"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Quién publicó el primer tratado para doblar servilletas y dónde?",
+     "respuesta": "Mattia Giegher, en Padua, en 1629."
+    },
+    "fecha": "2026-12-16"
+   },
+   {
     "claves": [
      {
       "nombre": "Kansas City (Misuri)",
@@ -1570,57 +1610,10 @@
     },
     "titulo": "La reina Victoria no inventó el vestido de novia blanco",
     "wiki": "Vestido de novia de la reina Victoria"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Superstición",
-      "quien": "Creencia sin base comprobada que aun así guía costumbres.",
-      "wiki": "Superstición"
-     },
-     {
-      "nombre": "Lenguaje de las flores",
-      "quien": "La tradición de dar significado a cada flor y color.",
-      "wiki": "Lenguaje de las flores"
-     }
-    ],
-    "dato": "En Rusia y en buena parte de Europa del Este, las flores para una persona viva se regalan en número impar. Los ramos pares se llevan a las tumbas.",
-    "epoca": "Hoy",
-    "explicacion": "Una guía del *Moscow Times* lo dice sin rodeos: nunca le des a una persona viva un número par de flores, porque simboliza la muerte y se reserva para funerales. El origen de la costumbre no está claro; se repite como superstición, pero la gente la respeta.\n\nPara alguien que viaja o negocia fuera, el dato es útil por lo que enseña: un regalo bien intencionado puede decir lo contrario de lo que quieres. Antes de regalar en otra cultura, pregunta qué significan el número, el color y la ocasión.",
-    "fecha": "2026-12-04",
-    "fuente": {
-     "nombre": "The Moscow Times: Giving flowers? Beware of some thorny issues",
-     "url": "https://www.themoscowtimes.com/archive/giving-flowers-beware-of-some-thorny-issues"
-    },
-    "materia": "Etiqueta y protocolo",
-    "pilar": "gusto",
-    "repaso": {
-     "pregunta": "En Rusia, ¿cuándo se regala un número par de flores?",
-     "respuesta": "Solo en funerales; a una persona viva se le da un número impar."
-    },
-    "titulo": "En Rusia, un ramo con número par de flores es para un funeral",
-    "wiki": "Cultura de Rusia"
    }
   ],
   "Filosofía para vivir": [
    {
-    "materia": "Filosofía para vivir",
-    "pilar": "mente",
-    "epoca": "1820",
-    "titulo": "Schopenhauer puso su clase a la misma hora que Hegel",
-    "dato": "En 1820, Arthur Schopenhauer pidió dar su curso en Berlín a la misma hora que Hegel, el filósofo más famoso de Alemania. Cientos iban con Hegel; con él se inscribieron cinco.",
-    "explicacion": "Schopenhauer despreciaba a Hegel y quiso competir de frente. Al semestre siguiente no tuvo alumnos y el curso se canceló: fue la primera y única vez que enseñó en una universidad.\n\nLa ironía llegó tarde: décadas después, su pesimismo influyó en Nietzsche, Wagner y Freud. Su obra principal había vendido muy poco. La fama no siempre llega cuando uno la busca, ni contra quien uno elige pelear.",
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Arthur_Schopenhauer_by_J_Sch%C3%A4fer,_1859b.jpg?width=900",
-     "alt": "Retrato fotográfico de Arthur Schopenhauer en 1859",
-     "pie": "Schopenhauer en 1859, cuando por fin empezaba a ser leído.",
-     "credito": "Wikimedia Commons"
-    },
-    "fuente": {
-     "nombre": "IAI: Schopenhauer vs Hegel (Joshua Foa Dienstag, 2023)",
-     "url": "https://iai.tv/articles/schopenhauer-vs-hegel-progress-or-pessimism-joshua-dienstag-auid-2416"
-    },
-    "wiki": "Arthur Schopenhauer",
     "claves": [
      {
       "nombre": "Georg Wilhelm Friedrich Hegel",
@@ -1633,11 +1626,28 @@
       "wiki": "El mundo como voluntad y representación"
      }
     ],
+    "dato": "En 1820, Arthur Schopenhauer pidió dar su curso en Berlín a la misma hora que Hegel, el filósofo más famoso de Alemania. Cientos iban con Hegel; con él se inscribieron cinco.",
+    "epoca": "1820",
+    "explicacion": "Schopenhauer despreciaba a Hegel y quiso competir de frente. Al semestre siguiente no tuvo alumnos y el curso se canceló: fue la primera y única vez que enseñó en una universidad.\n\nLa ironía llegó tarde: décadas después, su pesimismo influyó en Nietzsche, Wagner y Freud. Su obra principal había vendido muy poco. La fama no siempre llega cuando uno la busca, ni contra quien uno elige pelear.",
+    "fecha": "2026-12-15",
+    "fuente": {
+     "nombre": "IAI: Schopenhauer vs Hegel (Joshua Foa Dienstag, 2023)",
+     "url": "https://iai.tv/articles/schopenhauer-vs-hegel-progress-or-pessimism-joshua-dienstag-auid-2416"
+    },
+    "imagen": {
+     "alt": "Retrato fotográfico de Arthur Schopenhauer en 1859",
+     "credito": "Wikimedia Commons",
+     "pie": "Schopenhauer en 1859, cuando por fin empezaba a ser leído.",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Arthur_Schopenhauer_by_J_Sch%C3%A4fer,_1859b.jpg?width=900"
+    },
+    "materia": "Filosofía para vivir",
+    "pilar": "mente",
     "repaso": {
      "pregunta": "¿Cuántos estudiantes se inscribieron al curso de Schopenhauer en 1820?",
      "respuesta": "Cinco, frente a cientos que asistían a Hegel a la misma hora."
     },
-    "fecha": "2026-12-15"
+    "titulo": "Schopenhauer puso su clase a la misma hora que Hegel",
+    "wiki": "Arthur Schopenhauer"
    },
    {
     "claves": [
@@ -1900,23 +1910,6 @@
   ],
   "Historia y geopolítica": [
    {
-    "materia": "Historia y geopolítica",
-    "pilar": "mundo",
-    "epoca": "1931",
-    "titulo": "México perdió una isla por el fallo de un rey italiano",
-    "dato": "El 28 de enero de 1931, el rey Víctor Manuel III de Italia, como árbitro, decidió que la isla Clipperton era de Francia y no de México.",
-    "explicacion": "Francia la había reclamado en 1858 como tierra sin dueño. México alegaba el descubrimiento español y su cercanía, y desde 1905 tuvo ahí una guarnición. Con la Revolución dejaron de llegar barcos de abasto, y para 1917 muchos habían muerto de escorbuto.\n\nEl árbitro concluyó que no había razón para pensar que Francia hubiera perdido su derecho. Es una lección de derecho internacional: no basta estar cerca; importa quién reclamó primero y cómo lo hizo.",
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Clippertonisland.jpg?width=900",
-     "alt": "Vista de la isla Clipperton",
-     "pie": "La isla Clipperton, un atolón del Pacífico a más de 1,000 km de la costa de México.",
-     "credito": "Wikimedia Commons"
-    },
-    "fuente": {
-     "nombre": "UnoTV: Clipperton, la isla que México perdió con Francia",
-     "url": "https://www.unotv.com/turismo/clipperton-donde-esta-la-isla-que-mexico-perdio-con-francia/"
-    },
-    "wiki": "Isla de Clipperton",
     "claves": [
      {
       "nombre": "Víctor Manuel III de Italia",
@@ -1929,11 +1922,28 @@
       "wiki": "Porfirio Díaz"
      }
     ],
+    "dato": "El 28 de enero de 1931, el rey Víctor Manuel III de Italia, como árbitro, decidió que la isla Clipperton era de Francia y no de México.",
+    "epoca": "1931",
+    "explicacion": "Francia la había reclamado en 1858 como tierra sin dueño. México alegaba el descubrimiento español y su cercanía, y desde 1905 tuvo ahí una guarnición. Con la Revolución dejaron de llegar barcos de abasto, y para 1917 muchos habían muerto de escorbuto.\n\nEl árbitro concluyó que no había razón para pensar que Francia hubiera perdido su derecho. Es una lección de derecho internacional: no basta estar cerca; importa quién reclamó primero y cómo lo hizo.",
+    "fecha": "2026-12-15",
+    "fuente": {
+     "nombre": "UnoTV: Clipperton, la isla que México perdió con Francia",
+     "url": "https://www.unotv.com/turismo/clipperton-donde-esta-la-isla-que-mexico-perdio-con-francia/"
+    },
+    "imagen": {
+     "alt": "Vista de la isla Clipperton",
+     "credito": "Wikimedia Commons",
+     "pie": "La isla Clipperton, un atolón del Pacífico a más de 1,000 km de la costa de México.",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Clippertonisland.jpg?width=900"
+    },
+    "materia": "Historia y geopolítica",
+    "pilar": "mundo",
     "repaso": {
      "pregunta": "¿Quién decidió en 1931 que Clipperton era de Francia?",
      "respuesta": "El rey Víctor Manuel III de Italia, como árbitro aceptado por México y Francia."
     },
-    "fecha": "2026-12-15"
+    "titulo": "México perdió una isla por el fallo de un rey italiano",
+    "wiki": "Isla de Clipperton"
    },
    {
     "claves": [
@@ -2053,23 +2063,6 @@
   ],
   "IA y el futuro": [
    {
-    "materia": "IA y el futuro",
-    "pilar": "futuro",
-    "epoca": "2026",
-    "titulo": "Los taxis sin conductor ya hacen medio millón de viajes por semana",
-    "dato": "En marzo de 2026, Waymo anunció 500,000 viajes pagados por semana en 10 ciudades de Estados Unidos. Un año antes eran 250,000.",
-    "explicacion": "En dos años pasó de 50,000 a 500,000 viajes semanales, diez veces más (TechCrunch). Su codirectora, Tekedra Mawakana, se puso como meta superar el millón por semana a finales de 2026.\n\nEs la paradoja de Moravec en la vida real: manejar en una ciudad, algo que hace cualquier adulto, tardó más de 15 años de desarrollo. Ahora la pregunta ya no es si funciona, sino cuánto cuesta cada viaje y en qué ciudades lo permiten las leyes.",
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Waymo_Jaguar_I-Pace_in_San_Francisco.jpg?width=900",
-     "alt": "Auto autónomo de Waymo en San Francisco",
-     "pie": "Un Jaguar I-Pace de Waymo en San Francisco, con sus sensores en el techo.",
-     "credito": "Wikimedia Commons"
-    },
-    "fuente": {
-     "nombre": "TechCrunch: el crecimiento de Waymo en una gráfica (27 mar 2026)",
-     "url": "https://techcrunch.com/2026/03/27/waymo-skyrocketing-ridership-in-one-chart/"
-    },
-    "wiki": "Waymo",
     "claves": [
      {
       "nombre": "Vehículo autónomo",
@@ -2082,11 +2075,28 @@
       "wiki": "Movilidad como un servicio"
      }
     ],
+    "dato": "En marzo de 2026, Waymo anunció 500,000 viajes pagados por semana en 10 ciudades de Estados Unidos. Un año antes eran 250,000.",
+    "epoca": "2026",
+    "explicacion": "En dos años pasó de 50,000 a 500,000 viajes semanales, diez veces más (TechCrunch). Su codirectora, Tekedra Mawakana, se puso como meta superar el millón por semana a finales de 2026.\n\nEs la paradoja de Moravec en la vida real: manejar en una ciudad, algo que hace cualquier adulto, tardó más de 15 años de desarrollo. Ahora la pregunta ya no es si funciona, sino cuánto cuesta cada viaje y en qué ciudades lo permiten las leyes.",
+    "fecha": "2026-12-15",
+    "fuente": {
+     "nombre": "TechCrunch: el crecimiento de Waymo en una gráfica (27 mar 2026)",
+     "url": "https://techcrunch.com/2026/03/27/waymo-skyrocketing-ridership-in-one-chart/"
+    },
+    "imagen": {
+     "alt": "Auto autónomo de Waymo en San Francisco",
+     "credito": "Wikimedia Commons",
+     "pie": "Un Jaguar I-Pace de Waymo en San Francisco, con sus sensores en el techo.",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Waymo_Jaguar_I-Pace_in_San_Francisco.jpg?width=900"
+    },
+    "materia": "IA y el futuro",
+    "pilar": "futuro",
     "repaso": {
      "pregunta": "¿Cuántos viajes pagados por semana anunció Waymo en marzo de 2026?",
      "respuesta": "500,000 en 10 ciudades de Estados Unidos, el doble que un año antes."
     },
-    "fecha": "2026-12-15"
+    "titulo": "Los taxis sin conductor ya hacen medio millón de viajes por semana",
+    "wiki": "Waymo"
    },
    {
     "claves": [
@@ -2315,6 +2325,36 @@
   ],
   "Liderazgo e influencia": [
    {
+    "materia": "Liderazgo e influencia",
+    "pilar": "caracter",
+    "epoca": "1980",
+    "titulo": "El jefe de 21 años que dejó a sus empleados fijar su sueldo",
+    "dato": "En 1980, Ricardo Semler tomó el control de Semco, la empresa de su padre en Brasil, con 21 años. Con el tiempo dejó que los empleados fijaran sus horarios y su nivel de pago, y que evaluaran a sus jefes.",
+    "explicacion": "Parecía una receta para el caos. Según Semler, la empresa creció 27.5% al año durante 14 años; Wikipedia registra ingresos de 4 millones de dólares en 1982 a 212 millones en 2003. Su libro *Maverick* (1993) vendió más de un millón de copias.\n\nLa clave no era regalar control, sino hacer públicos los números: si todos ven las cuentas, cada quien entiende cuánto puede pedir. Es un caso extremo y difícil de copiar, pero muestra que la confianza también es un sistema.",
+    "fuente": {
+     "nombre": "strategy+business: Ricardo Semler, Set Them Free (2005)",
+     "url": "https://www.strategy-business.com/article/05408?pg=all"
+    },
+    "wiki": "Ricardo Semler",
+    "claves": [
+     {
+      "nombre": "Autogestión",
+      "quien": "Modelo en que los trabajadores deciden sobre su propio trabajo y organización.",
+      "wiki": "Autogestión"
+     },
+     {
+      "nombre": "Brasil",
+      "quien": "Sede de Semco, en São Paulo.",
+      "wiki": "Brasil"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Qué medida hizo famoso a Ricardo Semler en Semco?",
+     "respuesta": "Dejar que los empleados fijaran sus horarios y su sueldo y evaluaran a sus jefes."
+    },
+    "fecha": "2026-12-16"
+   },
+   {
     "claves": [
      {
       "nombre": "Compromiso organizacional",
@@ -2419,57 +2459,10 @@
     },
     "titulo": "En Amazon, las juntas empiezan en silencio",
     "wiki": "Amazon"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Google",
-      "quien": "La empresa que estudió a sus propios equipos.",
-      "wiki": "Google"
-     },
-     {
-      "nombre": "Dinámica de grupo",
-      "quien": "El estudio de cómo se comportan las personas dentro de un grupo.",
-      "wiki": "Dinámica de grupo"
-     }
-    ],
-    "dato": "Google estudió más de 180 equipos durante dos años. Lo que más pesaba no era juntar a los más brillantes, sino la seguridad psicológica: poder arriesgarse sin miedo a ser juzgado.",
-    "epoca": "2015",
-    "explicacion": "El proyecto, llamado Aristóteles, arrancó en 2013. Esperaban encontrar la mezcla ideal de perfiles. No la hubo. Su conclusión: quién está en el equipo importa menos que cómo interactúan, cómo organizan el trabajo y cómo ven sus aportes.\n\nLa [[seguridad psicológica|Creencia compartida de que en un grupo se puede preguntar, admitir errores o proponer sin castigo social.]] resultó, por mucho, la dinámica más importante. Para un líder, el dato es práctico: cómo reacciona la primera vez que alguien trae una mala noticia define si volverá a traerla.",
-    "fecha": "2026-12-04",
-    "fuente": {
-     "nombre": "Foro Económico Mundial: Google's surprising discovery about effective teams (2015)",
-     "url": "https://www.weforum.org/stories/2015/12/googles-surprising-discovery-about-effective-teams"
-    },
-    "materia": "Liderazgo e influencia",
-    "pilar": "caracter",
-    "repaso": {
-     "pregunta": "¿Qué dinámica encontró Google como la más importante en sus equipos?",
-     "respuesta": "La seguridad psicológica: poder arriesgarse sin miedo a ser juzgado."
-    },
-    "titulo": "Google buscó al equipo perfecto y encontró que importa más el cómo que el quién",
-    "wiki": "Trabajo en equipo"
    }
   ],
   "Literatura y mitología": [
    {
-    "materia": "Literatura y mitología",
-    "pilar": "cultura",
-    "epoca": "1908",
-    "titulo": "Sherlock Holmes nunca dijo «Elemental, querido Watson»",
-    "dato": "La frase no aparece en ninguno de los 56 cuentos ni las cuatro novelas de Conan Doyle. La coincidencia exacta más antigua conocida es de un periódico londinense de 1908.",
-    "explicacion": "Holmes sí dice «Elemental» en *El jorobado* (1893), pero nunca junto a «querido Watson». La frase completa la popularizaron imitadores: P. G. Wodehouse la usó en 1915 y la película *The Return of Sherlock Holmes* (1929) la puso al final.\n\nPasa con muchas citas célebres: la versión más memorable no es la original, sino la que pulieron los demás. Antes de citar, conviene buscar la fuente.",
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paget_holmes.png?width=900",
-     "alt": "Sherlock Holmes dibujado por Sidney Paget",
-     "pie": "Sherlock Holmes según Sidney Paget, el ilustrador que fijó su imagen en *The Strand Magazine*.",
-     "credito": "Wikimedia Commons"
-    },
-    "fuente": {
-     "nombre": "Quote Investigator: Elementary, My Dear Watson (2016)",
-     "url": "https://quoteinvestigator.com/2016/07/14/watson/"
-    },
-    "wiki": "Sherlock Holmes",
     "claves": [
      {
       "nombre": "Arthur Conan Doyle",
@@ -2482,11 +2475,28 @@
       "wiki": "P. G. Wodehouse"
      }
     ],
+    "dato": "La frase no aparece en ninguno de los 56 cuentos ni las cuatro novelas de Conan Doyle. La coincidencia exacta más antigua conocida es de un periódico londinense de 1908.",
+    "epoca": "1908",
+    "explicacion": "Holmes sí dice «Elemental» en *El jorobado* (1893), pero nunca junto a «querido Watson». La frase completa la popularizaron imitadores: P. G. Wodehouse la usó en 1915 y la película *The Return of Sherlock Holmes* (1929) la puso al final.\n\nPasa con muchas citas célebres: la versión más memorable no es la original, sino la que pulieron los demás. Antes de citar, conviene buscar la fuente.",
+    "fecha": "2026-12-15",
+    "fuente": {
+     "nombre": "Quote Investigator: Elementary, My Dear Watson (2016)",
+     "url": "https://quoteinvestigator.com/2016/07/14/watson/"
+    },
+    "imagen": {
+     "alt": "Sherlock Holmes dibujado por Sidney Paget",
+     "credito": "Wikimedia Commons",
+     "pie": "Sherlock Holmes según Sidney Paget, el ilustrador que fijó su imagen en *The Strand Magazine*.",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paget_holmes.png?width=900"
+    },
+    "materia": "Literatura y mitología",
+    "pilar": "cultura",
     "repaso": {
      "pregunta": "¿Dónde aparece la frase «Elemental, querido Watson» en las obras de Conan Doyle?",
      "respuesta": "En ninguna. Holmes dice «Elemental», pero la frase completa vino de imitadores y del cine."
     },
-    "fecha": "2026-12-15"
+    "titulo": "Sherlock Holmes nunca dijo «Elemental, querido Watson»",
+    "wiki": "Sherlock Holmes"
    },
    {
     "claves": [
@@ -2871,6 +2881,41 @@
   ],
   "Negocios y estrategia": [
    {
+    "materia": "Negocios y estrategia",
+    "pilar": "patrimonio",
+    "epoca": "1938",
+    "titulo": "Samsung empezó vendiendo pescado seco y fideos",
+    "dato": "Samsung nació el 1 de marzo de 1938 en Daegu, Corea, como un pequeño comercio de Lee Byung-chul con unos 40 empleados. Vendía pescado seco, abarrotes locales y fideos.",
+    "explicacion": "El nombre significa «tres estrellas»: «tres» por grande y poderoso; «estrellas» por eterno. Durante tres décadas creció en azúcar, textiles, seguros y comercio. Entró a la electrónica hasta 1969, con una empresa conjunta con la japonesa Sanyo.\n\nLa lección no es «cualquiera puede llegar lejos». Es que Samsung entró a cada industria cuando tenía capital, distribución y aprendizaje de la anterior. La electrónica llegó después de 30 años de construir esas bases.",
+    "fuente": {
+     "nombre": "Wikipedia (inglés): Samsung",
+     "url": "https://en.wikipedia.org/wiki/Samsung"
+    },
+    "wiki": "Samsung",
+    "claves": [
+     {
+      "nombre": "Lee Byung-chul",
+      "quien": "Fundador de Samsung en 1938.",
+      "wiki": "Lee Byung-chul"
+     },
+     {
+      "nombre": "Daegu",
+      "quien": "Ciudad del sureste de Corea donde nació la empresa.",
+      "wiki": "Daegu"
+     },
+     {
+      "nombre": "Chaebol",
+      "quien": "Los grandes conglomerados familiares de Corea del Sur.",
+      "wiki": "Chaebol"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Qué vendía Samsung cuando nació en 1938?",
+     "respuesta": "Pescado seco, abarrotes locales y fideos."
+    },
+    "fecha": "2026-12-16"
+   },
+   {
     "claves": [
      {
       "nombre": "Shitennō-ji",
@@ -2969,55 +3014,10 @@
     },
     "titulo": "Un reloj de plástico de 51 piezas rescató a la relojería suiza",
     "wiki": "Swatch"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Ingvar Kamprad",
-      "quien": "Fundador de IKEA; las letras I y K del nombre son sus iniciales.",
-      "wiki": "Ingvar Kamprad"
-     },
-     {
-      "nombre": "Logística",
-      "quien": "La gestión de cómo se mueven y almacenan los productos: el terreno donde IKEA ganó su ventaja.",
-      "wiki": "Logística"
-     }
-    ],
-    "dato": "En 1956, el dibujante Gillis Lundgren no lograba meter una mesa en su auto. Le quitó las patas. Esa mesa, la Lövet, fue el primer producto que IKEA vendió desmontado en una caja plana.",
-    "epoca": "1956",
-    "explicacion": "Lundgren llevó la idea a Ingvar Kamprad, el fundador. Según Guinness World Records, el invento ocurrió en Älmhult, al sur de Suecia. El mueble plano cambió la economía del negocio: ocupa menos espacio en bodegas y camiones, se daña menos y el cliente se lo lleva a casa el mismo día. El montaje, que antes pagaba la fábrica, lo hace el comprador.\n\nLa lección estratégica: a veces la ventaja no está en el producto, sino en cómo viaja. IKEA convirtió un problema de logística en un modelo de precios bajos. En 2013 relanzó la mesa con el nombre de Lövbacken.",
-    "fecha": "2026-11-29",
-    "fuente": {
-     "nombre": "Guinness World Records: First flatpack furniture",
-     "url": "https://www.guinnessworldrecords.com/world-records/107974-first-flatpack-furniture"
-    },
-    "materia": "Negocios y estrategia",
-    "pilar": "patrimonio",
-    "profundizar": {
-     "titulo": "Dezeen: IKEA relanza la mesa que inició el mueble en caja (2013, en inglés)",
-     "url": "https://www.dezeen.com/2013/07/22/ikea-revives-three-legged-diy-side-table/"
-    },
-    "repaso": {
-     "pregunta": "¿Cómo nació el mueble en caja plana de IKEA?",
-     "respuesta": "En 1956, Gillis Lundgren le quitó las patas a la mesa Lövet para meterla en su auto; fue el primer producto vendido desmontado."
-    },
-    "titulo": "El mueble en caja de IKEA nació de una mesa que no cabía en un coche",
-    "wiki": "IKEA"
    }
   ],
   "Oficios del lujo y estilo": [
    {
-    "materia": "Oficios del lujo y estilo",
-    "pilar": "gusto",
-    "epoca": "1933",
-    "titulo": "Un reloj de bolsillo de 1933 se vendió en 24 millones de dólares",
-    "dato": "El Patek Philippe hecho para el banquero Henry Graves tiene 24 complicaciones. En 2014 se subastó en Ginebra por 23.2 millones de francos suizos, unos 24 millones de dólares.",
-    "explicacion": "Se diseñó durante tres años y se armó en otros cinco; se entregó en enero de 1933. Tiene unas 900 piezas. Graves competía con el empresario James Ward Packard por tener el reloj más complicado del mundo.\n\nUna [[complicación|cualquier función de un reloj además de dar horas, minutos y segundos: calendario, cronógrafo, mapa de estrellas]] demuestra maestría a mano. Fue el reloj más caro vendido en subasta hasta 2019; sigue siendo el reloj de bolsillo más caro, según Guinness.",
-    "fuente": {
-     "nombre": "Guinness World Records: el reloj de bolsillo más caro vendido en subasta",
-     "url": "https://guinnessworldrecords.com/world-records/752617-most-expensive-pocket-watch-sold-at-auction"
-    },
-    "wiki": "Patek Philippe",
     "claves": [
      {
       "nombre": "Sotheby's",
@@ -3030,11 +3030,22 @@
       "wiki": "Reloj de bolsillo"
      }
     ],
+    "dato": "El Patek Philippe hecho para el banquero Henry Graves tiene 24 complicaciones. En 2014 se subastó en Ginebra por 23.2 millones de francos suizos, unos 24 millones de dólares.",
+    "epoca": "1933",
+    "explicacion": "Se diseñó durante tres años y se armó en otros cinco; se entregó en enero de 1933. Tiene unas 900 piezas. Graves competía con el empresario James Ward Packard por tener el reloj más complicado del mundo.\n\nUna [[complicación|cualquier función de un reloj además de dar horas, minutos y segundos: calendario, cronógrafo, mapa de estrellas]] demuestra maestría a mano. Fue el reloj más caro vendido en subasta hasta 2019; sigue siendo el reloj de bolsillo más caro, según Guinness.",
+    "fecha": "2026-12-15",
+    "fuente": {
+     "nombre": "Guinness World Records: el reloj de bolsillo más caro vendido en subasta",
+     "url": "https://guinnessworldrecords.com/world-records/752617-most-expensive-pocket-watch-sold-at-auction"
+    },
+    "materia": "Oficios del lujo y estilo",
+    "pilar": "gusto",
     "repaso": {
      "pregunta": "¿Cuántas complicaciones tiene la Supercomplicación Henry Graves de Patek Philippe?",
      "respuesta": "24. Se vendió en 2014 por unos 24 millones de dólares."
     },
-    "fecha": "2026-12-15"
+    "titulo": "Un reloj de bolsillo de 1933 se vendió en 24 millones de dólares",
+    "wiki": "Patek Philippe"
    },
    {
     "claves": [
@@ -3275,17 +3286,6 @@
   ],
   "Relaciones y vida social": [
    {
-    "materia": "Relaciones y vida social",
-    "pilar": "caracter",
-    "epoca": "2021",
-    "titulo": "Solo 2% de las conversaciones terminan cuando ambos quieren",
-    "dato": "Un estudio de Harvard con 932 conversaciones encontró que solo cerca de 2% terminó cuando las dos personas querían. La diferencia promedio con lo deseado fue de la mitad de lo que duró la charla.",
-    "explicacion": "Adam Mastroianni y Daniel Gilbert preguntaron a cada persona cuándo habría querido terminar. Algunos querían más, otros menos, y casi nadie lo dijo. Solo 30% terminó cuando al menos uno quería.\n\nLa causa es la cortesía: nadie da señales claras para no ofender, y tampoco sabemos leer las del otro. La lección práctica: decir con amabilidad «me tengo que ir» o «cuéntame más» le hace un favor a los dos.",
-    "fuente": {
-     "nombre": "Harvard Gazette: las conversaciones no terminan cuando la gente quiere (2021)",
-     "url": "https://news.harvard.edu/gazette/story/2021/03/researchers-find-conversations-dont-end-when-people-want-them-to/"
-    },
-    "wiki": "Conversación",
     "claves": [
      {
       "nombre": "Universidad de Harvard",
@@ -3298,11 +3298,22 @@
       "wiki": "Psicología social"
      }
     ],
+    "dato": "Un estudio de Harvard con 932 conversaciones encontró que solo cerca de 2% terminó cuando las dos personas querían. La diferencia promedio con lo deseado fue de la mitad de lo que duró la charla.",
+    "epoca": "2021",
+    "explicacion": "Adam Mastroianni y Daniel Gilbert preguntaron a cada persona cuándo habría querido terminar. Algunos querían más, otros menos, y casi nadie lo dijo. Solo 30% terminó cuando al menos uno quería.\n\nLa causa es la cortesía: nadie da señales claras para no ofender, y tampoco sabemos leer las del otro. La lección práctica: decir con amabilidad «me tengo que ir» o «cuéntame más» le hace un favor a los dos.",
+    "fecha": "2026-12-15",
+    "fuente": {
+     "nombre": "Harvard Gazette: las conversaciones no terminan cuando la gente quiere (2021)",
+     "url": "https://news.harvard.edu/gazette/story/2021/03/researchers-find-conversations-dont-end-when-people-want-them-to/"
+    },
+    "materia": "Relaciones y vida social",
+    "pilar": "caracter",
     "repaso": {
      "pregunta": "¿Qué porcentaje de conversaciones terminó cuando ambas personas querían, según Mastroianni (2021)?",
      "respuesta": "Cerca de 2%. Solo 30% terminó cuando al menos una quería."
     },
-    "fecha": "2026-12-15"
+    "titulo": "Solo 2% de las conversaciones terminan cuando ambos quieren",
+    "wiki": "Conversación"
    },
    {
     "claves": [
@@ -3533,6 +3544,36 @@
   ],
   "Retórica y oratoria": [
    {
+    "materia": "Retórica y oratoria",
+    "pilar": "mente",
+    "epoca": "1952",
+    "titulo": "Un perro salvó la carrera de Nixon en televisión",
+    "dato": "En 1952, acusado de usar un fondo de 18,000 dólares, Richard Nixon habló 30 minutos por televisión. Unos 60 millones de estadounidenses lo vieron o escucharon, y el momento que todos recordaron fue el de un perrito.",
+    "explicacion": "Nixon dijo que un simpatizante le regaló a su familia «un pequeño cocker spaniel», que su hija Tricia llamó Checkers, y que se lo iban a quedar. Era un golpe emocional: nadie quiere quitarle el perro a una niña. El partido recibió millones de llamadas y telegramas a su favor.\n\nEl discurso enseñó a los políticos que la televisión premia la historia personal más que la cuenta detallada. Nixon siguió en la fórmula de Eisenhower, que ganó con facilidad.",
+    "fuente": {
+     "nombre": "WSLS: Checkers Speech 70 years later (2022)",
+     "url": "https://www.wsls.com/news/politics/2022/09/23/checkers-speech-70-years-later-looking-back-how-richard-nixon-changed-politics-arguably-saved-career/"
+    },
+    "wiki": "Richard Nixon",
+    "claves": [
+     {
+      "nombre": "Dwight D. Eisenhower",
+      "quien": "Candidato republicano en 1952; decidía si Nixon seguía como su compañero de fórmula.",
+      "wiki": "Dwight D. Eisenhower"
+     },
+     {
+      "nombre": "Elecciones de 1952",
+      "quien": "Las primeras en que la televisión pesó de verdad en EE. UU.",
+      "wiki": "Elecciones presidenciales de Estados Unidos de 1952"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Qué recordó el público del discurso «Checkers» de Nixon en 1952?",
+     "respuesta": "Que se quedaría con Checkers, el cocker spaniel regalado a su familia."
+    },
+    "fecha": "2026-12-16"
+   },
+   {
     "claves": [
      {
       "nombre": "John Schrank",
@@ -3647,39 +3688,44 @@
     },
     "titulo": "En Atenas, los discursos se medían con agua",
     "wiki": "Reloj de agua"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Albert Mehrabian",
-      "quien": "Psicólogo de UCLA, autor de los estudios de 1967.",
-      "wiki": "Albert Mehrabian"
-     },
-     {
-      "nombre": "Paralenguaje",
-      "quien": "Lo que comunica la voz más allá de las palabras: tono, ritmo, volumen.",
-      "wiki": "Paralenguaje"
-     }
-    ],
-    "dato": "La famosa regla 7-38-55 (7% palabras, 38% tono, 55% cara) viene de dos estudios de 1967. Su autor, Albert Mehrabian, advierte que no aplica a la comunicación en general.",
-    "epoca": "1967",
-    "explicacion": "Mehrabian estudió algo muy concreto: cómo juzgamos si alguien nos tiene simpatía cuando escuchamos palabras sueltas, como «querido» o «terrible», dichas con un tono que las contradice. En ese caso, el tono y la cara pesaron más que la palabra.\n\nÉl mismo aclara que, a menos que alguien hable de sus sentimientos o actitudes, esas ecuaciones no sirven. En un discurso, una junta o una negociación, el contenido sí importa, y mucho. Lo que sí deja el estudio: si tu tono contradice tus palabras, la gente le cree al tono.",
-    "fecha": "2026-12-04",
-    "fuente": {
-     "nombre": "ChangingMinds: Mehrabian's communication research",
-     "url": "https://www.changingminds.org/explanations/behaviors/body_language/mehrabian.htm"
-    },
-    "materia": "Retórica y oratoria",
-    "pilar": "mente",
-    "repaso": {
-     "pregunta": "¿Cuándo aplica, según Mehrabian, su regla 7-38-55?",
-     "respuesta": "Solo cuando alguien habla de sentimientos o actitudes y su tono contradice sus palabras."
-    },
-    "titulo": "«El 93% de la comunicación no son palabras» es un mal uso de un estudio",
-    "wiki": "Comunicación no verbal"
    }
   ],
   "Salud y longevidad": [
+   {
+    "materia": "Salud y longevidad",
+    "pilar": "cuerpo",
+    "epoca": "2026",
+    "titulo": "Un alga que busca la luz dio un interruptor para las neuronas",
+    "dato": "El Nobel de Medicina 2026 premió a Peter Hegemann, Georg Nagel y Karl Deisseroth. Todo empezó con una pregunta rara: ¿cómo sabe un alga diminuta hacia dónde está la luz?",
+    "explicacion": "El alga *Chlamydomonas* tiene una proteína, la canalrodopsina, que abre un canal cuando le llega luz azul. Hegemann y Nagel la descubrieron a inicios de los años 2000. En 2005, Deisseroth la metió en neuronas de rata y logró disparar una señal nerviosa con luz; en 2007 lo hizo en ratones vivos.\n\nAsí nació la [[optogenética|técnica que usa genes y luz para encender o apagar neuronas específicas]]. Permite ver qué circuitos gobiernan recuerdos, emociones y conductas, y ya se ensaya para devolver algo de vista a personas con ceguera.",
+    "fuente": {
+     "nombre": "Nobel Prize: comunicado de prensa, Medicina 2026 (PDF)",
+     "url": "https://www.nobelprize.org/uploads/2026/10/press-medicineprize2026.pdf"
+    },
+    "wiki": "Optogenética",
+    "claves": [
+     {
+      "nombre": "Karl Deisseroth",
+      "quien": "Psiquiatra de Stanford que llevó la canalrodopsina a las neuronas.",
+      "wiki": "Karl Deisseroth"
+     },
+     {
+      "nombre": "Chlamydomonas",
+      "quien": "Alga unicelular que nada hacia la luz; ahí estaba la proteína clave.",
+      "wiki": "Chlamydomonas"
+     },
+     {
+      "nombre": "Canalrodopsina",
+      "quien": "Proteína que se abre con luz azul y deja pasar iones.",
+      "wiki": "Canalrodopsina"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿De qué organismo salió la proteína que hizo posible la optogenética?",
+     "respuesta": "Del alga unicelular Chlamydomonas, que usa la canalrodopsina para orientarse hacia la luz."
+    },
+    "fecha": "2026-12-16"
+   },
    {
     "claves": [
      {
@@ -3784,36 +3830,6 @@
     },
     "titulo": "«Factor de riesgo» empezó en las aseguradoras, no en el consultorio",
     "wiki": "Estudio de Framingham"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Agonistas del GLP-1",
-      "quien": "La familia de fármacos que imita una hormona de la saciedad.",
-      "wiki": "Agonista del receptor del péptido 1 similar al glucagón"
-     },
-     {
-      "nombre": "Obesidad",
-      "quien": "La enfermedad para la que se aprobó la pastilla.",
-      "wiki": "Obesidad"
-     }
-    ],
-    "dato": "El 22 de diciembre de 2025, la FDA aprobó Wegovy oral, una pastilla diaria de semaglutida de 25 mg. Es el primer GLP-1 en pastilla aprobado para la obesidad.",
-    "epoca": "2025",
-    "explicacion": "Hasta entonces, estos fármacos eran inyecciones semanales. En el ensayo OASIS 4, la pastilla logró una pérdida de peso promedio de 13.6% en 64 semanas, contra 2.2% con placebo. Salió a la venta en EE. UU. el 5 de enero de 2026.\n\nEl reto técnico era que el estómago destruye los péptidos. La pastilla incluye un compuesto que ayuda a absorberlo, por eso se toma en ayunas y con poca agua. No es un consejo médico: es un ejemplo de cómo un cambio de formato puede abrir un mercado entero.",
-    "fecha": "2026-12-08",
-    "fuente": {
-     "nombre": "AJMC: la FDA aprueba la semaglutida oral para bajar de peso",
-     "url": "https://www.ajmc.com/view/fda-approves-oral-semaglutide-as-first-glp-1-pill-for-weight-loss"
-    },
-    "materia": "Salud y longevidad",
-    "pilar": "cuerpo",
-    "repaso": {
-     "pregunta": "¿Qué aprobó la FDA el 22 de diciembre de 2025?",
-     "respuesta": "Wegovy oral: la primera pastilla GLP-1 (semaglutida 25 mg) para la obesidad."
-    },
-    "titulo": "El fármaco para bajar de peso ya viene en pastilla",
-    "wiki": "Semaglutida"
    }
   ]
  }

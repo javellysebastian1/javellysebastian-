@@ -1,0 +1,903 @@
+{
+ "schemaVersion": 6,
+ "id": "auxo-2026-12-16",
+ "numero": 55,
+ "fecha": "2026-12-16",
+ "disponibleDesde": "2026-12-16T08:00:00-06:00",
+ "titulo": "1925: Scopes, el «juicio del mono» que se perdió para ganar",
+ "temporada": {
+  "id": "t10",
+  "numero": 10,
+  "titulo": "Juicios que cambiaron el mundo",
+  "episodio": 2,
+  "totalEpisodios": 6
+ },
+ "portada": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tennessee_v._John_T._Scopes_Trial-_Outdoor_proceedings_on_July_20,_1925,_showing_William_Jennings_Bryan_and_Clarence_Darrow._(2_of_4_photos)_(2898243103)_crop.jpg?width=900",
+  "alt": "Clarence Darrow y William Jennings Bryan en la sesión al aire libre del juicio de Scopes",
+  "pie": "Dayton, Tennessee, 20 de julio de 1925: por el calor, el juez sacó la audiencia al jardín del juzgado. Ahí Darrow interrogó a Bryan.",
+  "credito": "Wikimedia Commons"
+ },
+ "calentamiento": [
+  {
+   "origen": "Edición #54",
+   "pregunta": "¿Qué era la «evidencia espectral» que aceptó el tribunal de Salem en 1692?",
+   "respuesta": "El testimonio de que el «espectro» del acusado se le apareció al testigo en un sueño o visión y le hizo daño. Nadie podía refutarlo."
+  },
+  {
+   "origen": "Edición #54",
+   "pregunta": "¿Cuántos alumnos se inscribieron al curso de Schopenhauer cuando lo puso a la misma hora que el de Hegel?",
+   "respuesta": "Cinco. Al semestre siguiente no tuvo ninguno y nunca volvió a enseñar en una universidad."
+  },
+  {
+   "origen": "Edición #54",
+   "pregunta": "¿Por qué el auto del archiduque se detuvo frente a Gavrilo Princip en Sarajevo?",
+   "respuesta": "Los choferes no sabían del cambio de ruta, dieron vuelta en la calle equivocada y frenaron para corregir."
+  }
+ ],
+ "noticias": [
+  {
+   "id": "n1",
+   "ambito": "jalisco",
+   "ambitoTexto": "Guadalajara",
+   "fecha": "2026-12-15",
+   "historiaEnCurso": {
+    "id": "agua-gdl",
+    "titulo": "Crisis del agua en Guadalajara",
+    "capitulo": 31,
+    "dondeIbamos": "Ayer el calendario todavía cortaba el agua en tres zonas, y el gobernador había prometido que el 15 de diciembre empezaría la reducción de tandeos."
+   },
+   "titular": "Empieza la reducción de tandeos: máximo dos días de corte por zona, pero aún sin fecha para el final",
+   "quePaso": "El gobernador Pablo Lemus anunció el martes: «hemos iniciado la reducción progresiva de los tandeos hasta su total eliminación» (UnoTV, 15 de diciembre). Según el SIAPA, la reducción empezó el 14 de diciembre.\n\nEl nuevo calendario limita los cortes a un máximo de dos días por zona, contra dos a cuatro días antes. La zona 7 ya no tiene suspensiones. El SIAPA dice que las afectaciones bajaron 90% en promedio y que ya no cierra por completo los acueductos: solo reduce volumen y presión (Siker, 15 de diciembre).",
+   "aMiQue": "Hecho: los cortes bajan, pero siguen. Según la nota de Siker, los días de corte quedan así: zona 1, domingo; zona 2, jueves; zona 3, miércoles; zona 4, sábado y domingo; zona 5, lunes y martes; zona 6, viernes y sábado.\n\nInterpretación: si tienes una oficina, bodega o punto de venta en esas zonas, ya puedes planear la semana sabiendo qué días llenar cisterna o tinacos. Diciembre es temporada alta para el consumo: un día sin agua en un restaurante o una tienda cuesta ventas.",
+   "contexto": "El esquema de rotación se aplicó en 627 colonias abastecidas por la potabilizadora de Miravalle, tras el cierre del bombeo de Las Pintas. Las obras siguen: la estación de bombeo La Calera va al 36% y se prevé terminarla en marzo de 2027; la ampliación de Miravalle, en abril de 2027, con 7,500 millones de pesos (UnoTV).",
+   "queVigilar": "Que el SIAPA dé una fecha para eliminar los cortes en las seis zonas que aún los tienen. Y qué pasa con la condonación y los descuentos ahora que terminó el plazo del 15 de diciembre.",
+   "fuentes": [
+    {
+     "nombre": "Siker: Siapa reduce tandeos de agua en la ZMG; así queda el nuevo calendario (15 dic 2026)",
+     "url": "https://siker.com.mx/jalisco/siapa-reduce-tandeos-de-agua-en-la-zmg-asi-queda-el-nuevo-calendario/"
+    },
+    {
+     "nombre": "UnoTV: Pablo Lemus anuncia reducción progresiva del tandeo (15 dic 2026)",
+     "url": "https://www.unotv.com/estados/jalisco/adios-al-tandeo-de-agua-en-guadalajara-pablo-lemus-anuncia-reduccion-progresiva/"
+    }
+   ]
+  },
+  {
+   "id": "n2",
+   "ambito": "mexico",
+   "ambitoTexto": "México",
+   "fecha": "2026-12-15",
+   "historiaEnCurso": {
+    "id": "aranceles-mx-eeuu",
+    "titulo": "Acuerdo arancelario México–EE. UU.",
+    "capitulo": 6,
+    "dondeIbamos": "En el G20 de Miami, Sheinbaum y Trump solo intercambiaron unas palabras. El acuerdo que se iba a firmar ahí se pospuso."
+   },
+   "titular": "Sin acuerdo en Miami: Sheinbaum dice «esperemos que sea pronto» y rechaza la acusación de «sobrecapacidad»",
+   "quePaso": "El G20 terminó sin reunión bilateral. Sheinbaum dijo que con Trump «quedamos en seguir trabajando» y que «es difícil que vaya a haber una reunión». Aclaró: «No es una ruptura» (La Jornada, 15 de diciembre).\n\nAl preguntarle por posibles nuevos aranceles, pidió esperar. La oficina comercial de EE. UU. (USTR) publicó una investigación de 208 páginas que acusa a México de «bajos salarios, exceso de producción y una economía basada en las exportaciones» (Enfoque/El Porvenir). La Secretaría de Economía respondió con un comunicado en desacuerdo.",
+   "aMiQue": "Hecho: siguen sin bajar los aranceles al acero, al aluminio y a los autos. Interpretación: una acusación formal de sobrecapacidad suele ser el primer paso para justificar nuevas medidas. Si importas insumos de acero o aluminio, o vendes a quien exporta a EE. UU., conviene revisar precios y contratos de enero con margen para cambios. La incertidumbre también pesa sobre el peso.",
+   "contexto": "México busca bajar los aranceles de la Sección 232 a autos (25%), acero y aluminio (50%). Sheinbaum dijo que el acuerdo se iba a firmar en Miami si había entendimiento sobre aranceles. El canciller Roberto Velasco y el secretario de Estado Marco Rubio dialogarán más adelante, sin fecha.",
+   "queVigilar": "Las nuevas reuniones anunciadas para esta semana y si la USTR propone medidas concretas a partir de su investigación. La revisión del T-MEC sigue de fondo.",
+   "fuentes": [
+    {
+     "nombre": "La Jornada: Con EU, seguimos trabajando en el acuerdo comercial: Sheinbaum (15 dic 2026)",
+     "url": "https://www.jornada.com.mx/2026/12/15/economia/019n1eco?partner=rss"
+    },
+    {
+     "nombre": "Enfoque Monterrey: Busca Sheinbaum acuerdo con EU ante amenaza de nuevos aranceles (15 dic 2026)",
+     "url": "https://enfoquemonterrey.com.mx/2026/12/15/busca-sheinbaum-acuerdo-con-eu-ante-amenaza-de-nuevos-aranceles/"
+    }
+   ]
+  },
+  {
+   "id": "n3",
+   "ambito": "mundo",
+   "ambitoTexto": "Mundo",
+   "fecha": "2026-12-15",
+   "historiaEnCurso": {
+    "id": "rusia-ucrania-treguas",
+    "titulo": "Rusia y Ucrania: treguas y negociaciones",
+    "capitulo": 2,
+    "dondeIbamos": "El 11 de diciembre, Trump anunció dos treguas para Año Nuevo y la Navidad ortodoxa y un canje de 3,404 prisioneros negociado en Abu Dabi."
+   },
+   "titular": "Empieza el mayor canje de prisioneros de la guerra, el mismo día de un ataque con misiles contra Kiev",
+   "quePaso": "El martes 15 se completó la primera fase del canje: 500 personas volvieron a cada lado, en un traslado en Bielorrusia. La meta es devolver 1,702 por bando (Foreign Exchanges, con datos de France 24).\n\nEl Kremlin dijo que respetará un alto el fuego del 24 al 26 de diciembre y planea otros del 6 al 8 de enero. Zelenski dijo estar listo para un cese total del fuego en esas fechas (Havana Times/Democracy Now; Anadolu). Esa misma noche, un ataque ruso con misiles contra Kiev dejó al menos 7 muertos y 10 heridos.",
+   "aMiQue": "Interpretación: una tregua que se cumpla bajaría un poco el riesgo en los mercados de granos y energía, que pesan en los costos de alimentos y transporte en México. Pero el ataque a Kiev muestra lo frágil del proceso. Para un negocio, la lección práctica es no planear precios de 2027 suponiendo que la guerra ya terminó.",
+   "contexto": "Las treguas se negocian con mediación de enviados de EE. UU. en Bielorrusia. Zelenski dijo a Reuters que se haría a un lado y no buscaría reelegirse si eso ayuda a terminar la guerra (Foreign Exchanges).",
+   "queVigilar": "Si se completa el canje en los próximos días y si el alto el fuego del 24 al 26 de diciembre se respeta en el frente y en los ataques con drones.",
+   "fuentes": [
+    {
+     "nombre": "Foreign Exchanges: World roundup, December 15, 2026",
+     "url": "https://www.foreignexchanges.news/p/world-roundup-december-15-2026"
+    },
+    {
+     "nombre": "Havana Times: International News Briefs, December 15, 2026",
+     "url": "https://havanatimes.org/news/international-news-briefs-for-tuesday-december-15-2026/"
+    },
+    {
+     "nombre": "Anadolu: Morning Briefing, Dec. 15, 2026",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-15-2026/4159308"
+    }
+   ]
+  }
+ ],
+ "historia": {
+  "tarjetas": [
+   {
+    "tipo": "adivina",
+    "gancho": "En 1925, un profesor de Tennessee perdió un juicio y pagó 100 dólares de multa. Y aun así, su causa ganó.",
+    "contexto": "Primavera de 1925. Tennessee acaba de aprobar la [[Ley Butler|ley de marzo de 1925 que prohibía enseñar en las escuelas públicas de Tennessee cualquier teoría que negara la creación divina del hombre según la Biblia]]. En el pueblo de Dayton, un maestro suplente de 24 años, John Scopes, acepta ser acusado de violarla.",
+    "pregunta": "¿Quién convenció a Scopes de dejarse acusar?",
+    "opciones": [
+     "Padres de familia indignados por sus clases",
+     "Los líderes del pueblo, que querían atraer visitantes y dinero a Dayton",
+     "Un pastor local que quería dar un escarmiento"
+    ],
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tennessee_v._John_T._Scopes_Trial-_Outdoor_proceedings_on_July_20,_1925,_showing_William_Jennings_Bryan_and_Clarence_Darrow._(2_of_4_photos)_(2898243103)_crop.jpg?width=900",
+     "alt": "Clarence Darrow y William Jennings Bryan en la sesión al aire libre del juicio de Scopes",
+     "pie": "Dayton, Tennessee, 20 de julio de 1925: por el calor, el juez sacó la audiencia al jardín del juzgado. Ahí Darrow interrogó a Bryan.",
+     "credito": "Wikimedia Commons"
+    }
+   },
+   {
+    "tipo": "historia",
+    "titulo": "Un juicio organizado en una farmacia",
+    "texto": "La [[Unión Estadounidense por las Libertades Civiles|ACLU, organización fundada en 1920 para defender derechos constitucionales en los tribunales]] publicó un anuncio en un periódico de Chattanooga: pagaría la defensa de cualquier maestro dispuesto a probar la nueva ley en tribunales.\n\nEn Dayton, un ingeniero llamado George Rappleyea leyó el anuncio y vio una oportunidad. El pueblo necesitaba atención y negocio. Con otros vecinos, reunidos en la farmacia Robinson, buscó un acusado. John Scopes era entrenador de fútbol americano y maestro suplente de biología. Ni siquiera recordaba haber enseñado evolución. Pero creía que la ley era injusta, y aceptó.\n\nEl caso creció más de lo que nadie imaginó. La fiscalía sumó a [[William Jennings Bryan|político demócrata, tres veces candidato a la presidencia de EE. UU. y gran orador religioso]]. La defensa trajo a [[Clarence Darrow|el abogado defensor más famoso de EE. UU. en los años veinte, agnóstico declarado]]. Del 10 al 21 de julio de 1925, Dayton se llenó de periodistas, predicadores y vendedores. La prensa lo bautizó «el juicio del mono»."
+   },
+   {
+    "tipo": "giro",
+    "titulo": "Perder el veredicto, ganar al público",
+    "texto": "La respuesta correcta es la segunda: fueron los líderes del pueblo, que buscaban visitantes y dinero, no defender la ciencia.\n\nEl juicio en sí estaba perdido. Scopes había violado la ley, y el juez no dejó que la defensa discutiera si la evolución era cierta. Entonces Darrow hizo algo insólito. El 20 de julio, con la audiencia en el jardín del juzgado por el calor, llamó a declarar a Bryan como experto en la Biblia. Bryan aceptó. Durante unas dos horas, Darrow le preguntó por Jonás, por la ballena, por cómo leer cada pasaje. Bryan respondió: «Creo que todo en la Biblia debe aceptarse tal como se da ahí; parte de la Biblia se da como ilustración».\n\nEsa admisión era el punto: si parte se lee como ilustración, alguien tiene que interpretar. Al día siguiente el jurado declaró culpable a Scopes. Multa: 100 dólares. Pero la escena del jardín recorrió el país. Cinco días después del juicio, Bryan murió mientras dormía. En 1927, la Corte Suprema de Tennessee anuló la multa por un tecnicismo: la había fijado el juez y no el jurado. La ley siguió vigente hasta 1967, y en 1968 la Corte Suprema de EE. UU. prohibió las leyes contra la evolución en *Epperson contra Arkansas*.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tennessee_v._John_T._Scopes_Trial-_Outdoor_proceedings_on_July_20,_1925,_showing_William_Jennings_Bryan_and_Clarence_Darrow._(2_of_4_photos)_(2898243103)_crop.jpg?width=900",
+     "alt": "Clarence Darrow y William Jennings Bryan en la sesión al aire libre del juicio de Scopes",
+     "pie": "Dayton, Tennessee, 20 de julio de 1925: por el calor, el juez sacó la audiencia al jardín del juzgado. Ahí Darrow interrogó a Bryan.",
+     "credito": "Wikimedia Commons"
+    }
+   },
+   {
+    "tipo": "herramienta",
+    "nombre": "¿En qué tribunal estás jugando?",
+    "texto": "Antes de pelear, pregúntate: **¿quién decide de verdad este conflicto?** Darrow sabía que el jurado de Dayton iba a condenar a Scopes. Su público real era el país que leía los periódicos.\n\nMuchas disputas tienen dos tribunales: el formal (un juez, un consejo, un cliente que firma) y el de la opinión (empleados, mercado, prensa). A veces conviene ceder en el primero para ganar en el segundo. Y a veces al revés. El error es no saber en cuál estás."
+   },
+   {
+    "tipo": "dondeMas",
+    "titulo": "Dónde más aparece",
+    "texto": "En los negocios pasa seguido. Una marca puede ganar una disputa con un cliente en la letra del contrato y perderla en redes sociales. La pregunta de Darrow sirve igual: ¿quién está mirando y qué va a recordar?\n\nEn México, la [[presunción de inocencia|principio según el cual toda persona es inocente mientras no se demuestre lo contrario]] y el amparo funcionan en el tribunal formal. Pero muchas empresas aprenden que la reputación se juzga en otro lado y con otras reglas: rapidez, claridad y coherencia."
+   },
+   {
+    "tipo": "llevaloATuVida",
+    "pregunta": "¿Qué discusión que estás dando ahora se decide, en realidad, en otro tribunal?",
+    "texto": "Piensa en una negociación, un conflicto con un socio o un cliente difícil."
+   },
+   {
+    "tipo": "paraRecordar",
+    "frase": "A veces el veredicto se dicta en la sala, pero la historia se decide afuera."
+   }
+  ],
+  "paraProfundizar": {
+   "titulo": "Smithsonian: el juicio de Scopes y el nacimiento del periodismo de ciencia (en inglés)",
+   "url": "https://www.smithsonianmag.com/smithsonian-institution/scopes-trial-redefined-science-journalism-shaped-it-what-it-is-today-180955881/",
+   "minutos": 8
+  },
+  "repaso": [
+   {
+    "pregunta": "¿Por qué el juicio de Scopes se hizo en Dayton?",
+    "respuesta": "Porque los líderes del pueblo, tras leer un anuncio de la ACLU, buscaron un acusado para atraer visitantes y dinero."
+   },
+   {
+    "pregunta": "¿Qué hizo Darrow el 20 de julio de 1925?",
+    "respuesta": "Llamó a declarar a Bryan como experto en la Biblia y lo interrogó unas dos horas en el jardín del juzgado."
+   }
+  ],
+  "fuentes": [
+   {
+    "nombre": "Smithsonian Magazine: How the Scopes Trial redefined science journalism (2015)",
+    "url": "https://www.smithsonianmag.com/smithsonian-institution/scopes-trial-redefined-science-journalism-shaped-it-what-it-is-today-180955881/"
+   },
+   {
+    "nombre": "University of Minnesota Law Library: The showdown in Dayton",
+    "url": "https://lawlibrarycollections.umn.edu/scopes-exhibit-item-showdown-in-dayton"
+   },
+   {
+    "nombre": "University of Minnesota Law Library: resumen del día 7 del juicio",
+    "url": "https://lawlibrarycollections.umn.edu/scopes-exhibit-trial-summary-day-seven"
+   }
+  ]
+ },
+ "materias": [
+  {
+   "materia": "Retórica y oratoria",
+   "pilar": "mente",
+   "formato": "desarmado",
+   "titulo": "Hartford, 1913: Emmeline Pankhurst se presenta como «soldado»",
+   "contexto": "13 de noviembre de 1913. La líder de las [[sufragistas|militantes británicas que exigían el voto para las mujeres, a veces con acciones directas]] habla en el teatro Parsons de Hartford, Connecticut. La prensa local la llama «notoria militante». Ella ha estado en prisión varias veces y ha hecho huelgas de hambre.",
+   "pregunta": "Su primera gran decisión fue cómo presentarse. ¿Qué imagen eligió?",
+   "opciones": [
+    "La de una madre que pide comprensión",
+    "La de un soldado que dejó un momento el campo de batalla",
+    "La de una abogada que explica la ley"
+   ],
+   "correcta": 1,
+   "revelacion": "Pankhurst dijo: «Estoy aquí como un soldado que ha dejado temporalmente el campo de batalla para explicar». Con una frase cambió el marco. Ya no era una alborotadora: era una combatiente en una guerra que el público no veía.\n\nLuego cerró con un [[falso dilema|recurso que presenta solo dos opciones, aunque pueda haber más]] que en su caso era real para ella: «o las mujeres son asesinadas o las mujeres obtienen el voto». Así convertía las huelgas de hambre en un argumento: el gobierno debía elegir entre dejarlas morir o ceder.\n\nLa técnica tiene dos piezas: un marco (soldado, no criminal) y una elección forzada que pone el costo en el adversario. En el Reino Unido, las mujeres obtuvieron el voto en igualdad con los hombres el 2 de julio de 1928, semanas después de su muerte.",
+   "idea": "Quien elige el marco antes de dar los argumentos ya ganó la mitad de la discusión.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Emmeline_Pankhurst,_seated_(1913).jpg?width=900",
+    "alt": "Emmeline Pankhurst sentada, retrato de 1913",
+    "pie": "Emmeline Pankhurst en 1913, el año de su gira por Estados Unidos.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Fordham University, Modern History Sourcebook: Pankhurst, Freedom or Death (1913)",
+    "url": "https://fordham.edu/Halsall/mod/1913pankhurst.asp"
+   },
+   "wiki": "Emmeline Pankhurst",
+   "claves": [
+    {
+     "nombre": "Sufragismo",
+     "quien": "El movimiento por el voto de las mujeres; en Reino Unido tuvo un ala militante.",
+     "wiki": "Sufragio femenino"
+    },
+    {
+     "nombre": "Huelga de hambre",
+     "quien": "Forma de protesta que Pankhurst y sus compañeras usaron en prisión.",
+     "wiki": "Huelga de hambre"
+    },
+    {
+     "nombre": "Encuadre",
+     "quien": "El marco con que se presenta un tema y que guía cómo se interpreta.",
+     "wiki": "Encuadre (ciencias sociales)"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Con qué imagen se presentó Pankhurst en Hartford en 1913?",
+    "respuesta": "Como un soldado que había dejado temporalmente el campo de batalla para explicar su causa."
+   }
+  },
+  {
+   "materia": "Salud y longevidad",
+   "pilar": "cuerpo",
+   "formato": "mitoRealidad",
+   "titulo": "¿De verdad pierdes casi todo el calor por la cabeza?",
+   "contexto": "Es diciembre y alguien te dice: «ponte gorro, por la cabeza se va casi la mitad del calor». Un manual de supervivencia del ejército de EE. UU. llegó a decir que los soldados pierden entre 40 y 45% del calor corporal por la cabeza.",
+   "pregunta": "¿Mito o realidad?",
+   "opciones": [
+    "Realidad: la cabeza pierde casi la mitad del calor",
+    "Mito: pierde más o menos lo que le toca por su tamaño, cerca de 10%",
+    "Realidad, pero solo en personas sin cabello"
+   ],
+   "correcta": 1,
+   "revelacion": "Es mito. En diciembre de 2008, los pediatras Rachel Vreeman y Aaron Carroll revisaron la evidencia en el *BMJ*. Concluyeron que una persona sin gorro, pero con el resto del cuerpo abrigado, no perdería más del 10% de su calor por la cabeza.\n\n¿De dónde salió la idea? De un viejo estudio militar con voluntarios vestidos con trajes árticos, pero sin nada en la cabeza. Sí perdían más calor por ahí, pero solo porque era la única parte descubierta. «Cualquier parte del cuerpo sin cubrir pierde calor y baja la temperatura central de forma proporcional», explicaron.\n\nEl gorro sí sirve, igual que unos guantes o una bufanda. La lección es otra: el calor se va por donde hay piel expuesta, sea cabeza, cuello o manos.",
+   "idea": "Un dato se vuelve mito cuando olvidamos en qué condiciones se midió.",
+   "fuente": {
+    "nombre": "ScienceDaily: Medical myths debunked, BMJ (18 dic 2008)",
+    "url": "https://www.sciencedaily.com/releases/2008/12/081218051243.htm"
+   },
+   "wiki": "Termorregulación",
+   "claves": [
+    {
+     "nombre": "British Medical Journal",
+     "quien": "Revista médica británica; su número navideño publica estudios serios con temas curiosos.",
+     "wiki": "British Medical Journal"
+    },
+    {
+     "nombre": "Hipotermia",
+     "quien": "Caída peligrosa de la temperatura central, por debajo de 35 °C.",
+     "wiki": "Hipotermia"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué porcentaje del calor se pierde por la cabeza, según la revisión del BMJ de 2008?",
+    "respuesta": "No más de 10%, si el resto del cuerpo está abrigado."
+   }
+  },
+  {
+   "materia": "Gastronomía, vino y destilados",
+   "pilar": "gusto",
+   "formato": "mitoRealidad",
+   "titulo": "Las «lágrimas» del vino: ¿señal de un gran vino?",
+   "contexto": "Giras la copa y en el cristal aparecen gotas que bajan lentamente: las «lágrimas» o «piernas» del vino. En muchas catas alguien dice: «mira qué piernas, este vino es bueno».",
+   "pregunta": "¿Qué te dicen esas lágrimas?",
+   "opciones": [
+    "Que el vino es de mejor calidad",
+    "Que el vino es más dulce",
+    "Sobre todo, cuánto alcohol tiene"
+   ],
+   "correcta": 2,
+   "revelacion": "Las lágrimas no miden calidad. El físico escocés James Thomson, hermano mayor de Lord Kelvin, explicó el fenómeno en 1855. El alcohol tiene menor [[tensión superficial|fuerza con la que las moléculas de la superficie de un líquido se atraen entre sí, como una piel elástica]] que el agua. En la película de vino que sube por el cristal, el alcohol se evapora más rápido. Esa zona queda con más agua, «jala» más líquido desde abajo y forma gotas que caen cuando pesan lo suficiente.\n\nAl fenómeno se le conoce como [[efecto Marangoni|flujo de un líquido causado por diferencias de tensión superficial, nombrado por el físico italiano Carlo Marangoni]]. Como dice *Physics World*: las lágrimas «no indican lo buena que es la bebida, sino simplemente su contenido de alcohol».\n\nEn 2019, el equipo de Andrea Bertozzi (UCLA) mostró que la gravedad también interviene: forma una especie de onda de choque en la película. Un vino frío forma menos lágrimas.",
+   "idea": "Lo que se ve bonito en la copa no siempre dice lo que creemos: mide lo que es medible y prueba lo demás.",
+   "fuente": {
+    "nombre": "Physics World: As my wine glass gently weeps",
+    "url": "https://physicsworld.com/a/as-my-wine-glass-gently-weeps/"
+   },
+   "wiki": "Efecto Marangoni",
+   "claves": [
+    {
+     "nombre": "Tensión superficial",
+     "quien": "La «piel» de los líquidos; su diferencia entre agua y alcohol mueve las lágrimas.",
+     "wiki": "Tensión superficial"
+    },
+    {
+     "nombre": "Lord Kelvin",
+     "quien": "Físico británico; su hermano James Thomson explicó las lágrimas del vino en 1855.",
+     "wiki": "William Thomson"
+    },
+    {
+     "nombre": "Etanol",
+     "quien": "El alcohol del vino; se evapora más rápido que el agua.",
+     "wiki": "Etanol"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué indican sobre todo las «lágrimas» de un vino?",
+    "respuesta": "Su contenido de alcohol, no su calidad ni su dulzor."
+   }
+  },
+  {
+   "materia": "Productos digitales escalables",
+   "pilar": "patrimonio",
+   "formato": "elCaso",
+   "titulo": "Lumosity, 2016: vender «ciencia» que no estaba probada",
+   "contexto": "Lumosity vendía juegos en línea para «entrenar el cerebro». La membresía iba de 14.95 dólares al mes a 299.95 de por vida. Afirmaba millones de usuarios en 182 países. Producir un usuario más costaba casi nada: el mismo juego servía a todos. El problema estaba en lo que prometían los anuncios.",
+   "pregunta": "El 5 de enero de 2016, la Comisión Federal de Comercio de EE. UU. (FTC) la sancionó. ¿Por qué?",
+   "opciones": [
+    "Por cobrar sin permiso a usuarios gratuitos",
+    "Porque sus anuncios prometían beneficios contra el deterioro cognitivo sin evidencia suficiente",
+    "Por copiar juegos de otra empresa"
+   ],
+   "correcta": 1,
+   "revelacion": "Los anuncios decían que los juegos mejoraban el desempeño en la escuela, el trabajo y el deporte, y que retrasaban el deterioro cognitivo, la demencia y el Alzheimer. La FTC concluyó que no había ciencia suficiente. Jessica Rich, directora de protección al consumidor, lo resumió así: «Lumosity simplemente no tenía la ciencia para respaldar sus anuncios».\n\nLa empresa aceptó pagar 2 millones de dólares, de un fallo de 50 millones que se suspendió por su situación financiera. Tuvo que avisar a sus suscriptores y facilitar la cancelación de la renovación automática. Envió más de 13,000 cheques de reembolso.\n\nMeses después, su director dijo a *Fortune*: «La FTC nunca tuvo problemas con la calidad del producto». Y es cierto: el problema no era el juego, era la promesa.",
+   "idea": "Un producto digital escala sin costo; una promesa falsa también, y con ella el riesgo legal.",
+   "fuente": {
+    "nombre": "FTC: Lumosity to pay $2 million to settle deceptive advertising charges (5 ene 2016)",
+    "url": "https://www.ftc.gov/news-events/news/press-releases/2016/01/lumosity-pay-2-million-settle-ftc-deceptive-advertising-charges-its-brain-training-program"
+   },
+   "wiki": "Neuroplasticidad",
+   "claves": [
+    {
+     "nombre": "Comisión Federal de Comercio",
+     "quien": "La agencia de EE. UU. que vigila la publicidad engañosa; en México, el papel lo tiene en parte la Profeco.",
+     "wiki": "Comisión Federal de Comercio"
+    },
+    {
+     "nombre": "Procuraduría Federal del Consumidor",
+     "quien": "La autoridad mexicana que puede sancionar publicidad engañosa.",
+     "wiki": "Procuraduría Federal del Consumidor"
+    },
+    {
+     "nombre": "Neuroplasticidad",
+     "quien": "La capacidad del cerebro de cambiar; Lumosity la usaba como argumento de venta.",
+     "wiki": "Neuroplasticidad"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Por qué sancionó la FTC a Lumosity en 2016?",
+    "respuesta": "Porque sus anuncios prometían mejoras cognitivas y protección contra la demencia sin evidencia científica suficiente."
+   }
+  }
+ ],
+ "hechos": [
+  {
+   "materia": "Retórica y oratoria",
+   "pilar": "mente",
+   "epoca": "1952",
+   "titulo": "Un perro salvó la carrera de Nixon en televisión",
+   "dato": "En 1952, acusado de usar un fondo de 18,000 dólares, Richard Nixon habló 30 minutos por televisión. Unos 60 millones de estadounidenses lo vieron o escucharon, y el momento que todos recordaron fue el de un perrito.",
+   "explicacion": "Nixon dijo que un simpatizante le regaló a su familia «un pequeño cocker spaniel», que su hija Tricia llamó Checkers, y que se lo iban a quedar. Era un golpe emocional: nadie quiere quitarle el perro a una niña. El partido recibió millones de llamadas y telegramas a su favor.\n\nEl discurso enseñó a los políticos que la televisión premia la historia personal más que la cuenta detallada. Nixon siguió en la fórmula de Eisenhower, que ganó con facilidad.",
+   "fuente": {
+    "nombre": "WSLS: Checkers Speech 70 years later (2022)",
+    "url": "https://www.wsls.com/news/politics/2022/09/23/checkers-speech-70-years-later-looking-back-how-richard-nixon-changed-politics-arguably-saved-career/"
+   },
+   "wiki": "Richard Nixon",
+   "claves": [
+    {
+     "nombre": "Dwight D. Eisenhower",
+     "quien": "Candidato republicano en 1952; decidía si Nixon seguía como su compañero de fórmula.",
+     "wiki": "Dwight D. Eisenhower"
+    },
+    {
+     "nombre": "Elecciones de 1952",
+     "quien": "Las primeras en que la televisión pesó de verdad en EE. UU.",
+     "wiki": "Elecciones presidenciales de Estados Unidos de 1952"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué recordó el público del discurso «Checkers» de Nixon en 1952?",
+    "respuesta": "Que se quedaría con Checkers, el cocker spaniel regalado a su familia."
+   }
+  },
+  {
+   "materia": "Liderazgo e influencia",
+   "pilar": "caracter",
+   "epoca": "1980",
+   "titulo": "El jefe de 21 años que dejó a sus empleados fijar su sueldo",
+   "dato": "En 1980, Ricardo Semler tomó el control de Semco, la empresa de su padre en Brasil, con 21 años. Con el tiempo dejó que los empleados fijaran sus horarios y su nivel de pago, y que evaluaran a sus jefes.",
+   "explicacion": "Parecía una receta para el caos. Según Semler, la empresa creció 27.5% al año durante 14 años; Wikipedia registra ingresos de 4 millones de dólares en 1982 a 212 millones en 2003. Su libro *Maverick* (1993) vendió más de un millón de copias.\n\nLa clave no era regalar control, sino hacer públicos los números: si todos ven las cuentas, cada quien entiende cuánto puede pedir. Es un caso extremo y difícil de copiar, pero muestra que la confianza también es un sistema.",
+   "fuente": {
+    "nombre": "strategy+business: Ricardo Semler, Set Them Free (2005)",
+    "url": "https://www.strategy-business.com/article/05408?pg=all"
+   },
+   "wiki": "Ricardo Semler",
+   "claves": [
+    {
+     "nombre": "Autogestión",
+     "quien": "Modelo en que los trabajadores deciden sobre su propio trabajo y organización.",
+     "wiki": "Autogestión"
+    },
+    {
+     "nombre": "Brasil",
+     "quien": "Sede de Semco, en São Paulo.",
+     "wiki": "Brasil"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué medida hizo famoso a Ricardo Semler en Semco?",
+    "respuesta": "Dejar que los empleados fijaran sus horarios y su sueldo y evaluaran a sus jefes."
+   }
+  },
+  {
+   "materia": "Salud y longevidad",
+   "pilar": "cuerpo",
+   "epoca": "2026",
+   "titulo": "Un alga que busca la luz dio un interruptor para las neuronas",
+   "dato": "El Nobel de Medicina 2026 premió a Peter Hegemann, Georg Nagel y Karl Deisseroth. Todo empezó con una pregunta rara: ¿cómo sabe un alga diminuta hacia dónde está la luz?",
+   "explicacion": "El alga *Chlamydomonas* tiene una proteína, la canalrodopsina, que abre un canal cuando le llega luz azul. Hegemann y Nagel la descubrieron a inicios de los años 2000. En 2005, Deisseroth la metió en neuronas de rata y logró disparar una señal nerviosa con luz; en 2007 lo hizo en ratones vivos.\n\nAsí nació la [[optogenética|técnica que usa genes y luz para encender o apagar neuronas específicas]]. Permite ver qué circuitos gobiernan recuerdos, emociones y conductas, y ya se ensaya para devolver algo de vista a personas con ceguera.",
+   "fuente": {
+    "nombre": "Nobel Prize: comunicado de prensa, Medicina 2026 (PDF)",
+    "url": "https://www.nobelprize.org/uploads/2026/10/press-medicineprize2026.pdf"
+   },
+   "wiki": "Optogenética",
+   "claves": [
+    {
+     "nombre": "Karl Deisseroth",
+     "quien": "Psiquiatra de Stanford que llevó la canalrodopsina a las neuronas.",
+     "wiki": "Karl Deisseroth"
+    },
+    {
+     "nombre": "Chlamydomonas",
+     "quien": "Alga unicelular que nada hacia la luz; ahí estaba la proteína clave.",
+     "wiki": "Chlamydomonas"
+    },
+    {
+     "nombre": "Canalrodopsina",
+     "quien": "Proteína que se abre con luz azul y deja pasar iones.",
+     "wiki": "Canalrodopsina"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿De qué organismo salió la proteína que hizo posible la optogenética?",
+    "respuesta": "Del alga unicelular Chlamydomonas, que usa la canalrodopsina para orientarse hacia la luz."
+   }
+  },
+  {
+   "materia": "Cine y fotografía",
+   "pilar": "cultura",
+   "epoca": "1968",
+   "titulo": "La foto más famosa de la Tierra no estaba en el plan",
+   "dato": "El 24 de diciembre de 1968, en órbita lunar, el astronauta Bill Anders vio aparecer la Tierra sobre el horizonte de la Luna. Tenía en la cámara un rollo en blanco y negro.",
+   "explicacion": "«¿Tienes un rollo a color, Jim?», le pidió a Jim Lovell. Hubo segundos de prisa y Anders creyó que la habían perdido, pero la nave giró y la Tierra volvió a verse. Así salió *Salida de la Tierra*. Anders contó después que los habían entrenado para ir a la Luna, no para mirar la Tierra.\n\nLa foto se ha reproducido miles de veces y se asocia con el nacimiento del movimiento ambiental. Una lección de fotografía: la mejor imagen a veces es la que nadie planeó, pero solo la toma quien está listo.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/NASA-Apollo8-Dec24-Earthrise.jpg?width=900",
+    "alt": "La Tierra asoma sobre el horizonte de la Luna",
+    "pie": "Salida de la Tierra, tomada por Bill Anders desde el Apolo 8 el 24 de diciembre de 1968.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "NPR: How the Earthrise photo was made (2013)",
+    "url": "https://www.npr.org/sections/thetwo-way/2013/12/23/256605845/on-anniversary-of-apollo-8-how-the-earthrise-photo-was-made"
+   },
+   "wiki": "Salida de la Tierra",
+   "claves": [
+    {
+     "nombre": "Apolo 8",
+     "quien": "Primera misión tripulada que orbitó la Luna, en diciembre de 1968.",
+     "wiki": "Apolo 8"
+    },
+    {
+     "nombre": "Jim Lovell",
+     "quien": "Astronauta del Apolo 8 que le pasó a Anders el rollo a color.",
+     "wiki": "Jim Lovell"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué tuvo que pedir Bill Anders para tomar «Salida de la Tierra»?",
+    "respuesta": "Un rollo de película a color; el que tenía en la cámara era en blanco y negro."
+   }
+  },
+  {
+   "materia": "Ciudades del mundo",
+   "pilar": "mundo",
+   "epoca": "c. 532",
+   "titulo": "Bajo Estambul hay un palacio de 336 columnas hecho para guardar agua",
+   "dato": "Hacia el año 532, el emperador Justiniano mandó construir bajo Constantinopla una cisterna de unos 138 por 65 metros. Cabían unos 80,000 metros cúbicos de agua, sostenidos por 336 columnas de mármol.",
+   "explicacion": "Una capital sitiada a menudo necesitaba agua propia. La Cisterna Basílica la recibía por acueductos y la guardaba para palacios y edificios cercanos. Muchas columnas se reciclaron de construcciones más antiguas; dos descansan sobre cabezas de Medusa, una de lado y otra al revés.\n\nAbrió al público en 1987. Es un recordatorio de que las grandes ciudades se sostienen sobre obras que nadie ve: agua, drenaje, cimientos. Guadalajara lo está aprendiendo este año.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Istanbul_-_Basilica_Cistern_-_01.JPG?width=900",
+    "alt": "Columnas iluminadas dentro de la Cisterna Basílica",
+    "pie": "Interior de la Cisterna Basílica de Estambul.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "History Hit: The Basilica Cistern",
+    "url": "https://www.historyhit.com/locations/the-basilica-cistern/"
+   },
+   "wiki": "Cisterna Basílica",
+   "claves": [
+    {
+     "nombre": "Justiniano I",
+     "quien": "Emperador bizantino que mandó construir la cisterna y Santa Sofía.",
+     "wiki": "Justiniano I"
+    },
+    {
+     "nombre": "Medusa",
+     "quien": "Figura mitológica cuyas cabezas sostienen dos columnas de la cisterna.",
+     "wiki": "Medusa (mitología)"
+    },
+    {
+     "nombre": "Constantinopla",
+     "quien": "Capital del Imperio bizantino; hoy Estambul.",
+     "wiki": "Constantinopla"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Cuántas columnas sostienen la Cisterna Basílica de Estambul?",
+    "respuesta": "336 columnas de mármol."
+   }
+  },
+  {
+   "materia": "Negocios y estrategia",
+   "pilar": "patrimonio",
+   "epoca": "1938",
+   "titulo": "Samsung empezó vendiendo pescado seco y fideos",
+   "dato": "Samsung nació el 1 de marzo de 1938 en Daegu, Corea, como un pequeño comercio de Lee Byung-chul con unos 40 empleados. Vendía pescado seco, abarrotes locales y fideos.",
+   "explicacion": "El nombre significa «tres estrellas»: «tres» por grande y poderoso; «estrellas» por eterno. Durante tres décadas creció en azúcar, textiles, seguros y comercio. Entró a la electrónica hasta 1969, con una empresa conjunta con la japonesa Sanyo.\n\nLa lección no es «cualquiera puede llegar lejos». Es que Samsung entró a cada industria cuando tenía capital, distribución y aprendizaje de la anterior. La electrónica llegó después de 30 años de construir esas bases.",
+   "fuente": {
+    "nombre": "Wikipedia (inglés): Samsung",
+    "url": "https://en.wikipedia.org/wiki/Samsung"
+   },
+   "wiki": "Samsung",
+   "claves": [
+    {
+     "nombre": "Lee Byung-chul",
+     "quien": "Fundador de Samsung en 1938.",
+     "wiki": "Lee Byung-chul"
+    },
+    {
+     "nombre": "Daegu",
+     "quien": "Ciudad del sureste de Corea donde nació la empresa.",
+     "wiki": "Daegu"
+    },
+    {
+     "nombre": "Chaebol",
+     "quien": "Los grandes conglomerados familiares de Corea del Sur.",
+     "wiki": "Chaebol"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué vendía Samsung cuando nació en 1938?",
+    "respuesta": "Pescado seco, abarrotes locales y fideos."
+   }
+  },
+  {
+   "materia": "Ciencia y tecnología",
+   "pilar": "futuro",
+   "epoca": "2026",
+   "titulo": "El Nobel de Física premió un telescopio hecho de hielo",
+   "dato": "Francis Halzen ganó el Nobel de Física 2026 por IceCube: un detector de un kilómetro cúbico de hielo en el Polo Sur, con sensores bajados en agujeros de hasta unos 2,500 metros.",
+   "explicacion": "Los [[neutrinos|partículas casi sin masa y sin carga que atraviesan la materia casi sin chocar]] son difíciles de atrapar. Cuando uno choca dentro del hielo, crea una partícula que emite un destello de luz azul. El hielo antártico es tan transparente que los sensores lo ven. Halzen dibujó la idea en 1988; en 2011 ya estaban perforados 86 agujeros.\n\nEn 2013 IceCube anunció sus primeros neutrinos de alta energía venidos del espacio, y en 2018 identificó una fuente fuera de nuestra galaxia. Es astronomía sin luz visible: mirar el cosmos con otra clase de mensajeros.",
+   "fuente": {
+    "nombre": "Physics Today: Francis Halzen to receive 2026 Nobel Prize in Physics",
+    "url": "https://physicstoday.aip.org/news/francis-halzen-to-receive-2026-nobel-prize-in-physics-for-cosmic-neutrino-detection"
+   },
+   "wiki": "Neutrino",
+   "claves": [
+    {
+     "nombre": "Polo Sur",
+     "quien": "Ahí está IceCube, bajo el hielo antártico.",
+     "wiki": "Polo Sur"
+    },
+    {
+     "nombre": "Radiación de Cherenkov",
+     "quien": "El destello azul que producen las partículas rápidas en el hielo.",
+     "wiki": "Radiación de Cherenkov"
+    },
+    {
+     "nombre": "Rayo cósmico",
+     "quien": "Partículas de alta energía del espacio, ligadas al origen de los neutrinos.",
+     "wiki": "Rayo cósmico"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué es IceCube?",
+    "respuesta": "Un detector de neutrinos de un kilómetro cúbico de hielo en el Polo Sur; le valió el Nobel de Física 2026 a Francis Halzen."
+   }
+  },
+  {
+   "materia": "Etiqueta y protocolo",
+   "pilar": "gusto",
+   "epoca": "1629",
+   "titulo": "El primer manual para doblar servilletas se publicó en Padua",
+   "dato": "En 1629, Mattia Giegher publicó en Padua un tratado para doblar servilletas almidonadas en forma de peces, faisanes y hasta el león alado de San Marcos.",
+   "explicacion": "Giegher nació hacia 1589 en Baviera como Matthias Jäger y se presentaba como trinchador de la «nación alemana» de Padua. Su obra completa, *Li tre trattati*, enseñaba a trinchar carne, a organizar un banquete y a decorar la mesa.\n\nEn las cortes del Barroco, la mesa era un espectáculo: las servilletas esculpidas competían con figuras de azúcar. Hoy sobrevive una versión mínima del mismo gesto: una servilleta bien doblada le dice al invitado que alguien pensó en él antes de que llegara.",
+   "fuente": {
+    "nombre": "The Public Domain Review: Mattia Giegher's treatise on napkin folding (1629)",
+    "url": "https://publicdomainreview.org/collection/serviette-sculptures-the-forgotten-art-of-napkin-folding/"
+   },
+   "wiki": "Servilleta",
+   "claves": [
+    {
+     "nombre": "Padua",
+     "quien": "Ciudad universitaria de la República de Venecia donde se publicó el tratado.",
+     "wiki": "Padua"
+    },
+    {
+     "nombre": "Barroco",
+     "quien": "Época en que el banquete era también espectáculo.",
+     "wiki": "Barroco"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Quién publicó el primer tratado para doblar servilletas y dónde?",
+    "respuesta": "Mattia Giegher, en Padua, en 1629."
+   }
+  }
+ ],
+ "palabra": {
+  "palabra": "Oscurantismo",
+  "categoria": "Sustantivo masculino",
+  "pronunciacion": "os-cu-ran-TIS-mo",
+  "definicion": "Oposición a que se difundan el conocimiento y la instrucción, sobre todo entre la gente común.",
+  "origen": "Del francés *obscurantisme*, de *obscurant*, «el que oscurece», y este del latín *obscurare*, «oscurecer».",
+  "ejemplo": "Para sus críticos, la Ley Butler de 1925 fue un caso de oscurantismo: prohibía enseñar una teoría científica en las aulas.",
+  "repaso": {
+   "pregunta": "¿Qué significa «oscurantismo»?",
+   "respuesta": "Oposición a que se difundan el conocimiento y la instrucción."
+  }
+ },
+ "frances": {
+  "frase": "Chacun voit midi à sa porte.",
+  "traduccion": "Cada quien ve el mediodía en su puerta: cada uno juzga según su propio interés.",
+  "pronunciacion": "sha-KAN vuá mi-DÍ a sa PORT",
+  "uso": "Conversación y negocios. Se dice cuando cada parte de una discusión defiende lo que le conviene, como en una negociación.",
+  "variante": "Más neutro: « Chacun a son point de vue. » («Cada uno tiene su punto de vista.»)",
+  "repaso": {
+   "pregunta": "¿Cómo dices en francés que cada quien juzga según su propio interés?",
+   "respuesta": "« Chacun voit midi à sa porte. »"
+  }
+ },
+ "microexamen": [
+  {
+   "origen": "Historia",
+   "pregunta": "¿Por qué anuló la Corte Suprema de Tennessee la condena de Scopes en 1927?",
+   "opciones": [
+    "Porque la Ley Butler era inconstitucional",
+    "Por un tecnicismo: la multa la fijó el juez y no el jurado",
+    "Porque Scopes demostró que no enseñó evolución"
+   ],
+   "correcta": 1,
+   "explicacion": "La anulación fue por un tecnicismo. La ley siguió vigente hasta 1967."
+  },
+  {
+   "origen": "Noticias",
+   "pregunta": "Según el nuevo calendario del SIAPA, ¿cuál es el máximo de días de corte por zona?",
+   "opciones": [
+    "Dos días por semana",
+    "Cuatro días por semana",
+    "Ninguno: los tandeos terminaron"
+   ],
+   "correcta": 0,
+   "explicacion": "El esquema anterior cortaba de dos a cuatro días; el nuevo limita a dos por zona, y la zona 7 ya no tiene cortes."
+  },
+  {
+   "origen": "Facts",
+   "pregunta": "¿Qué indican sobre todo las «lágrimas» de un vino en la copa?",
+   "opciones": [
+    "Su calidad",
+    "Su dulzor",
+    "Su contenido de alcohol"
+   ],
+   "correcta": 2,
+   "explicacion": "Las lágrimas se forman por el efecto Marangoni: dependen del alcohol, no de la calidad."
+  }
+ ],
+ "libro": null,
+ "proximo": "1927: Sacco y Vanzetti, la duda que dio la vuelta al mundo",
+ "lectura": {
+  "libro": "Walden",
+  "autor": "Henry David Thoreau",
+  "capitulo": {
+   "numero": 1,
+   "total": 6,
+   "titulo": "Economía: cuánto cuesta de verdad una vida"
+  },
+  "minutos": 9,
+  "imagen": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Walden_Thoreau.jpg?width=900",
+   "alt": "Portada de la primera edición de Walden, 1854",
+   "pie": "Portada de la primera edición de Walden (1854), con el grabado de la cabaña.",
+   "credito": "Wikimedia Commons"
+  },
+  "secciones": [
+   {
+    "tipo": "texto",
+    "texto": "¿Cuántas horas de tu vida cuesta el coche que manejas? No cuántos pesos: cuántas horas de trabajo, de traslado, de preocupación. Esa es la pregunta con la que empieza *Walden*, y por eso un libro de 1854 sigue leyéndose en escuelas de negocios."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Un experimento en el bosque"
+   },
+   {
+    "tipo": "texto",
+    "texto": "El 4 de julio de 1845, Henry David Thoreau se mudó a una cabaña que él mismo construyó junto a la laguna de Walden, cerca de [[Concord|pueblo de Massachusetts donde vivían Emerson y otros escritores del trascendentalismo]], Massachusetts. Tenía 27 años. Vivió ahí dos años y dos meses, a una milla del vecino más cercano, y se ganó la vida con el trabajo de sus manos."
+   },
+   {
+    "tipo": "texto",
+    "texto": "No era un ermitaño. Caminaba al pueblo casi a diario, recibía visitas y comía a veces con su familia. Era un experimento: ¿qué necesita de verdad una persona para vivir? El libro abre con un capítulo largo y extraño, titulado «Economía». No habla de bancos ni de mercados. Habla de la economía de una vida."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Thoreau era amigo de [[Ralph Waldo Emerson|ensayista estadounidense, líder del trascendentalismo, dueño del terreno donde Thoreau construyó la cabaña]]. El movimiento al que pertenecían, el [[trascendentalismo|corriente filosófica de Nueva Inglaterra del siglo XIX que confiaba en la intuición, la naturaleza y la conciencia individual]], creía que cada persona podía encontrar la verdad mirando dentro de sí y mirando la naturaleza."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "La desesperación tranquila"
+   },
+   {
+    "tipo": "texto",
+    "texto": "El capítulo empieza mirando a sus vecinos de Concord. Ve granjeros que heredaron tierras, casas y ganado, y que viven para pagarlos. «Mejor hubieran nacido en campo abierto», escribe, porque así sabrían qué campo les tocaba trabajar. Ve hombres que trabajan sin descanso para comprar cosas que no eligieron y que no necesitan."
+   },
+   {
+    "tipo": "cita",
+    "texto": "«La mayoría de los hombres lleva vidas de tranquila desesperación. Lo que se llama resignación es desesperación confirmada.»",
+    "fuente": "Henry David Thoreau, Walden (1854), «Economía»"
+   },
+   {
+    "tipo": "texto",
+    "texto": "La frase se volvió una de las más citadas de la literatura estadounidense. Fíjate en el adjetivo: *tranquila*. No habla de tragedias. Habla de vidas ordenadas, respetables, en las que nadie grita, pero tampoco nadie se pregunta si quería vivir así."
+   },
+   {
+    "tipo": "pregunta",
+    "pregunta": "Según Thoreau, ¿qué es la «resignación»?",
+    "opciones": [
+     "Una virtud que da paz",
+     "Desesperación confirmada",
+     "El primer paso para cambiar de vida"
+    ],
+    "correcta": 1,
+    "explicacion": "Para Thoreau, la resignación no es serenidad: es haber aceptado la desesperación como algo normal."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "El precio real de las cosas"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Aquí está la idea central del capítulo, y la más útil para un emprendedor. Thoreau propone una nueva forma de medir los precios."
+   },
+   {
+    "tipo": "cita",
+    "texto": "«El costo de una cosa es la cantidad de lo que llamaré vida que hay que entregar a cambio de ella, de inmediato o a la larga.»",
+    "fuente": "Henry David Thoreau, Walden (1854), «Economía»"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Con esa regla revisa la casa típica de Concord. Una buena casa costaba unos 800 dólares, calcula. Un trabajador ganaba alrededor de un dólar al día. Eso son entre 10 y 15 años de vida para pagarla, y eso si no tiene familia. Muchos, dice, pasan la mitad de su vida pagando una casa y mueren antes de disfrutarla."
+   },
+   {
+    "tipo": "texto",
+    "texto": "No es un argumento contra el dinero. Es un argumento contra no hacer la cuenta completa. Hoy los economistas hablan de [[costo de oportunidad|lo que dejas de obtener al elegir una opción en lugar de otra]]: el verdadero precio de algo incluye todo lo que no podrás hacer por pagarlo. Thoreau lo dijo con la palabra más simple: *vida*."
+   },
+   {
+    "tipo": "nota",
+    "titulo": "Para un negocio",
+    "texto": "Haz la cuenta de Thoreau con una decisión de tu empresa: una oficina más grande, un auto de flotilla, un proveedor más caro. No preguntes solo cuánto cuesta. Pregunta cuántos meses de ventas, de horas o de tranquilidad te pide a cambio."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Una casa de 28 dólares"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Thoreau no se quedó en la teoría. Pidió prestada un hacha, cortó pinos blancos junto a la laguna y le compró a James Collins, un irlandés que trabajaba en el ferrocarril de Fitchburg, su choza por las tablas: 4 dólares con 25 centavos. Desarmó la choza, secó las tablas al sol y las reutilizó."
+   },
+   {
+    "tipo": "texto",
+    "texto": "La cabaña medía diez pies de ancho por quince de largo: unos 3 por 4.5 metros. Tenía chimenea, dos ventanas de segunda mano y una puerta. Thoreau publica la cuenta exacta, partida por partida: tablas 8.03½, tejas usadas 4.00, ventanas 2.43, mil ladrillos viejos 4.00, clavos 3.90, un pestillo, un poco de gis. Total: 28 dólares con 12½ centavos."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Compara: en Harvard, donde estudió, el alquiler de un cuarto costaba unos 30 dólares al año. Él construyó una casa para toda la vida por menos. El mensaje no es que todos vivan en una cabaña. Es que mucho de lo que pagamos es costumbre, no necesidad."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Seis semanas al año"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Para ganar algo de dinero, Thoreau sembró unas dos hectáreas y media, sobre todo de frijol, con papa, maíz, chícharo y nabo. Al final de la primera temporada hizo cuentas: ingresó 23.44 dólares, gastó 14.72½ y le quedaron 8.71½ de ganancia, además de lo que comió."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Su conclusión es la parte más provocadora del capítulo. Después de años de probar oficios, descubrió que trabajando unas seis semanas al año podía cubrir todos sus gastos. El resto del año quedaba libre para leer, escribir, caminar y pensar. No dice que todos deban hacerlo. Dice que casi nadie se ha preguntado cuánto trabajo necesita de verdad, y cuánto hace por inercia."
+   },
+   {
+    "tipo": "pregunta",
+    "pregunta": "¿Cuánto le costó a Thoreau construir su cabaña de Walden?",
+    "opciones": [
+     "Unos 800 dólares, como una casa de Concord",
+     "28 dólares con 12½ centavos",
+     "Nada: usó solo madera del bosque"
+    ],
+    "correcta": 1,
+    "explicacion": "Thoreau publicó la cuenta exacta: 28.12½ dólares, en buena parte con materiales usados, como las tablas de la choza de James Collins."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Ropa nueva y una calabaza"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Thoreau desconfía de la moda y del lujo, pero no por puritanismo. Desconfía porque obligan a vivir para otros. La ropa, dice, debería servir al cuerpo y no al sastre ni a la opinión de los vecinos."
+   },
+   {
+    "tipo": "cita",
+    "texto": "«Yo digo: desconfía de toda empresa que exija ropa nueva, y no más bien a alguien nuevo que la use.»",
+    "fuente": "Henry David Thoreau, Walden (1854), «Economía»"
+   },
+   {
+    "tipo": "texto",
+    "texto": "La frase vale para cualquier proyecto. Si un cambio solo exige comprar cosas, oficinas, uniformes, logotipos, y no exige que tú cambies, probablemente no es un cambio. Para alguien que dirige marcas premium, la lectura es fina: el lujo verdadero no es el adorno, es lo que está hecho con cuidado y dura."
+   },
+   {
+    "tipo": "cita",
+    "texto": "«Preferiría sentarme en una calabaza y tenerla para mí solo, que estar apretado en un cojín de terciopelo.»",
+    "fuente": "Henry David Thoreau, Walden (1854), «Economía»"
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Lo que Thoreau no dijo"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Conviene leerlo con sentido crítico. Thoreau era soltero, sin hijos, con un terreno prestado por Emerson y con su familia a poca distancia. Sus críticos le recuerdan que no todos pueden hacer ese experimento. Tampoco pretendía que todos vivieran como él: escribió que no quería que nadie adoptara su forma de vida, sino que cada quien buscara la suya."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Lo valioso del capítulo no es la receta, sino el método: medir cada cosa en vida, separar la necesidad de la costumbre y hacer las cuentas por escrito. En los próximos capítulos, Thoreau explicará para qué quería todo ese tiempo libre."
+   },
+   {
+    "tipo": "texto",
+    "texto": "¿Cuántas cosas que pagas cada mes elegiste de verdad?"
+   }
+  ],
+  "paraLlevar": [
+   "El costo de una cosa es la vida que entregas por ella, no solo su precio.",
+   "Mucho de lo que pagamos es costumbre, no necesidad: haz la cuenta por escrito.",
+   "Desconfía de los cambios que solo exigen comprar cosas y no cambiar tú."
+  ],
+  "repaso": [
+   {
+    "pregunta": "¿Cómo define Thoreau el costo de una cosa?",
+    "respuesta": "Como la cantidad de vida que hay que entregar a cambio de ella, de inmediato o a la larga."
+   },
+   {
+    "pregunta": "¿Cuántas semanas al año calculó Thoreau que necesitaba trabajar para cubrir sus gastos?",
+    "respuesta": "Unas seis semanas."
+   }
+  ],
+  "proximo": "Capítulo 2: Dónde viví y para qué viví.",
+  "fuentes": [
+   {
+    "nombre": "Proyecto Gutenberg: Walden, and On The Duty Of Civil Disobedience (#205)",
+    "url": "https://www.gutenberg.org/cache/epub/205/pg205-images.html"
+   },
+   {
+    "nombre": "Proyecto Gutenberg: ficha de Walden",
+    "url": "https://www.gutenberg.org/ebooks/205"
+   }
+  ],
+  "nota": "Citas traducidas por AUXO a partir de la edición inglesa de dominio público de Walden (Proyecto Gutenberg #205)."
+ }
+}
