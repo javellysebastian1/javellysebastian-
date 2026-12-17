@@ -1,0 +1,904 @@
+{
+ "schemaVersion": 6,
+ "id": "auxo-2026-12-17",
+ "numero": 56,
+ "fecha": "2026-12-17",
+ "disponibleDesde": "2026-12-17T08:00:00-06:00",
+ "titulo": "1927: Sacco y Vanzetti, la duda que dio la vuelta al mundo",
+ "temporada": {
+  "id": "t10",
+  "numero": 10,
+  "titulo": "Juicios que cambiaron el mundo",
+  "episodio": 3,
+  "totalEpisodios": 6
+ },
+ "portada": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Save_Sacco_and_Vanzetti.jpg?width=900",
+  "alt": "Manifestantes con carteles para salvar a Sacco y Vanzetti",
+  "pie": "Protesta para salvar a Sacco y Vanzetti. El caso movilizó a gente en varios continentes.",
+  "credito": "Wikimedia Commons"
+ },
+ "calentamiento": [
+  {
+   "origen": "Edición #55",
+   "pregunta": "¿Por qué el juicio de Scopes se hizo en Dayton, Tennessee?",
+   "respuesta": "Porque los líderes del pueblo, tras leer un anuncio de la ACLU, buscaron un acusado para atraer visitantes y dinero."
+  },
+  {
+   "origen": "Edición #55",
+   "pregunta": "¿Qué recordó el público del discurso «Checkers» de Nixon en 1952?",
+   "respuesta": "Que se quedaría con Checkers, el cocker spaniel regalado a su familia."
+  },
+  {
+   "origen": "Edición #53",
+   "pregunta": "¿Qué proporción de los números reales empieza con 1, según la ley de Benford?",
+   "respuesta": "Casi un tercio (alrededor de 30%)."
+  }
+ ],
+ "noticias": [
+  {
+   "id": "n1",
+   "ambito": "mexico",
+   "ambitoTexto": "México",
+   "fecha": "2026-12-16",
+   "historiaEnCurso": {
+    "id": "tasas-banxico",
+    "titulo": "Tasas de Banxico y el peso",
+    "capitulo": 17,
+    "dondeIbamos": "El 4 de diciembre el peso cerró cerca de 19.81 por dólar, su peor nivel desde abril de 2025. Banxico tenía la tasa en 6.25% tras recortar en noviembre, y la Fed subió la suya en diciembre."
+   },
+   "titular": "El peso roza los 20 por dólar y la Bolsa suma cinco caídas, horas antes de la última decisión de Banxico",
+   "quePaso": "El miércoles el peso cerró en 19.8966 por dólar en el mercado al mayoreo, con una pérdida de 0.43% (La Jornada). Con datos de cierre de Banxico, pasó de 19.9 a 20 por dólar (Informador/EFE).\n\nLa Bolsa Mexicana cayó 0.92% y cerró en 67,429 puntos: quinta caída seguida y su nivel más bajo desde el 14 de octubre. En diciembre acumula −6.28%. Banxico anuncia hoy, jueves 17, a las 13:00, su última decisión de tasas del año. El consenso citado por Publimetro espera que deje la tasa en 6.25%.",
+   "aMiQue": "Hecho: un dólar más caro encarece lo que se compra en dólares: botellas, etiquetas, insumos importados, publicidad digital pagada en esa moneda.\n\nInterpretación: si tus márgenes dependen de insumos importados, diciembre es buen momento para revisar a qué tipo de cambio cotizaste tus precios de 2027 y cuánto inventario conviene comprar antes de que cambie.",
+   "contexto": "Monex atribuyó la baja del peso a la aversión al riesgo en Asia (La Jornada). Pesan también las tensiones comerciales con Estados Unidos. La inflación de noviembre fue 3.88% anual (INEGI). La Fed subió su tasa a 4.00–4.25% este mes, lo que reduce la ventaja de tener dinero en pesos.",
+   "queVigilar": "La decisión y el tono de Banxico a las 13:00: si deja la puerta abierta a más recortes en 2027 o si se pausa por el peso. Y si el dólar se sostiene arriba de 20.",
+   "fuentes": [
+    {
+     "nombre": "La Jornada: El dólar sube a $19.89 (16 dic 2026)",
+     "url": "https://www.jornada.com.mx/2026/12/16/economia/019n3eco?partner=rss"
+    },
+    {
+     "nombre": "Informador/EFE: La Bolsa Mexicana pierde 1% y se ubica en 67,429 unidades (16 dic 2026)",
+     "url": "https://www.informador.mx/economia/la-bolsa-mexicana-pierde-1--y-se-ubica-en-las-67-mil-429-unidades-20261216-0193.html"
+    },
+    {
+     "nombre": "Publimetro: Precio del dólar hoy, 16 de diciembre (16 dic 2026)",
+     "url": "https://www.publimetro.com.mx/noticias/2026/12/16/precio-del-dolar-hoy-miercoles-16-de-diciembre-tensiones-con-estados-unidos-debilitan-al-peso/"
+    }
+   ]
+  },
+  {
+   "id": "n2",
+   "ambito": "mexico",
+   "ambitoTexto": "México y el mundo",
+   "fecha": "2026-12-16",
+   "historiaEnCurso": {
+    "id": "aranceles-mx-eeuu",
+    "titulo": "Acuerdo arancelario México–EE. UU.",
+    "capitulo": 7,
+    "dondeIbamos": "Ayer: no hubo acuerdo en Miami para bajar aranceles al acero, el aluminio y los autos, y la USTR acusó a México de «sobrecapacidad»."
+   },
+   "titular": "México, Canadá y Brasil cierran filas en el G20 de Miami; Washington mantiene aranceles y amaga con otros",
+   "quePaso": "En la cumbre del G20 en Doral, Miami, Lula da Silva, Mark Carney y Claudia Sheinbaum acordaron profundizar el comercio y la inversión entre los tres países, con los minerales críticos como prioridad. Canadá y Brasil acelerarán su negociación de libre comercio (10 Things, con Reuters y CBC).\n\nEl G20 adoptó la Declaración de Doral sin el respaldo de Brasil. Sheinbaum dijo que México sigue negociando con Washington. La prensa nacional resumió el resultado así: «Estados Unidos no quita aranceles y amaga con otro» (Reforma, vía UnoTV).",
+   "aMiQue": "Hecho: un grupo de 60 empresas, con más de 40% de la inversión extranjera en México, rechazó las conclusiones de la investigación de la Sección 301 (Milenio, vía UnoTV).\n\nInterpretación: la amenaza de nuevos aranceles por «sobrecapacidad» toca a la manufactura exportadora de Jalisco. Para una marca local, el efecto llega por dos vías: un peso más débil y clientes industriales más cautos al gastar.",
+   "contexto": "Las exportaciones mexicanas a Estados Unidos crecieron 22.6% anual de enero a octubre y el superávit bilateral supera los 214,000 millones de dólares (Economex). Ese superávit es justo lo que Washington señala.",
+   "queVigilar": "Si la USTR anuncia medidas concretas tras su investigación, y si el diálogo Velasco–Rubio tiene fecha.",
+   "fuentes": [
+    {
+     "nombre": "10 Things: Global News, 16 de diciembre de 2026",
+     "url": "https://www.10things.news/p/10-things-global-news-16th-december-a90"
+    },
+    {
+     "nombre": "UnoTV: Las de hoy, 16 de diciembre de 2026",
+     "url": "https://www.unotv.com/nacional/las-de-hoy-16-de-diciembre-de-2026/"
+    },
+    {
+     "nombre": "Havana Times: International News Briefs, 16 de diciembre de 2026",
+     "url": "https://havanatimes.org/news/international-news-briefs-for-wednesday-december-16-2026/"
+    }
+   ]
+  },
+  {
+   "id": "n3",
+   "ambito": "mundo",
+   "ambitoTexto": "Mundo",
+   "fecha": "2026-12-16",
+   "historiaEnCurso": {
+    "id": "golfo-petroleo",
+    "titulo": "Tensión en el Golfo y precio del petróleo",
+    "capitulo": 47,
+    "dondeIbamos": "El 14 de diciembre el Brent cerró en 84.78 dólares; cinco buques tanque se incendiaron en Ormuz y la marina iraní lo atribuyó a minas, sin confirmación independiente."
+   },
+   "titular": "El Brent sube 3.6% a 86.18 dólares tras reportes de cuatro petroleros en llamas en Ormuz",
+   "quePaso": "La marina de la Guardia Revolucionaria de Irán reportó cuatro petroleros en llamas en el estrecho de Ormuz. Es una afirmación iraní, sin confirmación independiente.\n\nEl Brent cerró en 86.18 dólares por barril, 3.01 más (+3.62%), y el WTI en 78.34 (+2.97%). Además, los inventarios de crudo de Estados Unidos bajaron 2.1 millones de barriles, a 422.5 millones, en la semana al 11 de diciembre (EIA, vía Reuters; citado por Profile News).",
+   "aMiQue": "Hecho: el petróleo es insumo del diésel que mueve la distribución y del plástico de los empaques.\n\nInterpretación: un barril que sube de golpe no cambia hoy el precio en la gasolinera, porque en México el subsidio vía IEPS amortigua. Pero si la tensión dura, sube el costo de fletes y de empaques. Vale la pena vigilarlo antes de fijar precios de 2027.",
+   "contexto": "Hace días el mercado pesaba más el exceso de oferta esperado para 2027 que el riesgo en Ormuz. Cada nuevo incidente cambia ese balance por unas horas o días.",
+   "queVigilar": "Si alguien confirma de forma independiente los incendios y si los seguros de transporte marítimo en la zona suben.",
+   "fuentes": [
+    {
+     "nombre": "Profile News: Daily Report December 16, 2026",
+     "url": "https://www.profilenews.com/en/daily-report-december-16-2026/"
+    }
+   ]
+  }
+ ],
+ "historia": {
+  "tarjetas": [
+   {
+    "tipo": "adivina",
+    "gancho": "En 1927 Massachusetts ejecutó a dos inmigrantes italianos. Cincuenta años después, el mismo estado firmó un papel sobre ellos.",
+    "contexto": "Nicola Sacco, zapatero, y Bartolomeo Vanzetti, vendedor de pescado, eran [[anarquistas|partidarios de una corriente política que rechaza el Estado y toda autoridad impuesta]] italianos. Fueron condenados a muerte por un asalto con dos muertos en 1920 y ejecutados el 23 de agosto de 1927. El 23 de agosto de 1977, el gobernador Michael Dukakis firmó una proclama sobre el caso.",
+    "pregunta": "¿Qué dijo esa proclama de 1977?",
+    "opciones": [
+     "Que los indultaba de manera oficial",
+     "Que eran inocentes del asalto",
+     "Que su juicio estuvo marcado por el prejuicio, sin decidir si eran culpables"
+    ]
+   },
+   {
+    "tipo": "historia",
+    "titulo": "Un asalto, dos anarquistas y un juez",
+    "texto": "15 de abril de 1920, South Braintree, Massachusetts. Dos hombres asaltan a quienes llevan la nómina de una fábrica de zapatos: unos 15,700 dólares. Matan al pagador, Frederick Parmenter, y al guardia, Alessandro Berardelli. Huyen en un auto.\n\nEl 5 de mayo, la policía detiene a Sacco y Vanzetti en un tranvía de Brockton. Los dos van armados. En el interrogatorio mienten sobre sus ideas y sus amigos. Era la época del [[Temor Rojo|ola de miedo al comunismo y al anarquismo en EE. UU. tras 1917, con redadas y deportaciones masivas]]: mentir podía ser miedo a la deportación, pero el fiscal lo presentó como «conciencia de culpa».\n\nEl juicio empezó el 31 de mayo de 1921 en Dedham. Lo presidió el juez Webster Thayer. Hubo testigos que se contradecían y peritajes de balas discutidos. El 14 de julio de 1921, el jurado los declaró culpables.\n\nLo que estaba en juego creció con los años. En 1925, un preso llamado Celestino Madeiros confesó haber participado en el asalto y dijo que Sacco y Vanzetti no estaban. Thayer negó un nuevo juicio. En 1927, el profesor de Derecho Felix Frankfurter publicó en *The Atlantic* un análisis demoledor del proceso. Un comité encabezado por el rector de Harvard revisó el caso y concluyó que el juicio había sido justo.\n\nFueron ejecutados la madrugada del 23 de agosto de 1927 en la prisión de Charlestown. Hubo protestas de París a Buenos Aires.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sacco_and_Vanzetti_trial_memorial_1.jpg?width=900",
+     "alt": "Memorial del juicio de Sacco y Vanzetti",
+     "pie": "Memorial del caso Sacco y Vanzetti.",
+     "credito": "Wikimedia Commons"
+    }
+   },
+   {
+    "tipo": "giro",
+    "titulo": "Ni indulto ni inocencia: el proceso",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Secours_rouge_international_1927_Sacco_et_Vanzetti.jpg?width=900",
+     "alt": "Cartel francés de 1927 en defensa de Sacco y Vanzetti",
+     "pie": "Cartel del Socorro Rojo Internacional en Francia, 1927. El caso se volvió causa mundial.",
+     "credito": "Wikimedia Commons"
+    },
+    "texto": "La respuesta es la tercera. Dukakis no los indultó ni los declaró inocentes. Su proclama dijo que el juicio estuvo impregnado de prejuicio contra los extranjeros y hostilidad hacia ideas políticas poco ortodoxas. Pidió que se borrara «todo estigma y deshonra» de sus nombres.\n\nLo sorprendente es que esa distinción sigue viva. Pruebas de balística de 1961 y de 1983 concluyeron que una de las balas mortales salió de la pistola de Sacco. Muchos historiadores creen que Vanzetti era inocente y discuten sobre Sacco. Otros señalan que las pruebas pudieron manipularse. No hay consenso.\n\nPero el juicio pudo ser injusto aunque uno de ellos fuera culpable. Un juez que, según testigos, habló con desprecio de los acusados fuera de la sala. Un fiscal que usó sus ideas políticas para pintarlos como peligrosos. Una confesión de otro hombre que no se tomó en serio. Esa es la duda que dio la vuelta al mundo: no «¿lo hicieron?», sino «¿se demostró de forma limpia?»."
+   },
+   {
+    "tipo": "herramienta",
+    "nombre": "Las dos preguntas del juez",
+    "texto": "Ante cualquier acusación, separa dos preguntas: **¿pasó?** y **¿se probó bien?** Son distintas. Una conclusión puede ser cierta y estar mal demostrada. Y una mala prueba no convierte en inocente a nadie.\n\nCómo usarla:\n\n1. Escribe la conclusión que te ofrecen («fue el proveedor», «fue el empleado»).\n2. Pregunta qué evidencia la sostiene y quién la reunió.\n3. Busca qué se dejó de investigar: la otra hipótesis, el testigo incómodo, la confesión de un tercero.\n4. Revisa si alguien juzga a la persona por lo que es (extranjero, rival, «el nuevo») en lugar de por lo que hizo.\n\nSi el proceso falla, la conclusión queda en duda aunque te guste."
+   },
+   {
+    "tipo": "dondeMas",
+    "titulo": "En una empresa mexicana",
+    "texto": "Piensa en un despido por un faltante en caja. La [[Ley Federal del Trabajo|ley que regula las relaciones laborales en México; su artículo 47 enumera las causas de rescisión sin responsabilidad para el patrón]] pide al patrón dar al trabajador un aviso escrito con la conducta y la fecha. Si no lo hace, se presume que el despido fue injustificado. Puedes tener razón sobre el faltante y perder el juicio por el proceso.\n\nLo mismo pasa en una auditoría o en una queja de un cliente. Antes de castigar, documenta: quién vio qué, cuándo y con qué prueba. La [[presunción de inocencia|principio por el cual toda persona se considera inocente mientras no se pruebe lo contrario; en México está en el artículo 20 constitucional]] no es solo para los tribunales: es una forma de no equivocarte con la persona equivocada."
+   },
+   {
+    "tipo": "llevaloATuVida",
+    "pregunta": "¿Qué conclusión diste por buena esta semana sin revisar cómo se llegó a ella?",
+    "texto": "Puede ser un reporte, un rumor de oficina o una explicación de un proveedor."
+   },
+   {
+    "tipo": "paraRecordar",
+    "frase": "Que algo sea cierto no basta: también tiene que estar bien probado."
+   }
+  ],
+  "paraProfundizar": {
+   "titulo": "Felix Frankfurter: «The Case of Sacco and Vanzetti», The Atlantic, marzo de 1927 (en inglés)",
+   "url": "https://www.theatlantic.com/magazine/archive/1927/03/the-case-of-sacco-and-vanzetti/306625/",
+   "minutos": 40
+  },
+  "repaso": [
+   {
+    "pregunta": "¿Por qué el fiscal usó contra Sacco y Vanzetti que mintieran al ser detenidos?",
+    "respuesta": "Lo presentó como «conciencia de culpa», aunque podía explicarse por el miedo a la deportación en pleno Temor Rojo."
+   },
+   {
+    "pregunta": "¿Qué concluyeron las pruebas de balística de 1961 y 1983?",
+    "respuesta": "Que una bala mortal salió de la pistola de Sacco; aun así el debate sobre su culpa y la limpieza del juicio sigue."
+   }
+  ],
+  "fuentes": [
+   {
+    "nombre": "The Atlantic: The Case of Sacco and Vanzetti, por Felix Frankfurter (1927)",
+    "url": "https://www.theatlantic.com/magazine/archive/1927/03/the-case-of-sacco-and-vanzetti/306625/"
+   },
+   {
+    "nombre": "Wikipedia: Sacco and Vanzetti",
+    "url": "https://en.wikipedia.org/wiki/Sacco_and_Vanzetti"
+   },
+   {
+    "nombre": "Wikimedia Commons: categoría Sacco and Vanzetti",
+    "url": "https://commons.wikimedia.org/wiki/Category:Sacco_and_Vanzetti"
+   }
+  ]
+ },
+ "materias": [
+  {
+   "materia": "Cine y fotografía",
+   "pilar": "cultura",
+   "formato": "miraEscucha",
+   "titulo": "Barry Lyndon, 1975: la escena de cartas iluminada solo con velas",
+   "contexto": "Stanley Kubrick quería que su película del siglo XVIII se viera como las pinturas de esa época, de noche, con la luz que entonces existía. El problema: el cine de 1975 necesitaba mucha más luz que una vela para registrar una imagen.",
+   "pregunta": "¿Cómo filmó las escenas nocturnas, como la de la mesa de juego?",
+   "opciones": [
+    "Con reflectores escondidos detrás de las velas",
+    "Con lentes fabricados para la NASA, capaces de captar casi solo la luz de las velas",
+    "De día, oscureciendo la imagen en el laboratorio"
+   ],
+   "revelacion": "Kubrick consiguió tres lentes Zeiss Planar 50 mm de apertura [[f/0.7|número f: cuanto más bajo, más luz deja pasar el lente]], de una serie mínima creada para la NASA y el programa Apolo. Hubo que adaptar la cámara para montarlos. Así filmó interiores iluminados casi solo con velas.\n\nCómo mirarla: fíjate en la luz cálida que cae sobre los rostros y se pierde en la oscuridad, como en un cuadro de Georges de La Tour. Mira también lo poco que se mueven los actores. Con un lente tan abierto, la [[profundidad de campo|zona de la imagen que se ve nítida, por delante y por detrás del punto enfocado]] era mínima: si alguien se inclinaba unos centímetros, salía de foco.\n\nEl director de fotografía, John Alcott, ganó el Óscar por esta película. La técnica no era un truco: era la idea. La luz cuenta un mundo donde todo, hasta el amor y el dinero, se juega en penumbra.",
+   "idea": "Cuando la técnica sirve a la idea, deja de verse como técnica.",
+   "wiki": "Barry Lyndon",
+   "claves": [
+    {
+     "nombre": "Stanley Kubrick",
+     "quien": "Director de Barry Lyndon, obsesionado con el control de cada imagen.",
+     "wiki": "Stanley Kubrick"
+    },
+    {
+     "nombre": "Profundidad de campo",
+     "quien": "Por qué los actores casi no podían moverse en esas escenas.",
+     "wiki": "Profundidad de campo"
+    },
+    {
+     "nombre": "Número f",
+     "quien": "La medida de cuánta luz deja pasar un lente.",
+     "wiki": "Número f"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué permitió a Kubrick filmar escenas con luz de velas en Barry Lyndon?",
+    "respuesta": "Lentes Zeiss de f/0.7 hechos para la NASA, montados en una cámara adaptada."
+   },
+   "correcta": 1,
+   "fuente": {
+    "nombre": "Wikipedia: Carl Zeiss Planar 50mm f/0.7",
+    "url": "https://en.wikipedia.org/wiki/Carl_Zeiss_Planar_50mm_f/0.7"
+   }
+  },
+  {
+   "materia": "Negocios y estrategia",
+   "pilar": "patrimonio",
+   "formato": "elCaso",
+   "titulo": "Lego, 2004: casi quiebra por tener demasiadas piezas",
+   "contexto": "A principios de los 2000, Lego perdía dinero. Había lanzado parques, ropa, videojuegos y miles de piezas nuevas. Cada set tenía piezas casi únicas y la fábrica producía miles de moldes distintos. En 2004 nombró director a Jørgen Vig Knudstorp, de 35 años.",
+   "pregunta": "¿Cuál fue una de sus primeras decisiones?",
+   "opciones": [
+    "Lanzar más líneas de producto para crecer",
+    "Reducir casi a la mitad el número de piezas distintas",
+    "Bajar 30% los precios de todos los sets"
+   ],
+   "revelacion": "Knudstorp atacó la [[complejidad|costo oculto de tener demasiadas variantes: más moldes, inventario y errores]]. Lego pasó de unas 12,900 piezas distintas a unas 7,000. Vendió la mayoría de sus parques Legoland y volvió a lo que lo hacía único: el ladrillo y el sistema de piezas que encajan entre sí.\n\nEl resultado llegó rápido: Lego volvió a ganar dinero en pocos años y luego se convirtió en una de las jugueterías más rentables del mundo. La lección no es «innovar menos», sino innovar dentro de un sistema que puedas producir con margen.\n\nPara una marca de consumo, la pregunta es incómoda: ¿cuántos de tus productos, presentaciones o sabores existen porque alguien los pidió una vez, y cuánto cuestan en inventario y atención?",
+   "idea": "Cada variante nueva tiene un costo que no aparece en su ficha: el de todo lo demás.",
+   "wiki": "Lego",
+   "claves": [
+    {
+     "nombre": "Jørgen Vig Knudstorp",
+     "quien": "Director de Lego desde 2004; encabezó la recuperación.",
+     "wiki": "Jørgen Vig Knudstorp"
+    },
+    {
+     "nombre": "Legoland",
+     "quien": "Los parques que Lego vendió en gran parte para concentrarse en el juguete.",
+     "wiki": "Legoland"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué hizo Lego con su catálogo de piezas en su rescate de 2004?",
+    "respuesta": "Lo redujo de unas 12,900 piezas distintas a unas 7,000 para bajar la complejidad."
+   },
+   "correcta": 1,
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lego_Color_Bricks.jpg?width=900",
+    "alt": "Ladrillos de Lego de colores",
+    "pie": "El ladrillo estándar: el centro del negocio que Lego recuperó.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Wikipedia: The Lego Group",
+    "url": "https://en.wikipedia.org/wiki/The_Lego_Group"
+   }
+  },
+  {
+   "materia": "Derecho y poder",
+   "pilar": "mundo",
+   "formato": "elCaso",
+   "titulo": "Mario Costeja, 2014: el hombre que pidió ser olvidado y se volvió famoso",
+   "contexto": "En 1998, el periódico *La Vanguardia* publicó avisos de subasta de un inmueble de Mario Costeja González por deudas con la Seguridad Social. Años después, la deuda estaba saldada, pero al buscar su nombre en Google aparecían esos avisos. Pidió que se borraran.",
+   "pregunta": "El caso llegó al Tribunal de Justicia de la Unión Europea. ¿Qué decidió en mayo de 2014?",
+   "opciones": [
+    "Que Google no responde porque solo muestra lo que otros publican",
+    "Que el periódico debía borrar sus avisos de 1998",
+    "Que Google debía quitar los enlaces de sus resultados, aunque los avisos siguieran publicados"
+   ],
+   "revelacion": "El 13 de mayo de 2014 el tribunal resolvió que un buscador trata datos personales y es responsable de ese tratamiento. Si la información es inadecuada, ya no es pertinente o es excesiva con el paso del tiempo, la persona puede pedir que se desindexe. La hemeroteca del periódico se quedó intacta. Así nació el llamado [[derecho al olvido|derecho a pedir que ciertos datos personales dejen de aparecer en los buscadores]].\n\nLa ironía: el caso volvió famoso justo lo que Costeja quería que se olvidara. Y abrió un debate que sigue: ¿quién decide qué deja de ser relevante? En la práctica, las empresas privadas que reciben las solicitudes.\n\nPara una marca, la lección es doble: lo que se publica dura mucho, y el derecho a la privacidad choca con el derecho del público a saber.",
+   "idea": "El pasado no se borra; a veces solo se puede dejar de señalar.",
+   "wiki": "Derecho al olvido",
+   "claves": [
+    {
+     "nombre": "Tribunal de Justicia de la Unión Europea",
+     "quien": "Máximo tribunal sobre derecho de la UE; dictó la sentencia.",
+     "wiki": "Tribunal de Justicia de la Unión Europea"
+    },
+    {
+     "nombre": "Reglamento General de Protección de Datos",
+     "quien": "Norma europea de 2016 que incorporó el derecho de supresión.",
+     "wiki": "Reglamento General de Protección de Datos"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué ordenó el caso Costeja (2014)?",
+    "respuesta": "Que los buscadores pueden tener que retirar de sus resultados enlaces a datos personales ya no pertinentes, aunque la publicación original siga."
+   },
+   "correcta": 2,
+   "fuente": {
+    "nombre": "Wikipedia: Google Spain v AEPD and Mario Costeja González",
+    "url": "https://en.wikipedia.org/wiki/Google_Spain_v_AEPD_and_Mario_Costeja_Gonz%C3%A1lez"
+   }
+  },
+  {
+   "materia": "Productos digitales escalables",
+   "pilar": "patrimonio",
+   "formato": "sigueDinero",
+   "titulo": "Linktree: un negocio de 1,300 millones nacido de una regla de Instagram",
+   "contexto": "Instagram permitía un solo enlace en el perfil. En 2016, en Melbourne, los hermanos Alex y Anthony Zaccaria y Nick Humphreys tenían una agencia que trabajaba con músicos que necesitaban enlazar a todo: discos, giras, tiendas. Hicieron una página con una lista de enlaces.",
+   "pregunta": "¿Cómo ganaba dinero esa página tan simple?",
+   "opciones": [
+    "Con publicidad en cada perfil",
+    "Gratis para la mayoría y planes de pago con diseño, estadísticas y funciones extra",
+    "Cobrando a Instagram por cada visita"
+   ],
+   "revelacion": "Linktree es [[freemium|modelo donde el producto básico es gratis y se cobra por funciones avanzadas]]. Millones usan la versión gratis; una parte paga cada mes por personalizar, medir clics o vender desde la página. Cada usuario nuevo cuesta casi nada en servidores.\n\nEn marzo de 2022, Linktree recaudó 110 millones de dólares con una valuación de 1,300 millones. El riesgo estaba a la vista: el negocio dependía de una limitación ajena. En 2023, Instagram empezó a permitir hasta cinco enlaces en el perfil.\n\nLa lección para un producto digital: resolver la molestia de una plataforma puede ser un gran inicio, pero hay que construir algo más (datos, ventas, herramientas) antes de que la plataforma la resuelva por su cuenta.",
+   "idea": "Si tu negocio vive de un límite ajeno, construye algo propio antes de que el límite desaparezca.",
+   "wiki": "Instagram",
+   "claves": [
+    {
+     "nombre": "Instagram",
+     "quien": "La plataforma cuya regla de un solo enlace dio origen a Linktree.",
+     "wiki": "Instagram"
+    },
+    {
+     "nombre": "Freemium",
+     "quien": "El modelo de negocio de Linktree.",
+     "wiki": "Freemium"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Cuál era el mayor riesgo del modelo de Linktree?",
+    "respuesta": "Depender de una limitación de Instagram (un solo enlace), que la plataforma podía quitar; en 2023 permitió hasta cinco."
+   },
+   "correcta": 1,
+   "fuente": {
+    "nombre": "Wikipedia: Linktree",
+    "url": "https://en.wikipedia.org/wiki/Linktree"
+   }
+  }
+ ],
+ "hechos": [
+  {
+   "materia": "Mente y decisiones",
+   "pilar": "mente",
+   "epoca": "1961",
+   "titulo": "El hombre de los Papeles del Pentágono descubrió antes que odiamos lo incierto",
+   "dato": "Diez años antes de filtrar los Papeles del Pentágono, Daniel Ellsberg publicó un acertijo con urnas y bolas de colores. Mostró que la gente prefiere una apuesta con riesgo conocido a otra con riesgo desconocido, aunque no tenga ninguna razón para pensar que es peor.",
+   "explicacion": "El experimento es simple. Una urna tiene 50 bolas rojas y 50 negras; otra tiene 100 bolas en proporción desconocida. Casi todos eligen apostar con la primera, sea cual sea el color. Esa preferencia contradice la teoría clásica de la decisión: si eliges la urna conocida para el rojo y también para el negro, actúas como si en la otra hubiera menos de ambos colores, lo cual es imposible.\n\nA esto se le llama [[aversión a la ambigüedad|preferencia por riesgos cuyas probabilidades se conocen sobre riesgos cuyas probabilidades se ignoran]]. Explica por qué un cliente prefiere la marca que ya conoce, aunque la nueva sea igual de buena. El mismo Ellsberg, en 1971, filtró a la prensa el estudio secreto del Pentágono sobre Vietnam.",
+   "fuente": {
+    "nombre": "Wikipedia: Ellsberg paradox",
+    "url": "https://en.wikipedia.org/wiki/Ellsberg_paradox"
+   },
+   "wiki": "Paradoja de Ellsberg",
+   "claves": [
+    {
+     "nombre": "Daniel Ellsberg",
+     "quien": "Economista y analista militar; publicó la paradoja en 1961 y filtró los Papeles del Pentágono en 1971.",
+     "wiki": "Daniel Ellsberg"
+    },
+    {
+     "nombre": "Papeles del Pentágono",
+     "quien": "Estudio secreto sobre Vietnam que The New York Times publicó en 1971.",
+     "wiki": "Papeles del Pentágono"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué mostró la paradoja de Ellsberg?",
+    "respuesta": "Que preferimos apuestas con probabilidades conocidas a otras con probabilidades desconocidas: la aversión a la ambigüedad."
+   }
+  },
+  {
+   "materia": "Disciplina y hábitos",
+   "pilar": "caracter",
+   "epoca": "2008",
+   "titulo": "Phelps ganó un oro con los goggles llenos de agua porque había ensayado nadar a ciegas",
+   "dato": "En la final de 200 metros mariposa de Pekín 2008, los goggles de Michael Phelps se llenaron de agua al tirarse. Nadó casi sin ver, contando brazadas, y ganó con récord mundial: 1:52.03.",
+   "explicacion": "Su entrenador, Bob Bowman, lo había hecho repetir durante años una rutina mental: imaginar cada carrera completa, incluidos los imprevistos, y a veces entrenar con poca visibilidad. Cuando falló el equipo, el cuerpo siguió un guion que ya conocía. Phelps contó las brazadas que le faltaban para cada pared.\n\nLa lección de disciplina no es la fuerza de voluntad del momento, sino el ensayo previo. Quien ya practicó qué hacer cuando algo sale mal decide menos bajo presión. Fue el cuarto de sus ocho oros en esos Juegos.",
+   "fuente": {
+    "nombre": "Wikipedia: Michael Phelps",
+    "url": "https://en.wikipedia.org/wiki/Michael_Phelps"
+   },
+   "wiki": "Michael Phelps",
+   "claves": [
+    {
+     "nombre": "Juegos Olímpicos de Pekín 2008",
+     "quien": "Donde Phelps ganó ocho oros, récord en unos mismos Juegos.",
+     "wiki": "Juegos Olímpicos de Pekín 2008"
+    },
+    {
+     "nombre": "Estilo mariposa",
+     "quien": "El estilo de nado de esa final, el más exigente en técnica.",
+     "wiki": "Estilo mariposa"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué hizo Phelps cuando sus goggles se llenaron de agua en Pekín 2008?",
+    "respuesta": "Nadó contando brazadas, como lo había ensayado, y ganó con récord mundial."
+   }
+  },
+  {
+   "materia": "Deporte y aire libre",
+   "pilar": "cuerpo",
+   "epoca": "1971",
+   "titulo": "La suela de Nike salió de la wafflera de la esposa del entrenador",
+   "dato": "En 1971, Bill Bowerman, entrenador de atletismo en la Universidad de Oregon, vertió hule en la wafflera de su casa para hacer una suela que agarrara mejor en pista. Arruinó la wafflera, pero de ahí salió el Waffle Trainer.",
+   "explicacion": "Bowerman buscaba tracción sin peso: los tacos de los cuadritos agarraban en pasto y tierra sin los clavos de metal. El modelo Waffle Trainer salió a la venta a mediados de los setenta y se volvió uno de los éxitos tempranos de Nike.\n\nBowerman había fundado en 1964, con su exalumno Phil Knight, Blue Ribbon Sports, la empresa que luego se llamó Nike. Su caso enseña algo útil: muchas innovaciones nacen de un usuario experto que modifica lo que tiene a mano.",
+   "fuente": {
+    "nombre": "Wikipedia: Bill Bowerman",
+    "url": "https://en.wikipedia.org/wiki/Bill_Bowerman"
+   },
+   "wiki": "Bill Bowerman",
+   "claves": [
+    {
+     "nombre": "Phil Knight",
+     "quien": "Exalumno de Bowerman y cofundador de Nike.",
+     "wiki": "Phil Knight"
+    },
+    {
+     "nombre": "Nike",
+     "quien": "La empresa que nació como Blue Ribbon Sports en 1964.",
+     "wiki": "Nike, Inc."
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Con qué hizo Bill Bowerman la primera suela tipo waffle?",
+    "respuesta": "Con la wafflera de su casa, vertiendo hule en ella en 1971."
+   }
+  },
+  {
+   "materia": "Arte y pintura",
+   "pilar": "cultura",
+   "epoca": "1828",
+   "titulo": "Francia ofreció 6,000 francos a quien fabricara el azul más caro del mundo",
+   "dato": "Durante siglos, el azul ultramar se hacía moliendo lapislázuli de minas de Afganistán y podía costar más que el oro. En 1824, una sociedad francesa ofreció 6,000 francos a quien lo fabricara de forma sintética. En 1828 lo logró Jean-Baptiste Guimet.",
+   "explicacion": "Por eso los pintores del Renacimiento reservaban el ultramar para lo más importante, como el manto de la Virgen, y los contratos llegaban a especificar cuánto se usaría. El color era también una señal de lujo para quien pagaba la obra.\n\nEl ultramar sintético, conocido como «azul Guimet», bajó el precio de forma drástica. Un químico alemán, Christian Gmelin, reclamó haberlo logrado casi al mismo tiempo. La fortuna de la familia Guimet financió después un famoso museo de arte asiático en París.",
+   "fuente": {
+    "nombre": "Wikipedia: Ultramarine",
+    "url": "https://en.wikipedia.org/wiki/Ultramarine"
+   },
+   "wiki": "Azul ultramar",
+   "claves": [
+    {
+     "nombre": "Lapislázuli",
+     "quien": "La piedra azul de la que se obtenía el pigmento original.",
+     "wiki": "Lapislázuli"
+    },
+    {
+     "nombre": "Museo Guimet",
+     "quien": "Museo de artes asiáticas de París, fundado por Émile Guimet, hijo del inventor.",
+     "wiki": "Museo Guimet"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Quién ganó el premio francés para fabricar ultramar sintético y en qué año?",
+    "respuesta": "Jean-Baptiste Guimet, en 1828."
+   },
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Natural_ultramarine_pigment.jpg?width=900",
+    "alt": "Pigmento natural de azul ultramar",
+    "pie": "Pigmento de ultramar natural, molido de lapislázuli.",
+    "credito": "Wikimedia Commons"
+   }
+  },
+  {
+   "materia": "Derecho y poder",
+   "pilar": "mundo",
+   "epoca": "2026",
+   "titulo": "Desde enero, dos tercios del océano tienen por fin un tratado propio",
+   "dato": "El 17 de enero de 2026 entró en vigor el Tratado de Alta Mar de la ONU. Cubre las aguas fuera de cualquier jurisdicción nacional, cerca de dos tercios del océano, que hasta entonces casi no tenían reglas para proteger la vida marina.",
+   "explicacion": "Se aprobó en junio de 2023 tras unas dos décadas de negociación y entró en vigor 120 días después de alcanzar 60 ratificaciones, en septiembre de 2025. Permite crear [[áreas marinas protegidas|zonas del mar con límites a la pesca y otras actividades para conservar la biodiversidad]] en alta mar, exige estudios de impacto ambiental y regula cómo se comparten los beneficios de los recursos genéticos marinos.\n\nNo todos los países lo han ratificado: Estados Unidos lo firmó en 2023 pero no lo ha ratificado. Un tratado obliga solo a quienes lo aceptan, y esa es la gran debilidad del derecho internacional.",
+   "fuente": {
+    "nombre": "Naciones Unidas: Acuerdo sobre la biodiversidad marina fuera de la jurisdicción nacional (BBNJ)",
+    "url": "https://www.un.org/bbnj/"
+   },
+   "wiki": "Alta mar",
+   "claves": [
+    {
+     "nombre": "Convención del Mar",
+     "quien": "Tratado de 1982 que define las zonas marítimas; el nuevo acuerdo se apoya en ella.",
+     "wiki": "Convención de las Naciones Unidas sobre el Derecho del Mar"
+    },
+    {
+     "nombre": "Área marina protegida",
+     "quien": "Figura de conservación que el tratado permite crear en alta mar.",
+     "wiki": "Área marina protegida"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Cuándo entró en vigor el Tratado de Alta Mar y qué parte del océano cubre?",
+    "respuesta": "El 17 de enero de 2026; cubre las aguas fuera de jurisdicción nacional, cerca de dos tercios del océano."
+   }
+  },
+  {
+   "materia": "Productos digitales escalables",
+   "pilar": "patrimonio",
+   "epoca": "2013",
+   "titulo": "Undertale pidió 5,000 dólares y recibió diez veces más",
+   "dato": "En 2013, Toby Fox pidió 5,000 dólares en Kickstarter para terminar un videojuego que hacía casi solo. Reunió 51,124 dólares. *Undertale* salió en 2015 y vendió millones de copias.",
+   "explicacion": "El financiamiento colectivo sirvió para dos cosas: pagar el desarrollo y probar que había público antes de terminar. Quien apoya un proyecto así compra por adelantado y, además, se vuelve su primer promotor.\n\nComo producto digital, cada copia extra casi no costaba nada. Fox hizo la mayor parte del código, la historia y la música; la artista Temmie Chang ayudó con gráficos. La escala vino del boca en boca, no de la publicidad.",
+   "fuente": {
+    "nombre": "Wikipedia: Undertale",
+    "url": "https://en.wikipedia.org/wiki/Undertale"
+   },
+   "wiki": "Undertale",
+   "claves": [
+    {
+     "nombre": "Toby Fox",
+     "quien": "Desarrollador y compositor estadounidense, autor de Undertale.",
+     "wiki": "Toby Fox"
+    },
+    {
+     "nombre": "Kickstarter",
+     "quien": "Plataforma de financiamiento colectivo donde se financió el juego.",
+     "wiki": "Kickstarter"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Cuánto pidió y cuánto reunió Toby Fox en Kickstarter para Undertale?",
+    "respuesta": "Pidió 5,000 dólares y reunió 51,124 en 2013."
+   }
+  },
+  {
+   "materia": "El cosmos",
+   "pilar": "futuro",
+   "epoca": "2032",
+   "titulo": "Un asteroide que ya no amenaza a la Tierra podría chocar con la Luna en 2032",
+   "dato": "El asteroide 2024 YR4 llegó a tener en febrero de 2025 una probabilidad de 3.1% de chocar con la Tierra el 22 de diciembre de 2032, la más alta registrada para un objeto de su tamaño. Nuevas observaciones la bajaron casi a cero, pero subió la de chocar con la Luna: alrededor de 4% a mediados de 2025.",
+   "explicacion": "Mide unos 60 metros, según el telescopio James Webb. No es un asesino de planetas, pero podría destruir una ciudad. Por eso agencias como la NASA y la ESA lo siguieron de cerca: es un ensayo real de [[defensa planetaria|conjunto de técnicas para detectar y desviar objetos que podrían chocar con la Tierra]].\n\nSi golpeara la Luna, dejaría un cráter de cientos de metros y lanzaría polvo al espacio; algunos estudios analizan el riesgo para satélites. Es un buen ejemplo de cómo la ciencia trabaja con probabilidades que cambian cuando llegan datos nuevos.",
+   "fuente": {
+    "nombre": "NASA: 2024 YR4",
+    "url": "https://science.nasa.gov/solar-system/asteroids/2024-yr4/"
+   },
+   "wiki": "2024 YR4",
+   "claves": [
+    {
+     "nombre": "Defensa planetaria",
+     "quien": "Esfuerzo para detectar y desviar asteroides peligrosos.",
+     "wiki": "Defensa planetaria"
+    },
+    {
+     "nombre": "Telescopio espacial James Webb",
+     "quien": "Midió el tamaño del asteroide en 2025.",
+     "wiki": "Telescopio espacial James Webb"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué pasó con el riesgo de 2024 YR4?",
+    "respuesta": "El de chocar con la Tierra en 2032 bajó casi a cero, pero el de chocar con la Luna subió a alrededor de 4% (mediados de 2025)."
+   }
+  },
+  {
+   "materia": "Gastronomía, vino y destilados",
+   "pilar": "gusto",
+   "epoca": "Siglo XVIII",
+   "titulo": "Europa se llevó el maíz pero no la cal, y se enfermó",
+   "dato": "Los pueblos de Mesoamérica cocían el maíz con cal antes de molerlo: la [[nixtamalización|cocción del maíz en agua con cal que suaviza el grano y libera la niacina]]. Europa adoptó el maíz sin esa técnica, y donde se volvió alimento básico apareció la pelagra.",
+   "explicacion": "La pelagra es una enfermedad por falta de niacina (vitamina B3). Produce manchas en la piel, diarrea y confusión. En 1735 el médico español Gaspar Casal la describió en Asturias como «mal de la rosa». Se extendió por el norte de Italia y, a principios del siglo XX, por el sur de Estados Unidos, donde causó miles de muertes.\n\nEl maíz tiene niacina, pero en una forma que el cuerpo casi no aprovecha. La cal la libera. La tortilla no es solo tradición: es tecnología alimentaria de miles de años. La causa se aclaró hasta que Joseph Goldberger demostró en 1915 que era un problema de dieta, y la niacina se identificó en 1937.",
+   "fuente": {
+    "nombre": "Wikipedia: Pellagra",
+    "url": "https://en.wikipedia.org/wiki/Pellagra"
+   },
+   "wiki": "Nixtamalización",
+   "claves": [
+    {
+     "nombre": "Pelagra",
+     "quien": "Enfermedad por falta de niacina, ligada a dietas basadas en maíz sin nixtamalizar.",
+     "wiki": "Pelagra"
+    },
+    {
+     "nombre": "Niacina",
+     "quien": "Vitamina B3; la nixtamalización la vuelve aprovechable.",
+     "wiki": "Niacina"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Por qué Europa sufrió pelagra al adoptar el maíz?",
+    "respuesta": "Porque no lo nixtamalizaba con cal, y sin ese proceso la niacina del maíz casi no se aprovecha."
+   },
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nixtamal.jpg?width=900",
+    "alt": "Granos de maíz nixtamalizado",
+    "pie": "Nixtamal: maíz cocido con cal, la base de la tortilla.",
+    "credito": "Wikimedia Commons"
+   }
+  }
+ ],
+ "lectura": {
+  "libro": "Walden",
+  "autor": "Henry David Thoreau",
+  "capitulo": {
+   "numero": 2,
+   "total": 6,
+   "titulo": "Dónde viví y para qué viví"
+  },
+  "minutos": 9,
+  "imagen": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Replica_of_Thoreau%27s_cabin_near_Walden_Pond_and_his_statue.jpg?width=900",
+   "alt": "Réplica de la cabaña de Thoreau y su estatua junto a la laguna de Walden",
+   "pie": "Réplica de la cabaña de Thoreau y su estatua, cerca de la laguna de Walden.",
+   "credito": "Wikimedia Commons"
+  },
+  "secciones": [
+   {
+    "tipo": "texto",
+    "texto": "¿Cuántas cosas podrías dejar de tener sin perder nada importante? Thoreau creía que esa cuenta decía más de tu riqueza que tu saldo en el banco. El segundo capítulo de *Walden* es la respuesta a una pregunta sencilla y difícil: ¿para qué vivo?"
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "La granja que casi compró"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Antes del bosque, Thoreau jugó a ser comprador de granjas. Recorría el campo cerca de Concord, se imaginaba viviendo en cada una y, dice, así las «poseía» sin pagarlas. Con una, la granja Hollowell, llegó más lejos: acordó comprarla."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Antes de cerrar el trato, la esposa del dueño cambió de opinión y quiso quedársela. El dueño le ofreció diez dólares para liberarlo del acuerdo. Thoreau, con humor, cuenta que se quedó con los diez dólares, con la granja en la imaginación y sin la carga de mantenerla. Había disfrutado lo mejor del lugar —el paisaje— sin pagar su costo."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Detrás de la broma hay una idea seria. Comprar algo no es solo pagarlo una vez: es comprometer tiempo, trabajo y atención para cuidarlo. Por eso escribe una de sus frases más citadas:"
+   },
+   {
+    "tipo": "cita",
+    "texto": "Un hombre es rico en proporción al número de cosas que puede permitirse dejar en paz.",
+    "fuente": "Henry David Thoreau, Walden (1854), «Dónde viví y para qué viví»"
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "El 4 de julio de 1845"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Thoreau se mudó a su cabaña junto a la laguna de Walden el 4 de julio de 1845, Día de la Independencia de Estados Unidos. La coincidencia no le pareció casual. Él también declaraba una independencia: la de su tiempo."
+   },
+   {
+    "tipo": "texto",
+    "texto": "La cabaña aún no estaba terminada. No tenía chimenea y las paredes dejaban pasar el aire de la mañana. Le gustaba así: dice que vivir ahí era como habitar en la copa de una montaña, en contacto con la luz y el viento. Cada mañana era, escribe, una invitación alegre a hacer su vida tan sencilla como la naturaleza misma."
+   },
+   {
+    "tipo": "imagen",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Henry_David_Thoreau's_Cabin_Site_at_Walden_Pond.jpg?width=900",
+    "alt": "Sitio donde estuvo la cabaña de Thoreau en Walden",
+    "pie": "El lugar donde estuvo la cabaña original, hoy marcado con piedras.",
+    "credito": "Wikimedia Commons"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Para Thoreau, la mañana era casi sagrada. No por la hora del reloj, sino por un estado de alerta. «Estar despierto es estar vivo», dice. La mayoría de la gente, piensa, pasa el día medio dormida: haciendo cosas por costumbre, sin decidir."
+   },
+   {
+    "tipo": "pregunta",
+    "pregunta": "¿Qué ganó Thoreau con el trato fallido de la granja Hollowell?",
+    "opciones": [
+     "La granja, a mitad de precio",
+     "Diez dólares y el gusto del paisaje, sin la carga de mantenerla",
+     "Un empleo como administrador de la granja"
+    ],
+    "correcta": 1,
+    "explicacion": "El dueño le pagó diez dólares para cancelar el acuerdo. Thoreau dice que disfrutó lo mejor del lugar sin el costo de poseerlo."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Por qué se fue al bosque"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Aquí llega el párrafo que ha hecho famoso al libro. Thoreau no se fue a esconderse ni a protestar. Se fue a hacer un experimento con su propia vida:"
+   },
+   {
+    "tipo": "cita",
+    "texto": "Me fui a los bosques porque quería vivir de forma deliberada, enfrentar solo los hechos esenciales de la vida, y ver si podía aprender lo que tenía que enseñarme, y no descubrir, al morir, que no había vivido.",
+    "fuente": "Henry David Thoreau, Walden (1854), «Dónde viví y para qué viví»"
+   },
+   {
+    "tipo": "texto",
+    "texto": "La palabra clave es *deliberada*. Vivir de forma deliberada es elegir lo que haces en lugar de dejar que lo decidan la costumbre, la presión de los vecinos o la prisa. Thoreau quería reducir la vida a sus términos más simples para ver si era mezquina o sublime. Y luego contarlo."
+   },
+   {
+    "tipo": "nota",
+    "titulo": "No era un ermitaño",
+    "texto": "Walden estaba a unos dos kilómetros de Concord. Thoreau iba al pueblo, recibía visitas y cenaba a veces con amigos. El terreno era de su amigo Ralph Waldo Emerson. El experimento no era huir del mundo, sino ver cuánto necesitaba de él."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "«Simplifica, simplifica»"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Su diagnóstico de la vida moderna es directo: la desperdiciamos en detalles. Contamos cosas que no importan, nos ocupamos de mil asuntos pequeños y no nos queda tiempo para los grandes."
+   },
+   {
+    "tipo": "cita",
+    "texto": "Nuestra vida se desperdicia en detalles. […] ¡Simplicidad, simplicidad, simplicidad! Te digo: que tus asuntos sean dos o tres, y no cien o mil.",
+    "fuente": "Henry David Thoreau, Walden (1854), «Dónde viví y para qué viví»"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Lo aplica también a la nación. Critica a un país que se endeuda para construir ferrocarriles y enviar telegramas más rápido, sin preguntarse si tiene algo importante que decir. Y lo resume con una inversión famosa: nosotros no viajamos en el tren; el tren viaja sobre nosotros. Cada durmiente de las vías, dice con humor negro, es un hombre."
+   },
+   {
+    "tipo": "texto",
+    "texto": "La idea es actual. Muchas herramientas prometen ahorrar tiempo y terminan exigiendo más: más mensajes, más reuniones, más mantenimiento. Thoreau preguntaría: ¿la herramienta te sirve, o tú la sirves a ella?"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Su crítica no va contra la técnica en sí. Thoreau era agrimensor, medía terrenos con precisión y trabajó en la fábrica de lápices de su familia, donde mejoró el proceso de la mina de grafito. Le gustaban las cosas bien hechas. Lo que rechazaba era la prisa sin propósito: correr más rápido sin saber hacia dónde."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Las noticias que no son noticia"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Una de las páginas más provocadoras del capítulo es sobre los periódicos. Thoreau dice que nunca leyó una noticia memorable en uno. Si ya leíste que a un hombre lo asaltaron, que hubo un incendio o un naufragio, no necesitas leer de otro: el principio es el mismo. Lo que se repite es entretenimiento disfrazado de información."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Exagera, como siempre. Pero su punto sirve para elegir qué leer: ¿esta noticia cambia algo que voy a decidir, o solo me ocupa la cabeza? La pregunta es la misma que guía la sección de noticias de AUXO."
+   },
+   {
+    "tipo": "pregunta",
+    "pregunta": "¿Qué quiere decir Thoreau con «no viajamos en el tren; el tren viaja sobre nosotros»?",
+    "opciones": [
+     "Que los trenes de su época eran peligrosos",
+     "Que las herramientas que construimos pueden terminar dominando nuestra vida",
+     "Que prefería caminar a viajar"
+    ],
+    "correcta": 1,
+    "explicacion": "Critica el progreso que exige sacrificios sin preguntar para qué sirve: la herramienta acaba mandando sobre quien la usa."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "El río del tiempo"
+   },
+   {
+    "tipo": "texto",
+    "texto": "El capítulo termina con una imagen tranquila. Thoreau compara el tiempo con un río donde va a pescar: bebe de él, ve el fondo de arena y nota lo poco profundo que es. La corriente se va, pero la eternidad queda."
+   },
+   {
+    "tipo": "cita",
+    "texto": "El tiempo no es más que el río en el que voy a pescar.",
+    "fuente": "Henry David Thoreau, Walden (1854), «Dónde viví y para qué viví»"
+   },
+   {
+    "tipo": "texto",
+    "texto": "No es una invitación a la pereza. Es una invitación a no dejarse arrastrar por la corriente de lo urgente, y a poner la atención donde está lo que dura."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Cómo leer a Thoreau hoy"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Conviene leer a Thoreau con dos ojos. Uno toma en serio su pregunta. El otro recuerda sus límites. Thoreau no tenía hijos ni empleados que dependieran de él, y su familia vivía en el pueblo, a poca distancia. Su experimento era posible en parte porque su vida ya era sencilla y tenía una red cerca."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Eso no invalida su punto. Lo vuelve más preciso. No se trata de irse a una cabaña, sino de hacer la cuenta que él hizo: qué cuesta cada compromiso en horas de vida, y si esas horas compran algo que de verdad quieres. Un emprendedor puede hacer el ejercicio con su agenda de una semana: marcar en verde lo esencial, en gris lo que es detalle heredado y en rojo lo que nadie se atreve a quitar."
+   },
+   {
+    "tipo": "texto",
+    "texto": "También vale la pena notar su estilo. Thoreau escribe con exageraciones deliberadas, juegos de palabras y frases que se pueden repetir. Sabía que una idea se recuerda cuando se dice con imagen: el tren que viaja sobre nosotros, el río del tiempo, la granja que se posee sin comprar. Es retórica al servicio de una idea práctica."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Y hay un detalle que suele perderse: Thoreau no se quedó para siempre. Vivió en Walden dos años y dos meses y luego volvió al pueblo. Dijo que tenía otras vidas que vivir. El experimento no era una regla para todos, sino una prueba con fecha de término. Esa es quizá su lección más moderna: probar un cambio de vida como se prueba un producto, con un plazo, observando y llevando notas."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Lo que deja este capítulo"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Para un emprendedor, Thoreau es incómodo. Parece estar contra el crecimiento. Pero su pregunta es útil para cualquier negocio: ¿qué parte de lo que hago es esencial y qué parte es detalle que se acumuló? Una empresa también puede perder su vida en detalles."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Y para la vida personal, el capítulo deja un ejercicio concreto: revisar qué posees, qué te posee y qué podrías dejar en paz."
+   },
+   {
+    "tipo": "texto",
+    "texto": "En el próximo capítulo, Thoreau habla de la lectura y de los sonidos del bosque: lo que se aprende cuando uno deja de hablar."
+   }
+  ],
+  "paraLlevar": [
+   "Eres rico en proporción a las cosas que puedes dejar en paz.",
+   "Vivir de forma deliberada es elegir, no dejar que la costumbre elija por ti.",
+   "Antes de adoptar una herramienta, pregunta si la vas a usar o si te va a usar."
+  ],
+  "repaso": [
+   {
+    "pregunta": "¿Por qué fue Thoreau a vivir a los bosques, según él?",
+    "respuesta": "Para vivir de forma deliberada, enfrentar solo lo esencial y no descubrir al morir que no había vivido."
+   },
+   {
+    "pregunta": "¿Qué fecha eligió Thoreau para mudarse a Walden?",
+    "respuesta": "El 4 de julio de 1845, Día de la Independencia de Estados Unidos."
+   }
+  ],
+  "proximo": "Capítulo 3: Leer y escuchar.",
+  "fuentes": [
+   {
+    "nombre": "Proyecto Gutenberg: Walden, and On The Duty Of Civil Disobedience (#205)",
+    "url": "https://www.gutenberg.org/cache/epub/205/pg205-images.html"
+   },
+   {
+    "nombre": "Proyecto Gutenberg: ficha de Walden",
+    "url": "https://www.gutenberg.org/ebooks/205"
+   }
+  ],
+  "nota": "Citas traducidas por AUXO a partir de la edición inglesa de dominio público de Walden (Proyecto Gutenberg #205)."
+ },
+ "palabra": {
+  "palabra": "Indulto",
+  "categoria": "Sustantivo masculino",
+  "pronunciacion": "in-DUL-to",
+  "definicion": "Perdón por el cual se elimina total o parcialmente una pena, o se cambia por otra más leve.",
+  "origen": "Del latín *indultum*, «concesión», de *indulgere*, «ser indulgente, conceder».",
+  "ejemplo": "En 1977, Dukakis no concedió un indulto a Sacco y Vanzetti: declaró que su juicio había sido injusto.",
+  "repaso": {
+   "pregunta": "¿Qué es un indulto?",
+   "respuesta": "El perdón total o parcial de una pena, o su cambio por una más leve."
+  }
+ },
+ "frances": {
+  "frase": "Le doute profite à l'accusé.",
+  "traduccion": "La duda favorece al acusado.",
+  "pronunciacion": "lö DUT pro-FIT a la-kü-ZÉ",
+  "uso": "Cultura y derecho. Es la versión francesa del principio *in dubio pro reo*. También se usa en conversación cuando no hay pruebas claras contra alguien.",
+  "variante": "En latín, como se cita en tribunales: « In dubio pro reo ». Coloquial: « Dans le doute, abstiens-toi. » («En la duda, abstente.»)",
+  "repaso": {
+   "pregunta": "¿Cómo dices en francés que la duda favorece al acusado?",
+   "respuesta": "« Le doute profite à l'accusé. »"
+  }
+ },
+ "microexamen": [
+  {
+   "origen": "Historia",
+   "pregunta": "¿Qué dijo en 1925 Celestino Madeiros sobre el asalto de South Braintree?",
+   "opciones": [
+    "Que él participó y que Sacco y Vanzetti no estaban",
+    "Que vio a Sacco disparar",
+    "Que el dinero nunca fue robado"
+   ],
+   "correcta": 0,
+   "explicacion": "Madeiros confesó su participación y exculpó a ambos. El juez Thayer negó un nuevo juicio."
+  },
+  {
+   "origen": "Noticias",
+   "pregunta": "¿Cuántas sesiones seguidas acumulaba en caída la Bolsa Mexicana al 16 de diciembre?",
+   "opciones": [
+    "Dos",
+    "Tres",
+    "Cinco"
+   ],
+   "correcta": 2,
+   "explicacion": "Cerró en 67,429 puntos (−0.92%), su quinta caída seguida y su nivel más bajo desde el 14 de octubre."
+  },
+  {
+   "origen": "Materias",
+   "pregunta": "¿Qué hizo Lego con su catálogo de piezas para salir de su crisis en 2004?",
+   "opciones": [
+    "Lo duplicó para competir con videojuegos",
+    "Lo redujo de unas 12,900 a unas 7,000 piezas distintas",
+    "Dejó de fabricar ladrillos"
+   ],
+   "correcta": 1,
+   "explicacion": "Recortar la complejidad bajó costos de moldes e inventario y lo devolvió a su sistema de ladrillos."
+  }
+ ],
+ "libro": null,
+ "proximo": "1945: Núremberg, juzgar a los vencidos con reglas"
+}

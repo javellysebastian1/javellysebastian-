@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16",
+ "actualizado": "2026-12-17",
  "materias": {
   "Arquitectura y diseño": [
    {
@@ -152,6 +152,42 @@
   ],
   "Arte y pintura": [
    {
+    "materia": "Arte y pintura",
+    "pilar": "cultura",
+    "epoca": "1828",
+    "titulo": "Francia ofreció 6,000 francos a quien fabricara el azul más caro del mundo",
+    "dato": "Durante siglos, el azul ultramar se hacía moliendo lapislázuli de minas de Afganistán y podía costar más que el oro. En 1824, una sociedad francesa ofreció 6,000 francos a quien lo fabricara de forma sintética. En 1828 lo logró Jean-Baptiste Guimet.",
+    "explicacion": "Por eso los pintores del Renacimiento reservaban el ultramar para lo más importante, como el manto de la Virgen, y los contratos llegaban a especificar cuánto se usaría. El color era también una señal de lujo para quien pagaba la obra.\n\nEl ultramar sintético, conocido como «azul Guimet», bajó el precio de forma drástica. Un químico alemán, Christian Gmelin, reclamó haberlo logrado casi al mismo tiempo. La fortuna de la familia Guimet financió después un famoso museo de arte asiático en París.",
+    "fuente": {
+     "nombre": "Wikipedia: Ultramarine",
+     "url": "https://en.wikipedia.org/wiki/Ultramarine"
+    },
+    "wiki": "Azul ultramar",
+    "claves": [
+     {
+      "nombre": "Lapislázuli",
+      "quien": "La piedra azul de la que se obtenía el pigmento original.",
+      "wiki": "Lapislázuli"
+     },
+     {
+      "nombre": "Museo Guimet",
+      "quien": "Museo de artes asiáticas de París, fundado por Émile Guimet, hijo del inventor.",
+      "wiki": "Museo Guimet"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Quién ganó el premio francés para fabricar ultramar sintético y en qué año?",
+     "respuesta": "Jean-Baptiste Guimet, en 1828."
+    },
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Natural_ultramarine_pigment.jpg?width=900",
+     "alt": "Pigmento natural de azul ultramar",
+     "pie": "Pigmento de ultramar natural, molido de lapislázuli.",
+     "credito": "Wikimedia Commons"
+    },
+    "fecha": "2026-12-17"
+   },
+   {
     "claves": [
      {
       "nombre": "Kore de Frasiclea",
@@ -257,57 +293,10 @@
     },
     "titulo": "La joven de la perla tenía pestañas y una cortina verde detrás",
     "wiki": "La joven de la perla"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Edvard Munch",
-      "quien": "Pintor noruego (1863–1944), figura clave del expresionismo.",
-      "wiki": "Edvard Munch"
-     },
-     {
-      "nombre": "Galería Nacional de Noruega",
-      "quien": "Donde estuvo la versión de 1893; hoy forma parte del Museo Nacional de Oslo.",
-      "wiki": "Galería Nacional de Noruega"
-     }
-    ],
-    "dato": "En la esquina de El grito de 1893 hay una inscripción a lápiz. En 2021 el Museo Nacional de Noruega concluyó, por análisis de letra, que es de Munch.",
-    "epoca": "2021",
-    "explicacion": "Durante décadas se pensó que la había escrito un visitante molesto. La traducción dice: «Solo pudo haber sido pintado por un loco». La conservadora Mai Britt Guleng lo dijo sin rodeos: la letra es, sin duda, del propio Munch. Se escribió con lápiz después de terminar la obra.\n\nLa teoría del museo es que reaccionaba a una crítica: en 1895, en un debate tras una exposición, el estudiante de medicina Johan Scharffenberg puso en duda su salud mental. Munch, cuya familia había vivido enfermedades mentales, habría convertido el insulto en parte de la obra. Es una teoría, no una prueba, pero cambia cómo se mira el cuadro.",
-    "fecha": "2026-11-23",
-    "fuente": {
-     "nombre": "CBS News: Mysterious message on «The Scream» was written by Munch himself (23 feb 2021)",
-     "url": "https://www.cbsnews.com/news/the-scream-hidden-message-edvard-munch-painted-by-a-madman"
-    },
-    "imagen": {
-     "alt": "Pintura de una figura que se lleva las manos a la cara sobre un puente bajo un cielo rojo y naranja",
-     "credito": "Wikimedia Commons",
-     "pie": "El grito (1893), de Edvard Munch, en el Museo Nacional de Oslo.",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Edvard_Munch,_1893,_The_Scream,_oil,_tempera_and_pastel_on_cardboard,_91_x_73_cm,_National_Gallery_of_Norway.jpg?width=900"
-    },
-    "materia": "Arte y pintura",
-    "pilar": "cultura",
-    "repaso": {
-     "pregunta": "¿Quién escribió la frase a lápiz en El grito de 1893?",
-     "respuesta": "El propio Munch, según el análisis de letra del Museo Nacional de Noruega publicado en 2021."
-    },
-    "titulo": "La frase «solo pudo pintarlo un loco» en El grito la escribió el propio Munch",
-    "wiki": "El grito"
    }
   ],
   "Ciencia y tecnología": [
    {
-    "materia": "Ciencia y tecnología",
-    "pilar": "futuro",
-    "epoca": "2026",
-    "titulo": "El Nobel de Física premió un telescopio hecho de hielo",
-    "dato": "Francis Halzen ganó el Nobel de Física 2026 por IceCube: un detector de un kilómetro cúbico de hielo en el Polo Sur, con sensores bajados en agujeros de hasta unos 2,500 metros.",
-    "explicacion": "Los [[neutrinos|partículas casi sin masa y sin carga que atraviesan la materia casi sin chocar]] son difíciles de atrapar. Cuando uno choca dentro del hielo, crea una partícula que emite un destello de luz azul. El hielo antártico es tan transparente que los sensores lo ven. Halzen dibujó la idea en 1988; en 2011 ya estaban perforados 86 agujeros.\n\nEn 2013 IceCube anunció sus primeros neutrinos de alta energía venidos del espacio, y en 2018 identificó una fuente fuera de nuestra galaxia. Es astronomía sin luz visible: mirar el cosmos con otra clase de mensajeros.",
-    "fuente": {
-     "nombre": "Physics Today: Francis Halzen to receive 2026 Nobel Prize in Physics",
-     "url": "https://physicstoday.aip.org/news/francis-halzen-to-receive-2026-nobel-prize-in-physics-for-cosmic-neutrino-detection"
-    },
-    "wiki": "Neutrino",
     "claves": [
      {
       "nombre": "Polo Sur",
@@ -325,11 +314,22 @@
       "wiki": "Rayo cósmico"
      }
     ],
+    "dato": "Francis Halzen ganó el Nobel de Física 2026 por IceCube: un detector de un kilómetro cúbico de hielo en el Polo Sur, con sensores bajados en agujeros de hasta unos 2,500 metros.",
+    "epoca": "2026",
+    "explicacion": "Los [[neutrinos|partículas casi sin masa y sin carga que atraviesan la materia casi sin chocar]] son difíciles de atrapar. Cuando uno choca dentro del hielo, crea una partícula que emite un destello de luz azul. El hielo antártico es tan transparente que los sensores lo ven. Halzen dibujó la idea en 1988; en 2011 ya estaban perforados 86 agujeros.\n\nEn 2013 IceCube anunció sus primeros neutrinos de alta energía venidos del espacio, y en 2018 identificó una fuente fuera de nuestra galaxia. Es astronomía sin luz visible: mirar el cosmos con otra clase de mensajeros.",
+    "fecha": "2026-12-16",
+    "fuente": {
+     "nombre": "Physics Today: Francis Halzen to receive 2026 Nobel Prize in Physics",
+     "url": "https://physicstoday.aip.org/news/francis-halzen-to-receive-2026-nobel-prize-in-physics-for-cosmic-neutrino-detection"
+    },
+    "materia": "Ciencia y tecnología",
+    "pilar": "futuro",
     "repaso": {
      "pregunta": "¿Qué es IceCube?",
      "respuesta": "Un detector de neutrinos de un kilómetro cúbico de hielo en el Polo Sur; le valió el Nobel de Física 2026 a Francis Halzen."
     },
-    "fecha": "2026-12-16"
+    "titulo": "El Nobel de Física premió un telescopio hecho de hielo",
+    "wiki": "Neutrino"
    },
    {
     "claves": [
@@ -449,23 +449,6 @@
   ],
   "Cine y fotografía": [
    {
-    "materia": "Cine y fotografía",
-    "pilar": "cultura",
-    "epoca": "1968",
-    "titulo": "La foto más famosa de la Tierra no estaba en el plan",
-    "dato": "El 24 de diciembre de 1968, en órbita lunar, el astronauta Bill Anders vio aparecer la Tierra sobre el horizonte de la Luna. Tenía en la cámara un rollo en blanco y negro.",
-    "explicacion": "«¿Tienes un rollo a color, Jim?», le pidió a Jim Lovell. Hubo segundos de prisa y Anders creyó que la habían perdido, pero la nave giró y la Tierra volvió a verse. Así salió *Salida de la Tierra*. Anders contó después que los habían entrenado para ir a la Luna, no para mirar la Tierra.\n\nLa foto se ha reproducido miles de veces y se asocia con el nacimiento del movimiento ambiental. Una lección de fotografía: la mejor imagen a veces es la que nadie planeó, pero solo la toma quien está listo.",
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/NASA-Apollo8-Dec24-Earthrise.jpg?width=900",
-     "alt": "La Tierra asoma sobre el horizonte de la Luna",
-     "pie": "Salida de la Tierra, tomada por Bill Anders desde el Apolo 8 el 24 de diciembre de 1968.",
-     "credito": "Wikimedia Commons"
-    },
-    "fuente": {
-     "nombre": "NPR: How the Earthrise photo was made (2013)",
-     "url": "https://www.npr.org/sections/thetwo-way/2013/12/23/256605845/on-anniversary-of-apollo-8-how-the-earthrise-photo-was-made"
-    },
-    "wiki": "Salida de la Tierra",
     "claves": [
      {
       "nombre": "Apolo 8",
@@ -478,11 +461,28 @@
       "wiki": "Jim Lovell"
      }
     ],
+    "dato": "El 24 de diciembre de 1968, en órbita lunar, el astronauta Bill Anders vio aparecer la Tierra sobre el horizonte de la Luna. Tenía en la cámara un rollo en blanco y negro.",
+    "epoca": "1968",
+    "explicacion": "«¿Tienes un rollo a color, Jim?», le pidió a Jim Lovell. Hubo segundos de prisa y Anders creyó que la habían perdido, pero la nave giró y la Tierra volvió a verse. Así salió *Salida de la Tierra*. Anders contó después que los habían entrenado para ir a la Luna, no para mirar la Tierra.\n\nLa foto se ha reproducido miles de veces y se asocia con el nacimiento del movimiento ambiental. Una lección de fotografía: la mejor imagen a veces es la que nadie planeó, pero solo la toma quien está listo.",
+    "fecha": "2026-12-16",
+    "fuente": {
+     "nombre": "NPR: How the Earthrise photo was made (2013)",
+     "url": "https://www.npr.org/sections/thetwo-way/2013/12/23/256605845/on-anniversary-of-apollo-8-how-the-earthrise-photo-was-made"
+    },
+    "imagen": {
+     "alt": "La Tierra asoma sobre el horizonte de la Luna",
+     "credito": "Wikimedia Commons",
+     "pie": "Salida de la Tierra, tomada por Bill Anders desde el Apolo 8 el 24 de diciembre de 1968.",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/NASA-Apollo8-Dec24-Earthrise.jpg?width=900"
+    },
+    "materia": "Cine y fotografía",
+    "pilar": "cultura",
     "repaso": {
      "pregunta": "¿Qué tuvo que pedir Bill Anders para tomar «Salida de la Tierra»?",
      "respuesta": "Un rollo de película a color; el que tenía en la cámara era en blanco y negro."
     },
-    "fecha": "2026-12-16"
+    "titulo": "La foto más famosa de la Tierra no estaba en el plan",
+    "wiki": "Salida de la Tierra"
    },
    {
     "claves": [
@@ -594,23 +594,6 @@
   ],
   "Ciudades del mundo": [
    {
-    "materia": "Ciudades del mundo",
-    "pilar": "mundo",
-    "epoca": "c. 532",
-    "titulo": "Bajo Estambul hay un palacio de 336 columnas hecho para guardar agua",
-    "dato": "Hacia el año 532, el emperador Justiniano mandó construir bajo Constantinopla una cisterna de unos 138 por 65 metros. Cabían unos 80,000 metros cúbicos de agua, sostenidos por 336 columnas de mármol.",
-    "explicacion": "Una capital sitiada a menudo necesitaba agua propia. La Cisterna Basílica la recibía por acueductos y la guardaba para palacios y edificios cercanos. Muchas columnas se reciclaron de construcciones más antiguas; dos descansan sobre cabezas de Medusa, una de lado y otra al revés.\n\nAbrió al público en 1987. Es un recordatorio de que las grandes ciudades se sostienen sobre obras que nadie ve: agua, drenaje, cimientos. Guadalajara lo está aprendiendo este año.",
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Istanbul_-_Basilica_Cistern_-_01.JPG?width=900",
-     "alt": "Columnas iluminadas dentro de la Cisterna Basílica",
-     "pie": "Interior de la Cisterna Basílica de Estambul.",
-     "credito": "Wikimedia Commons"
-    },
-    "fuente": {
-     "nombre": "History Hit: The Basilica Cistern",
-     "url": "https://www.historyhit.com/locations/the-basilica-cistern/"
-    },
-    "wiki": "Cisterna Basílica",
     "claves": [
      {
       "nombre": "Justiniano I",
@@ -628,11 +611,28 @@
       "wiki": "Constantinopla"
      }
     ],
+    "dato": "Hacia el año 532, el emperador Justiniano mandó construir bajo Constantinopla una cisterna de unos 138 por 65 metros. Cabían unos 80,000 metros cúbicos de agua, sostenidos por 336 columnas de mármol.",
+    "epoca": "c. 532",
+    "explicacion": "Una capital sitiada a menudo necesitaba agua propia. La Cisterna Basílica la recibía por acueductos y la guardaba para palacios y edificios cercanos. Muchas columnas se reciclaron de construcciones más antiguas; dos descansan sobre cabezas de Medusa, una de lado y otra al revés.\n\nAbrió al público en 1987. Es un recordatorio de que las grandes ciudades se sostienen sobre obras que nadie ve: agua, drenaje, cimientos. Guadalajara lo está aprendiendo este año.",
+    "fecha": "2026-12-16",
+    "fuente": {
+     "nombre": "History Hit: The Basilica Cistern",
+     "url": "https://www.historyhit.com/locations/the-basilica-cistern/"
+    },
+    "imagen": {
+     "alt": "Columnas iluminadas dentro de la Cisterna Basílica",
+     "credito": "Wikimedia Commons",
+     "pie": "Interior de la Cisterna Basílica de Estambul.",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Istanbul_-_Basilica_Cistern_-_01.JPG?width=900"
+    },
+    "materia": "Ciudades del mundo",
+    "pilar": "mundo",
     "repaso": {
      "pregunta": "¿Cuántas columnas sostienen la Cisterna Basílica de Estambul?",
      "respuesta": "336 columnas de mármol."
     },
-    "fecha": "2026-12-16"
+    "titulo": "Bajo Estambul hay un palacio de 336 columnas hecho para guardar agua",
+    "wiki": "Cisterna Basílica"
    },
    {
     "claves": [
@@ -753,6 +753,36 @@
   ],
   "Deporte y aire libre": [
    {
+    "materia": "Deporte y aire libre",
+    "pilar": "cuerpo",
+    "epoca": "1971",
+    "titulo": "La suela de Nike salió de la wafflera de la esposa del entrenador",
+    "dato": "En 1971, Bill Bowerman, entrenador de atletismo en la Universidad de Oregon, vertió hule en la wafflera de su casa para hacer una suela que agarrara mejor en pista. Arruinó la wafflera, pero de ahí salió el Waffle Trainer.",
+    "explicacion": "Bowerman buscaba tracción sin peso: los tacos de los cuadritos agarraban en pasto y tierra sin los clavos de metal. El modelo Waffle Trainer salió a la venta a mediados de los setenta y se volvió uno de los éxitos tempranos de Nike.\n\nBowerman había fundado en 1964, con su exalumno Phil Knight, Blue Ribbon Sports, la empresa que luego se llamó Nike. Su caso enseña algo útil: muchas innovaciones nacen de un usuario experto que modifica lo que tiene a mano.",
+    "fuente": {
+     "nombre": "Wikipedia: Bill Bowerman",
+     "url": "https://en.wikipedia.org/wiki/Bill_Bowerman"
+    },
+    "wiki": "Bill Bowerman",
+    "claves": [
+     {
+      "nombre": "Phil Knight",
+      "quien": "Exalumno de Bowerman y cofundador de Nike.",
+      "wiki": "Phil Knight"
+     },
+     {
+      "nombre": "Nike",
+      "quien": "La empresa que nació como Blue Ribbon Sports en 1964.",
+      "wiki": "Nike, Inc."
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Con qué hizo Bill Bowerman la primera suela tipo waffle?",
+     "respuesta": "Con la wafflera de su casa, vertiendo hule en ella en 1971."
+    },
+    "fecha": "2026-12-17"
+   },
+   {
     "claves": [
      {
       "nombre": "Juegos Olímpicos de Roma 1960",
@@ -853,54 +883,39 @@
     },
     "titulo": "El Ironman nació para resolver una discusión de sobremesa",
     "wiki": "Campeonato Mundial de Ironman"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Comité Olímpico Internacional",
-      "quien": "Aprobó los cambios de sede en junio de 2026.",
-      "wiki": "Comité Olímpico Internacional"
-     },
-     {
-      "nombre": "Lyon",
-      "quien": "Recibiría las pruebas de hielo bajo techo.",
-      "wiki": "Lyon"
-     },
-     {
-      "nombre": "Heerenveen",
-      "quien": "Ciudad neerlandesa del Thialf, templo del patinaje de velocidad.",
-      "wiki": "Heerenveen"
-     }
-    ],
-    "dato": "Los Alpes Franceses 2030 se diseñaron para usar sedes que ya existen. En junio de 2026, el COI aprobó mover el hockey, el patinaje artístico, el short track y el curling de Niza a Lyon, y el patinaje de velocidad iría al Thialf de Heerenveen, en Países Bajos.",
-    "epoca": "2030",
-    "explicacion": "Construir estadios para dos semanas dejó «elefantes blancos» en varias sedes. El COI ahora premia proyectos que reutilizan instalaciones, aunque estén lejos de la montaña o incluso en otro país.\n\nSi se cierra el acuerdo con Heerenveen, serían los primeros Juegos de Invierno con pruebas en varios países. Francia fue elegida el 24 de julio de 2024, con condiciones de garantía del Estado.",
-    "fecha": "2026-12-09",
-    "fuente": {
-     "nombre": "NBC Sports: los Alpes Franceses 2030 mueven sedes a Lyon",
-     "url": "https://www.nbcsports.com/olympics/news/french-alps-2030-winter-olympics-lyon-nice"
-    },
-    "imagen": {
-     "alt": "Estadio de patinaje Thialf en Heerenveen",
-     "credito": "Wikimedia Commons",
-     "pie": "El Thialf de Heerenveen, posible sede del patinaje de velocidad en 2030.",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Thialf_ice_stadium,_Heerenveen,_June_2019_22.jpg?width=900"
-    },
-    "materia": "Deporte y aire libre",
-    "pilar": "cuerpo",
-    "profundizar": {
-     "titulo": "Olympics.com: el COI elige a los Alpes Franceses 2030",
-     "url": "https://olympics.com/ioc/news/ioc-elects-french-alps-2030-as-olympic-and-paralympic-winter-games-host"
-    },
-    "repaso": {
-     "pregunta": "¿A qué ciudad se movieron el hockey y el patinaje artístico de los Juegos de 2030?",
-     "respuesta": "A Lyon, desde Niza."
-    },
-    "titulo": "Los Juegos de Invierno de 2030 tendrán hockey en una ciudad sin pistas de esquí",
-    "wiki": "Juegos Olímpicos de Alpes Franceses 2030"
    }
   ],
   "Derecho y poder": [
+   {
+    "materia": "Derecho y poder",
+    "pilar": "mundo",
+    "epoca": "2026",
+    "titulo": "Desde enero, dos tercios del océano tienen por fin un tratado propio",
+    "dato": "El 17 de enero de 2026 entró en vigor el Tratado de Alta Mar de la ONU. Cubre las aguas fuera de cualquier jurisdicción nacional, cerca de dos tercios del océano, que hasta entonces casi no tenían reglas para proteger la vida marina.",
+    "explicacion": "Se aprobó en junio de 2023 tras unas dos décadas de negociación y entró en vigor 120 días después de alcanzar 60 ratificaciones, en septiembre de 2025. Permite crear [[áreas marinas protegidas|zonas del mar con límites a la pesca y otras actividades para conservar la biodiversidad]] en alta mar, exige estudios de impacto ambiental y regula cómo se comparten los beneficios de los recursos genéticos marinos.\n\nNo todos los países lo han ratificado: Estados Unidos lo firmó en 2023 pero no lo ha ratificado. Un tratado obliga solo a quienes lo aceptan, y esa es la gran debilidad del derecho internacional.",
+    "fuente": {
+     "nombre": "Naciones Unidas: Acuerdo sobre la biodiversidad marina fuera de la jurisdicción nacional (BBNJ)",
+     "url": "https://www.un.org/bbnj/"
+    },
+    "wiki": "Alta mar",
+    "claves": [
+     {
+      "nombre": "Convención del Mar",
+      "quien": "Tratado de 1982 que define las zonas marítimas; el nuevo acuerdo se apoya en ella.",
+      "wiki": "Convención de las Naciones Unidas sobre el Derecho del Mar"
+     },
+     {
+      "nombre": "Área marina protegida",
+      "quien": "Figura de conservación que el tratado permite crear en alta mar.",
+      "wiki": "Área marina protegida"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Cuándo entró en vigor el Tratado de Alta Mar y qué parte del océano cubre?",
+     "respuesta": "El 17 de enero de 2026; cubre las aguas fuera de jurisdicción nacional, cerca de dos tercios del océano."
+    },
+    "fecha": "2026-12-17"
+   },
    {
     "claves": [
      {
@@ -1009,45 +1024,39 @@
     },
     "titulo": "México eligió a sus jueces con 13% de participación",
     "wiki": "Elecciones federales judiciales extraordinarias de México de 2025"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Boicot",
-      "quien": "La palabra que nació de su apellido: negarse en grupo a tratar con alguien.",
-      "wiki": "Boicot"
-     },
-     {
-      "nombre": "Historia de Irlanda",
-      "quien": "El contexto: la lucha por la tierra contra los grandes propietarios a fines del siglo XIX.",
-      "wiki": "Historia de Irlanda"
-     }
-    ],
-    "dato": "Charles Boycott administraba tierras en el condado de Mayo, Irlanda. En 1880 sus vecinos dejaron de trabajarle, venderle y hablarle. Su apellido se volvió verbo en pocos meses.",
-    "epoca": "1880",
-    "explicacion": "El 19 de septiembre de 1880, el líder irlandés Charles Parnell propuso en Ennis no usar la violencia contra quien desalojara campesinos, sino aislarlo: «debes evitarlo en las calles del pueblo». Los peones, los comerciantes y hasta el cartero le dieron la espalda a Boycott, administrador de Lord Erne.\n\nPara salvar su cosecha llegaron 50 trabajadores protestantes del norte, protegidos por un regimiento de caballería y más de mil policías. El gobierno gastó unas 10,000 libras para recoger cosechas que valían unas 500. Fue una lección de poder sin armas: aislar a alguien puede costar más que atacarlo.",
-    "fecha": "2026-12-05",
-    "fuente": {
-     "nombre": "Wikipedia: Charles Boycott",
-     "url": "https://en.wikipedia.org/wiki/Charles_Boycott"
-    },
-    "imagen": {
-     "alt": "Caricatura de un hombre con barba y sombrero de copa",
-     "credito": "Wikimedia Commons",
-     "pie": "Charles Cunningham Boycott en *Vanity Fair* (1881).",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles_Cunningham_Boycott_(Vanity_Fair)_crop.jpg?width=900"
-    },
-    "materia": "Derecho y poder",
-    "pilar": "mundo",
-    "repaso": {
-     "pregunta": "¿Cuánto gastó el gobierno para salvar la cosecha de Boycott y cuánto valía?",
-     "respuesta": "Unas 10,000 libras, para una cosecha de unas 500."
-    },
-    "titulo": "«Boicot» era el apellido de un administrador inglés en Irlanda",
-    "wiki": "Charles Cunningham Boycott"
    }
   ],
   "Disciplina y hábitos": [
+   {
+    "materia": "Disciplina y hábitos",
+    "pilar": "caracter",
+    "epoca": "2008",
+    "titulo": "Phelps ganó un oro con los goggles llenos de agua porque había ensayado nadar a ciegas",
+    "dato": "En la final de 200 metros mariposa de Pekín 2008, los goggles de Michael Phelps se llenaron de agua al tirarse. Nadó casi sin ver, contando brazadas, y ganó con récord mundial: 1:52.03.",
+    "explicacion": "Su entrenador, Bob Bowman, lo había hecho repetir durante años una rutina mental: imaginar cada carrera completa, incluidos los imprevistos, y a veces entrenar con poca visibilidad. Cuando falló el equipo, el cuerpo siguió un guion que ya conocía. Phelps contó las brazadas que le faltaban para cada pared.\n\nLa lección de disciplina no es la fuerza de voluntad del momento, sino el ensayo previo. Quien ya practicó qué hacer cuando algo sale mal decide menos bajo presión. Fue el cuarto de sus ocho oros en esos Juegos.",
+    "fuente": {
+     "nombre": "Wikipedia: Michael Phelps",
+     "url": "https://en.wikipedia.org/wiki/Michael_Phelps"
+    },
+    "wiki": "Michael Phelps",
+    "claves": [
+     {
+      "nombre": "Juegos Olímpicos de Pekín 2008",
+      "quien": "Donde Phelps ganó ocho oros, récord en unos mismos Juegos.",
+      "wiki": "Juegos Olímpicos de Pekín 2008"
+     },
+     {
+      "nombre": "Estilo mariposa",
+      "quien": "El estilo de nado de esa final, el más exigente en técnica.",
+      "wiki": "Estilo mariposa"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Qué hizo Phelps cuando sus goggles se llenaron de agua en Pekín 2008?",
+     "respuesta": "Nadó contando brazadas, como lo había ensayado, y ganó con récord mundial."
+    },
+    "fecha": "2026-12-17"
+   },
    {
     "claves": [
      {
@@ -1143,40 +1152,6 @@
     },
     "titulo": "La fuerza de voluntad como «músculo que se cansa» no pasó la prueba",
     "wiki": "Agotamiento del ego"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Haruki Murakami",
-      "quien": "Novelista japonés (1949), autor de *Tokio blues* y *Kafka en la orilla*; también maratonista.",
-      "wiki": "Haruki Murakami"
-     },
-     {
-      "nombre": "Maratón",
-      "quien": "Carrera de 42.195 km; Murakami compara escribir una novela con correr una.",
-      "wiki": "Maratón"
-     }
-    ],
-    "dato": "Cuando escribe una novela, Haruki Murakami se levanta a las cuatro de la mañana, escribe cinco o seis horas y por la tarde corre 10 kilómetros o nada 1,500 metros. Se acuesta a las nueve.",
-    "epoca": "2004",
-    "explicacion": "Lo contó en 2004 a *The Paris Review*. Dijo que repite esa rutina todos los días, sin variación, y que «la repetición misma se vuelve lo importante»: una especie de [[hipnosis|Estado de atención concentrada; Murakami usa la palabra «mesmerismo» para describir el efecto de su rutina.]] que lo lleva a un estado mental más profundo.\n\nLa idea de fondo: para él, escribir una novela larga es una prueba de resistencia, como un maratón. El cuerpo en forma sostiene la mente durante meses. No es que la rutina sea mágica; es que elimina decisiones diarias y deja la energía para el trabajo.",
-    "fecha": "2026-12-05",
-    "fuente": {
-     "nombre": "Open Culture: Haruki Murakami's daily routine",
-     "url": "https://www.openculture.com/2021/07/haruki-murakamis-daily-routine-up-at-400-a-m-5-6-hours-of-writing-then-a-10k-run.html"
-    },
-    "materia": "Disciplina y hábitos",
-    "pilar": "caracter",
-    "profundizar": {
-     "titulo": "The Paris Review: The Runner Trying to Disappear",
-     "url": "https://www.theparisreview.org/blog/2021/08/03/redux-the-runner-trying-to-disappear/"
-    },
-    "repaso": {
-     "pregunta": "¿Qué dijo Murakami que se vuelve «lo importante» en su rutina?",
-     "respuesta": "La repetición misma."
-    },
-    "titulo": "Murakami se levanta a las 4 y corre 10 km: la repetición es su método",
-    "wiki": "Haruki Murakami"
    }
   ],
   "Economía y mercados": [
@@ -1317,6 +1292,36 @@
   ],
   "El cosmos": [
    {
+    "materia": "El cosmos",
+    "pilar": "futuro",
+    "epoca": "2032",
+    "titulo": "Un asteroide que ya no amenaza a la Tierra podría chocar con la Luna en 2032",
+    "dato": "El asteroide 2024 YR4 llegó a tener en febrero de 2025 una probabilidad de 3.1% de chocar con la Tierra el 22 de diciembre de 2032, la más alta registrada para un objeto de su tamaño. Nuevas observaciones la bajaron casi a cero, pero subió la de chocar con la Luna: alrededor de 4% a mediados de 2025.",
+    "explicacion": "Mide unos 60 metros, según el telescopio James Webb. No es un asesino de planetas, pero podría destruir una ciudad. Por eso agencias como la NASA y la ESA lo siguieron de cerca: es un ensayo real de [[defensa planetaria|conjunto de técnicas para detectar y desviar objetos que podrían chocar con la Tierra]].\n\nSi golpeara la Luna, dejaría un cráter de cientos de metros y lanzaría polvo al espacio; algunos estudios analizan el riesgo para satélites. Es un buen ejemplo de cómo la ciencia trabaja con probabilidades que cambian cuando llegan datos nuevos.",
+    "fuente": {
+     "nombre": "NASA: 2024 YR4",
+     "url": "https://science.nasa.gov/solar-system/asteroids/2024-yr4/"
+    },
+    "wiki": "2024 YR4",
+    "claves": [
+     {
+      "nombre": "Defensa planetaria",
+      "quien": "Esfuerzo para detectar y desviar asteroides peligrosos.",
+      "wiki": "Defensa planetaria"
+     },
+     {
+      "nombre": "Telescopio espacial James Webb",
+      "quien": "Midió el tamaño del asteroide en 2025.",
+      "wiki": "Telescopio espacial James Webb"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Qué pasó con el riesgo de 2024 YR4?",
+     "respuesta": "El de chocar con la Tierra en 2032 bajó casi a cero, pero el de chocar con la Luna subió a alrededor de 4% (mediados de 2025)."
+    },
+    "fecha": "2026-12-17"
+   },
+   {
     "claves": [
      {
       "nombre": "ATLAS",
@@ -1421,57 +1426,10 @@
     },
     "titulo": "Un telescopio en Chile hará la película del cielo durante diez años",
     "wiki": "Vera Rubin"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Agencia Espacial Europea",
-      "quien": "La ESA, socia de la misión con Japón.",
-      "wiki": "Agencia Espacial Europea"
-     },
-     {
-      "nombre": "Mercurio",
-      "quien": "El planeta más cercano al Sol y el menos explorado de los rocosos.",
-      "wiki": "Mercurio (planeta)"
-     }
-    ],
-    "dato": "El 21 de noviembre de 2026, tras despegar en octubre de 2018, la sonda europeo-japonesa BepiColombo quedó en órbita de Mercurio. Una falla de software cortó antes de tiempo su encendido, y ahora da una vuelta cada 75 horas en lugar de 58.",
-    "epoca": "2026",
-    "explicacion": "Llegar a Mercurio es más difícil que llegar a Júpiter en un sentido: hay que frenar contra la gravedad del Sol, que acelera todo lo que cae hacia él. Por eso el viaje tomó ocho años y varios sobrevuelos para frenar. La ESA dice que fue la primera vez que se usó una «captura de estabilidad débil» para entrar en órbita de otro planeta.\n\nLa buena noticia: la órbita imprevista es estable y no requiere encendidos extra. Las dos sondas, la europea MPO y la japonesa Mio, se separan el 9 y 10 de diciembre. La ciencia empieza en abril de 2027.",
-    "fecha": "2026-12-05",
-    "fuente": {
-     "nombre": "ESA: Latest updates, BepiColombo's arrival at Mercury",
-     "url": "https://www.esa.int/Science_Exploration/Space_Science/BepiColombo/Latest_updates_BepiColombo_s_arrival_at_Mercury"
-    },
-    "imagen": {
-     "alt": "La sonda BepiColombo armada en sus módulos apilados",
-     "credito": "Wikimedia Commons",
-     "pie": "BepiColombo, con sus módulos apilados antes del lanzamiento.",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/BepiColombo_stack.jpg?width=900"
-    },
-    "materia": "El cosmos",
-    "pilar": "futuro",
-    "repaso": {
-     "pregunta": "¿Por qué es tan difícil llegar a Mercurio?",
-     "respuesta": "Porque hay que frenar contra la gravedad del Sol, que acelera a la nave."
-    },
-    "titulo": "BepiColombo llegó a Mercurio en una órbita que nadie planeó",
-    "wiki": "Mercurio (planeta)"
    }
   ],
   "Etiqueta y protocolo": [
    {
-    "materia": "Etiqueta y protocolo",
-    "pilar": "gusto",
-    "epoca": "1629",
-    "titulo": "El primer manual para doblar servilletas se publicó en Padua",
-    "dato": "En 1629, Mattia Giegher publicó en Padua un tratado para doblar servilletas almidonadas en forma de peces, faisanes y hasta el león alado de San Marcos.",
-    "explicacion": "Giegher nació hacia 1589 en Baviera como Matthias Jäger y se presentaba como trinchador de la «nación alemana» de Padua. Su obra completa, *Li tre trattati*, enseñaba a trinchar carne, a organizar un banquete y a decorar la mesa.\n\nEn las cortes del Barroco, la mesa era un espectáculo: las servilletas esculpidas competían con figuras de azúcar. Hoy sobrevive una versión mínima del mismo gesto: una servilleta bien doblada le dice al invitado que alguien pensó en él antes de que llegara.",
-    "fuente": {
-     "nombre": "The Public Domain Review: Mattia Giegher's treatise on napkin folding (1629)",
-     "url": "https://publicdomainreview.org/collection/serviette-sculptures-the-forgotten-art-of-napkin-folding/"
-    },
-    "wiki": "Servilleta",
     "claves": [
      {
       "nombre": "Padua",
@@ -1484,11 +1442,22 @@
       "wiki": "Barroco"
      }
     ],
+    "dato": "En 1629, Mattia Giegher publicó en Padua un tratado para doblar servilletas almidonadas en forma de peces, faisanes y hasta el león alado de San Marcos.",
+    "epoca": "1629",
+    "explicacion": "Giegher nació hacia 1589 en Baviera como Matthias Jäger y se presentaba como trinchador de la «nación alemana» de Padua. Su obra completa, *Li tre trattati*, enseñaba a trinchar carne, a organizar un banquete y a decorar la mesa.\n\nEn las cortes del Barroco, la mesa era un espectáculo: las servilletas esculpidas competían con figuras de azúcar. Hoy sobrevive una versión mínima del mismo gesto: una servilleta bien doblada le dice al invitado que alguien pensó en él antes de que llegara.",
+    "fecha": "2026-12-16",
+    "fuente": {
+     "nombre": "The Public Domain Review: Mattia Giegher's treatise on napkin folding (1629)",
+     "url": "https://publicdomainreview.org/collection/serviette-sculptures-the-forgotten-art-of-napkin-folding/"
+    },
+    "materia": "Etiqueta y protocolo",
+    "pilar": "gusto",
     "repaso": {
      "pregunta": "¿Quién publicó el primer tratado para doblar servilletas y dónde?",
      "respuesta": "Mattia Giegher, en Padua, en 1629."
     },
-    "fecha": "2026-12-16"
+    "titulo": "El primer manual para doblar servilletas se publicó en Padua",
+    "wiki": "Servilleta"
    },
    {
     "claves": [
@@ -1767,6 +1736,42 @@
   ],
   "Gastronomía, vino y destilados": [
    {
+    "materia": "Gastronomía, vino y destilados",
+    "pilar": "gusto",
+    "epoca": "Siglo XVIII",
+    "titulo": "Europa se llevó el maíz pero no la cal, y se enfermó",
+    "dato": "Los pueblos de Mesoamérica cocían el maíz con cal antes de molerlo: la [[nixtamalización|cocción del maíz en agua con cal que suaviza el grano y libera la niacina]]. Europa adoptó el maíz sin esa técnica, y donde se volvió alimento básico apareció la pelagra.",
+    "explicacion": "La pelagra es una enfermedad por falta de niacina (vitamina B3). Produce manchas en la piel, diarrea y confusión. En 1735 el médico español Gaspar Casal la describió en Asturias como «mal de la rosa». Se extendió por el norte de Italia y, a principios del siglo XX, por el sur de Estados Unidos, donde causó miles de muertes.\n\nEl maíz tiene niacina, pero en una forma que el cuerpo casi no aprovecha. La cal la libera. La tortilla no es solo tradición: es tecnología alimentaria de miles de años. La causa se aclaró hasta que Joseph Goldberger demostró en 1915 que era un problema de dieta, y la niacina se identificó en 1937.",
+    "fuente": {
+     "nombre": "Wikipedia: Pellagra",
+     "url": "https://en.wikipedia.org/wiki/Pellagra"
+    },
+    "wiki": "Nixtamalización",
+    "claves": [
+     {
+      "nombre": "Pelagra",
+      "quien": "Enfermedad por falta de niacina, ligada a dietas basadas en maíz sin nixtamalizar.",
+      "wiki": "Pelagra"
+     },
+     {
+      "nombre": "Niacina",
+      "quien": "Vitamina B3; la nixtamalización la vuelve aprovechable.",
+      "wiki": "Niacina"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Por qué Europa sufrió pelagra al adoptar el maíz?",
+     "respuesta": "Porque no lo nixtamalizaba con cal, y sin ese proceso la niacina del maíz casi no se aprovecha."
+    },
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nixtamal.jpg?width=900",
+     "alt": "Granos de maíz nixtamalizado",
+     "pie": "Nixtamal: maíz cocido con cal, la base de la tortilla.",
+     "credito": "Wikimedia Commons"
+    },
+    "fecha": "2026-12-17"
+   },
+   {
     "claves": [
      {
       "nombre": "Heinz",
@@ -1872,40 +1877,6 @@
     },
     "titulo": "Todos los aguacates Hass vienen de un solo árbol",
     "wiki": "Hass (variedad de Persea americana)"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Tijuana",
-      "quien": "La ciudad fronteriza de Baja California donde nació la receta.",
-      "wiki": "Tijuana"
-     },
-     {
-      "nombre": "Ley seca en Estados Unidos",
-      "quien": "La prohibición del alcohol (1920–1933) que llevó turistas a Tijuana.",
-      "wiki": "Ley seca"
-     }
-    ],
-    "dato": "La ensalada César no se llama así por Julio César. Nació en el restaurante de Caesar Cardini, un inmigrante italiano en la avenida Revolución de Tijuana, en los años de la Ley Seca.",
-    "epoca": "1924",
-    "explicacion": "En los años veinte, los estadounidenses cruzaban a Tijuana para beber legalmente. Según la historia más contada, un 4 de julio de 1924 el restaurante se quedó sin comida y alguien, quizá Cardini o su hermano, improvisó con lechuga, aceite de oliva, parmesano, huevo y salsa inglesa. La fecha descansa en esa anécdota, no en un documento.\n\nLas anchoas, que hoy casi todos asocian con la César, se atribuyen a la variante de su hermano Alex. La receta original usaba salsa inglesa. En los sesenta, Julia Child la llamó una sensación «de costa a costa». El restaurante sigue abierto en Tijuana.",
-    "fecha": "2026-12-05",
-    "fuente": {
-     "nombre": "NPR (2024): The Caesar salad turns 100",
-     "url": "https://npr.org/2024/07/03/nx-s1-4993520/caesar-salad-100-years"
-    },
-    "materia": "Gastronomía, vino y destilados",
-    "pilar": "gusto",
-    "profundizar": {
-     "titulo": "National Geographic: The story behind Caesar salad",
-     "url": "https://www.nationalgeographic.com/travel/article/story-behind-caesar-salad"
-    },
-    "repaso": {
-     "pregunta": "¿Qué ingrediente de la ensalada César original fue reemplazado después por anchoas?",
-     "respuesta": "La salsa inglesa (Worcestershire)."
-    },
-    "titulo": "La ensalada César nació en Tijuana, no en Roma",
-    "wiki": "Ensalada César"
    }
   ],
   "Historia y geopolítica": [
@@ -2325,17 +2296,6 @@
   ],
   "Liderazgo e influencia": [
    {
-    "materia": "Liderazgo e influencia",
-    "pilar": "caracter",
-    "epoca": "1980",
-    "titulo": "El jefe de 21 años que dejó a sus empleados fijar su sueldo",
-    "dato": "En 1980, Ricardo Semler tomó el control de Semco, la empresa de su padre en Brasil, con 21 años. Con el tiempo dejó que los empleados fijaran sus horarios y su nivel de pago, y que evaluaran a sus jefes.",
-    "explicacion": "Parecía una receta para el caos. Según Semler, la empresa creció 27.5% al año durante 14 años; Wikipedia registra ingresos de 4 millones de dólares en 1982 a 212 millones en 2003. Su libro *Maverick* (1993) vendió más de un millón de copias.\n\nLa clave no era regalar control, sino hacer públicos los números: si todos ven las cuentas, cada quien entiende cuánto puede pedir. Es un caso extremo y difícil de copiar, pero muestra que la confianza también es un sistema.",
-    "fuente": {
-     "nombre": "strategy+business: Ricardo Semler, Set Them Free (2005)",
-     "url": "https://www.strategy-business.com/article/05408?pg=all"
-    },
-    "wiki": "Ricardo Semler",
     "claves": [
      {
       "nombre": "Autogestión",
@@ -2348,11 +2308,22 @@
       "wiki": "Brasil"
      }
     ],
+    "dato": "En 1980, Ricardo Semler tomó el control de Semco, la empresa de su padre en Brasil, con 21 años. Con el tiempo dejó que los empleados fijaran sus horarios y su nivel de pago, y que evaluaran a sus jefes.",
+    "epoca": "1980",
+    "explicacion": "Parecía una receta para el caos. Según Semler, la empresa creció 27.5% al año durante 14 años; Wikipedia registra ingresos de 4 millones de dólares en 1982 a 212 millones en 2003. Su libro *Maverick* (1993) vendió más de un millón de copias.\n\nLa clave no era regalar control, sino hacer públicos los números: si todos ven las cuentas, cada quien entiende cuánto puede pedir. Es un caso extremo y difícil de copiar, pero muestra que la confianza también es un sistema.",
+    "fecha": "2026-12-16",
+    "fuente": {
+     "nombre": "strategy+business: Ricardo Semler, Set Them Free (2005)",
+     "url": "https://www.strategy-business.com/article/05408?pg=all"
+    },
+    "materia": "Liderazgo e influencia",
+    "pilar": "caracter",
     "repaso": {
      "pregunta": "¿Qué medida hizo famoso a Ricardo Semler en Semco?",
      "respuesta": "Dejar que los empleados fijaran sus horarios y su sueldo y evaluaran a sus jefes."
     },
-    "fecha": "2026-12-16"
+    "titulo": "El jefe de 21 años que dejó a sus empleados fijar su sueldo",
+    "wiki": "Ricardo Semler"
    },
    {
     "claves": [
@@ -2608,6 +2579,36 @@
   ],
   "Mente y decisiones": [
    {
+    "materia": "Mente y decisiones",
+    "pilar": "mente",
+    "epoca": "1961",
+    "titulo": "El hombre de los Papeles del Pentágono descubrió antes que odiamos lo incierto",
+    "dato": "Diez años antes de filtrar los Papeles del Pentágono, Daniel Ellsberg publicó un acertijo con urnas y bolas de colores. Mostró que la gente prefiere una apuesta con riesgo conocido a otra con riesgo desconocido, aunque no tenga ninguna razón para pensar que es peor.",
+    "explicacion": "El experimento es simple. Una urna tiene 50 bolas rojas y 50 negras; otra tiene 100 bolas en proporción desconocida. Casi todos eligen apostar con la primera, sea cual sea el color. Esa preferencia contradice la teoría clásica de la decisión: si eliges la urna conocida para el rojo y también para el negro, actúas como si en la otra hubiera menos de ambos colores, lo cual es imposible.\n\nA esto se le llama [[aversión a la ambigüedad|preferencia por riesgos cuyas probabilidades se conocen sobre riesgos cuyas probabilidades se ignoran]]. Explica por qué un cliente prefiere la marca que ya conoce, aunque la nueva sea igual de buena. El mismo Ellsberg, en 1971, filtró a la prensa el estudio secreto del Pentágono sobre Vietnam.",
+    "fuente": {
+     "nombre": "Wikipedia: Ellsberg paradox",
+     "url": "https://en.wikipedia.org/wiki/Ellsberg_paradox"
+    },
+    "wiki": "Paradoja de Ellsberg",
+    "claves": [
+     {
+      "nombre": "Daniel Ellsberg",
+      "quien": "Economista y analista militar; publicó la paradoja en 1961 y filtró los Papeles del Pentágono en 1971.",
+      "wiki": "Daniel Ellsberg"
+     },
+     {
+      "nombre": "Papeles del Pentágono",
+      "quien": "Estudio secreto sobre Vietnam que The New York Times publicó en 1971.",
+      "wiki": "Papeles del Pentágono"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Qué mostró la paradoja de Ellsberg?",
+     "respuesta": "Que preferimos apuestas con probabilidades conocidas a otras con probabilidades desconocidas: la aversión a la ambigüedad."
+    },
+    "fecha": "2026-12-17"
+   },
+   {
     "claves": [
      {
       "nombre": "Simon Newcomb",
@@ -2707,36 +2708,6 @@
     },
     "titulo": "Te gusta más lo que ya viste, aunque no recuerdes haberlo visto",
     "wiki": "Efecto de mera exposición"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Superforecasting",
-      "quien": "Libro de Tetlock y Dan Gardner (2015) sobre quienes predicen mejor y por qué.",
-      "wiki": "Superforecasting: El arte y ciencia de la predicción"
-     },
-     {
-      "nombre": "Sesgo de confirmación",
-      "quien": "Tendencia a buscar solo lo que confirma lo que ya crees; el defecto típico del «erizo».",
-      "wiki": "Sesgo de confirmación"
-     }
-    ],
-    "dato": "Philip Tetlock comparó durante décadas los pronósticos de expertos con un chimpancé lanzando dardos. Muchos expertos no lo superaron, pero un tipo de pensador sí.",
-    "epoca": "1984–2015",
-    "explicacion": "Tetlock empezó en 1984. Su chimpancé era una metáfora del puro azar. La frase se volvió «los expertos no sirven», y él la corrige: hay límites, pero no todos fallan igual. Los «zorros», que saben un poco de muchas cosas y cambian de opinión con datos, superaron a los «erizos», que lo explican todo con una gran idea.\n\nEntre 2011 y 2015 su equipo compitió en un torneo de pronósticos del gobierno de Estados Unidos. Sus mejores participantes, el 2% más acertado, superaron a analistas que tenían información clasificada. Un límite: más allá de unos diez años, casi nadie predice mejor que el azar.",
-    "fecha": "2026-12-05",
-    "fuente": {
-     "nombre": "Knowledge at Wharton (2015): Why an open mind is key to making better predictions",
-     "url": "https://knowledge.wharton.upenn.edu/article/why-an-open-mind-is-key-to-making-better-predictions/"
-    },
-    "materia": "Mente y decisiones",
-    "pilar": "mente",
-    "repaso": {
-     "pregunta": "Según Tetlock, ¿qué tipo de pensador predice mejor?",
-     "respuesta": "El «zorro»: sabe de muchas cosas y ajusta su opinión con datos."
-    },
-    "titulo": "El chimpancé con dardos no ganó: los «zorros» sí predicen mejor",
-    "wiki": "Superforecasting: El arte y ciencia de la predicción"
    }
   ],
   "Música": [
@@ -2881,17 +2852,6 @@
   ],
   "Negocios y estrategia": [
    {
-    "materia": "Negocios y estrategia",
-    "pilar": "patrimonio",
-    "epoca": "1938",
-    "titulo": "Samsung empezó vendiendo pescado seco y fideos",
-    "dato": "Samsung nació el 1 de marzo de 1938 en Daegu, Corea, como un pequeño comercio de Lee Byung-chul con unos 40 empleados. Vendía pescado seco, abarrotes locales y fideos.",
-    "explicacion": "El nombre significa «tres estrellas»: «tres» por grande y poderoso; «estrellas» por eterno. Durante tres décadas creció en azúcar, textiles, seguros y comercio. Entró a la electrónica hasta 1969, con una empresa conjunta con la japonesa Sanyo.\n\nLa lección no es «cualquiera puede llegar lejos». Es que Samsung entró a cada industria cuando tenía capital, distribución y aprendizaje de la anterior. La electrónica llegó después de 30 años de construir esas bases.",
-    "fuente": {
-     "nombre": "Wikipedia (inglés): Samsung",
-     "url": "https://en.wikipedia.org/wiki/Samsung"
-    },
-    "wiki": "Samsung",
     "claves": [
      {
       "nombre": "Lee Byung-chul",
@@ -2909,11 +2869,22 @@
       "wiki": "Chaebol"
      }
     ],
+    "dato": "Samsung nació el 1 de marzo de 1938 en Daegu, Corea, como un pequeño comercio de Lee Byung-chul con unos 40 empleados. Vendía pescado seco, abarrotes locales y fideos.",
+    "epoca": "1938",
+    "explicacion": "El nombre significa «tres estrellas»: «tres» por grande y poderoso; «estrellas» por eterno. Durante tres décadas creció en azúcar, textiles, seguros y comercio. Entró a la electrónica hasta 1969, con una empresa conjunta con la japonesa Sanyo.\n\nLa lección no es «cualquiera puede llegar lejos». Es que Samsung entró a cada industria cuando tenía capital, distribución y aprendizaje de la anterior. La electrónica llegó después de 30 años de construir esas bases.",
+    "fecha": "2026-12-16",
+    "fuente": {
+     "nombre": "Wikipedia (inglés): Samsung",
+     "url": "https://en.wikipedia.org/wiki/Samsung"
+    },
+    "materia": "Negocios y estrategia",
+    "pilar": "patrimonio",
     "repaso": {
      "pregunta": "¿Qué vendía Samsung cuando nació en 1938?",
      "respuesta": "Pescado seco, abarrotes locales y fideos."
     },
-    "fecha": "2026-12-16"
+    "titulo": "Samsung empezó vendiendo pescado seco y fideos",
+    "wiki": "Samsung"
    },
    {
     "claves": [
@@ -3154,6 +3125,36 @@
   ],
   "Productos digitales escalables": [
    {
+    "materia": "Productos digitales escalables",
+    "pilar": "patrimonio",
+    "epoca": "2013",
+    "titulo": "Undertale pidió 5,000 dólares y recibió diez veces más",
+    "dato": "En 2013, Toby Fox pidió 5,000 dólares en Kickstarter para terminar un videojuego que hacía casi solo. Reunió 51,124 dólares. *Undertale* salió en 2015 y vendió millones de copias.",
+    "explicacion": "El financiamiento colectivo sirvió para dos cosas: pagar el desarrollo y probar que había público antes de terminar. Quien apoya un proyecto así compra por adelantado y, además, se vuelve su primer promotor.\n\nComo producto digital, cada copia extra casi no costaba nada. Fox hizo la mayor parte del código, la historia y la música; la artista Temmie Chang ayudó con gráficos. La escala vino del boca en boca, no de la publicidad.",
+    "fuente": {
+     "nombre": "Wikipedia: Undertale",
+     "url": "https://en.wikipedia.org/wiki/Undertale"
+    },
+    "wiki": "Undertale",
+    "claves": [
+     {
+      "nombre": "Toby Fox",
+      "quien": "Desarrollador y compositor estadounidense, autor de Undertale.",
+      "wiki": "Toby Fox"
+     },
+     {
+      "nombre": "Kickstarter",
+      "quien": "Plataforma de financiamiento colectivo donde se financió el juego.",
+      "wiki": "Kickstarter"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Cuánto pidió y cuánto reunió Toby Fox en Kickstarter para Undertale?",
+     "respuesta": "Pidió 5,000 dólares y reunió 51,124 en 2013."
+    },
+    "fecha": "2026-12-17"
+   },
+   {
     "claves": [
      {
       "nombre": "Stephen King",
@@ -3252,36 +3253,6 @@
     },
     "titulo": "El primer banner de internet recibió 44% de clics, según quien lo vendió",
     "wiki": "Banner"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Sting",
-      "quien": "Músico británico cuyo disco protagonizó la venta.",
-      "wiki": "Sting"
-     },
-     {
-      "nombre": "Historia de la World Wide Web",
-      "quien": "El contexto: la web pública tenía apenas tres años.",
-      "wiki": "Historia de la World Wide Web"
-     }
-    ],
-    "dato": "El 11 de agosto de 1994, un joven de Filadelfia compró en el sitio NetMarket el disco «Ten Summoner's Tales», de Sting, por 12.48 dólares más envío. Pagó con su tarjeta cifrada.",
-    "epoca": "1994",
-    "explicacion": "NetMarket lo había creado Dan Kohn, de 21 años. El *New York Times* lo contó al día siguiente: la novedad no era vender por internet, sino que el número de tarjeta viajara protegido por [[cifrado|Técnica que vuelve ilegible un mensaje para quien no tiene la clave.]]. Sin esa confianza no habría comercio en línea.\n\nHay disputa: otra tienda, Internet Shopping Network, dice que vendió un mes antes. Por eso se habla de «la primera compra segura reconocida». Ironía: lo que se vendió era un objeto físico. Treinta años después, ese mismo disco se vende sobre todo como archivo, que casi no cuesta copiar.",
-    "fecha": "2026-12-01",
-    "fuente": {
-     "nombre": "Smithsonian: What was the first thing sold on the internet?",
-     "url": "https://www.smithsonianmag.com/smart-news/what-was-first-thing-sold-internet-180957414/"
-    },
-    "materia": "Productos digitales escalables",
-    "pilar": "patrimonio",
-    "repaso": {
-     "pregunta": "¿Qué se compró en la primera transacción segura reconocida en internet?",
-     "respuesta": "Un CD de Sting, «Ten Summoner's Tales», por 12.48 dólares, en NetMarket, en 1994."
-    },
-    "titulo": "La primera compra segura en internet fue un disco de Sting",
-    "wiki": "Comercio electrónico"
    }
   ],
   "Relaciones y vida social": [
@@ -3544,17 +3515,6 @@
   ],
   "Retórica y oratoria": [
    {
-    "materia": "Retórica y oratoria",
-    "pilar": "mente",
-    "epoca": "1952",
-    "titulo": "Un perro salvó la carrera de Nixon en televisión",
-    "dato": "En 1952, acusado de usar un fondo de 18,000 dólares, Richard Nixon habló 30 minutos por televisión. Unos 60 millones de estadounidenses lo vieron o escucharon, y el momento que todos recordaron fue el de un perrito.",
-    "explicacion": "Nixon dijo que un simpatizante le regaló a su familia «un pequeño cocker spaniel», que su hija Tricia llamó Checkers, y que se lo iban a quedar. Era un golpe emocional: nadie quiere quitarle el perro a una niña. El partido recibió millones de llamadas y telegramas a su favor.\n\nEl discurso enseñó a los políticos que la televisión premia la historia personal más que la cuenta detallada. Nixon siguió en la fórmula de Eisenhower, que ganó con facilidad.",
-    "fuente": {
-     "nombre": "WSLS: Checkers Speech 70 years later (2022)",
-     "url": "https://www.wsls.com/news/politics/2022/09/23/checkers-speech-70-years-later-looking-back-how-richard-nixon-changed-politics-arguably-saved-career/"
-    },
-    "wiki": "Richard Nixon",
     "claves": [
      {
       "nombre": "Dwight D. Eisenhower",
@@ -3567,11 +3527,22 @@
       "wiki": "Elecciones presidenciales de Estados Unidos de 1952"
      }
     ],
+    "dato": "En 1952, acusado de usar un fondo de 18,000 dólares, Richard Nixon habló 30 minutos por televisión. Unos 60 millones de estadounidenses lo vieron o escucharon, y el momento que todos recordaron fue el de un perrito.",
+    "epoca": "1952",
+    "explicacion": "Nixon dijo que un simpatizante le regaló a su familia «un pequeño cocker spaniel», que su hija Tricia llamó Checkers, y que se lo iban a quedar. Era un golpe emocional: nadie quiere quitarle el perro a una niña. El partido recibió millones de llamadas y telegramas a su favor.\n\nEl discurso enseñó a los políticos que la televisión premia la historia personal más que la cuenta detallada. Nixon siguió en la fórmula de Eisenhower, que ganó con facilidad.",
+    "fecha": "2026-12-16",
+    "fuente": {
+     "nombre": "WSLS: Checkers Speech 70 years later (2022)",
+     "url": "https://www.wsls.com/news/politics/2022/09/23/checkers-speech-70-years-later-looking-back-how-richard-nixon-changed-politics-arguably-saved-career/"
+    },
+    "materia": "Retórica y oratoria",
+    "pilar": "mente",
     "repaso": {
      "pregunta": "¿Qué recordó el público del discurso «Checkers» de Nixon en 1952?",
      "respuesta": "Que se quedaría con Checkers, el cocker spaniel regalado a su familia."
     },
-    "fecha": "2026-12-16"
+    "titulo": "Un perro salvó la carrera de Nixon en televisión",
+    "wiki": "Richard Nixon"
    },
    {
     "claves": [
@@ -3692,17 +3663,6 @@
   ],
   "Salud y longevidad": [
    {
-    "materia": "Salud y longevidad",
-    "pilar": "cuerpo",
-    "epoca": "2026",
-    "titulo": "Un alga que busca la luz dio un interruptor para las neuronas",
-    "dato": "El Nobel de Medicina 2026 premió a Peter Hegemann, Georg Nagel y Karl Deisseroth. Todo empezó con una pregunta rara: ¿cómo sabe un alga diminuta hacia dónde está la luz?",
-    "explicacion": "El alga *Chlamydomonas* tiene una proteína, la canalrodopsina, que abre un canal cuando le llega luz azul. Hegemann y Nagel la descubrieron a inicios de los años 2000. En 2005, Deisseroth la metió en neuronas de rata y logró disparar una señal nerviosa con luz; en 2007 lo hizo en ratones vivos.\n\nAsí nació la [[optogenética|técnica que usa genes y luz para encender o apagar neuronas específicas]]. Permite ver qué circuitos gobiernan recuerdos, emociones y conductas, y ya se ensaya para devolver algo de vista a personas con ceguera.",
-    "fuente": {
-     "nombre": "Nobel Prize: comunicado de prensa, Medicina 2026 (PDF)",
-     "url": "https://www.nobelprize.org/uploads/2026/10/press-medicineprize2026.pdf"
-    },
-    "wiki": "Optogenética",
     "claves": [
      {
       "nombre": "Karl Deisseroth",
@@ -3720,11 +3680,22 @@
       "wiki": "Canalrodopsina"
      }
     ],
+    "dato": "El Nobel de Medicina 2026 premió a Peter Hegemann, Georg Nagel y Karl Deisseroth. Todo empezó con una pregunta rara: ¿cómo sabe un alga diminuta hacia dónde está la luz?",
+    "epoca": "2026",
+    "explicacion": "El alga *Chlamydomonas* tiene una proteína, la canalrodopsina, que abre un canal cuando le llega luz azul. Hegemann y Nagel la descubrieron a inicios de los años 2000. En 2005, Deisseroth la metió en neuronas de rata y logró disparar una señal nerviosa con luz; en 2007 lo hizo en ratones vivos.\n\nAsí nació la [[optogenética|técnica que usa genes y luz para encender o apagar neuronas específicas]]. Permite ver qué circuitos gobiernan recuerdos, emociones y conductas, y ya se ensaya para devolver algo de vista a personas con ceguera.",
+    "fecha": "2026-12-16",
+    "fuente": {
+     "nombre": "Nobel Prize: comunicado de prensa, Medicina 2026 (PDF)",
+     "url": "https://www.nobelprize.org/uploads/2026/10/press-medicineprize2026.pdf"
+    },
+    "materia": "Salud y longevidad",
+    "pilar": "cuerpo",
     "repaso": {
      "pregunta": "¿De qué organismo salió la proteína que hizo posible la optogenética?",
      "respuesta": "Del alga unicelular Chlamydomonas, que usa la canalrodopsina para orientarse hacia la luz."
     },
-    "fecha": "2026-12-16"
+    "titulo": "Un alga que busca la luz dio un interruptor para las neuronas",
+    "wiki": "Optogenética"
    },
    {
     "claves": [
