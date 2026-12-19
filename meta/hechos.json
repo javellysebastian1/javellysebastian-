@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18",
+ "actualizado": "2026-12-19",
  "materias": {
   "Arquitectura y diseño": [
    {
@@ -297,6 +297,36 @@
   ],
   "Ciencia y tecnología": [
    {
+    "materia": "Ciencia y tecnología",
+    "pilar": "futuro",
+    "epoca": "2026",
+    "titulo": "El Nobel de Química 2026 premió moléculas que eligen su propia «mano»",
+    "dato": "El 7 de octubre de 2026, el francés Henri Kagan, de 95 años, y el japonés Kenso Soai, de 76, ganaron el Nobel de Química por descubrir los efectos no lineales y la autocatálisis en la síntesis orgánica asimétrica.",
+    "explicacion": "Muchas moléculas existen en dos versiones que son imagen en espejo, como la mano izquierda y la derecha: es la [[quiralidad|propiedad de un objeto que no puede superponerse con su imagen en el espejo]]. En un fármaco, una versión puede curar y la otra no servir o hacer daño. Kagan mostró que se puede obtener más de una «mano» de lo que se creía posible. Soai diseñó la primera reacción que produce solo una de las dos versiones; la Academia la llamó uno de los experimentos químicos más espectaculares jamás realizados.\n\nPor qué importa: fabricar solo la versión útil hace más baratos y seguros los medicamentos, sabores, fragancias y agroquímicos. Y hay justicia tardía: Kagan, considerado padre de la técnica, no fue incluido en el Nobel de 2001 sobre un tema cercano.",
+    "fuente": {
+     "nombre": "N+: Nobel de Química 2026 para Henri B. Kagan y Kenso Soai",
+     "url": "https://www.nmas.com.mx/internacional/nobel-de-quimica-2026-henri-b-kagan-y-kenso-soai-efectos-no-lineales-autocatalisis-sintesis-organica-asimetrica/"
+    },
+    "wiki": "Quiralidad (química)",
+    "claves": [
+     {
+      "nombre": "Enantiómero",
+      "quien": "Cada una de las dos versiones en espejo de una molécula.",
+      "wiki": "Enantiómero"
+     },
+     {
+      "nombre": "Talidomida",
+      "quien": "El caso que mostró por qué importa la «mano» de un fármaco.",
+      "wiki": "Talidomida"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Por qué premiaron a Kagan y Soai con el Nobel de Química 2026?",
+     "respuesta": "Por los efectos no lineales y la autocatálisis en la síntesis asimétrica: fabricar más (o solo) la versión en espejo útil de una molécula."
+    },
+    "fecha": "2026-12-19"
+   },
+   {
     "claves": [
      {
       "nombre": "Polo Sur",
@@ -415,36 +445,6 @@
     },
     "titulo": "En un chip de «2 nanómetros» no hay nada que mida 2 nanómetros",
     "wiki": "Taiwan Semiconductor Manufacturing Company"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Tiempo Unix",
-      "quien": "La forma de contar segundos desde el 1 de enero de 1970.",
-      "wiki": "Tiempo Unix"
-     },
-     {
-      "nombre": "2147483647",
-      "quien": "El mayor número entero de 32 bits con signo.",
-      "wiki": "2147483647"
-     }
-    ],
-    "dato": "Muchos sistemas cuentan el tiempo en segundos desde 1970 con un número de 32 bits. Ese número se acaba a las 03:14:07 UTC del 19 de enero de 2038.",
-    "epoca": "2038",
-    "explicacion": "El número más grande que cabe es 2,147,483,647. Un segundo después, el contador se desborda y salta al negativo más grande: el sistema lee 13 de diciembre de 1901, o simplemente falla. Es el [[problema del año 2038|Desbordamiento de los contadores de tiempo Unix de 32 bits con signo.]], primo del famoso Y2K.\n\nLas computadoras modernas usan 64 bits, que alcanzan para miles de millones de años. El riesgo está en lo que dura décadas sin actualizarse: sistemas industriales, autos, medidores, archivos guardados con fechas de 32 bits. Ya hay programas que fallan al calcular hipotecas o vencimientos que pasan de 2038.",
-    "fecha": "2026-12-07",
-    "fuente": {
-     "nombre": "EpochConverter: el problema del año 2038",
-     "url": "https://www.epochconverter.com/year-2038-problem"
-    },
-    "materia": "Ciencia y tecnología",
-    "pilar": "futuro",
-    "repaso": {
-     "pregunta": "¿Qué pasa a las 03:14:07 UTC del 19 de enero de 2038?",
-     "respuesta": "Se desbordan los contadores de tiempo Unix de 32 bits; pueden leer 1901 o fallar."
-    },
-    "titulo": "El 19 de enero de 2038, muchos relojes de computadora volverán a 1901",
-    "wiki": "Problema del año 2038"
    }
   ],
   "Cine y fotografía": [
@@ -594,6 +594,42 @@
   ],
   "Ciudades del mundo": [
    {
+    "materia": "Ciudades del mundo",
+    "pilar": "mundo",
+    "epoca": "1950",
+    "titulo": "El terremoto de 1950 dañó medio Cusco, pero no fue el que agrietó las piedras incas",
+    "dato": "El sismo del 21 de mayo de 1950 dañó la mitad de los edificios del Cusco y afectó a más de 30,000 personas. Un estudio de 2022 encontró que causó pocas de las fracturas de los muros incas.",
+    "explicacion": "Los geólogos usaron la [[arqueosismología|estudio de los daños en construcciones antiguas para reconstruir sismos del pasado]]: mapearon miles de bloques desplazados y grietas. Los edificios coloniales muestran daños de un movimiento este-oeste; los incas, de uno norte-sur. Eso apunta al gran terremoto de 1650 y a otro anterior, de época inca, sin registro escrito.\n\nLa lección de ciudad: el Cusco es un archivo de piedra. Sus muros cuentan sismos que nadie anotó, y ayudan a calcular el riesgo de los que vendrán.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Santo_Domingo_Qorikancha.jpg?width=900",
+     "alt": "Iglesia de Santo Domingo sobre muros incas del Coricancha",
+     "pie": "El convento de Santo Domingo, levantado sobre el Coricancha, en Cusco.",
+     "credito": "Wikimedia Commons"
+    },
+    "fuente": {
+     "nombre": "Eos (AGU): Escrito en piedra, los edificios incas recuerdan terremotos antiguos",
+     "url": "https://eos.org/articles/written-in-stone-inca-buildings-remember-ancient-earthquakes-spanish"
+    },
+    "wiki": "Terremoto del Cusco de 1950",
+    "claves": [
+     {
+      "nombre": "Coricancha",
+      "quien": "El templo inca del Sol sobre el que se construyó Santo Domingo.",
+      "wiki": "Coricancha"
+     },
+     {
+      "nombre": "Iglesia de Santo Domingo (Cusco)",
+      "quien": "Edificio colonial que muestra los dos estilos de construcción.",
+      "wiki": "Iglesia de Santo Domingo (Cusco)"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Qué descubrió el estudio de 2022 sobre los muros incas del Cusco?",
+     "respuesta": "Que el sismo de 1950 causó pocas de sus fracturas: la mayoría viene del terremoto de 1650 y de uno anterior de época inca."
+    },
+    "fecha": "2026-12-19"
+   },
+   {
     "claves": [
      {
       "nombre": "Justiniano I",
@@ -713,45 +749,39 @@
     },
     "titulo": "Por una sola estación de Tokio pasan 2.7 millones de personas al día",
     "wiki": "Estación de Shinjuku"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Sucre",
-      "quien": "La capital constitucional y sede del poder judicial.",
-      "wiki": "Sucre (ciudad)"
-     },
-     {
-      "nombre": "Guerra Federal",
-      "quien": "La guerra civil de 1898–1899 que llevó el gobierno a La Paz.",
-      "wiki": "Guerra civil boliviana"
-     }
-    ],
-    "dato": "La Constitución boliviana de 2009 dice en su artículo 6: «Sucre es la Capital de Bolivia». La Paz es la sede del gobierno y del Congreso desde 1899.",
-    "epoca": "1899",
-    "explicacion": "Sucre fue la capital desde la independencia, y ahí sigue el poder judicial. En 1898 y 1899, la llamada Guerra Federal enfrentó a las élites de Sucre con las de La Paz, más rica por la minería de estaño y el comercio. Ganó La Paz, y el gobierno se quedó ahí sin cambiar el título de capital.\n\nPor eso muchas listas escolares ponen «La Paz» y otras «Sucre». Las dos son ciertas a medias. Bolivia no es caso único: en Países Bajos la capital es Ámsterdam, pero el gobierno está en La Haya.",
-    "fecha": "2026-12-07",
-    "fuente": {
-     "nombre": "Constitución de Bolivia (2009), Base de Datos Políticos de las Américas, Georgetown",
-     "url": "https://pdba.georgetown.edu/Constitutions/Bolivia/bolivia09.html"
-    },
-    "imagen": {
-     "alt": "Casa de la Libertad en Sucre",
-     "credito": "Wikimedia Commons",
-     "pie": "Casa de la Libertad, en Sucre, donde se firmó el acta de independencia de Bolivia en 1825.",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Casa_de_la_Libertad_Sucre.jpg?width=900"
-    },
-    "materia": "Ciudades del mundo",
-    "pilar": "mundo",
-    "repaso": {
-     "pregunta": "¿Cuál es la capital de Bolivia según su Constitución?",
-     "respuesta": "Sucre (artículo 6). La Paz es sede del gobierno y del legislativo desde 1899."
-    },
-    "titulo": "La capital de Bolivia no es La Paz",
-    "wiki": "Capital de Bolivia"
    }
   ],
   "Deporte y aire libre": [
+   {
+    "materia": "Deporte y aire libre",
+    "pilar": "cuerpo",
+    "epoca": "1924",
+    "titulo": "El «gol olímpico» se llama así por un gol contra los campeones olímpicos",
+    "dato": "El 2 de octubre de 1924, el argentino Cesáreo Onzari anotó directo de tiro de esquina contra Uruguay, que acababa de ganar el oro olímpico en París. Por eso a ese gol se le dice «olímpico».",
+    "explicacion": "El partido fue en la cancha de Sportivo Barracas, en Buenos Aires, y Argentina ganó 2 a 1. Onzari pateó el córner con la zurda y el balón entró sin que nadie lo tocara. Era posible porque una modificación reciente del reglamento había empezado a permitir goles directos desde la esquina.\n\nEl nombre nació como burla a los uruguayos, que se sentían los mejores del mundo. El término se quedó en el español futbolero, pero no en otros idiomas: en inglés se dice simplemente *goal direct from a corner*.",
+    "fuente": {
+     "nombre": "Billiken: Cesáreo Onzari, autor del primer gol olímpico",
+     "url": "https://billiken.lat/personas/cesareo-onzari-el-autor-del-primer-gol-olimpico-del-mundo-es-argentino/"
+    },
+    "wiki": "Gol olímpico",
+    "claves": [
+     {
+      "nombre": "Saque de esquina",
+      "quien": "La jugada desde la que se anota un gol olímpico.",
+      "wiki": "Saque de esquina"
+     },
+     {
+      "nombre": "Club Sportivo Barracas",
+      "quien": "El club en cuyo estadio se anotó el gol.",
+      "wiki": "Club Sportivo Barracas"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Por qué un gol directo de córner se llama «gol olímpico»?",
+     "respuesta": "Porque el primero lo anotó Onzari (Argentina) en 1924 contra Uruguay, recién campeón olímpico en París."
+    },
+    "fecha": "2026-12-19"
+   },
    {
     "claves": [
      {
@@ -847,42 +877,6 @@
     },
     "titulo": "El balón blanco y negro se diseñó para la televisión de México 70",
     "wiki": "Adidas Telstar"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Triatlón",
-      "quien": "El deporte de tres disciplinas del que el Ironman es la versión más larga.",
-      "wiki": "Triatlón"
-     },
-     {
-      "nombre": "Kailua (condado de Hawái)",
-      "quien": "Kona, sede del campeonato mundial desde 1981.",
-      "wiki": "Kailua (condado de Hawái)"
-     }
-    ],
-    "dato": "El primer Ironman se corrió el 18 de febrero de 1978 en Oahu, Hawái. Empezaron 15 hombres y terminaron 12. Ganó Gordon Haller, un técnico de comunicaciones, en 11 horas, 46 minutos y 58 segundos.",
-    "epoca": "1978",
-    "explicacion": "La idea surgió en una premiación de una carrera de relevos en Hawái. Se discutía quién era más atleta: los corredores o los nadadores. El comandante de la Marina John Collins propuso juntar tres pruebas que ya existían en la isla: la natación de Waikiki (3.8 km), la vuelta en bicicleta a Oahu (180 km) y el maratón de Honolulu. «El que termine primero, lo llamaremos el Iron Man», dijo.\n\nLa distancia no salió de un estudio, sino de sumar tres carreras locales. Hoy el [[triatlón|Deporte que combina natación, ciclismo y carrera a pie, sin pausa.]] de esa distancia es un circuito mundial con su final en Kona.",
-    "fecha": "2026-12-11",
-    "fuente": {
-     "nombre": "Pacific University: Gordon Haller, el primer Ironman",
-     "url": "https://www.pacificu.edu/magazine/gordon-haller-72-inaugural-ironman"
-    },
-    "imagen": {
-     "alt": "Salida del Ironman en Kailua-Kona, Hawái",
-     "credito": "Wikimedia Commons",
-     "pie": "La salida del Ironman en Kailua-Kona, donde se corre hoy el campeonato mundial.",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Iron_man_start_Kailua_Kona_Big_island,_Hawaii_(32405205278).jpg?width=900"
-    },
-    "materia": "Deporte y aire libre",
-    "pilar": "cuerpo",
-    "repaso": {
-     "pregunta": "¿De dónde salió la distancia del Ironman?",
-     "respuesta": "De sumar tres carreras de Hawái: la natación de Waikiki, la vuelta a Oahu en bici y el maratón de Honolulu."
-    },
-    "titulo": "El Ironman nació para resolver una discusión de sobremesa",
-    "wiki": "Campeonato Mundial de Ironman"
    }
   ],
   "Derecho y poder": [
@@ -1156,6 +1150,36 @@
   ],
   "Economía y mercados": [
    {
+    "materia": "Economía y mercados",
+    "pilar": "patrimonio",
+    "epoca": "2026",
+    "titulo": "El mundo debe 372 billones de dólares: más de tres veces todo lo que produce en un año",
+    "dato": "Según el Instituto de Finanzas Internacionales (IIF), la deuda mundial subió más de 6 billones de dólares en el tercer trimestre de 2026 y llegó al récord de 372 billones. Equivale a cerca de 311% del PIB mundial.",
+    "explicacion": "«Billones» en español significa millones de millones. La deuda suma gobiernos, empresas, hogares y bancos. En nueve meses de 2026 creció más de 16 billones, con China y Estados Unidos a la cabeza. La deuda pública ya equivale a 95.1% del PIB mundial, y la de China subió casi 6 puntos, a 105%. Las emisiones de bonos ligadas a la IA pasaron de 540,000 millones de dólares.\n\nQué significa: tanta deuda vuelve sensibles a los gobiernos a las tasas de interés. Cuando suben, como pasó con la Fed este mes, pagar intereses quita dinero a otros gastos. El IIF prevé que podría pasar de 377 billones al cierre de diciembre.",
+    "fuente": {
+     "nombre": "Forbes Argentina: La deuda mundial alcanzó US$372 billones (8 dic 2026)",
+     "url": "https://www.forbesargentina.com/money/la-deuda-mundial-alcanzo-us-372-billones-podria-cerrar-2026-nuevo-maximo-historico-n104233"
+    },
+    "wiki": "Deuda pública",
+    "claves": [
+     {
+      "nombre": "Producto interno bruto",
+      "quien": "La medida de todo lo que produce una economía en un año.",
+      "wiki": "Producto interno bruto"
+     },
+     {
+      "nombre": "Bono (finanzas)",
+      "quien": "El instrumento con que gobiernos y empresas piden prestado.",
+      "wiki": "Bono"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿A cuánto llegó la deuda mundial en el tercer trimestre de 2026, según el IIF?",
+     "respuesta": "A 372 billones de dólares, cerca de 311% del PIB mundial."
+    },
+    "fecha": "2026-12-19"
+   },
+   {
     "claves": [
      {
       "nombre": "Premio Nobel de Economía",
@@ -1252,42 +1276,6 @@
     },
     "titulo": "El euro digital podría llegar en 2029, y será dinero del banco central",
     "wiki": "Moneda digital de Banco Central"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Señoreaje",
-      "quien": "La ganancia o pérdida de un Estado al fabricar dinero.",
-      "wiki": "Señoreaje"
-     },
-     {
-      "nombre": "Centavo Lincoln",
-      "quien": "El diseño con Lincoln que se acuñó desde 1909.",
-      "wiki": "Centavo Lincoln"
-     }
-    ],
-    "dato": "El 12 de noviembre de 2025, la Casa de Moneda acuñó en Filadelfia el último centavo para circulación, tras 232 años. Fabricar cada uno costaba 3.69 centavos.",
-    "epoca": "2025",
-    "explicacion": "Hace una década costaba 1.42 centavos; los metales y la producción encarecieron la moneda hasta que valía menos que su propia fabricación. Es [[señoreaje|Ganancia del gobierno al emitir dinero: la diferencia entre su valor y su costo de producción.]] negativo: el Estado perdía dinero con cada centavo.\n\nLos cerca de 300,000 millones de centavos en circulación siguen siendo moneda legal, y los comercios redondean los pagos en efectivo. La lección: el dinero también es un producto, y cuando cuesta más que lo que vale, desaparece.",
-    "fecha": "2026-12-04",
-    "fuente": {
-     "nombre": "U.S. Mint (12 nov 2025)",
-     "url": "https://www.usmint.gov/news/press-releases/united-states-mint-hosts-historic-ceremonial-strike-for-final-production-of-the-circulating-one-cent-coin"
-    },
-    "imagen": {
-     "alt": "Moneda de cobre con el perfil de Abraham Lincoln",
-     "credito": "Wikimedia Commons",
-     "pie": "El anverso del centavo de Estados Unidos, con Abraham Lincoln.",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/US_One_Cent_Obv.png?width=900"
-    },
-    "materia": "Economía y mercados",
-    "pilar": "patrimonio",
-    "repaso": {
-     "pregunta": "¿Cuánto costaba fabricar un centavo de dólar en 2025?",
-     "respuesta": "3.69 centavos; por eso se dejó de acuñar en noviembre de 2025."
-    },
-    "titulo": "Estados Unidos dejó de fabricar el centavo porque costaba casi 4 centavos",
-    "wiki": "Moneda de 1 centavo de Estados Unidos"
    }
   ],
   "El cosmos": [
@@ -1430,6 +1418,36 @@
   ],
   "Etiqueta y protocolo": [
    {
+    "materia": "Etiqueta y protocolo",
+    "pilar": "gusto",
+    "epoca": "Siglo XIX",
+    "titulo": "Si olvidas pasar el oporto, te preguntarán por el obispo de Norwich",
+    "dato": "En las cenas formales británicas, el oporto se pasa siempre hacia la izquierda. Si alguien lo retiene, se le pregunta con cortesía: «¿Conoce usted al obispo de Norwich?».",
+    "explicacion": "La tradición se atribuye a Henry Bathurst, obispo de Norwich desde 1805, que vivió hasta los 93 años. Con la vista cansada y el hábito de dormirse en la mesa, las licoreras se le acumulaban junto al codo derecho. Otros la atribuyen a John Sheepshanks, obispo entre 1893 y 1910. La versión exacta está en disputa.\n\nLa regla tiene un juego de palabras marino: *pass the port to port* (en inglés, babor, el lado izquierdo de un barco, se dice *port*). Cada quien sirve a su vecino de la derecha y pasa la licorera a la izquierda. Lo elegante de la frase es que corrige sin acusar: nadie dice «se le olvidó».",
+    "fuente": {
+     "nombre": "Patrick Comerford: The Bishop of Norwich who forgot to pass the port",
+     "url": "https://www.patrickcomerford.com/2024/04/the-bishop-of-norwich-who-forgot-to.html"
+    },
+    "wiki": "Vino de Oporto",
+    "claves": [
+     {
+      "nombre": "Norwich",
+      "quien": "Ciudad inglesa cuyo obispo dio nombre a la frase.",
+      "wiki": "Norwich"
+     },
+     {
+      "nombre": "Babor y estribor",
+      "quien": "Los lados del barco detrás del juego de palabras.",
+      "wiki": "Babor"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Qué significa en una cena británica preguntar «¿Conoce al obispo de Norwich?»?",
+     "respuesta": "Es una forma cortés de pedir que pases el oporto, que siempre circula hacia la izquierda."
+    },
+    "fecha": "2026-12-19"
+   },
+   {
     "claves": [
      {
       "nombre": "Padua",
@@ -1543,57 +1561,10 @@
     },
     "titulo": "Hoy, los premios Nobel ensayan sus reverencias, y el rey no va al ensayo",
     "wiki": "Premio Nobel"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Victoria del Reino Unido",
-      "quien": "Reina de 1837 a 1901; su boda fijó la moda del blanco.",
-      "wiki": "Victoria del Reino Unido"
-     },
-     {
-      "nombre": "Boda blanca",
-      "quien": "La boda tradicional con vestido blanco, de origen británico.",
-      "wiki": "Boda blanca"
-     }
-    ],
-    "dato": "Victoria se casó de blanco el 10 de febrero de 1840 y puso la moda. Pero no fue la primera: Felipa de Inglaterra ya vistió de blanco en su boda de 1406.",
-    "epoca": "1840",
-    "explicacion": "Antes de Victoria, las novias ricas se casaban con su mejor vestido, de cualquier color; el rojo y el plateado eran comunes en la realeza. Victoria eligió seda blanca con [[encaje de Honiton|Encaje hecho a mano en Honiton, Devon; Victoria lo encargó para impulsar a los artesanos ingleses.]], cuando estaba de moda el de Bruselas. Varios historiadores creen que el blanco era el mejor fondo para lucir ese encaje.\n\nLa diferencia fue la difusión. Los grabados de la boda circularon por todo el imperio y la moda se volvió norma en unas décadas. Se cuenta que María Estuardo vistió de blanco en 1558; los relatos de la época hablan más bien de un vestido plateado con manto púrpura.",
-    "fecha": "2026-12-07",
-    "fuente": {
-     "nombre": "Royal Collection Trust: el vestido de novia de la reina Victoria",
-     "url": "https://rct.uk/collection/stories/royal-weddings/queen-victorias-wedding-dress"
-    },
-    "imagen": {
-     "alt": "Pintura de la boda de la reina Victoria con el príncipe Alberto",
-     "credito": "Wikimedia Commons",
-     "pie": "George Hayter pintó la boda de Victoria y Alberto, el 10 de febrero de 1840.",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/George_Hayter_-_The_Marriage_of_Queen_Victoria,_10_February_1840_-_WGA11229.jpg?width=900"
-    },
-    "materia": "Etiqueta y protocolo",
-    "pilar": "gusto",
-    "repaso": {
-     "pregunta": "¿Fue Victoria la primera novia real vestida de blanco?",
-     "respuesta": "No: Felipa de Inglaterra lo hizo en 1406. Victoria, en 1840, lo volvió moda."
-    },
-    "titulo": "La reina Victoria no inventó el vestido de novia blanco",
-    "wiki": "Vestido de novia de la reina Victoria"
    }
   ],
   "Filosofía para vivir": [
    {
-    "materia": "Filosofía para vivir",
-    "pilar": "mente",
-    "epoca": "1934",
-    "titulo": "Una filósofa de élite trabajó en una fábrica para entender el cansancio",
-    "dato": "En diciembre de 1934, Simone Weil, profesora de filosofía formada en la Escuela Normal Superior, pidió licencia y entró a trabajar como obrera. Pasó casi un año en fábricas de París, la última de ellas de Renault.",
-    "explicacion": "Weil quería saber qué le hace la cadena de producción a una persona, no leerlo en libros. Descubrió que el cansancio y el ritmo impuesto quitan algo más que fuerza: quitan la capacidad de pensar. Lo anotó en su *Diario de fábrica*.\n\nEsos textos se publicaron después de su muerte como *La condición obrera*. Su idea central sigue vigente: un trabajo digno no es solo un buen sueldo, sino uno donde la persona entiende lo que hace y por qué.",
-    "fuente": {
-     "nombre": "Wikipedia: Simone Weil",
-     "url": "https://es.wikipedia.org/wiki/Simone_Weil"
-    },
-    "wiki": "Simone Weil",
     "claves": [
      {
       "nombre": "Echar raíces",
@@ -1606,11 +1577,22 @@
       "wiki": "Louis Renault (industrial)"
      }
     ],
+    "dato": "En diciembre de 1934, Simone Weil, profesora de filosofía formada en la Escuela Normal Superior, pidió licencia y entró a trabajar como obrera. Pasó casi un año en fábricas de París, la última de ellas de Renault.",
+    "epoca": "1934",
+    "explicacion": "Weil quería saber qué le hace la cadena de producción a una persona, no leerlo en libros. Descubrió que el cansancio y el ritmo impuesto quitan algo más que fuerza: quitan la capacidad de pensar. Lo anotó en su *Diario de fábrica*.\n\nEsos textos se publicaron después de su muerte como *La condición obrera*. Su idea central sigue vigente: un trabajo digno no es solo un buen sueldo, sino uno donde la persona entiende lo que hace y por qué.",
+    "fecha": "2026-12-18",
+    "fuente": {
+     "nombre": "Wikipedia: Simone Weil",
+     "url": "https://es.wikipedia.org/wiki/Simone_Weil"
+    },
+    "materia": "Filosofía para vivir",
+    "pilar": "mente",
     "repaso": {
      "pregunta": "¿Qué hizo Simone Weil en 1934–1935 para entender el trabajo obrero?",
      "respuesta": "Dejó la docencia y trabajó casi un año como obrera en fábricas, la última de Renault."
     },
-    "fecha": "2026-12-18"
+    "titulo": "Una filósofa de élite trabajó en una fábrica para entender el cansancio",
+    "wiki": "Simone Weil"
    },
    {
     "claves": [
@@ -1728,40 +1710,6 @@
     },
     "titulo": "El libro más leído de la Edad Media se escribió esperando la ejecución",
     "wiki": "Consolación de la filosofía"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Utilitarismo",
-      "quien": "La teoría que Bentham fundó: lo correcto es lo que da más felicidad.",
-      "wiki": "Utilitarismo"
-     },
-     {
-      "nombre": "Panóptico",
-      "quien": "La cárcel ideal que diseñó Bentham: un vigilante que ve a todos sin ser visto.",
-      "wiki": "Panóptico"
-     }
-    ],
-    "dato": "El filósofo Jeremy Bentham dejó en su testamento que preservaran su cuerpo, lo vistieran con su ropa y lo sentaran en una vitrina. Lleva casi dos siglos ahí, en el University College London.",
-    "epoca": "1832",
-    "explicacion": "Bentham, padre del [[utilitarismo|Doctrina que juzga los actos por la felicidad que producen al mayor número.]], quería que su cuerpo fuera útil: primero para una clase de anatomía y luego como «auto-icono», un recuerdo de sí mismo. Su esqueleto viste su ropa. La cabeza que se ve es de cera, porque la momificación de la verdadera salió mal. En 1975, unos estudiantes robaron la cabeza real y pidieron rescate para una beneficencia.\n\nCircula que lo llevan a las juntas del consejo y anotan «presente, pero sin voto». La propia UCL dice que es un mito. Lo que sí pasó: en 2013 asistió por sorpresa a la última junta de un rector que se despedía. Desde 2020 está a la entrada del Student Centre.",
-    "fecha": "2026-12-06",
-    "fuente": {
-     "nombre": "UCL Bentham Project: The Auto-Icon",
-     "url": "https://www.ucl.ac.uk/bentham-project/who/autoicon"
-    },
-    "materia": "Filosofía para vivir",
-    "pilar": "mente",
-    "profundizar": {
-     "titulo": "UCL: 10 cosas que no sabías de Jeremy Bentham (en inglés)",
-     "url": "https://www.ucl.ac.uk/news/2020/feb/10-things-you-didnt-know-about-jeremy-bentham"
-    },
-    "repaso": {
-     "pregunta": "¿Es verdad que el cuerpo de Bentham vota en las juntas de UCL?",
-     "respuesta": "No: la UCL dice que es un mito. Solo asistió por sorpresa a una junta en 2013."
-    },
-    "titulo": "Bentham pidió que lo disecaran, y sigue sentado en Londres",
-    "wiki": "Jeremy Bentham"
    }
   ],
   "Gastronomía, vino y destilados": [
@@ -1911,17 +1859,6 @@
   ],
   "Historia y geopolítica": [
    {
-    "materia": "Historia y geopolítica",
-    "pilar": "mundo",
-    "epoca": "1976",
-    "titulo": "Un país sin ejército le ganó tres «guerras» al Reino Unido",
-    "dato": "Entre 1958 y 1976, Islandia, que no tiene fuerzas armadas, se enfrentó al Reino Unido por el bacalao. Lo ganó las tres veces y amplió su zona de pesca de 4 a 200 millas náuticas.",
-    "explicacion": "Sus barcos guardacostas cortaban las redes de los pesqueros británicos, y la Marina Real respondía con embestidas. Hubo una muerte accidental. La carta decisiva no fue militar: Islandia albergaba la base de Keflavík, clave para que la OTAN vigilara a los submarinos soviéticos, y amenazó con cerrarla.\n\nEn 1976 el Reino Unido aceptó un máximo de 24 pesqueros y 50,000 toneladas al año. La lección: en una negociación, el poder no siempre es el tamaño; es tener algo que el otro no puede perder.",
-    "fuente": {
-     "nombre": "Wikipedia: Guerras del Bacalao",
-     "url": "https://es.wikipedia.org/wiki/Guerras_del_Bacalao"
-    },
-    "wiki": "Guerras del Bacalao",
     "claves": [
      {
       "nombre": "Historia de Islandia",
@@ -1934,11 +1871,22 @@
       "wiki": "Bacalao"
      }
     ],
+    "dato": "Entre 1958 y 1976, Islandia, que no tiene fuerzas armadas, se enfrentó al Reino Unido por el bacalao. Lo ganó las tres veces y amplió su zona de pesca de 4 a 200 millas náuticas.",
+    "epoca": "1976",
+    "explicacion": "Sus barcos guardacostas cortaban las redes de los pesqueros británicos, y la Marina Real respondía con embestidas. Hubo una muerte accidental. La carta decisiva no fue militar: Islandia albergaba la base de Keflavík, clave para que la OTAN vigilara a los submarinos soviéticos, y amenazó con cerrarla.\n\nEn 1976 el Reino Unido aceptó un máximo de 24 pesqueros y 50,000 toneladas al año. La lección: en una negociación, el poder no siempre es el tamaño; es tener algo que el otro no puede perder.",
+    "fecha": "2026-12-18",
+    "fuente": {
+     "nombre": "Wikipedia: Guerras del Bacalao",
+     "url": "https://es.wikipedia.org/wiki/Guerras_del_Bacalao"
+    },
+    "materia": "Historia y geopolítica",
+    "pilar": "mundo",
     "repaso": {
      "pregunta": "¿Cuál fue la carta decisiva de Islandia en las Guerras del Bacalao?",
      "respuesta": "La amenaza de cerrar la base de la OTAN en Keflavík, clave en la Guerra Fría."
     },
-    "fecha": "2026-12-18"
+    "titulo": "Un país sin ejército le ganó tres «guerras» al Reino Unido",
+    "wiki": "Guerras del Bacalao"
    },
    {
     "claves": [
@@ -2056,55 +2004,10 @@
     },
     "titulo": "Ningún bizantino supo que era bizantino",
     "wiki": "Imperio bizantino"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Transición demográfica",
-      "quien": "El paso de mucha natalidad y mortalidad a poca de ambas; explica el techo.",
-      "wiki": "Transición demográfica"
-     },
-     {
-      "nombre": "Organización de las Naciones Unidas",
-      "quien": "Su División de Población hace las proyecciones que usan gobiernos y empresas.",
-      "wiki": "Organización de las Naciones Unidas"
-     }
-    ],
-    "dato": "Según la ONU, la población mundial llegará a su máximo de unos 10,300 millones a mediados de la década de 2080. Después empezará a bajar, hasta unos 10,200 millones en 2100.",
-    "epoca": "2084",
-    "explicacion": "La proyección viene del informe *World Population Prospects 2024*. La razón principal es que en muchos países ya nacen menos de 2.1 hijos por mujer, el nivel que mantiene estable a una población. En más de la mitad de los países la fecundidad ya está por debajo de ese nivel, y en algunos, como China o Corea del Sur, la población ya baja.\n\nPara el poder del mundo, el cambio es enorme: los países jóvenes tendrán la fuerza laboral y los viejos tendrán que pagar pensiones con menos trabajadores. México está en medio: su fecundidad ya bajó del nivel de reemplazo, así que envejecerá antes de lo que muchos creen.",
-    "fecha": "2026-12-06",
-    "fuente": {
-     "nombre": "ONU: World Population Prospects 2024, mensajes clave (PDF)",
-     "url": "https://population.un.org/WPP/Publications/Files/WPP2024_Key-Messages.pdf"
-    },
-    "materia": "Historia y geopolítica",
-    "pilar": "mundo",
-    "profundizar": {
-     "titulo": "Noticias ONU: la población mundial tocará techo en este siglo (jul 2024, en inglés)",
-     "url": "https://news.un.org/en/story/2024/07/1151971"
-    },
-    "repaso": {
-     "pregunta": "¿Cuándo y en qué cifra calcula la ONU el máximo de población mundial?",
-     "respuesta": "A mediados de la década de 2080, en unos 10,300 millones."
-    },
-    "titulo": "La humanidad dejará de crecer en esta vida: la ONU calcula el techo en los 2080",
-    "wiki": "Población mundial"
    }
   ],
   "IA y el futuro": [
    {
-    "materia": "IA y el futuro",
-    "pilar": "futuro",
-    "epoca": "2026",
-    "titulo": "Ganó la Medalla Fields y anunció que se iba a OpenAI a trabajar en seguridad",
-    "dato": "En julio de 2026, Jacob Tsimerman recibió la Medalla Fields en Filadelfia. En la rueda de prensa anunció que empezaría a trabajar en OpenAI. Un año antes había coescrito un texto sobre escenarios de extinción humana por la IA.",
-    "explicacion": "Tsimerman, de la Universidad de Toronto, fue premiado en parte por la demostración de la [[conjetura de André-Oort|problema de geometría aritmética sobre puntos especiales en ciertos espacios]]. Según VnExpress, citando al Wall Street Journal, quiere usar métodos de verificación matemática para entender cómo deciden los sistemas de IA avanzados.\n\nEl caso muestra un giro de 2026: algunos de los mejores matemáticos del mundo ven en la seguridad de la IA el problema más urgente. También ilustra la tensión: trabajar dentro del laboratorio que construye aquello que te preocupa.",
-    "fuente": {
-     "nombre": "VnExpress: Fields Medalist who warned AI could threaten humanity joins OpenAI (8 ago 2026)",
-     "url": "https://e.vnexpress.net/news/tech/personalities/fields-medalist-who-warned-ai-could-threaten-humanity-joins-openai-5104536.html"
-    },
-    "wiki": "Medalla Fields",
     "claves": [
      {
       "nombre": "Medalla Fields",
@@ -2117,6 +2020,16 @@
       "wiki": "OpenAI"
      }
     ],
+    "dato": "En julio de 2026, Jacob Tsimerman recibió la Medalla Fields en Filadelfia. En la rueda de prensa anunció que empezaría a trabajar en OpenAI. Un año antes había coescrito un texto sobre escenarios de extinción humana por la IA.",
+    "epoca": "2026",
+    "explicacion": "Tsimerman, de la Universidad de Toronto, fue premiado en parte por la demostración de la [[conjetura de André-Oort|problema de geometría aritmética sobre puntos especiales en ciertos espacios]]. Según VnExpress, citando al Wall Street Journal, quiere usar métodos de verificación matemática para entender cómo deciden los sistemas de IA avanzados.\n\nEl caso muestra un giro de 2026: algunos de los mejores matemáticos del mundo ven en la seguridad de la IA el problema más urgente. También ilustra la tensión: trabajar dentro del laboratorio que construye aquello que te preocupa.",
+    "fecha": "2026-12-18",
+    "fuente": {
+     "nombre": "VnExpress: Fields Medalist who warned AI could threaten humanity joins OpenAI (8 ago 2026)",
+     "url": "https://e.vnexpress.net/news/tech/personalities/fields-medalist-who-warned-ai-could-threaten-humanity-joins-openai-5104536.html"
+    },
+    "materia": "IA y el futuro",
+    "pilar": "futuro",
     "profundizar": {
      "titulo": "Universidad de Toronto: Jacob Tsimerman recibe la Medalla Fields (en inglés)",
      "url": "https://www.utoronto.ca/news/nobel-prize-mathematics-u-t-mathematician-jacob-tsimerman-awarded-prestigious-fields-medal"
@@ -2125,7 +2038,8 @@
      "pregunta": "¿Qué anunció Jacob Tsimerman tras recibir la Medalla Fields en 2026?",
      "respuesta": "Que se unía a OpenAI para trabajar en seguridad de la IA con métodos de verificación matemática."
     },
-    "fecha": "2026-12-18"
+    "titulo": "Ganó la Medalla Fields y anunció que se iba a OpenAI a trabajar en seguridad",
+    "wiki": "Medalla Fields"
    },
    {
     "claves": [
@@ -2222,51 +2136,10 @@
     },
     "titulo": "La primera máquina que entendía voces solo entendía la de su inventor",
     "wiki": "Reconocimiento del habla"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Ley de Moore",
-      "quien": "El ritmo clásico de mejora de los chips, más lento que el del cómputo para IA.",
-      "wiki": "Ley de Moore"
-     },
-     {
-      "nombre": "Red neuronal artificial",
-      "quien": "El tipo de modelo que se entrena con ese cómputo.",
-      "wiki": "Red neuronal artificial"
-     }
-    ],
-    "dato": "Según Epoch AI, el cómputo usado para entrenar los modelos de IA de frontera creció unas 5 veces por año entre 2010 y 2024. Eso equivale a duplicarse cada cinco o seis meses.",
-    "epoca": "2010–2024",
-    "explicacion": "La [[ley de Moore|Observación de 1965: el número de transistores en un chip se duplica cada dos años, aproximadamente.]] duplicaba la potencia de los chips cada dos años. El cómputo de la IA crece mucho más rápido porque no depende solo de chips mejores: las empresas compran muchos más y entrenan durante más tiempo. Para modelos de lenguaje desde 2017, el ritmo fue todavía mayor.\n\nEso explica dos noticias que parecen separadas: el costo de entrenar un modelo líder ya se mide en cientos de millones de dólares, y la demanda de electricidad de los centros de datos se volvió tema de política energética. La pregunta abierta es cuánto puede durar ese ritmo.",
-    "fecha": "2026-12-06",
-    "fuente": {
-     "nombre": "Epoch AI: Training compute of frontier AI models grows by 4-5x per year",
-     "url": "https://epoch.ai/blog/training-compute-of-frontier-ai-models-grows-by-4-5x-per-year"
-    },
-    "materia": "IA y el futuro",
-    "pilar": "futuro",
-    "repaso": {
-     "pregunta": "¿A qué ritmo creció el cómputo para entrenar las IA de frontera, según Epoch AI?",
-     "respuesta": "Unas 5 veces por año entre 2010 y 2024; se duplica cada cinco o seis meses."
-    },
-    "titulo": "El cómputo para entrenar las IA más grandes crece unas cinco veces cada año",
-    "wiki": "Historia de la inteligencia artificial"
    }
   ],
   "Inversión y finanzas personales": [
    {
-    "materia": "Inversión y finanzas personales",
-    "pilar": "patrimonio",
-    "epoca": "2029",
-    "titulo": "Europa planea tener efectivo digital de banco central en 2029",
-    "dato": "El Banco Central Europeo decidió en octubre de 2025 pasar a la siguiente fase del euro digital. Si la ley europea se aprueba en 2026, habría pruebas desde mediados de 2027 y una primera emisión en 2029.",
-    "explicacion": "El euro digital no es una criptomoneda: sería dinero emitido por el banco central, como un billete, pero en el teléfono. La diferencia con tu saldo bancario es quién te debe: hoy, tu banco; con el euro digital, el propio BCE.\n\nPara evitar que la gente vacíe los bancos, tendría [[límites de tenencia|tope de dinero digital que cada persona podría guardar]]. El BCE calcula unos 1,300 millones de euros de costo hasta la emisión. La decisión final llegará después de la ley.",
-    "fuente": {
-     "nombre": "BCE: El Eurosistema pasa a la siguiente fase del euro digital (30 oct 2025)",
-     "url": "https://ecb.europa.eu/press/pr/date/2025/html/ecb.pr251030~8c5b5beef0.es.html"
-    },
-    "wiki": "Banco Central Europeo",
     "claves": [
      {
       "nombre": "Banco Central Europeo",
@@ -2279,11 +2152,22 @@
       "wiki": "Banco central"
      }
     ],
+    "dato": "El Banco Central Europeo decidió en octubre de 2025 pasar a la siguiente fase del euro digital. Si la ley europea se aprueba en 2026, habría pruebas desde mediados de 2027 y una primera emisión en 2029.",
+    "epoca": "2029",
+    "explicacion": "El euro digital no es una criptomoneda: sería dinero emitido por el banco central, como un billete, pero en el teléfono. La diferencia con tu saldo bancario es quién te debe: hoy, tu banco; con el euro digital, el propio BCE.\n\nPara evitar que la gente vacíe los bancos, tendría [[límites de tenencia|tope de dinero digital que cada persona podría guardar]]. El BCE calcula unos 1,300 millones de euros de costo hasta la emisión. La decisión final llegará después de la ley.",
+    "fecha": "2026-12-18",
+    "fuente": {
+     "nombre": "BCE: El Eurosistema pasa a la siguiente fase del euro digital (30 oct 2025)",
+     "url": "https://ecb.europa.eu/press/pr/date/2025/html/ecb.pr251030~8c5b5beef0.es.html"
+    },
+    "materia": "Inversión y finanzas personales",
+    "pilar": "patrimonio",
     "repaso": {
      "pregunta": "¿Qué diferencia hay entre el euro digital y tu saldo bancario?",
      "respuesta": "El euro digital sería una deuda del banco central, como un billete; tu saldo es una deuda de tu banco."
     },
-    "fecha": "2026-12-18"
+    "titulo": "Europa planea tener efectivo digital de banco central en 2029",
+    "wiki": "Banco Central Europeo"
    },
    {
     "claves": [
@@ -2380,45 +2264,39 @@
     },
     "titulo": "Un bono «seguro» de Austria perdió más de tres cuartas partes de su precio",
     "wiki": "Bono"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Enfield (Londres)",
-      "quien": "El barrio del norte de Londres donde se instaló el primer cajero.",
-      "wiki": "Enfield (Londres)"
-     },
-     {
-      "nombre": "Banco de Inglaterra",
-      "quien": "El banco central británico, emisor de los billetes de una libra que entregaba la máquina.",
-      "wiki": "Banco de Inglaterra"
-     }
-    ],
-    "dato": "El primer cajero automático abrió el 27 de junio de 1967 en una sucursal de Barclays en Enfield, Londres. Su inventor quería un código de seis dígitos, pero lo bajó a cuatro porque su esposa no recordaba más.",
-    "epoca": "1967",
-    "explicacion": "John Shepherd-Barron, de la empresa De La Rue, pensó en usar su número de seis cifras del ejército. Su esposa, Caroline, le dijo que solo podía recordar cuatro. El primer usuario fue un actor de comedia, Reg Varney. La máquina no usaba tarjetas: se metía un cheque especial con carbono-14, levemente radiactivo, y entregaba un máximo de 10 libras.\n\nLa anécdota muestra cómo un detalle humano define un estándar global. Cuatro dígitos dan 10,000 combinaciones: suficiente si la tarjeta se bloquea tras pocos intentos, y fácil de recordar. La seguridad de un sistema financiero se diseña tanto para la memoria como para los ladrones.",
-    "fecha": "2026-12-02",
-    "fuente": {
-     "nombre": "Barclays: From the archives, the ATM is 50",
-     "url": "https://home.barclays/news/2017/06/from-the-archives-the-atm-is-50/"
-    },
-    "imagen": {
-     "alt": "Placa conmemorativa en la fachada de un banco",
-     "credito": "Wikimedia Commons",
-     "pie": "La placa del primer cajero automático, en Church Street, Enfield.",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Plaque_on_Barclays_Bank,_Church_Street,_Enfield_-_geograph.org.uk_-_935883.jpg?width=900"
-    },
-    "materia": "Inversión y finanzas personales",
-    "pilar": "patrimonio",
-    "repaso": {
-     "pregunta": "¿Por qué el NIP del primer cajero quedó en cuatro dígitos?",
-     "respuesta": "Porque la esposa del inventor, Caroline, dijo que no podía recordar más de cuatro."
-    },
-    "titulo": "Tu NIP tiene cuatro dígitos por la memoria de una esposa",
-    "wiki": "Cajero automático"
    }
   ],
   "Liderazgo e influencia": [
+   {
+    "materia": "Liderazgo e influencia",
+    "pilar": "caracter",
+    "epoca": "1913",
+    "titulo": "Mientras más gente jala la cuerda, menos jala cada uno",
+    "dato": "En 1913, el ingeniero agrónomo francés Maximilien Ringelmann publicó que las personas jalan menos fuerte una cuerda cuando lo hacen en grupo. Si uno solo jala 100, dos no jalan 200, sino cerca de 180.",
+    "explicacion": "Ringelmann pensó que el problema era de coordinación: nadie jala en el mismo instante. En 1974, Alan Ingham y su equipo vendaron los ojos a voluntarios y les hicieron creer que jalaban con otros que en realidad no existían. Aun solos, jalaban menos si creían estar en grupo. El problema era de motivación: la [[pereza social|tendencia a esforzarse menos cuando el aporte individual no se ve]].\n\nPara un líder, la conclusión es práctica: los equipos grandes diluyen la responsabilidad. Funciona hacer visible el aporte de cada quien, dar tareas con dueño claro y mantener los grupos pequeños.",
+    "fuente": {
+     "nombre": "FORRT: Social Loafing (Ringelmann Effect)",
+     "url": "https://forrt.org/open-social-psychology/chapter7.html"
+    },
+    "wiki": "Pereza social",
+    "claves": [
+     {
+      "nombre": "Maximilien Ringelmann",
+      "quien": "Ingeniero francés que midió el esfuerzo con un dinamómetro.",
+      "wiki": "Maximilien Ringelmann"
+     },
+     {
+      "nombre": "Facilitación social",
+      "quien": "El efecto contrario: rendir más cuando te observan.",
+      "wiki": "Facilitación social"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Qué demostró Ingham en 1974 sobre el efecto Ringelmann?",
+     "respuesta": "Que la pérdida de esfuerzo en grupo es sobre todo de motivación: la gente jalaba menos solo por creer que estaba en grupo."
+    },
+    "fecha": "2026-12-19"
+   },
    {
     "claves": [
      {
@@ -2518,42 +2396,6 @@
     },
     "titulo": "El «liderazgo de servicio» salió de una novela de Hermann Hesse",
     "wiki": "Viaje al Oriente"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Jeff Bezos",
-      "quien": "Fundador de Amazon; escribió el correo de 2004.",
-      "wiki": "Jeff Bezos"
-     },
-     {
-      "nombre": "Microsoft PowerPoint",
-      "quien": "El programa de diapositivas que quedó fuera de sus juntas.",
-      "wiki": "Microsoft PowerPoint"
-     }
-    ],
-    "dato": "El 9 de junio de 2004, Jeff Bezos prohibió las presentaciones de PowerPoint en su equipo directivo. Desde entonces, las juntas empiezan con todos leyendo en silencio un memorando de seis páginas.",
-    "epoca": "2004",
-    "explicacion": "Bezos lo explicó en su carta a los accionistas de 2017: en Amazon se escriben «memorandos de seis páginas con estructura narrativa» y se leen en silencio al empezar, en una especie de «sala de estudio». La razón: las diapositivas permiten esconder ideas flojas detrás de viñetas; un texto completo obliga a pensar cómo se conectan.\n\nLeer juntos también iguala la junta. Nadie llega sin haber leído, nadie gana por hablar más fuerte. Escribir un buen memorando lleva días, y Bezos lo admite: la calidad del texto es el trabajo, no un trámite.",
-    "fecha": "2026-12-07",
-    "fuente": {
-     "nombre": "Amazon: carta a los accionistas de 2017",
-     "url": "https://www.aboutamazon.com/news/company-news/2017-letter-to-shareholders"
-    },
-    "imagen": {
-     "alt": "Retrato de Jeff Bezos en 2016",
-     "credito": "Wikimedia Commons",
-     "pie": "Jeff Bezos, fundador de Amazon, en 2016.",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jeff_Bezos_2016.jpg?width=900"
-    },
-    "materia": "Liderazgo e influencia",
-    "pilar": "caracter",
-    "repaso": {
-     "pregunta": "¿Con qué empiezan las juntas directivas de Amazon?",
-     "respuesta": "Con lectura en silencio de un memorando narrativo de seis páginas, en lugar de PowerPoint."
-    },
-    "titulo": "En Amazon, las juntas empiezan en silencio",
-    "wiki": "Amazon"
    }
   ],
   "Literatura y mitología": [
@@ -2836,6 +2678,42 @@
   ],
   "Música": [
    {
+    "materia": "Música",
+    "pilar": "cultura",
+    "epoca": "1829",
+    "titulo": "Un joven de 20 años rescató la Pasión según San Mateo del olvido",
+    "dato": "El 11 de marzo de 1829, Felix Mendelssohn, de 20 años, dirigió en Berlín la Pasión según San Mateo de Bach. Era la primera vez que se oía desde poco después de su estreno en Leipzig, en 1727.",
+    "explicacion": "Mendelssohn recibió una copia de la partitura de su abuela cuando era adolescente. Convenció a la Singakademie de Berlín, cuyo director, Carl Friedrich Zelter, dudaba que «un par de burros jóvenes» pudieran lograrlo. Cortó diez arias y seis corales, casi la mitad de la obra, y la dirigió desde el piano con un coro de 158 voces.\n\nUnas mil personas se quedaron fuera por falta de lugar. Hubo que repetirla el 21 de marzo, cumpleaños de Bach. Ese concierto arrancó el «renacimiento de Bach»: la idea de que la música del pasado se interpreta y se estudia, no solo se reemplaza por la nueva.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Felix_Mendelssohn_Bartholdy.jpg?width=900",
+     "alt": "Retrato de Felix Mendelssohn",
+     "pie": "Felix Mendelssohn retratado por Eduard Magnus en 1833.",
+     "credito": "Wikimedia Commons"
+    },
+    "fuente": {
+     "nombre": "Classical Music (BBC): How Mendelssohn brought the St Matthew Passion back to life",
+     "url": "https://www.classical-music.com/features/composers/how-mendelssohn-helped-bring-bachs-st-matthew-passion-back-to-life"
+    },
+    "wiki": "Pasión según San Mateo",
+    "claves": [
+     {
+      "nombre": "Felix Mendelssohn",
+      "quien": "Compositor alemán que dirigió el regreso de la obra.",
+      "wiki": "Felix Mendelssohn"
+     },
+     {
+      "nombre": "Johann Sebastian Bach",
+      "quien": "Autor de la Pasión, casi olvidado como compositor en 1800.",
+      "wiki": "Johann Sebastian Bach"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Qué pasó el 11 de marzo de 1829 en Berlín?",
+     "respuesta": "Mendelssohn, de 20 años, dirigió la Pasión según San Mateo de Bach y arrancó el renacimiento de Bach."
+    },
+    "fecha": "2026-12-19"
+   },
+   {
     "claves": [
      {
       "nombre": "Joseph Mohr",
@@ -2942,36 +2820,6 @@
     },
     "titulo": "En Alemania suena una obra que terminará en el año 2640",
     "wiki": "ORGAN²/ASLSP"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "La (nota)",
-      "quien": "La nota que sirve de referencia para afinar toda la orquesta.",
-      "wiki": "La (nota)"
-     },
-     {
-      "nombre": "Afinación",
-      "quien": "Ajustar un instrumento para que suene en la altura correcta.",
-      "wiki": "Afinación"
-     }
-    ],
-    "dato": "Antes cada orquesta afinaba a su manera, y el tono subía año con año. En febrero de 1859, el gobierno francés fijó el La en 870 vibraciones simples, es decir, 435 hercios: el «diapasón normal».",
-    "epoca": "1859",
-    "explicacion": "El [[diapasón|Pieza de metal en forma de horquilla que, al golpearse, suena siempre en la misma nota; sirve para afinar.]] de la Ópera de París había subido tanto que los cantantes sufrían. En julio de 1858 se creó una comisión ligada a compositores como Auber, Berlioz, Meyerbeer y Rossini. Su informe salió en *Le Moniteur universel* en 1859 y la norma quedó fijada ese febrero.\n\nOtros países copiaron la idea. En 1939, una conferencia internacional en Londres acordó el La en 440 Hz, y la norma ISO 16 lo confirmó en 1955. Cuando hoy una orquesta afina con el oboe, repite un acuerdo nacido de una queja francesa.",
-    "fecha": "2026-11-26",
-    "fuente": {
-     "nombre": "Larousse, Dictionnaire de la musique: Diapason",
-     "url": "https://www.larousse.fr/encyclopedie/musdico/diapason/167216"
-    },
-    "materia": "Música",
-    "pilar": "cultura",
-    "repaso": {
-     "pregunta": "¿Qué fijó Francia en 1859 y qué se acordó en 1939?",
-     "respuesta": "El La en 435 Hz (diapasón normal); en 1939 se acordó internacionalmente el La en 440 Hz."
-    },
-    "titulo": "Francia fijó por decreto la nota La en 1859",
-    "wiki": "Tono de concierto"
    }
   ],
   "Negocios y estrategia": [
@@ -3113,17 +2961,6 @@
   ],
   "Oficios del lujo y estilo": [
    {
-    "materia": "Oficios del lujo y estilo",
-    "pilar": "gusto",
-    "epoca": "1893",
-    "titulo": "La perla redonda que hizo famoso a Mikimoto se cultivó con la técnica de otros",
-    "dato": "Kōkichi Mikimoto obtuvo su primera perla cultivada el 11 de julio de 1893, pero era semiesférica. La técnica que se usó comercialmente para perlas redondas fue la de Tatsuhei Mise y Tokichi Nishikawa.",
-    "explicacion": "Mise obtuvo en 1907 una patente para el injerto; Nishikawa descubrió al pedir la suya que Mise se le había adelantado, y el procedimiento se conoció como método Mise-Nishikawa. La patente de Mikimoto para perlas redondas, de 1916, no resultó viable, y después usó los métodos de Nishikawa.\n\nEl mérito de Mikimoto fue otro: convertir una técnica en marca, con tienda en Londres desde 1913. Cómo reconocer calidad en una perla: brillo nítido que refleja tu cara, superficie limpia, forma regular y capa de [[nácar|sustancia brillante que la ostra deposita en capas alrededor de un núcleo]] gruesa.",
-    "fuente": {
-     "nombre": "Wikipedia: Perlicultura",
-     "url": "https://es.wikipedia.org/wiki/Perlicultura"
-    },
-    "wiki": "Mikimoto Kōkichi",
     "claves": [
      {
       "nombre": "Perlicultura",
@@ -3136,11 +2973,22 @@
       "wiki": "Perla"
      }
     ],
+    "dato": "Kōkichi Mikimoto obtuvo su primera perla cultivada el 11 de julio de 1893, pero era semiesférica. La técnica que se usó comercialmente para perlas redondas fue la de Tatsuhei Mise y Tokichi Nishikawa.",
+    "epoca": "1893",
+    "explicacion": "Mise obtuvo en 1907 una patente para el injerto; Nishikawa descubrió al pedir la suya que Mise se le había adelantado, y el procedimiento se conoció como método Mise-Nishikawa. La patente de Mikimoto para perlas redondas, de 1916, no resultó viable, y después usó los métodos de Nishikawa.\n\nEl mérito de Mikimoto fue otro: convertir una técnica en marca, con tienda en Londres desde 1913. Cómo reconocer calidad en una perla: brillo nítido que refleja tu cara, superficie limpia, forma regular y capa de [[nácar|sustancia brillante que la ostra deposita en capas alrededor de un núcleo]] gruesa.",
+    "fecha": "2026-12-18",
+    "fuente": {
+     "nombre": "Wikipedia: Perlicultura",
+     "url": "https://es.wikipedia.org/wiki/Perlicultura"
+    },
+    "materia": "Oficios del lujo y estilo",
+    "pilar": "gusto",
     "repaso": {
      "pregunta": "¿De quién era la técnica comercial para perlas cultivadas redondas?",
      "respuesta": "De Tatsuhei Mise y Tokichi Nishikawa (método Mise-Nishikawa); Mikimoto la convirtió en marca."
     },
-    "fecha": "2026-12-18"
+    "titulo": "La perla redonda que hizo famoso a Mikimoto se cultivó con la técnica de otros",
+    "wiki": "Mikimoto Kōkichi"
    },
    {
     "claves": [
@@ -3241,40 +3089,6 @@
     },
     "titulo": "Desde julio, las grandes marcas no pueden destruir ropa sin vender en Europa",
     "wiki": "Economía circular"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Abraham Lincoln",
-      "quien": "Presidente de EE. UU. asesinado en 1865; protagonista del mito falso.",
-      "wiki": "Abraham Lincoln"
-     },
-     {
-      "nombre": "Reloj de pulsera",
-      "quien": "El objeto cuya publicidad fijó el 10:10 como convención.",
-      "wiki": "Reloj de pulsera"
-     }
-    ],
-    "dato": "Casi todos los relojes en publicidad muestran las 10:10. No recuerda ningún asesinato: es una decisión de diseño que un estudio de 2017 midió.",
-    "epoca": "Desde los años 50",
-    "explicacion": "Las manecillas en 10:10 enmarcan el logotipo, que suele estar bajo el 12, dejan ver los indicadores y forman una figura simétrica, parecida a una sonrisa. En los años 20 y 30 se usaba más 8:20, que parece una cara triste. Un estudio publicado en *Frontiers in Psychology* en 2017 mostró que los relojes a las 10:10 generan más agrado que a las 11:30 o a las 8:20.\n\nEl mito dice que es la hora en que murió Lincoln o Kennedy. Falso: a Lincoln le dispararon cerca de las 10:13 de la noche y a Kennedy a las 12:30. Además, los relojes de exhibición ya marcaban esa hora antes de 1865.",
-    "fecha": "2026-12-06",
-    "fuente": {
-     "nombre": "Karim et al. (2017), Frontiers in Psychology 8:1410",
-     "url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2017.01410/full"
-    },
-    "materia": "Oficios del lujo y estilo",
-    "pilar": "gusto",
-    "profundizar": {
-     "titulo": "Snopes: The Ten-Ten Tenet (en inglés)",
-     "url": "https://www.snopes.com/fact-check/the-ten-ten-tenet/"
-    },
-    "repaso": {
-     "pregunta": "¿Por qué los relojes de los anuncios marcan las 10:10?",
-     "respuesta": "Enmarcan el logo, son simétricos y parecen sonreír; un estudio de 2017 confirmó que agradan más."
-    },
-    "titulo": "Los relojes de los anuncios marcan las 10:10 porque «sonríen»",
-    "wiki": "Historia de la relojería"
    }
   ],
   "Productos digitales escalables": [
@@ -3411,17 +3225,6 @@
   ],
   "Relaciones y vida social": [
    {
-    "materia": "Relaciones y vida social",
-    "pilar": "caracter",
-    "epoca": "1966",
-    "titulo": "Derramar el café te hace más simpático, si antes demostraste que eres bueno",
-    "dato": "En 1966, Elliot Aronson puso a estudiantes a escuchar a un concursante brillante que, al final, tiraba una taza de café. Lo calificaron más simpático que al mismo concursante sin el accidente.",
-    "explicacion": "El concursante «superior» acertaba 92% de las preguntas; el «mediocre», 30%. El torpe brillante subió en simpatía; el torpe mediocre bajó. Se le llama [[efecto pratfall|aumento de la simpatía hacia una persona competente cuando comete un error menor]].\n\nLa lectura útil: un error pequeño humaniza a quien ya demostró capacidad. Pero no rescata a quien no la ha demostrado. Primero competencia; luego, si se cae el café, mejor.",
-    "fuente": {
-     "nombre": "Wikipedia: Pratfall effect",
-     "url": "https://en.wikipedia.org/wiki/Pratfall_effect"
-    },
-    "wiki": "Atracción interpersonal",
     "claves": [
      {
       "nombre": "Psicología social",
@@ -3434,11 +3237,22 @@
       "wiki": "Humildad"
      }
     ],
+    "dato": "En 1966, Elliot Aronson puso a estudiantes a escuchar a un concursante brillante que, al final, tiraba una taza de café. Lo calificaron más simpático que al mismo concursante sin el accidente.",
+    "epoca": "1966",
+    "explicacion": "El concursante «superior» acertaba 92% de las preguntas; el «mediocre», 30%. El torpe brillante subió en simpatía; el torpe mediocre bajó. Se le llama [[efecto pratfall|aumento de la simpatía hacia una persona competente cuando comete un error menor]].\n\nLa lectura útil: un error pequeño humaniza a quien ya demostró capacidad. Pero no rescata a quien no la ha demostrado. Primero competencia; luego, si se cae el café, mejor.",
+    "fecha": "2026-12-18",
+    "fuente": {
+     "nombre": "Wikipedia: Pratfall effect",
+     "url": "https://en.wikipedia.org/wiki/Pratfall_effect"
+    },
+    "materia": "Relaciones y vida social",
+    "pilar": "caracter",
     "repaso": {
      "pregunta": "¿A quién beneficia el efecto pratfall?",
      "respuesta": "A la persona competente que comete un error menor; al mediocre lo perjudica."
     },
-    "fecha": "2026-12-18"
+    "titulo": "Derramar el café te hace más simpático, si antes demostraste que eres bueno",
+    "wiki": "Atracción interpersonal"
    },
    {
     "claves": [
@@ -3533,51 +3347,10 @@
     },
     "titulo": "Reímos 30 veces más acompañados, y casi nunca por un chiste",
     "wiki": "Robert Provine"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Psicología social",
-      "quien": "La rama que estudia cómo nos afectan los demás; aquí se ubica el trabajo de Gottman.",
-      "wiki": "Psicología social"
-     },
-     {
-      "nombre": "Inteligencia emocional",
-      "quien": "Capacidad de reconocer y manejar emociones propias y ajenas, clave al discutir.",
-      "wiki": "Inteligencia emocional"
-     }
-    ],
-    "dato": "John Gottman observó a parejas discutir en su laboratorio y siguió su historia durante años. Las estables no peleaban menos: tenían al menos cinco interacciones positivas por cada negativa durante el conflicto.",
-    "epoca": "Décadas de 1970–1990",
-    "explicacion": "Gottman y Robert Levenson pedían a parejas resolver un desacuerdo en 15 minutos mientras los grababan. Contaban gestos: interés, humor, una caricia o un «tienes razón» frente a críticas, desprecio o actitud defensiva. Nueve años después, el patrón predijo con mucha precisión qué parejas se habían separado. Cuando la proporción bajaba a uno a uno, el riesgo de divorcio era alto.\n\nLa lección no es evitar el conflicto. Es que lo negativo pesa más que lo positivo, y hay que compensarlo con creces. Vale también fuera de la pareja: en un equipo, una crítica necesita varios reconocimientos sinceros alrededor para no romper la relación.",
-    "fecha": "2026-12-06",
-    "fuente": {
-     "nombre": "The Gottman Institute: The Magic Relationship Ratio",
-     "url": "https://www.gottman.com/blog/the-magic-relationship-ratio/"
-    },
-    "materia": "Relaciones y vida social",
-    "pilar": "caracter",
-    "repaso": {
-     "pregunta": "¿Qué proporción encontró Gottman en las parejas estables durante una discusión?",
-     "respuesta": "Al menos 5 interacciones positivas por cada negativa."
-    },
-    "titulo": "Las parejas que duran discuten, pero con cinco gestos buenos por cada malo",
-    "wiki": "Divorcio"
    }
   ],
   "Religiones y grandes textos": [
    {
-    "materia": "Religiones y grandes textos",
-    "pilar": "cultura",
-    "epoca": "354",
-    "titulo": "La primera mención de la Navidad el 25 de diciembre está en un almanaque romano",
-    "dato": "El documento más antiguo que registra la celebración de la Navidad el 25 de diciembre es el Cronógrafo de 354, un almanaque ilustrado hecho en Roma por el calígrafo Furio Dionisio Filócalo.",
-    "explicacion": "Los Evangelios no dan la fecha del nacimiento de Jesús. El cronógrafo incluye una lista de fiestas cristianas de Roma, que los historiadores fechan hacia el año 336, donde ya aparece el 25 de diciembre. La copia que conservamos es un manuscrito del siglo XVII.\n\n¿Por qué ese día? Hay dos explicaciones en debate. Una lo liga al solsticio y al culto romano al Sol Invicto. Otra lo calcula: si la concepción se fijó el 25 de marzo, nueve meses después cae el 25 de diciembre. Ninguna está probada.",
-    "fuente": {
-     "nombre": "Wikipedia: Furio Dionisio Filócalo",
-     "url": "https://es.wikipedia.org/wiki/Furio_Dionisio_Fil%C3%B3calo"
-    },
-    "wiki": "Navidad",
     "claves": [
      {
       "nombre": "Furio Dionisio Filócalo",
@@ -3590,11 +3363,22 @@
       "wiki": "Natividad de Jesús"
      }
     ],
+    "dato": "El documento más antiguo que registra la celebración de la Navidad el 25 de diciembre es el Cronógrafo de 354, un almanaque ilustrado hecho en Roma por el calígrafo Furio Dionisio Filócalo.",
+    "epoca": "354",
+    "explicacion": "Los Evangelios no dan la fecha del nacimiento de Jesús. El cronógrafo incluye una lista de fiestas cristianas de Roma, que los historiadores fechan hacia el año 336, donde ya aparece el 25 de diciembre. La copia que conservamos es un manuscrito del siglo XVII.\n\n¿Por qué ese día? Hay dos explicaciones en debate. Una lo liga al solsticio y al culto romano al Sol Invicto. Otra lo calcula: si la concepción se fijó el 25 de marzo, nueve meses después cae el 25 de diciembre. Ninguna está probada.",
+    "fecha": "2026-12-18",
+    "fuente": {
+     "nombre": "Wikipedia: Furio Dionisio Filócalo",
+     "url": "https://es.wikipedia.org/wiki/Furio_Dionisio_Fil%C3%B3calo"
+    },
+    "materia": "Religiones y grandes textos",
+    "pilar": "cultura",
     "repaso": {
      "pregunta": "¿Cuál es el registro más antiguo de la Navidad el 25 de diciembre?",
      "respuesta": "El Cronógrafo de 354, un almanaque romano de Furio Dionisio Filócalo."
     },
-    "fecha": "2026-12-18"
+    "titulo": "La primera mención de la Navidad el 25 de diciembre está en un almanaque romano",
+    "wiki": "Navidad"
    },
    {
     "claves": [
@@ -3695,39 +3479,49 @@
     },
     "titulo": "Los huesos de San Nicolás, el santo detrás de Santa Claus, fueron robados",
     "wiki": "Nicolás de Bari"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Textus Receptus",
-      "quien": "El texto griego del Nuevo Testamento que se impuso en el siglo XVI; las ediciones de Estienne fueron parte de él.",
-      "wiki": "Textus Receptus"
-     },
-     {
-      "nombre": "Biblia de Ginebra",
-      "quien": "Una de las primeras Biblias completas con versículos numerados (1560).",
-      "wiki": "Biblia de Ginebra"
-     }
-    ],
-    "dato": "Los capítulos de la Biblia se fijaron hacia el siglo XIII y la numeración de versículos del Nuevo Testamento que usamos la publicó un impresor de París en 1551.",
-    "epoca": "1551",
-    "explicacion": "La división en capítulos se atribuye a [[Stephen Langton|Teólogo inglés, luego arzobispo de Canterbury, que enseñaba en París a principios del siglo XIII.]], hacia 1227. Los versículos numerados del Nuevo Testamento llegaron con Robert Estienne, impresor parisino, en su edición de 1551.\n\nCircula una historia simpática: que Estienne numeró los versículos a caballo, en un viaje de París a Lyon, y que por eso algunos cortes son raros. Viene de su hijo Henri, y quizá solo quería decir que trabajó durante el viaje, en las posadas. Lo seguro es lo importante: un invento de imprenta cambió para siempre cómo se cita un texto sagrado.",
-    "fecha": "2026-11-25",
-    "fuente": {
-     "nombre": "Encyclopaedia Britannica: Robert I Estienne",
-     "url": "https://www.britannica.com/biography/Robert-I-Estienne"
-    },
-    "materia": "Religiones y grandes textos",
-    "pilar": "cultura",
-    "repaso": {
-     "pregunta": "¿Quién numeró los versículos del Nuevo Testamento y cuándo?",
-     "respuesta": "El impresor parisino Robert Estienne, en su edición de 1551; los capítulos venían de Stephen Langton, hacia 1227."
-    },
-    "titulo": "La Biblia no tuvo versículos numerados durante 1,500 años",
-    "wiki": "Capítulos y versículos de la Biblia"
    }
   ],
   "Retórica y oratoria": [
+   {
+    "materia": "Retórica y oratoria",
+    "pilar": "mente",
+    "epoca": "1971",
+    "titulo": "El discurso ecologista del jefe Seattle lo escribió un guionista en 1971",
+    "dato": "La frase «¿Cómo se puede comprar o vender el cielo?» no la dijo el jefe Seattle. La escribió en 1971 el guionista Ted Perry para *Home*, una película sobre ecología de 1972.",
+    "explicacion": "Seattle sí dio un discurso en 1854 ante el enviado del gobernador Isaac Stevens. Pero la única versión «original» la publicó el médico Henry A. Smith en el *Seattle Sunday Star* el 29 de octubre de 1887, más de 30 años después, y sus notas nunca aparecieron. Perry partió de ese texto y le agregó las líneas ecologistas, incluida la de los búfalos podridos vistos desde un tren.\n\nLa versión de Perry se difundió sin su nombre y se volvió libro infantil, póster y cita de discursos políticos. Es una lección de retórica: una frase atribuida a la voz correcta viaja más lejos que la misma frase con su autor real.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chief_seattle.jpg?width=900",
+     "alt": "Fotografía del jefe Seattle",
+     "pie": "Única fotografía conocida del jefe Seattle, 1864.",
+     "credito": "Wikimedia Commons"
+    },
+    "fuente": {
+     "nombre": "Snopes: Chief Seattle's speech",
+     "url": "https://www.snopes.com/quotes/seattle.asp"
+    },
+    "wiki": "Jefe Seattle",
+    "claves": [
+     {
+      "nombre": "Seattle",
+      "quien": "La ciudad que tomó su nombre del jefe duwamish.",
+      "wiki": "Seattle"
+     },
+     {
+      "nombre": "Ecologismo",
+      "quien": "El movimiento que adoptó el discurso como manifiesto.",
+      "wiki": "Ecologismo"
+     }
+    ],
+    "profundizar": {
+     "titulo": "Universidad de Washington: comentario sobre el discurso del jefe Seattle",
+     "url": "https://www.washington.edu/uwired/outreach/cspn/Website/Classroom%20Materials/Reading%20the%20Region/Texts%20by%20and%20about%20Natives/Commentary/5.html"
+    },
+    "repaso": {
+     "pregunta": "¿Quién escribió las famosas frases ecologistas atribuidas al jefe Seattle?",
+     "respuesta": "El guionista Ted Perry, en 1971, para la película Home (1972)."
+    },
+    "fecha": "2026-12-19"
+   },
    {
     "claves": [
      {
@@ -3833,61 +3627,10 @@
     },
     "titulo": "El discurso Nobel más citado casi nadie lo oyó",
     "wiki": "William Faulkner"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Ágora de Atenas",
-      "quien": "La plaza pública donde estaban los tribunales y donde se halló la vasija.",
-      "wiki": "Ágora de Atenas"
-     },
-     {
-      "nombre": "Democracia ateniense",
-      "quien": "El sistema en que los ciudadanos juzgaban en jurados enormes.",
-      "wiki": "Democracia ateniense"
-     }
-    ],
-    "dato": "En los tribunales de Atenas, acusador y acusado hablaban mientras se vaciaba una vasija de barro. Una hallada en el Ágora tiene marcados dos *choes*: unos 6.4 litros, cerca de seis minutos.",
-    "epoca": "Siglo V a. C.",
-    "explicacion": "Esa vasija es una [[clepsidra|Del griego «ladrón de agua»: reloj que mide el tiempo por el agua que escurre.]]. Se llenaba arriba, se quitaba el tapón y el agua salía por un tubito de bronce. Cuando se vaciaba, el orador callaba. El tiempo era igual para las dos partes: una forma de justicia procesal.\n\nEso cambió la oratoria. Con el tiempo medido, había que ir al punto y dejar fuera lo débil. Los grandes oradores aprendieron a ordenar el discurso para el reloj, igual que hoy se prepara una presentación de diez minutos.",
-    "fecha": "2026-12-07",
-    "fuente": {
-     "nombre": "Dickinson College Commentaries: clepsidra del Ágora",
-     "url": "https://dcc.dickinson.edu/node/31749"
-    },
-    "imagen": {
-     "alt": "Clepsidra de barro del Museo del Ágora de Atenas",
-     "credito": "Wikimedia Commons",
-     "pie": "La clepsidra del Ágora, finales del siglo V a. C.: seis minutos de palabra.",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AGMA_Klepsydra_-_Water_Clock_1.JPG?width=900"
-    },
-    "materia": "Retórica y oratoria",
-    "pilar": "mente",
-    "profundizar": {
-     "titulo": "MacTutor (St Andrews): historia de los relojes de agua",
-     "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Water_clocks/"
-    },
-    "repaso": {
-     "pregunta": "¿Cuánto duraba la clepsidra hallada en el Ágora?",
-     "respuesta": "Unos seis minutos: dos choes, cerca de 6.4 litros."
-    },
-    "titulo": "En Atenas, los discursos se medían con agua",
-    "wiki": "Reloj de agua"
    }
   ],
   "Salud y longevidad": [
    {
-    "materia": "Salud y longevidad",
-    "pilar": "cuerpo",
-    "epoca": "1954",
-    "titulo": "El primer trasplante exitoso de riñón funcionó porque donante y receptor eran gemelos",
-    "dato": "El 23 de diciembre de 1954, en Boston, Joseph Murray trasplantó un riñón de Ronald Herrick a su gemelo idéntico Richard. Richard vivió ocho años más.",
-    "explicacion": "Los intentos anteriores fallaban por el [[rechazo|reacción del sistema inmune que ataca un órgano ajeno como si fuera una infección]]. Con gemelos idénticos, el cuerpo de Richard reconoció el riñón de Ronald como propio. Fue la prueba de que la cirugía era posible y de que el gran enemigo era el sistema inmune.\n\nAños después llegaron los fármacos inmunosupresores, que permiten trasplantar entre no gemelos. Murray recibió el Nobel de Medicina en 1990, compartido con E. Donnall Thomas.",
-    "fuente": {
-     "nombre": "Wikipedia: Trasplante de riñón",
-     "url": "https://es.wikipedia.org/wiki/Trasplante_de_ri%C3%B1%C3%B3n"
-    },
-    "wiki": "Joseph Edward Murray",
     "claves": [
      {
       "nombre": "Trasplante de riñón",
@@ -3900,11 +3643,22 @@
       "wiki": "Sistema inmunitario"
      }
     ],
+    "dato": "El 23 de diciembre de 1954, en Boston, Joseph Murray trasplantó un riñón de Ronald Herrick a su gemelo idéntico Richard. Richard vivió ocho años más.",
+    "epoca": "1954",
+    "explicacion": "Los intentos anteriores fallaban por el [[rechazo|reacción del sistema inmune que ataca un órgano ajeno como si fuera una infección]]. Con gemelos idénticos, el cuerpo de Richard reconoció el riñón de Ronald como propio. Fue la prueba de que la cirugía era posible y de que el gran enemigo era el sistema inmune.\n\nAños después llegaron los fármacos inmunosupresores, que permiten trasplantar entre no gemelos. Murray recibió el Nobel de Medicina en 1990, compartido con E. Donnall Thomas.",
+    "fecha": "2026-12-18",
+    "fuente": {
+     "nombre": "Wikipedia: Trasplante de riñón",
+     "url": "https://es.wikipedia.org/wiki/Trasplante_de_ri%C3%B1%C3%B3n"
+    },
+    "materia": "Salud y longevidad",
+    "pilar": "cuerpo",
     "repaso": {
      "pregunta": "¿Por qué funcionó el trasplante de 1954 cuando otros fallaban?",
      "respuesta": "Porque donante y receptor eran gemelos idénticos y no hubo rechazo inmune."
     },
-    "fecha": "2026-12-18"
+    "titulo": "El primer trasplante exitoso de riñón funcionó porque donante y receptor eran gemelos",
+    "wiki": "Joseph Edward Murray"
    },
    {
     "claves": [
@@ -4010,41 +3764,6 @@
     },
     "titulo": "En el espacio, un astronauta pierde en un mes el hueso de un año de vejez",
     "wiki": "Ingravidez"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Factor de riesgo",
-      "quien": "Lo que eleva la probabilidad de una enfermedad sin causarla por sí solo.",
-      "wiki": "Factor de riesgo"
-     },
-     {
-      "nombre": "Estudio de cohorte",
-      "quien": "El método: seguir a un grupo sano durante años.",
-      "wiki": "Estudio de cohorte"
-     },
-     {
-      "nombre": "Hipertensión arterial",
-      "quien": "Uno de los primeros factores identificados.",
-      "wiki": "Hipertensión arterial"
-     }
-    ],
-    "dato": "La expresión «factor de riesgo» se volvió parte del lenguaje médico gracias a un artículo de 1961 del Estudio del Corazón de Framingham. Pero ya existía: las aseguradoras la usaban desde 1895 y los economistas desde 1907.",
-    "epoca": "1961",
-    "explicacion": "El estudio empezó en 1948 en Framingham, Massachusetts, siguiendo a miles de vecinos sanos durante años. En 1961, William Kannel y su equipo publicaron «Factores de riesgo en el desarrollo de la enfermedad coronaria»: presión alta, colesterol y tabaco aparecían antes del infarto. Los historiadores Jones y Oppenheimer muestran que no querían acuñar nada; Kannel incluso había olvidado que usaron la frase.\n\nEl cambio de fondo fue de mirada: pasar de curar al enfermo a calcular la probabilidad de enfermar en alguien sano. Esa lógica, la de una aseguradora, es la que hoy usa tu médico cuando mide tu presión.",
-    "fecha": "2026-12-10",
-    "fuente": {
-     "nombre": "Jones y Oppenheimer: si Framingham no inventó el factor de riesgo",
-     "url": "https://sph.cuny.edu/wp-content/uploads/2018/02/Jones-Oppenheimer-If-Framingham-Didnt-Invent-the-Risk-Factor...-1.pdf"
-    },
-    "materia": "Salud y longevidad",
-    "pilar": "cuerpo",
-    "repaso": {
-     "pregunta": "¿Inventó el Estudio de Framingham la expresión «factor de riesgo»?",
-     "respuesta": "No: la popularizó en medicina en 1961; las aseguradoras ya la usaban desde 1895."
-    },
-    "titulo": "«Factor de riesgo» empezó en las aseguradoras, no en el consultorio",
-    "wiki": "Estudio de Framingham"
    }
   ]
  }
