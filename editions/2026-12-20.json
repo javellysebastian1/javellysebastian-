@@ -1,0 +1,832 @@
+{
+ "schemaVersion": 6,
+ "id": "auxo-2026-12-20",
+ "numero": 59,
+ "fecha": "2026-12-20",
+ "disponibleDesde": "2026-12-20T08:00:00-06:00",
+ "titulo": "Síntesis: lo que un juicio puede (y no puede) cambiar",
+ "temporada": {
+  "id": "t10",
+  "numero": 10,
+  "titulo": "Juicios que cambiaron el mundo",
+  "episodio": 6,
+  "totalEpisodios": 6
+ },
+ "portada": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Examination_of_a_Witch_-_Tompkins_Matteson.jpg?width=900",
+  "alt": "Pintura de un interrogatorio en los juicios de brujas",
+  "pie": "*Examination of a Witch*, de T. H. Matteson (1853): la escena de Salem que abrió esta temporada.",
+  "credito": "Wikimedia Commons"
+ },
+ "calentamiento": [
+  {
+   "origen": "Edición #58",
+   "pregunta": "¿Quién escribió las frases ecologistas atribuidas al jefe Seattle?",
+   "respuesta": "El guionista Ted Perry, en 1971, para un documental. El jefe Seattle sí habló en 1854, pero no con esas palabras."
+  },
+  {
+   "origen": "Edición #58",
+   "pregunta": "¿Qué invento nació del accidente del Modelo 299 de Boeing en 1935?",
+   "respuesta": "La lista de verificación del piloto: pasos escritos que se revisan aunque parezcan obvios."
+  },
+  {
+   "origen": "Edición #58",
+   "pregunta": "¿Por qué Brown II (1955) retrasó la integración escolar?",
+   "respuesta": "Ordenó integrar «con toda deliberada rapidez», una fórmula ambigua que permitió años de resistencia."
+  }
+ ],
+ "noticias": [
+  {
+   "id": "n1",
+   "ambito": "mundo",
+   "ambitoTexto": "Mundo",
+   "fecha": "2026-12-18",
+   "historiaEnCurso": {
+    "id": "tasas-banxico",
+    "titulo": "Tasas de Banxico y el peso",
+    "capitulo": 20,
+    "dondeIbamos": "El jueves 17, Banxico mantuvo su tasa en 6.25% y avisó que la dejará ahí «por un tiempo prolongado». La Fed ya había subido la suya este mes. El viernes 18, el peso tocó los 20 por dólar."
+   },
+   "titular": "Japón y el Banco Central Europeo suben tasas la misma semana en que Banxico se queda quieto",
+   "quePaso": "Según Excélsior, con información de Reuters, el Banco de Japón subió su tasa y el Banco Central Europeo subió su tasa de depósito. El Banco de Inglaterra la dejó igual, pero abrió la puerta a subirla en febrero.\n\nEse mismo viernes 18, a las 10:14 de la mañana, el peso cotizaba en 20.0026 por dólar, 0.49% más débil que la referencia del jueves (19.9049).",
+   "aMiQue": "Hecho: cuando los grandes bancos centrales suben tasas, el dinero del mundo se vuelve más caro y la ventaja de las tasas mexicanas se achica.\n\nInterpretación: eso suele presionar al peso. Para una marca que importa insumos, envases o maquinaria, el riesgo de un dólar arriba de 20 en enero es real. Conviene cotizar compras del primer trimestre con ese escenario y no con el de octubre.",
+   "contexto": "Durante 2025 y buena parte de 2026, la conversación era cuándo bajarían las tasas. En diciembre cambió el viento: la Fed subió, Japón y Europa también. Banxico, en cambio, ya había recortado hasta 6.25% y ahora prefiere esperar.",
+   "queVigilar": "La inflación de la primera quincena de diciembre (INEGI). Si el peso se sostiene arriba de 20 en la última semana del año. La decisión del Banco de Inglaterra en febrero.",
+   "fuentes": [
+    {
+     "nombre": "Excélsior: Peso cae y toca las 20 unidades (18 dic 2026, con información de Reuters)",
+     "url": "https://www.excelsior.com.mx/finanzas/precio-dolar-hoy-tipo-cambio-bancos-mexico-18-diciembre-2026"
+    }
+   ]
+  }
+ ],
+ "historia": {
+  "tarjetas": [
+   {
+    "tipo": "adivina",
+    "gancho": "Una joven condenada por bruja en 1693 esperó 329 años a que alguien limpiara su nombre. ¿Quién lo consiguió?",
+    "contexto": "Elizabeth Johnson Jr. tenía 22 años cuando la condenaron a muerte en los juicios de brujería de Salem. No la ejecutaron, pero tampoco la declararon inocente. Durante siglos, Massachusetts fue corrigiendo la lista de acusados. Su nombre siempre se quedaba fuera.",
+    "pregunta": "¿Cuándo y cómo quedó por fin exonerada Elizabeth Johnson Jr.?",
+    "opciones": [
+     "En 1711, cuando la colonia anuló condenas y pagó compensaciones",
+     "En 1957, por una resolución de la legislatura sobre Salem",
+     "En 2022, por la campaña de un grupo de alumnos de secundaria"
+    ]
+   },
+   {
+    "tipo": "historia",
+    "titulo": "Cinco juicios, cinco vidas después del veredicto",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tennessee_v._John_T._Scopes_Trial-_Outdoor_proceedings_on_July_20,_1925,_showing_William_Jennings_Bryan_and_Clarence_Darrow._(2_of_4_photos)_(2898243103)_crop.jpg?width=900",
+     "alt": "Juicio al aire libre en Dayton, 1925",
+     "pie": "Bryan y Darrow en la sesión al aire libre del juicio Scopes, 20 de julio de 1925.",
+     "credito": "Wikimedia Commons"
+    },
+    "texto": "Esta semana recorrimos cinco juicios. Hoy los ponemos juntos para ver un patrón.\n\n**Salem, 1692.** Los jueces aceptaron la [[evidencia espectral|testimonios de que el espíritu del acusado se había aparecido en sueños o visiones]]. Diecinueve personas fueron ahorcadas. Cuando esa prueba dejó de valer, el pánico se apagó en meses.\n\n**Dayton, 1925.** John Scopes perdió y pagó una multa de 100 dólares. La ley que prohibía enseñar la evolución, la [[Ley Butler|ley de Tennessee de 1925 que prohibía enseñar que el hombre desciende de animales inferiores]], siguió vigente. El gobernador firmó su derogación el 18 de mayo de 1967, después de que despidieron a un maestro, Gary Scott, por aplicarla.\n\n**Massachusetts, 1927.** Sacco y Vanzetti fueron ejecutados el 23 de agosto. Cincuenta años después, el 23 de agosto de 1977, el gobernador Michael Dukakis no los indultó. Declaró que no habían tenido un juicio justo y creó un día en su memoria.\n\n**Núremberg, 1945.** Por primera vez, líderes de un Estado respondieron ante un tribunal internacional. Tres acusados salieron absueltos. Las reglas que se fijaron ahí terminaron, medio siglo después, en la [[Corte Penal Internacional|tribunal permanente creado por el Estatuto de Roma de 1998 para juzgar genocidio, crímenes de guerra y de lesa humanidad]].\n\n**Washington, 1954.** Brown ganó 9 a 0. Pero la integración real tardó más de una década, y en algunos lugares llegó con soldados en la puerta."
+   },
+   {
+    "tipo": "giro",
+    "titulo": "La respuesta: una clase de civismo de 2022",
+    "texto": "La exoneró la legislatura de Massachusetts en mayo de 2022. El impulso vino de una clase de civismo de octavo grado de la secundaria de North Andover, con su maestra Carrie LaPierre. La senadora estatal Diana DiZoglio presentó la medida y la agregó a un proyecto de presupuesto.\n\nEn 1693 el gobernador William Phips había anulado su castigo. Pero nunca la perdonaron oficialmente, y no tuvo hijos que reclamaran por ella. Su nombre se quedó fuera de todas las correcciones anteriores.\n\nLo sorprendente no es que la ley tardara 329 años. Es que la cultura ya había decidido hace mucho que Salem fue una injusticia. La ley solo alcanzó, al final, lo que todos creían. En Scopes pasó lo contrario: el acusado perdió en la sala, pero su causa ganó en la opinión pública mucho antes de que cambiara la ley."
+   },
+   {
+    "tipo": "herramienta",
+    "nombre": "Los tres relojes de una decisión",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Little_Rock_Nine_protest.jpg?width=900",
+     "alt": "Protesta contra la integración escolar en Little Rock",
+     "pie": "Little Rock, 1959: la sentencia ya existía; la cultura todavía no.",
+     "credito": "Wikimedia Commons"
+    },
+    "texto": "Cada juicio de esta temporada se movió con tres relojes distintos.\n\n**El reloj del veredicto** marca días: alguien gana o pierde. **El reloj de la regla** marca años: una ley se deroga, un criterio se vuelve [[jurisprudencia|criterio de los tribunales que se vuelve obligatorio para casos parecidos]], una institución nace. **El reloj de la cultura** marca generaciones: lo que la gente cree que es justo.\n\nLa herramienta: cuando enfrentes un conflicto, una demanda o un cambio en tu empresa, pregúntate qué reloj quieres mover. Ganar el pleito solo mueve el primero. Si lo que necesitas es que los clientes, el equipo o el mercado cambien de opinión, el veredicto es apenas el inicio. Planea también la regla y la conversación."
+   },
+   {
+    "tipo": "dondeMas",
+    "titulo": "Ganar en la Corte y seguir esperando",
+    "texto": "En México hay un ejemplo claro. En 2021, la Suprema Corte declaró inconstitucional la prohibición absoluta del uso adulto de la mariguana. El Congreso no aprobó después la ley que lo regularía, así que hoy se necesita un permiso de la Cofepris. El veredicto llegó; la regla, no.\n\nEn los negocios pasa igual. Una marca puede ganar un litigio por imitación de su empaque y aun así perder ventas, si los clientes ya se acostumbraron a la copia. La sentencia protege tu derecho. La preferencia del cliente se gana con otro reloj."
+   },
+   {
+    "tipo": "llevaloATuVida",
+    "pregunta": "¿Qué discusión ganaste este año «en papel», pero no en la cabeza de los demás?",
+    "texto": "Piensa en una: con un socio, un cliente o tu equipo. Pregúntate qué reloj te falta mover."
+   },
+   {
+    "tipo": "paraRecordar",
+    "frase": "Un juicio decide en días, una ley cambia en años y una cultura en generaciones."
+   }
+  ],
+  "paraProfundizar": {
+   "titulo": "NPR: After 329 years, a woman accused of being a witch in Salem has been exonerated",
+   "url": "https://www.npr.org/2022/05/26/1101562323/salem-witch-trials-woman-exonerated-329-years-later",
+   "minutos": 5
+  },
+  "repaso": [
+   {
+    "pregunta": "¿Qué hizo el gobernador Dukakis en 1977 con el caso Sacco y Vanzetti?",
+    "respuesta": "No los indultó: declaró que no tuvieron un juicio justo y creó un día en su memoria, el 23 de agosto."
+   },
+   {
+    "pregunta": "¿Cuáles son los tres relojes de una decisión?",
+    "respuesta": "El veredicto (días), la regla (años) y la cultura (generaciones)."
+   }
+  ],
+  "fuentes": [
+   {
+    "nombre": "NPR: Salem «witch» exonerated 329 years later (2022)",
+    "url": "https://www.npr.org/2022/05/26/1101562323/salem-witch-trials-woman-exonerated-329-years-later"
+   },
+   {
+    "nombre": "Mass.gov: Sacco & Vanzetti Proclamation (1977)",
+    "url": "https://www.mass.gov/info-details/sacco-vanzetti-proclamation"
+   },
+   {
+    "nombre": "Scientific American: 50 Years Ago, Repeal of Tennessee's «Monkey Law»",
+    "url": "https://www.scientificamerican.com/blog/observations/50-years-ago-repeal-of-tennessees-monkey-law/"
+   },
+   {
+    "nombre": "National Archives: Brown v. Board of Education",
+    "url": "https://www.archives.gov/milestone-documents/brown-v-board-of-education"
+   }
+  ]
+ },
+ "materias": [
+  {
+   "materia": "Deporte y aire libre",
+   "pilar": "cuerpo",
+   "formato": "comoFunciona",
+   "titulo": "Lyon, 1997: el tiro libre de Roberto Carlos que parecía imposible",
+   "contexto": "Brasil contra Francia, torneo amistoso de 1997 en Lyon. Roberto Carlos coloca el balón a unos 35 metros de la portería. Le pega con el exterior del pie izquierdo. El balón sale tan abierto que un recogebalones se agacha. Luego dobla de golpe y entra junto al poste. Fabien Barthez no se mueve.",
+   "pregunta": "¿Por qué el balón dobló tanto al final y no al principio?",
+   "opciones": [
+    "Por un golpe de viento en el estadio",
+    "Porque el giro curva cada vez más la trayectoria cuando el balón pierde velocidad",
+    "Porque el balón estaba desinflado"
+   ],
+   "correcta": 1,
+   "revelacion": "En 2010, Guillaume Dupeux y su equipo de la École Polytechnique publicaron en *New Journal of Physics* la explicación: la **espiral del balón que gira**. Un balón con efecto sufre el [[efecto Magnus|fuerza lateral que aparece cuando un objeto gira mientras avanza por el aire]]: el giro desvía el aire hacia un lado y el balón se empuja al otro.\n\nLa clave está en que el balón frena por la resistencia del aire, pero casi no pierde giro. Con menos velocidad y el mismo giro, la curva se cierra cada vez más, como una espiral. Por eso el tiro parece ir recto y al final «gira de golpe».\n\nHay una condición: hay que pegarle con mucha fuerza, mucho giro y desde lejos. A 15 metros la espiral no alcanza a notarse. Los investigadores lo comprobaron disparando bolas con efecto en agua, donde el fenómeno se ve en pocos metros.",
+   "idea": "Lo que parece magia muchas veces es física que solo se nota con suficiente distancia.",
+   "fuente": {
+    "nombre": "Physics World: Brazilian wondergoal was no fluke (2010)",
+    "url": "https://physicsworld.com/a/brazilian-wondergoal-was-no-fl/"
+   },
+   "wiki": "Efecto Magnus",
+   "claves": [
+    {
+     "nombre": "Roberto Carlos",
+     "quien": "Lateral brasileño, autor del tiro libre de 1997.",
+     "wiki": "Roberto Carlos da Silva"
+    },
+    {
+     "nombre": "Efecto Magnus",
+     "quien": "La fuerza que curva balones, pelotas de tenis y de béisbol.",
+     "wiki": "Efecto Magnus"
+    },
+    {
+     "nombre": "Escuela Politécnica",
+     "quien": "La escuela francesa cuyos físicos explicaron el gol.",
+     "wiki": "Escuela Politécnica (Francia)"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Por qué el tiro de Roberto Carlos curvó más al final?",
+    "respuesta": "Porque el balón perdió velocidad pero conservó su giro; así la curva se cerró en espiral (la «espiral del balón que gira»)."
+   }
+  },
+  {
+   "materia": "Filosofía para vivir",
+   "pilar": "mente",
+   "formato": "dilema",
+   "titulo": "El demonio de Nietzsche: ¿vivirías tu vida otra vez, idéntica, para siempre?",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nietzsche187a.jpg?width=900",
+    "alt": "Retrato fotográfico de Friedrich Nietzsche",
+    "pie": "Friedrich Nietzsche en la década de 1870.",
+    "credito": "Wikimedia Commons"
+   },
+   "contexto": "A principios de agosto de 1881, Friedrich Nietzsche caminaba cerca de Sils-Maria, en los Alpes suizos. Junto a una gran piedra en forma de pirámide, a la orilla del lago de Silvaplana, le llegó una idea que anotó como «6,000 pies más allá del hombre y del tiempo». La publicó en 1882, en *La gaya ciencia*, aforismo 341. Imagina que un demonio se mete en tu soledad y te dice: vas a vivir esta misma vida otra vez, e infinitas veces más. Cada dolor, cada alegría, en el mismo orden.",
+   "pregunta": "Si el demonio te lo dijera esta noche, ¿qué sentirías?",
+   "opciones": [
+    "Lo maldeciría: hay demasiado que no quisiera repetir",
+    "Le daría las gracias: no cambiaría mi vida",
+    "Me pondría a cambiar desde mañana lo que no querría repetir"
+   ],
+   "revelacion": "Nietzsche no afirmaba que el universo de verdad se repita. Lo planteó como una prueba: el «peso más grande». Quien pudiera decir «nunca oí nada más divino» habría alcanzado el [[amor fati|«amor al destino»: aceptar y querer lo que ha ocurrido, sin desear que fuera distinto]].\n\nEl dilema es fino. Si eliges maldecirlo, admites que vives de una forma que no quisieras repetir. Si eliges agradecer, ¿no será conformismo? La tercera opción parece sensata, pero Nietzsche diría que también es una forma de decir «sí»: decidir cada acto como si fuera a repetirse para siempre.\n\nCompárala con el estoicismo, que pide aceptar lo que no depende de ti. Nietzsche va más lejos: pide quererlo. Sirve como pregunta de fin de año: ¿qué decisión de 2027 tomarías distinto si supieras que se repetirá eternamente?",
+   "idea": "Vive cada día como si tuvieras que repetirlo para siempre.",
+   "fuente": {
+    "nombre": "Philosophy Now: A Philosophical Illumination or A Delusion (Eva Cybulska)",
+    "url": "https://philosophynow.org/issues/29/A_Philosophical_Illumination_or_A_Delusion"
+   },
+   "wiki": "Eterno retorno",
+   "claves": [
+    {
+     "nombre": "Friedrich Nietzsche",
+     "quien": "Filósofo alemán (1844–1900) que planteó el eterno retorno.",
+     "wiki": "Friedrich Nietzsche"
+    },
+    {
+     "nombre": "La gaya ciencia",
+     "quien": "El libro de 1882 donde aparece el demonio (aforismo 341).",
+     "wiki": "La gaya ciencia"
+    },
+    {
+     "nombre": "Amor fati",
+     "quien": "La actitud de amar el propio destino.",
+     "wiki": "Amor fati"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué prueba propone Nietzsche con el eterno retorno?",
+    "respuesta": "Imaginar que tu vida se repetirá idéntica infinitas veces: si puedes aceptarlo con gratitud, amas tu destino (amor fati)."
+   }
+  },
+  {
+   "materia": "Oficios del lujo y estilo",
+   "pilar": "gusto",
+   "formato": "sigueDinero",
+   "titulo": "1717: el rey que cambió 600 soldados por 151 piezas de porcelana",
+   "contexto": "En el siglo XVIII, la porcelana china era el «oro blanco» de Europa: nadie en el continente sabía hacerla. Augusto el Fuerte, elector de Sajonia y rey de Polonia, confesaba sufrir de «enfermedad de la porcelana». Su vecino, Federico Guillermo I de Prusia, el «rey sargento», amaba otra cosa: los soldados.",
+   "pregunta": "¿Qué dio Augusto a cambio de 151 piezas de porcelana oriental de la colección prusiana?",
+   "opciones": [
+    "Una mina de plata en los montes Metálicos",
+    "600 soldados para el ejército de Prusia",
+    "Su colección de pinturas flamencas"
+   ],
+   "correcta": 1,
+   "revelacion": "En 1717 cambió **600 soldados** sajones por **151 piezas** de porcelana oriental. Entre ellas había grandes jarrones que hoy se conocen como los «jarrones de los dragones», por los dragones de caballería del trato. Las fuentes no coinciden en todo: el palacio de Oranienburg habla de 18 jarrones altos; otros catálogos, de unos 16.\n\nSigue el dinero: Augusto gastaba fortunas comprando porcelana importada. Por eso financió a un alquimista, [[Johann Friedrich Böttger|alquimista que, encerrado por Augusto para fabricar oro, logró en 1708 la primera porcelana dura europea]]. En 1710 nació la manufactura de Meissen. Sajonia pasó de pagar por el lujo a venderlo.\n\nLa lección de oficio: la porcelana dura se reconoce por su translucidez y su sonido limpio al golpearla con el dedo. Meissen marcó sus piezas con dos espadas cruzadas para frenar las copias. El lujo que dura protege su secreto y su firma.",
+   "idea": "Cuando no puedes comprar un lujo para siempre, aprende a fabricarlo.",
+   "fuente": {
+    "nombre": "Gotheborg.com: The Dragoon Vases",
+    "url": "https://gotheborg.com/samling/dragoneer.shtml"
+   },
+   "wiki": "Porcelana de Meissen",
+   "claves": [
+    {
+     "nombre": "Augusto II de Polonia",
+     "quien": "Augusto el Fuerte, coleccionista obsesivo de porcelana.",
+     "wiki": "Augusto II de Polonia"
+    },
+    {
+     "nombre": "Johann Friedrich Böttger",
+     "quien": "El alquimista que descifró la porcelana dura en Europa.",
+     "wiki": "Johann Friedrich Böttger"
+    },
+    {
+     "nombre": "Federico Guillermo I de Prusia",
+     "quien": "El «rey sargento» que prefirió soldados a jarrones.",
+     "wiki": "Federico Guillermo I de Prusia"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué intercambio hicieron Augusto el Fuerte y Federico Guillermo I en 1717?",
+    "respuesta": "151 piezas de porcelana oriental a cambio de 600 soldados sajones."
+   }
+  },
+  {
+   "materia": "Productos digitales escalables",
+   "pilar": "patrimonio",
+   "formato": "comoFunciona",
+   "titulo": "El 3% que termina: por qué casi nadie completa un curso en línea",
+   "contexto": "Entre 2012 y 2018, MIT y Harvard abrieron cursos gratuitos en edX. Se inscribieron 5.63 millones de personas en 12.67 millones de registros. Era el sueño de un producto que escala sin límite: grabas una vez y enseñas a millones. En enero de 2019, Justin Reich y José Ruipérez-Valiente publicaron en *Science* qué pasó realmente.",
+   "pregunta": "En el ciclo 2017-18, ¿qué porcentaje de los inscritos terminó el curso?",
+   "opciones": [
+    "Alrededor de 3%",
+    "Alrededor de 15%",
+    "Alrededor de 40%"
+   ],
+   "correcta": 0,
+   "revelacion": "Solo **3.13%**. En 2014-15 había sido cerca de 6%. Pero entre quienes pagaron por el certificado verificado, terminó **46%**. Y de los que tomaron su primer curso, cada vez menos volvían al año siguiente: de 38% en 2012-13 a 7% en 2016-17.\n\nCómo funciona: en un producto digital, otra unidad casi no cuesta. Pero su valor depende de que el cliente lo use. Un curso que nadie termina no genera recomendaciones ni recompra. Pagar crea [[compromiso de consistencia|tendencia a actuar de acuerdo con una decisión que ya tomamos, como haber pagado]]; también lo crean las fechas límite y los grupos.\n\nPor eso muchos creadores pasaron de cursos «a tu ritmo» a cursos por cohortes, con fecha de inicio y fin. Producen menos unidades, pero cada una entrega más valor. No es una fórmula de ingresos: es una decisión de diseño entre volumen y resultados.",
+   "idea": "En un producto digital, vender es fácil de escalar; que lo usen, no.",
+   "fuente": {
+    "nombre": "Inside Higher Ed: Study offers data to show MOOCs didn't achieve their goals (2019)",
+    "url": "https://insidehighered.com/digital-learning/article/2019/01/16/study-offers-data-show-moocs-didnt-achieve-their-goals"
+   },
+   "profundizar": {
+    "titulo": "MIT Teaching Systems Lab: The MOOC Pivot",
+    "url": "https://tsl.mit.edu/research/the-mooc-pivot/"
+   },
+   "wiki": "Curso en línea masivo y abierto",
+   "claves": [
+    {
+     "nombre": "edX",
+     "quien": "La plataforma de cursos fundada por MIT y Harvard en 2012.",
+     "wiki": "EdX"
+    },
+    {
+     "nombre": "Instituto Tecnológico de Massachusetts",
+     "quien": "Coautor de los datos del estudio.",
+     "wiki": "Instituto Tecnológico de Massachusetts"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué porcentaje terminó los cursos gratuitos de MIT y Harvard en 2017-18, y cuántos de los que pagaron?",
+    "respuesta": "3.13% del total; 46% de quienes pagaron el certificado verificado."
+   }
+  }
+ ],
+ "hechos": [
+  {
+   "materia": "Mente y decisiones",
+   "pilar": "mente",
+   "epoca": "1994",
+   "titulo": "El nombre del «fenómeno Baader-Meinhof» salió de la carta de un lector",
+   "dato": "Aprendes una palabra nueva y de pronto la ves en todas partes. Ese efecto se llama «Baader-Meinhof» por una carta de 1994 a la columna de lectores del *St. Paul Pioneer Press*: el autor oyó dos veces el nombre de ese grupo terrorista alemán en un día.",
+   "explicacion": "El nombre no tiene nada de científico; se quedó por popular. En 2005 el lingüista Arnold Zwicky lo bautizó con un término más preciso: [[ilusión de frecuencia|creer que algo se volvió más común solo porque ahora lo notas]]. El Diccionario Oxford lo incorporó en 2019.\n\nLo explican dos procesos. La [[atención selectiva|tendencia del cerebro a filtrar lo que considera relevante]] hace que notes lo nuevo. Después, el sesgo de confirmación te hace contar los casos que encajan. Útil en negocios: después de lanzar un producto, «verlo en todas partes» no prueba que el mercado haya crecido.",
+   "fuente": {
+    "nombre": "Language Log: «Frequency illusion» in the OED (2019)",
+    "url": "https://languagelog.ldc.upenn.edu/nll/?p=42180"
+   },
+   "profundizar": {
+    "titulo": "Terence Eden: What's the origin of the phrase Baader-Meinhof Phenomenon?",
+    "url": "https://shkspr.mobi/blog/2023/06/whats-the-origin-of-the-phrase-baader-meinhof-phenomenon/"
+   },
+   "wiki": "Sesgo de confirmación",
+   "claves": [
+    {
+     "nombre": "Atención selectiva",
+     "quien": "El filtro mental que hace que notes lo que acabas de aprender.",
+     "wiki": "Atención selectiva"
+    },
+    {
+     "nombre": "Fracción del Ejército Rojo",
+     "quien": "El grupo alemán, conocido como Baader-Meinhof, que dio nombre al efecto.",
+     "wiki": "Fracción del Ejército Rojo"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué nombre más preciso propuso Arnold Zwicky para el fenómeno Baader-Meinhof?",
+    "respuesta": "Ilusión de frecuencia (2005)."
+   }
+  },
+  {
+   "materia": "Disciplina y hábitos",
+   "pilar": "caracter",
+   "epoca": "2012",
+   "titulo": "Obama solo usaba trajes grises o azules para no gastar decisiones",
+   "dato": "En 2012, Barack Obama le contó al escritor Michael Lewis que se deshizo de su ropa excepto los trajes grises y azules, «para no tener que pensar en qué ponerme».",
+   "explicacion": "Lewis lo publicó en *Vanity Fair* en octubre de 2012. Obama buscaba eliminar las decisiones triviales para guardar energía para las importantes. La idea venía de estudios sobre la [[fatiga de decisión|deterioro de la calidad de las decisiones después de tomar muchas seguidas]].\n\nOjo: la versión fuerte de esa teoría, que la voluntad es un músculo que se agota, no ha resistido bien las réplicas. Pero el hábito sigue siendo sensato por otra razón: cada rutina fija quita fricción. Elegir de antemano lo repetitivo (ropa, desayuno, horario) libera atención para lo que sí importa.",
+   "fuente": {
+    "nombre": "NPR: Inside Obama's decisions, from Libya to lunch (2012)",
+    "url": "https://www.npr.org/2012/09/11/160898373/inside-obamas-decisions-from-libya-to-lunch"
+   },
+   "wiki": "Barack Obama",
+   "claves": [
+    {
+     "nombre": "Michael Lewis",
+     "quien": "Autor de *Moneyball*; escribió el perfil de Obama en *Vanity Fair*.",
+     "wiki": "Michael Lewis"
+    },
+    {
+     "nombre": "Fatiga de decisión",
+     "quien": "La idea de que decidir mucho empeora las decisiones siguientes.",
+     "wiki": "Fatiga de decisión"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Por qué Obama solo usaba trajes grises o azules?",
+    "respuesta": "Para eliminar decisiones triviales y no tener que pensar en qué ponerse."
+   }
+  },
+  {
+   "materia": "Salud y longevidad",
+   "pilar": "cuerpo",
+   "epoca": "1955",
+   "titulo": "«¿Se puede patentar el Sol?»: la vacuna de la polio no tuvo dueño",
+   "dato": "En 1955, el periodista Edward R. Murrow le preguntó en televisión a Jonas Salk quién era dueño de la patente de su vacuna contra la polio. Salk respondió: «La gente, diría yo. No hay patente. ¿Se podría patentar el Sol?».",
+   "explicacion": "La frase lo volvió un héroe y se convirtió en símbolo de la ciencia como bien público. La vacuna inactivada de Salk se aplicó masivamente desde ese mismo año.\n\nEl debate sigue vivo. Hoy las patentes financian buena parte de la investigación farmacéutica. El caso de Salk se cita a favor de la ciencia abierta y en contra; lo que no se discute es que la [[poliomielitis|enfermedad viral que puede causar parálisis, casi erradicada gracias a las vacunas]] pasó de epidemia a rareza.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/SalkatPitt.jpg?width=900",
+    "alt": "Jonas Salk en su laboratorio",
+    "pie": "Jonas Salk en la Universidad de Pittsburgh.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "History of Vaccines: Vaccine Patents and Public Health (2021)",
+    "url": "https://historyofvaccines.org/blog/vaccine-patents-and-public-health/"
+   },
+   "wiki": "Jonas Salk",
+   "claves": [
+    {
+     "nombre": "Edward R. Murrow",
+     "quien": "El periodista de CBS que hizo la pregunta.",
+     "wiki": "Edward R. Murrow"
+    },
+    {
+     "nombre": "Poliomielitis",
+     "quien": "La enfermedad que la vacuna de Salk ayudó a contener.",
+     "wiki": "Poliomielitis"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué respondió Jonas Salk cuando le preguntaron quién era dueño de la patente de su vacuna?",
+    "respuesta": "«La gente. No hay patente. ¿Se podría patentar el Sol?» (1955)."
+   }
+  },
+  {
+   "materia": "Arquitectura y diseño",
+   "pilar": "cultura",
+   "epoca": "2002",
+   "titulo": "La Casa de la Cascada se estaba cayendo poco a poco",
+   "dato": "La casa más famosa de Frank Lloyd Wright, suspendida sobre una cascada en Pensilvania, tuvo que ser reforzada en 2002 con cables tensados: sus terrazas en voladizo se estaban hundiendo. La reparación costó unos 11.5 millones de dólares.",
+   "explicacion": "Wright terminó la casa en 1937 para la familia Kaufmann. Sus terrazas de concreto salen volando sobre el arroyo sin apoyos visibles: eso es un [[voladizo|elemento que sobresale y se apoya solo en uno de sus extremos]]. Desde el principio aparecieron grietas, y las terrazas se fueron curvando hacia abajo durante décadas.\n\nEn 2002, el organismo que la conserva pasó cables de acero tensados por dentro de la estructura para levantarla y sujetarla. La lección para cualquier diseño audaz: la belleza que desafía la física cobra intereses. Las obras maestras también necesitan mantenimiento.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fallingwater_2007.jpg?width=900",
+    "alt": "La Casa de la Cascada sobre el arroyo Bear Run",
+    "pie": "Fallingwater (Casa de la Cascada), Pensilvania.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Designing Buildings Wiki: Fallingwater",
+    "url": "https://www.designingbuildings.co.uk/wiki/Fallingwater"
+   },
+   "wiki": "Casa de la cascada",
+   "claves": [
+    {
+     "nombre": "Frank Lloyd Wright",
+     "quien": "El arquitecto estadounidense que la diseñó.",
+     "wiki": "Frank Lloyd Wright"
+    },
+    {
+     "nombre": "Voladizo",
+     "quien": "La técnica que hace flotar sus terrazas.",
+     "wiki": "Voladizo"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Por qué hubo que reforzar la Casa de la Cascada en 2002?",
+    "respuesta": "Porque sus terrazas en voladizo se estaban hundiendo; se reforzaron con cables tensados (unos 11.5 millones de dólares)."
+   }
+  },
+  {
+   "materia": "Derecho y poder",
+   "pilar": "mundo",
+   "epoca": "1600",
+   "titulo": "La constitución más antigua que sigue vigente es de 1600, y es de San Marino",
+   "dato": "El 8 de octubre de 1600, la pequeña república de San Marino dio fuerza de ley a sus estatutos. Esos textos siguen siendo la base de su orden jurídico, lo que la convierte probablemente en la constitución vigente más antigua de un Estado soberano.",
+   "explicacion": "El «probablemente» importa. La constitución de San Marino no es un solo documento: combina los estatutos de 1600 con la Declaración de los Derechos de los Ciudadanos de 1974, reformada en 2002. Por eso otros dicen que la más antigua en un solo texto es la de Estados Unidos, de 1787.\n\nLo interesante es la idea: una república de unos 61 km² sobrevivió cuatro siglos con reglas escritas y [[magistratura colegiada|gobierno a cargo de varias personas a la vez, como los dos capitanes regentes de San Marino]]. Las reglas viejas duran cuando se pueden reformar sin romperse.",
+   "fuente": {
+    "nombre": "Wikipedia: Constitution of San Marino",
+    "url": "https://en.wikipedia.org/wiki/Constitution_of_San_Marino"
+   },
+   "wiki": "San Marino",
+   "claves": [
+    {
+     "nombre": "Capitanes regentes",
+     "quien": "Los dos jefes de Estado que San Marino elige cada seis meses.",
+     "wiki": "Capitanes regentes"
+    },
+    {
+     "nombre": "Constitución de los Estados Unidos",
+     "quien": "La constitución en un solo texto más antigua aún vigente (1787).",
+     "wiki": "Constitución de los Estados Unidos"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Por qué se dice que San Marino tiene la constitución vigente más antigua?",
+    "respuesta": "Porque sus estatutos de 1600 siguen siendo la base de su orden jurídico, junto con la Declaración de Derechos de 1974."
+   }
+  },
+  {
+   "materia": "Negocios y estrategia",
+   "pilar": "patrimonio",
+   "epoca": "1962",
+   "titulo": "Avis ganó dinero presumiendo que era el número dos",
+   "dato": "En 1962, Avis perdía 3.2 millones de dólares al año. Su agencia, Doyle Dane Bernbach, le propuso un anuncio que confesaba: «Somos el número 2. Nos esforzamos más». En un año ganaba 1.2 millones, su primera utilidad en más de una década.",
+   "explicacion": "Hertz tenía tres veces más autos y cinco veces más ingresos. En vez de fingir igualdad, Avis convirtió su desventaja en una promesa: el segundo tiene que trabajar más. La honestidad volvió creíble el mensaje.\n\nPara 1964, según *Time*, sus rentas habían subido 28% y su flota pasó de 16,600 a 36,000 autos. Es un caso clásico de [[posicionamiento|el lugar que una marca ocupa en la mente del cliente frente a sus competidores]]: no tienes que ser el primero si eres claro sobre por qué eres distinto.",
+   "fuente": {
+    "nombre": "Star Tribune / Slate: «We Try Harder», the most brilliant ad slogan of the 20th century",
+    "url": "https://www.startribune.com/avis-we-try-harder-most-brilliant-ad-slogan-of-20th-century/223173541/"
+   },
+   "profundizar": {
+    "titulo": "Time (1964): Advertising, Trying Harder",
+    "url": "https://time.com/archive/6872138/advertising-trying-harder"
+   },
+   "wiki": "Posicionamiento",
+   "claves": [
+    {
+     "nombre": "William Bernbach",
+     "quien": "Publicista fundador de DDB, la agencia de la campaña.",
+     "wiki": "William Bernbach"
+    },
+    {
+     "nombre": "Publicidad comparativa",
+     "quien": "Anunciarse en relación con un competidor.",
+     "wiki": "Publicidad comparativa"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué decía la campaña de Avis de 1962 y qué logró?",
+    "respuesta": "«Somos el número 2. Nos esforzamos más». Pasó de perder 3.2 millones a ganar 1.2 millones en un año."
+   }
+  },
+  {
+   "materia": "El cosmos",
+   "pilar": "futuro",
+   "epoca": "2026",
+   "titulo": "El telescopio Roman despegó casi un año antes de lo previsto",
+   "dato": "El 30 de agosto de 2026, un Falcon Heavy lanzó desde Florida el telescopio espacial Nancy Grace Roman. Su campo de visión es más de 100 veces mayor que el del Hubble. La fecha límite oficial era mayo de 2027.",
+   "explicacion": "En una industria donde los retrasos son la norma, Roman llegó antes y dentro del presupuesto, valuado en unos 4,300 millones de dólares. La NASA armó piezas en paralelo y por módulos. Su espejo de 2.4 metros viene de excedentes de satélites espía.\n\nVa a un punto a 1.6 millones de km de la Tierra, cerca del Webb. Mientras el Webb mira lejos y muy de cerca, Roman hará mapas enormes: la NASA espera miles de supernovas y decenas de miles de planetas. Su misión principal es medir la [[energía oscura|forma desconocida de energía que acelera la expansión del universo]].",
+   "fuente": {
+    "nombre": "Telemundo / AP: La NASA lanzó con éxito su nuevo telescopio espacial (30 ago 2026)",
+    "url": "https://www.telemundo.com/noticias/noticias-telemundo/ciencia-y-tecnologia/la-nasa-lanzo-con-exito-su-nuevo-telescopio-espacial-para-explorar-el-rcna595104"
+   },
+   "profundizar": {
+    "titulo": "NASA Ciencia: Telescopio espacial Nancy Grace Roman",
+    "url": "https://ciencia.nasa.gov/mission/telescopio-espacial-roman/"
+   },
+   "wiki": "Telescopio espacial Nancy Grace Roman",
+   "claves": [
+    {
+     "nombre": "Nancy Grace Roman",
+     "quien": "Astrónoma de la NASA llamada «la madre del Hubble».",
+     "wiki": "Nancy Grace Roman"
+    },
+    {
+     "nombre": "Falcon Heavy",
+     "quien": "El cohete de SpaceX que lo lanzó.",
+     "wiki": "Falcon Heavy"
+    },
+    {
+     "nombre": "Energía oscura",
+     "quien": "El gran misterio que Roman intentará medir.",
+     "wiki": "Energía oscura"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Cuándo despegó el telescopio Roman y qué lo hace especial?",
+    "respuesta": "El 30 de agosto de 2026, casi un año antes de lo previsto; su campo de visión es más de 100 veces el del Hubble."
+   }
+  },
+  {
+   "materia": "Gastronomía, vino y destilados",
+   "pilar": "gusto",
+   "epoca": "2026",
+   "titulo": "Los recados mayas de Guatemala ya son patrimonio de la humanidad",
+   "dato": "El 1 de diciembre de 2026, la UNESCO inscribió en su lista de patrimonio cultural inmaterial los saberes para preparar los recados de las culturas mayas de Guatemala: salsas espesas de tomate, chile, cacao, masa de maíz y semillas como la pepitoria.",
+   "explicacion": "Un recado se tuesta, se muele en piedra y se cuece en olla de barro. Es la base de platos como el pepián y el jocón. Con la llegada de los españoles se le sumaron ajo, cebolla, canela y clavo: es una cocina de [[mestizaje|mezcla de culturas, en este caso indígena y europea]] que se sigue haciendo a mano.\n\nLa palabra le sonará familiar a quien conozca Yucatán, donde el recado rojo de achiote es indispensable. La UNESCO no protege una receta, sino un conocimiento vivo que pasa de generación en generación. La cocina tradicional mexicana recibió ese mismo reconocimiento en 2010.",
+   "fuente": {
+    "nombre": "Emisoras Unidas: Los recados mayas, patrimonio inmaterial de la humanidad (1 dic 2026)",
+    "url": "https://emisorasunidas.com/nacional/2026/12/01/los-recados-mayas-reconocidos-como-patrimonio-inmaterial-de-la-humanidad/"
+   },
+   "profundizar": {
+    "titulo": "Diario de Yucatán: Recado maya y la peregrinación al Cristo Negro, patrimonio de la humanidad",
+    "url": "https://www.yucatan.com.mx/mundo/2026/12/02/recado-maya-y-la-peregrinacion-al-cristo-negro-son-declarados-patrimonio-de-la-humanidad-por-unesco.html"
+   },
+   "wiki": "Patrimonio cultural inmaterial",
+   "claves": [
+    {
+     "nombre": "Pepián",
+     "quien": "Guiso guatemalteco que nace de un recado.",
+     "wiki": "Pepián"
+    },
+    {
+     "nombre": "Achiote",
+     "quien": "La semilla roja del recado yucateco.",
+     "wiki": "Bixa orellana"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué reconoció la UNESCO de Guatemala en diciembre de 2026?",
+    "respuesta": "Los saberes para preparar los recados de las culturas mayas, salsas de tomate, chile, cacao, maíz y semillas."
+   }
+  }
+ ],
+ "lectura": {
+  "libro": "Walden",
+  "autor": "Henry David Thoreau",
+  "capitulo": {
+   "numero": 5,
+   "total": 6,
+   "titulo": "Leyes superiores y vecinos salvajes"
+  },
+  "minutos": 9,
+  "imagen": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Henry_David_Thoreau's_Cabin_Site_at_Walden_Pond.jpg?width=900",
+   "alt": "Sitio de la cabaña de Thoreau junto a la laguna de Walden",
+   "pie": "El sitio donde estuvo la cabaña de Thoreau, en Walden.",
+   "credito": "Wikimedia Commons"
+  },
+  "secciones": [
+   {
+    "tipo": "texto",
+    "texto": "¿Alguna vez sentiste un hambre que no era de comida, sino de algo salvaje? Thoreau la sintió una noche de otoño. Volvía a su cabaña con su sarta de peces cuando una marmota cruzó el camino. Y confiesa algo que ningún filósofo suele confesar: quiso atraparla y comérsela cruda.\n\nEste quinto tramo de *Walden* une dos capítulos que se miran como en espejo. En «Leyes superiores», Thoreau se pregunta cómo vivir con pureza. En «Vecinos salvajes», observa a los animales que lo rodean y descubre en ellos guerras, juegos y astucias muy humanas."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Lo salvaje y lo bueno"
+   },
+   {
+    "tipo": "cita",
+    "texto": "Estuve fuertemente tentado a atraparla y devorarla cruda; no porque tuviera hambre entonces, sino por lo salvaje que ella representaba.",
+    "fuente": "Walden, «Leyes superiores»"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Thoreau no se avergüenza del impulso. Dice que tiene dos instintos: uno hacia una vida más alta, casi espiritual, y otro hacia una vida primitiva y salvaje. Y no quiere renunciar a ninguno."
+   },
+   {
+    "tipo": "cita",
+    "texto": "Amo lo salvaje no menos que lo bueno.",
+    "fuente": "Walden, «Leyes superiores»"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Esa frase cabe en una camiseta, pero es más profunda de lo que parece. Para Thoreau, el contacto directo con la naturaleza, cazar, pescar, dormir al aire libre, es una escuela. Muchos jóvenes de Concord conocieron el bosque gracias a la caza. La recomienda como una etapa, no como un destino."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "La etapa del cazador"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Thoreau habla de una «etapa del cazador» en el desarrollo de una persona y de un pueblo. El niño caza; el hombre maduro, si tiene semilla de algo mejor, deja la escopeta y se queda con la observación. Él mismo pescó durante años. Pero cada vez que lo hacía, dice, sentía que perdía un poco del respeto por sí mismo.\n\nNo predica desde arriba. Admite que es un mal ejemplo, que todavía pesca, que tiene apetitos. Lo que describe es una dirección, no una perfección alcanzada. Por eso el capítulo se lee más como un diario de lucha que como un sermón."
+   },
+   {
+    "tipo": "pregunta",
+    "pregunta": "¿Cómo ve Thoreau la caza y la pesca en «Leyes superiores»?",
+    "opciones": [
+     "Como un pecado que hay que prohibir",
+     "Como una etapa útil de la juventud que el hombre maduro debería superar",
+     "Como el modo más alto de vivir en la naturaleza"
+    ],
+    "correcta": 1,
+    "explicacion": "Thoreau habla de una «etapa del cazador»: enseña a conocer el bosque, pero el adulto que busca algo más alto termina dejando la escopeta."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Comer con menos y vivir con más"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Luego da un paso más. Le parece que la carne es una comida poco limpia, no tanto por moral como por estética: mucha preparación, mucho desperdicio, poca ligereza. Se inclina por el arroz, el pan y las frutas. Prefiere el agua al vino, el café o el té, porque quiere estar despierto de forma natural.\n\nAquí conviene leer con criterio. Thoreau no es nutriólogo, y hoy la ciencia diría cosas distintas sobre muchos alimentos. Lo valioso es la pregunta de fondo: ¿lo que comes y bebes te hace más lúcido o te adormece? Para él, la [[templanza|virtud de moderar los apetitos y placeres según la razón]] no era renuncia, sino claridad."
+   },
+   {
+    "tipo": "cita",
+    "texto": "Ningún hombre siguió jamás a su genio hasta el punto de que este lo extraviara.",
+    "fuente": "Walden, «Leyes superiores»"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Por «genio» Thoreau no entiende talento, sino algo cercano al [[daimon|en la Grecia antigua, la voz interior o espíritu guía de cada persona]] de Sócrates: la voz que nos empuja hacia nuestra mejor versión. Si la sigues, dice, quizá pierdas comodidad, pero nunca el rumbo."
+   },
+   {
+    "tipo": "nota",
+    "titulo": "La castidad como energía",
+    "texto": "Thoreau dedica varias páginas a la «pureza» y la castidad. Para él, la energía que no se derrocha en apetitos se convierte en creatividad y en vigor. Es la parte más victoriana del libro y la que más ha envejecido; vale la pena leerla como reflejo de su época."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "John Farmer escucha una flauta"
+   },
+   {
+    "tipo": "texto",
+    "texto": "El capítulo termina con una pequeña parábola. John Farmer, un granjero cansado, se sienta en su puerta una noche de septiembre. Sigue pensando en su trabajo. Entonces oye una flauta a lo lejos. La música le habla de otra vida posible y le pregunta por qué vive esa existencia mezquina y agotadora, si podría vivir una gloriosa.\n\nJohn no deja la granja. Solo decide practicar una nueva austeridad, poner su mente en su cuerpo y tratarse a sí mismo con más respeto. Es el estilo de Thoreau: no pide revoluciones, pide un pequeño cambio de dirección que se sostenga."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Vecinos salvajes: la guerra de las hormigas"
+   },
+   {
+    "tipo": "imagen",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Walden_Thoreau.jpg?width=900",
+    "alt": "Portada de la primera edición de Walden",
+    "pie": "Portada de la primera edición de Walden (1854), con un dibujo de la cabaña.",
+    "credito": "Wikimedia Commons"
+   },
+   {
+    "tipo": "texto",
+    "texto": "«Vecinos salvajes» arranca con humor. El diálogo inicial es una pequeña comedia. El ermitaño está meditando y el poeta lo interrumpe para ir a pescar. El ermitaño duda: si deja de pensar ahora, quizá el pensamiento no vuelva. Al final va, porque la tarde está demasiado buena. Thoreau se ríe de sí mismo: él es ese ermitaño que se toma muy en serio sus ideas y, aun así, no resiste una buena excursión.\n\nLuego vienen los vecinos del bosque. Un ratón que sube por su ropa y come queso de sus dedos. Una perdiz que esconde a sus polluelos con un grito; los pequeños se quedan inmóviles entre las hojas, y sus ojos, dice Thoreau, parecen tan viejos y sabios como el cielo que reflejan. No los describe como paisaje: los trata como vecinos, con sus costumbres y sus horarios."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Pero la escena más famosa es una batalla. Un día, en su pila de leña, ve dos hormigas peleando: una roja, pequeña, y una negra, enorme. Luego se da cuenta de que no son dos: son ejércitos enteros. El suelo está cubierto de muertos y moribundos."
+   },
+   {
+    "tipo": "cita",
+    "texto": "Fue la única batalla que he presenciado, el único campo de batalla que he pisado mientras la batalla rugía: los republicanos rojos de un lado y los imperialistas negros del otro.",
+    "fuente": "Walden, «Vecinos salvajes»"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Thoreau narra la pelea como si fuera la [[Ilíada|poema épico de Homero sobre la guerra de Troya, que Thoreau leía en griego]]. Compara a una hormiga con Aquiles que vuelve a combatir para vengar a su amigo. Mete a tres combatientes bajo un vaso para verlos con lupa. Una hormiga roja termina con las cabezas de sus enemigos colgando de sus patas, como trofeos.\n\nEl efecto es doble. Por un lado, engrandece a las hormigas. Por otro, empequeñece nuestras guerras: vistas desde arriba, también parecen peleas de hormigas. Thoreau escribía en 1846, durante la guerra entre Estados Unidos y México, que él rechazaba."
+   },
+   {
+    "tipo": "pregunta",
+    "pregunta": "¿Qué efecto busca Thoreau al narrar la guerra de las hormigas como una epopeya?",
+    "opciones": [
+     "Demostrar que las hormigas son más inteligentes que los humanos",
+     "Explicar la biología de las colonias de hormigas",
+     "Hacer que veamos nuestras propias guerras con otra escala, casi ridícula"
+    ],
+    "correcta": 2,
+    "explicacion": "Al usar el tono de la Ilíada para una pelea de hormigas, Thoreau engrandece a los insectos y, a la vez, nos hace ver nuestras guerras desde arriba."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "El somorgujo que se reía"
+   },
+   {
+    "tipo": "texto",
+    "texto": "El capítulo cierra con un juego. En otoño, un [[somorgujo|ave acuática buceadora de los lagos del norte, famosa por su grito parecido a una carcajada]] llega a la laguna. Thoreau lo persigue en su bote. El ave se sumerge y reaparece lejos, una y otra vez, y suelta un grito que suena a carcajada. Thoreau nunca lo alcanza.\n\nEs la lección final de este tramo: lo salvaje no se domina. Se observa, se respeta y, si tenemos suerte, nos enseña algo sobre nosotros mismos."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Lo que este tramo nos deja hoy"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Leídos juntos, los dos capítulos forman una tensión útil. «Leyes superiores» empuja hacia la disciplina: comer con sencillez, cuidar la energía, seguir al propio genio. «Vecinos salvajes» recuerda que somos animales entre animales, con instintos de pelea y de juego.\n\nThoreau no resuelve la tensión, y esa es su honestidad. Para un emprendedor la pregunta es práctica: ¿qué hábitos te vuelven más lúcido y cuáles te adormecen? ¿Y cuántos de tus conflictos de esta semana, vistos desde el borde de la laguna, serían una guerra de hormigas en una pila de leña? El último capítulo llega con el invierno: la laguna congelada, el deshielo y la famosa conclusión del libro."
+   }
+  ],
+  "paraLlevar": [
+   "Tener instintos salvajes no es vergonzoso: lo importante es hacia dónde los diriges.",
+   "La templanza, para Thoreau, no era renuncia sino claridad.",
+   "Mira tus conflictos desde lejos: muchos se parecen a la guerra de las hormigas."
+  ],
+  "repaso": [
+   {
+    "pregunta": "¿Qué quiere decir Thoreau con «Amo lo salvaje no menos que lo bueno»?",
+    "respuesta": "Que no quiere renunciar a ninguno de sus dos instintos: el de una vida más alta y el de una vida primitiva y salvaje."
+   },
+   {
+    "pregunta": "¿Cómo describe Thoreau a los dos ejércitos de hormigas?",
+    "respuesta": "Como «republicanos rojos» contra «imperialistas negros», con el tono épico de la Ilíada."
+   }
+  ],
+  "proximo": "Capítulo 6: Invierno, primavera y conclusión.",
+  "fuentes": [
+   {
+    "nombre": "Lit2Go (Universidad del Sur de Florida): Walden, «Higher Laws»",
+    "url": "https://etc.usf.edu/lit2go/90/walden-or-life-in-the-woods/1687/higher-laws/"
+   },
+   {
+    "nombre": "Digital Thoreau: Walden, Higher Laws",
+    "url": "https://digitalthoreau.org/walden/fluid/text/11.html"
+   },
+   {
+    "nombre": "Proyecto Gutenberg: Walden (#205)",
+    "url": "https://www.gutenberg.org/ebooks/205"
+   }
+  ],
+  "nota": "Citas traducidas por AUXO a partir de la edición inglesa de dominio público de Walden (Proyecto Gutenberg #205, texto también en Lit2Go)."
+ },
+ "palabra": {
+  "palabra": "Jurisprudencia",
+  "categoria": "sustantivo femenino",
+  "pronunciacion": "ju-ris-pru-DEN-cia",
+  "definicion": "Conjunto de criterios que fijan los tribunales al resolver casos y que orientan, u obligan, a resolver igual los casos parecidos.",
+  "origen": "Del latín *iurisprudentia*: *ius, iuris*, «derecho», y *prudentia*, «conocimiento, sabiduría práctica».",
+  "ejemplo": "Brown no cambió una ley del Congreso: creó jurisprudencia que obligó a todos los tribunales del país.",
+  "repaso": {
+   "pregunta": "¿Qué es la jurisprudencia?",
+   "respuesta": "Los criterios que fijan los tribunales al resolver casos y que guían cómo se resuelven los casos parecidos."
+  }
+ },
+ "frances": {
+  "frase": "Mieux vaut tard que jamais.",
+  "traduccion": "Más vale tarde que nunca.",
+  "pronunciacion": "MIÉ vo TAR ke yamé",
+  "uso": "Se dice cuando algo llega con retraso pero sigue valiendo la pena: una disculpa, un pago, un reconocimiento. Va bien en una conversación cordial o al cerrar un pendiente con un cliente.",
+  "variante": "«Il n'est jamais trop tard pour bien faire» (nunca es tarde para hacer el bien).",
+  "repaso": {
+   "pregunta": "¿Cómo se dice «más vale tarde que nunca» en francés?",
+   "respuesta": "Mieux vaut tard que jamais."
+  }
+ },
+ "microexamen": [
+  {
+   "origen": "Historia",
+   "pregunta": "¿Qué hizo Massachusetts en 1977 con el caso Sacco y Vanzetti?",
+   "opciones": [
+    "Los indultó oficialmente",
+    "Declaró que no tuvieron un juicio justo y creó un día en su memoria",
+    "Reabrió el juicio y los absolvió"
+   ],
+   "correcta": 1,
+   "explicacion": "El gobernador Dukakis no los indultó: declaró que su juicio no fue justo y proclamó el 23 de agosto como día en su memoria."
+  },
+  {
+   "origen": "Noticias",
+   "pregunta": "¿Qué hicieron el Banco de Japón y el Banco Central Europeo la semana en que Banxico mantuvo su tasa?",
+   "opciones": [
+    "Bajaron sus tasas",
+    "Las dejaron sin cambio",
+    "Las subieron"
+   ],
+   "correcta": 2,
+   "explicacion": "Según Excélsior con información de Reuters, ambos subieron tasas; eso presiona al peso al achicar la ventaja de las tasas mexicanas."
+  },
+  {
+   "origen": "Facts",
+   "pregunta": "¿Qué tan grande es el campo de visión del telescopio Roman frente al del Hubble?",
+   "opciones": [
+    "Más de 100 veces mayor",
+    "El doble",
+    "Igual, pero más nítido"
+   ],
+   "correcta": 0,
+   "explicacion": "Roman ve más de 100 veces más cielo de un golpe que el Hubble: está hecho para mapas enormes, no para acercamientos."
+  }
+ ],
+ "libro": null,
+ "proximo": "1759: Wedgwood y la vajilla de la reina, el nacimiento de la marca moderna"
+}

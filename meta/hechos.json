@@ -1,7 +1,43 @@
 {
- "actualizado": "2026-12-19",
+ "actualizado": "2026-12-20",
  "materias": {
   "Arquitectura y diseño": [
+   {
+    "materia": "Arquitectura y diseño",
+    "pilar": "cultura",
+    "epoca": "2002",
+    "titulo": "La Casa de la Cascada se estaba cayendo poco a poco",
+    "dato": "La casa más famosa de Frank Lloyd Wright, suspendida sobre una cascada en Pensilvania, tuvo que ser reforzada en 2002 con cables tensados: sus terrazas en voladizo se estaban hundiendo. La reparación costó unos 11.5 millones de dólares.",
+    "explicacion": "Wright terminó la casa en 1937 para la familia Kaufmann. Sus terrazas de concreto salen volando sobre el arroyo sin apoyos visibles: eso es un [[voladizo|elemento que sobresale y se apoya solo en uno de sus extremos]]. Desde el principio aparecieron grietas, y las terrazas se fueron curvando hacia abajo durante décadas.\n\nEn 2002, el organismo que la conserva pasó cables de acero tensados por dentro de la estructura para levantarla y sujetarla. La lección para cualquier diseño audaz: la belleza que desafía la física cobra intereses. Las obras maestras también necesitan mantenimiento.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fallingwater_2007.jpg?width=900",
+     "alt": "La Casa de la Cascada sobre el arroyo Bear Run",
+     "pie": "Fallingwater (Casa de la Cascada), Pensilvania.",
+     "credito": "Wikimedia Commons"
+    },
+    "fuente": {
+     "nombre": "Designing Buildings Wiki: Fallingwater",
+     "url": "https://www.designingbuildings.co.uk/wiki/Fallingwater"
+    },
+    "wiki": "Casa de la cascada",
+    "claves": [
+     {
+      "nombre": "Frank Lloyd Wright",
+      "quien": "El arquitecto estadounidense que la diseñó.",
+      "wiki": "Frank Lloyd Wright"
+     },
+     {
+      "nombre": "Voladizo",
+      "quien": "La técnica que hace flotar sus terrazas.",
+      "wiki": "Voladizo"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Por qué hubo que reforzar la Casa de la Cascada en 2002?",
+     "respuesta": "Porque sus terrazas en voladizo se estaban hundiendo; se reforzaron con cables tensados (unos 11.5 millones de dólares)."
+    },
+    "fecha": "2026-12-20"
+   },
    {
     "claves": [
      {
@@ -118,36 +154,6 @@
     },
     "titulo": "Las torres de la Catedral de Guadalajara son las terceras",
     "wiki": "Catedral metropolitana de Guadalajara"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Ieoh Ming Pei",
-      "quien": "Arquitecto (1917–2019), premio Pritzker 1983; autor de la pirámide.",
-      "wiki": "Ieoh Ming Pei"
-     },
-     {
-      "nombre": "Museo del Louvre",
-      "quien": "El museo más visitado del mundo; la pirámide es su entrada principal.",
-      "wiki": "Museo del Louvre"
-     }
-    ],
-    "dato": "Circula que la pirámide de cristal del Louvre tiene 666 paneles, «el número de la bestia». Tiene 673. El mito salió de un folleto oficial de los años ochenta.",
-    "epoca": "1989",
-    "explicacion": "El arquitecto estadounidense de origen chino I. M. Pei diseñó la pirámide como nueva entrada del museo. François Mitterrand la inauguró el 29 de marzo de 1989. Mide unos 21 metros de alto. Su función era práctica: el Louvre necesitaba una entrada central para millones de visitantes, y la pirámide deja pasar la luz al vestíbulo subterráneo.\n\nUn folleto de la época dio la cifra de 666 y la leyenda creció; la novela *El código Da Vinci* la repitió. La oficina de Pei la desmintió: son 673 piezas de vidrio. El caso muestra cómo un error oficial, si es una buena historia, viaja más rápido que la corrección.",
-    "fecha": "2026-11-24",
-    "fuente": {
-     "nombre": "Musée du Louvre, sala de prensa: The Louvre Pyramid turns 30",
-     "url": "https://presse.louvre.fr/the-louvre-pyramidnbspturns-30"
-    },
-    "materia": "Arquitectura y diseño",
-    "pilar": "cultura",
-    "repaso": {
-     "pregunta": "¿Cuántos paneles de vidrio tiene la pirámide del Louvre y de dónde salió el mito de 666?",
-     "respuesta": "673; el 666 salió de un folleto oficial de los años ochenta y la oficina de Pei lo desmintió."
-    },
-    "titulo": "La pirámide del Louvre no tiene 666 vidrios",
-    "wiki": "Pirámide del Museo del Louvre"
    }
   ],
   "Arte y pintura": [
@@ -297,17 +303,6 @@
   ],
   "Ciencia y tecnología": [
    {
-    "materia": "Ciencia y tecnología",
-    "pilar": "futuro",
-    "epoca": "2026",
-    "titulo": "El Nobel de Química 2026 premió moléculas que eligen su propia «mano»",
-    "dato": "El 7 de octubre de 2026, el francés Henri Kagan, de 95 años, y el japonés Kenso Soai, de 76, ganaron el Nobel de Química por descubrir los efectos no lineales y la autocatálisis en la síntesis orgánica asimétrica.",
-    "explicacion": "Muchas moléculas existen en dos versiones que son imagen en espejo, como la mano izquierda y la derecha: es la [[quiralidad|propiedad de un objeto que no puede superponerse con su imagen en el espejo]]. En un fármaco, una versión puede curar y la otra no servir o hacer daño. Kagan mostró que se puede obtener más de una «mano» de lo que se creía posible. Soai diseñó la primera reacción que produce solo una de las dos versiones; la Academia la llamó uno de los experimentos químicos más espectaculares jamás realizados.\n\nPor qué importa: fabricar solo la versión útil hace más baratos y seguros los medicamentos, sabores, fragancias y agroquímicos. Y hay justicia tardía: Kagan, considerado padre de la técnica, no fue incluido en el Nobel de 2001 sobre un tema cercano.",
-    "fuente": {
-     "nombre": "N+: Nobel de Química 2026 para Henri B. Kagan y Kenso Soai",
-     "url": "https://www.nmas.com.mx/internacional/nobel-de-quimica-2026-henri-b-kagan-y-kenso-soai-efectos-no-lineales-autocatalisis-sintesis-organica-asimetrica/"
-    },
-    "wiki": "Quiralidad (química)",
     "claves": [
      {
       "nombre": "Enantiómero",
@@ -320,11 +315,22 @@
       "wiki": "Talidomida"
      }
     ],
+    "dato": "El 7 de octubre de 2026, el francés Henri Kagan, de 95 años, y el japonés Kenso Soai, de 76, ganaron el Nobel de Química por descubrir los efectos no lineales y la autocatálisis en la síntesis orgánica asimétrica.",
+    "epoca": "2026",
+    "explicacion": "Muchas moléculas existen en dos versiones que son imagen en espejo, como la mano izquierda y la derecha: es la [[quiralidad|propiedad de un objeto que no puede superponerse con su imagen en el espejo]]. En un fármaco, una versión puede curar y la otra no servir o hacer daño. Kagan mostró que se puede obtener más de una «mano» de lo que se creía posible. Soai diseñó la primera reacción que produce solo una de las dos versiones; la Academia la llamó uno de los experimentos químicos más espectaculares jamás realizados.\n\nPor qué importa: fabricar solo la versión útil hace más baratos y seguros los medicamentos, sabores, fragancias y agroquímicos. Y hay justicia tardía: Kagan, considerado padre de la técnica, no fue incluido en el Nobel de 2001 sobre un tema cercano.",
+    "fecha": "2026-12-19",
+    "fuente": {
+     "nombre": "N+: Nobel de Química 2026 para Henri B. Kagan y Kenso Soai",
+     "url": "https://www.nmas.com.mx/internacional/nobel-de-quimica-2026-henri-b-kagan-y-kenso-soai-efectos-no-lineales-autocatalisis-sintesis-organica-asimetrica/"
+    },
+    "materia": "Ciencia y tecnología",
+    "pilar": "futuro",
     "repaso": {
      "pregunta": "¿Por qué premiaron a Kagan y Soai con el Nobel de Química 2026?",
      "respuesta": "Por los efectos no lineales y la autocatálisis en la síntesis asimétrica: fabricar más (o solo) la versión en espejo útil de una molécula."
     },
-    "fecha": "2026-12-19"
+    "titulo": "El Nobel de Química 2026 premió moléculas que eligen su propia «mano»",
+    "wiki": "Quiralidad (química)"
    },
    {
     "claves": [
@@ -594,23 +600,6 @@
   ],
   "Ciudades del mundo": [
    {
-    "materia": "Ciudades del mundo",
-    "pilar": "mundo",
-    "epoca": "1950",
-    "titulo": "El terremoto de 1950 dañó medio Cusco, pero no fue el que agrietó las piedras incas",
-    "dato": "El sismo del 21 de mayo de 1950 dañó la mitad de los edificios del Cusco y afectó a más de 30,000 personas. Un estudio de 2022 encontró que causó pocas de las fracturas de los muros incas.",
-    "explicacion": "Los geólogos usaron la [[arqueosismología|estudio de los daños en construcciones antiguas para reconstruir sismos del pasado]]: mapearon miles de bloques desplazados y grietas. Los edificios coloniales muestran daños de un movimiento este-oeste; los incas, de uno norte-sur. Eso apunta al gran terremoto de 1650 y a otro anterior, de época inca, sin registro escrito.\n\nLa lección de ciudad: el Cusco es un archivo de piedra. Sus muros cuentan sismos que nadie anotó, y ayudan a calcular el riesgo de los que vendrán.",
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Santo_Domingo_Qorikancha.jpg?width=900",
-     "alt": "Iglesia de Santo Domingo sobre muros incas del Coricancha",
-     "pie": "El convento de Santo Domingo, levantado sobre el Coricancha, en Cusco.",
-     "credito": "Wikimedia Commons"
-    },
-    "fuente": {
-     "nombre": "Eos (AGU): Escrito en piedra, los edificios incas recuerdan terremotos antiguos",
-     "url": "https://eos.org/articles/written-in-stone-inca-buildings-remember-ancient-earthquakes-spanish"
-    },
-    "wiki": "Terremoto del Cusco de 1950",
     "claves": [
      {
       "nombre": "Coricancha",
@@ -623,11 +612,28 @@
       "wiki": "Iglesia de Santo Domingo (Cusco)"
      }
     ],
+    "dato": "El sismo del 21 de mayo de 1950 dañó la mitad de los edificios del Cusco y afectó a más de 30,000 personas. Un estudio de 2022 encontró que causó pocas de las fracturas de los muros incas.",
+    "epoca": "1950",
+    "explicacion": "Los geólogos usaron la [[arqueosismología|estudio de los daños en construcciones antiguas para reconstruir sismos del pasado]]: mapearon miles de bloques desplazados y grietas. Los edificios coloniales muestran daños de un movimiento este-oeste; los incas, de uno norte-sur. Eso apunta al gran terremoto de 1650 y a otro anterior, de época inca, sin registro escrito.\n\nLa lección de ciudad: el Cusco es un archivo de piedra. Sus muros cuentan sismos que nadie anotó, y ayudan a calcular el riesgo de los que vendrán.",
+    "fecha": "2026-12-19",
+    "fuente": {
+     "nombre": "Eos (AGU): Escrito en piedra, los edificios incas recuerdan terremotos antiguos",
+     "url": "https://eos.org/articles/written-in-stone-inca-buildings-remember-ancient-earthquakes-spanish"
+    },
+    "imagen": {
+     "alt": "Iglesia de Santo Domingo sobre muros incas del Coricancha",
+     "credito": "Wikimedia Commons",
+     "pie": "El convento de Santo Domingo, levantado sobre el Coricancha, en Cusco.",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Santo_Domingo_Qorikancha.jpg?width=900"
+    },
+    "materia": "Ciudades del mundo",
+    "pilar": "mundo",
     "repaso": {
      "pregunta": "¿Qué descubrió el estudio de 2022 sobre los muros incas del Cusco?",
      "respuesta": "Que el sismo de 1950 causó pocas de sus fracturas: la mayoría viene del terremoto de 1650 y de uno anterior de época inca."
     },
-    "fecha": "2026-12-19"
+    "titulo": "El terremoto de 1950 dañó medio Cusco, pero no fue el que agrietó las piedras incas",
+    "wiki": "Terremoto del Cusco de 1950"
    },
    {
     "claves": [
@@ -753,17 +759,6 @@
   ],
   "Deporte y aire libre": [
    {
-    "materia": "Deporte y aire libre",
-    "pilar": "cuerpo",
-    "epoca": "1924",
-    "titulo": "El «gol olímpico» se llama así por un gol contra los campeones olímpicos",
-    "dato": "El 2 de octubre de 1924, el argentino Cesáreo Onzari anotó directo de tiro de esquina contra Uruguay, que acababa de ganar el oro olímpico en París. Por eso a ese gol se le dice «olímpico».",
-    "explicacion": "El partido fue en la cancha de Sportivo Barracas, en Buenos Aires, y Argentina ganó 2 a 1. Onzari pateó el córner con la zurda y el balón entró sin que nadie lo tocara. Era posible porque una modificación reciente del reglamento había empezado a permitir goles directos desde la esquina.\n\nEl nombre nació como burla a los uruguayos, que se sentían los mejores del mundo. El término se quedó en el español futbolero, pero no en otros idiomas: en inglés se dice simplemente *goal direct from a corner*.",
-    "fuente": {
-     "nombre": "Billiken: Cesáreo Onzari, autor del primer gol olímpico",
-     "url": "https://billiken.lat/personas/cesareo-onzari-el-autor-del-primer-gol-olimpico-del-mundo-es-argentino/"
-    },
-    "wiki": "Gol olímpico",
     "claves": [
      {
       "nombre": "Saque de esquina",
@@ -776,11 +771,22 @@
       "wiki": "Club Sportivo Barracas"
      }
     ],
+    "dato": "El 2 de octubre de 1924, el argentino Cesáreo Onzari anotó directo de tiro de esquina contra Uruguay, que acababa de ganar el oro olímpico en París. Por eso a ese gol se le dice «olímpico».",
+    "epoca": "1924",
+    "explicacion": "El partido fue en la cancha de Sportivo Barracas, en Buenos Aires, y Argentina ganó 2 a 1. Onzari pateó el córner con la zurda y el balón entró sin que nadie lo tocara. Era posible porque una modificación reciente del reglamento había empezado a permitir goles directos desde la esquina.\n\nEl nombre nació como burla a los uruguayos, que se sentían los mejores del mundo. El término se quedó en el español futbolero, pero no en otros idiomas: en inglés se dice simplemente *goal direct from a corner*.",
+    "fecha": "2026-12-19",
+    "fuente": {
+     "nombre": "Billiken: Cesáreo Onzari, autor del primer gol olímpico",
+     "url": "https://billiken.lat/personas/cesareo-onzari-el-autor-del-primer-gol-olimpico-del-mundo-es-argentino/"
+    },
+    "materia": "Deporte y aire libre",
+    "pilar": "cuerpo",
     "repaso": {
      "pregunta": "¿Por qué un gol directo de córner se llama «gol olímpico»?",
      "respuesta": "Porque el primero lo anotó Onzari (Argentina) en 1924 contra Uruguay, recién campeón olímpico en París."
     },
-    "fecha": "2026-12-19"
+    "titulo": "El «gol olímpico» se llama así por un gol contra los campeones olímpicos",
+    "wiki": "Gol olímpico"
    },
    {
     "claves": [
@@ -880,6 +886,36 @@
    }
   ],
   "Derecho y poder": [
+   {
+    "materia": "Derecho y poder",
+    "pilar": "mundo",
+    "epoca": "1600",
+    "titulo": "La constitución más antigua que sigue vigente es de 1600, y es de San Marino",
+    "dato": "El 8 de octubre de 1600, la pequeña república de San Marino dio fuerza de ley a sus estatutos. Esos textos siguen siendo la base de su orden jurídico, lo que la convierte probablemente en la constitución vigente más antigua de un Estado soberano.",
+    "explicacion": "El «probablemente» importa. La constitución de San Marino no es un solo documento: combina los estatutos de 1600 con la Declaración de los Derechos de los Ciudadanos de 1974, reformada en 2002. Por eso otros dicen que la más antigua en un solo texto es la de Estados Unidos, de 1787.\n\nLo interesante es la idea: una república de unos 61 km² sobrevivió cuatro siglos con reglas escritas y [[magistratura colegiada|gobierno a cargo de varias personas a la vez, como los dos capitanes regentes de San Marino]]. Las reglas viejas duran cuando se pueden reformar sin romperse.",
+    "fuente": {
+     "nombre": "Wikipedia: Constitution of San Marino",
+     "url": "https://en.wikipedia.org/wiki/Constitution_of_San_Marino"
+    },
+    "wiki": "San Marino",
+    "claves": [
+     {
+      "nombre": "Capitanes regentes",
+      "quien": "Los dos jefes de Estado que San Marino elige cada seis meses.",
+      "wiki": "Capitanes regentes"
+     },
+     {
+      "nombre": "Constitución de los Estados Unidos",
+      "quien": "La constitución en un solo texto más antigua aún vigente (1787).",
+      "wiki": "Constitución de los Estados Unidos"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Por qué se dice que San Marino tiene la constitución vigente más antigua?",
+     "respuesta": "Porque sus estatutos de 1600 siguen siendo la base de su orden jurídico, junto con la Declaración de Derechos de 1974."
+    },
+    "fecha": "2026-12-20"
+   },
    {
     "claves": [
      {
@@ -988,39 +1024,39 @@
     },
     "titulo": "En la ONU cuelga una copia del tratado de paz más antiguo",
     "wiki": "Tratado de Qadesh"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Suprema Corte de Justicia de la Nación",
-      "quien": "El máximo tribunal, renovado por completo con la elección.",
-      "wiki": "Suprema Corte de Justicia de la Nación"
-     },
-     {
-      "nombre": "Instituto Nacional Electoral",
-      "quien": "El organismo que organizó la votación.",
-      "wiki": "Instituto Nacional Electoral"
-     }
-    ],
-    "dato": "El 1 de junio de 2025, México fue el primer país en elegir por voto popular a todos sus jueces federales, incluida la Suprema Corte. Votó cerca de 13% del padrón.",
-    "epoca": "2025",
-    "explicacion": "Se eligieron 881 cargos federales: 9 ministros de la Corte, magistrados electorales y de disciplina, 464 magistrados de circuito y 386 jueces de distrito. Con los cargos locales de 19 estados, fueron 2,681. El conteo rápido del INE estimó entre 12.57% y 13.32% de participación.\n\nLos nuevos ministros, encabezados por Hugo Aguilar Ortiz, rindieron protesta el 1 de septiembre de 2025. Para un abogado, el cambio de fondo es quién decide los casos y con qué legitimidad: la del voto, aunque haya sido de pocos.",
-    "fecha": "2026-12-08",
-    "fuente": {
-     "nombre": "Expansión Política: el INE estima entre 12.57% y 13.32% de participación",
-     "url": "https://politica.expansion.mx/mexico/2025/06/01/ine-estima-entre-12-57-y-13-32-de-participacion-en-eleccion-judicial"
-    },
-    "materia": "Derecho y poder",
-    "pilar": "mundo",
-    "repaso": {
-     "pregunta": "¿Qué participación tuvo la elección judicial mexicana de 2025?",
-     "respuesta": "Cerca de 13% (conteo rápido del INE: 12.57%–13.32%)."
-    },
-    "titulo": "México eligió a sus jueces con 13% de participación",
-    "wiki": "Elecciones federales judiciales extraordinarias de México de 2025"
    }
   ],
   "Disciplina y hábitos": [
+   {
+    "materia": "Disciplina y hábitos",
+    "pilar": "caracter",
+    "epoca": "2012",
+    "titulo": "Obama solo usaba trajes grises o azules para no gastar decisiones",
+    "dato": "En 2012, Barack Obama le contó al escritor Michael Lewis que se deshizo de su ropa excepto los trajes grises y azules, «para no tener que pensar en qué ponerme».",
+    "explicacion": "Lewis lo publicó en *Vanity Fair* en octubre de 2012. Obama buscaba eliminar las decisiones triviales para guardar energía para las importantes. La idea venía de estudios sobre la [[fatiga de decisión|deterioro de la calidad de las decisiones después de tomar muchas seguidas]].\n\nOjo: la versión fuerte de esa teoría, que la voluntad es un músculo que se agota, no ha resistido bien las réplicas. Pero el hábito sigue siendo sensato por otra razón: cada rutina fija quita fricción. Elegir de antemano lo repetitivo (ropa, desayuno, horario) libera atención para lo que sí importa.",
+    "fuente": {
+     "nombre": "NPR: Inside Obama's decisions, from Libya to lunch (2012)",
+     "url": "https://www.npr.org/2012/09/11/160898373/inside-obamas-decisions-from-libya-to-lunch"
+    },
+    "wiki": "Barack Obama",
+    "claves": [
+     {
+      "nombre": "Michael Lewis",
+      "quien": "Autor de *Moneyball*; escribió el perfil de Obama en *Vanity Fair*.",
+      "wiki": "Michael Lewis"
+     },
+     {
+      "nombre": "Fatiga de decisión",
+      "quien": "La idea de que decidir mucho empeora las decisiones siguientes.",
+      "wiki": "Fatiga de decisión"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Por qué Obama solo usaba trajes grises o azules?",
+     "respuesta": "Para eliminar decisiones triviales y no tener que pensar en qué ponerse."
+    },
+    "fecha": "2026-12-20"
+   },
    {
     "claves": [
      {
@@ -1116,51 +1152,10 @@
     },
     "titulo": "El ritual de Twyla Tharp no es el ejercicio: es el taxi",
     "wiki": "Danza moderna"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Crisis de replicación",
-      "quien": "El descubrimiento de que muchos resultados famosos de psicología no se repiten.",
-      "wiki": "Crisis de replicación"
-     },
-     {
-      "nombre": "Psicología social",
-      "quien": "La disciplina donde nació y se puso a prueba la teoría.",
-      "wiki": "Psicología social"
-     }
-    ],
-    "dato": "En 1998, un estudio famoso dijo que resistirse a unas galletas agotaba la fuerza de voluntad. En 2016, 23 laboratorios con 2,141 personas lo repitieron y el efecto fue casi cero.",
-    "epoca": "2016",
-    "explicacion": "La idea se llamó [[agotamiento del ego|Teoría de que el autocontrol usa una reserva limitada que se gasta con el uso.]]. En el experimento de Baumeister, quienes comieron rábanos en vez de chocolate se rindieron antes en un acertijo imposible: 8 minutos contra casi 19. Se volvió una regla de autoayuda.\n\nLa réplica de 2016, coordinada por Martin Hagger, encontró un efecto de 0.04, prácticamente nada. El debate sigue, pero la lección práctica cambia: en vez de «ahorrar» voluntad, conviene diseñar el entorno para no necesitarla tanto.",
-    "fecha": "2026-12-08",
-    "fuente": {
-     "nombre": "Universidad de Utrecht: réplica multilaboratorio del agotamiento del ego (2016)",
-     "url": "https://research-portal.uu.nl/en/publications/a-multilab-preregistered-replication-of-the-ego-depletion-effect/"
-    },
-    "materia": "Disciplina y hábitos",
-    "pilar": "caracter",
-    "repaso": {
-     "pregunta": "¿Qué encontró en 2016 la réplica de 23 laboratorios sobre el agotamiento del ego?",
-     "respuesta": "Un efecto prácticamente nulo (0.04)."
-    },
-    "titulo": "La fuerza de voluntad como «músculo que se cansa» no pasó la prueba",
-    "wiki": "Agotamiento del ego"
    }
   ],
   "Economía y mercados": [
    {
-    "materia": "Economía y mercados",
-    "pilar": "patrimonio",
-    "epoca": "2026",
-    "titulo": "El mundo debe 372 billones de dólares: más de tres veces todo lo que produce en un año",
-    "dato": "Según el Instituto de Finanzas Internacionales (IIF), la deuda mundial subió más de 6 billones de dólares en el tercer trimestre de 2026 y llegó al récord de 372 billones. Equivale a cerca de 311% del PIB mundial.",
-    "explicacion": "«Billones» en español significa millones de millones. La deuda suma gobiernos, empresas, hogares y bancos. En nueve meses de 2026 creció más de 16 billones, con China y Estados Unidos a la cabeza. La deuda pública ya equivale a 95.1% del PIB mundial, y la de China subió casi 6 puntos, a 105%. Las emisiones de bonos ligadas a la IA pasaron de 540,000 millones de dólares.\n\nQué significa: tanta deuda vuelve sensibles a los gobiernos a las tasas de interés. Cuando suben, como pasó con la Fed este mes, pagar intereses quita dinero a otros gastos. El IIF prevé que podría pasar de 377 billones al cierre de diciembre.",
-    "fuente": {
-     "nombre": "Forbes Argentina: La deuda mundial alcanzó US$372 billones (8 dic 2026)",
-     "url": "https://www.forbesargentina.com/money/la-deuda-mundial-alcanzo-us-372-billones-podria-cerrar-2026-nuevo-maximo-historico-n104233"
-    },
-    "wiki": "Deuda pública",
     "claves": [
      {
       "nombre": "Producto interno bruto",
@@ -1173,11 +1168,22 @@
       "wiki": "Bono"
      }
     ],
+    "dato": "Según el Instituto de Finanzas Internacionales (IIF), la deuda mundial subió más de 6 billones de dólares en el tercer trimestre de 2026 y llegó al récord de 372 billones. Equivale a cerca de 311% del PIB mundial.",
+    "epoca": "2026",
+    "explicacion": "«Billones» en español significa millones de millones. La deuda suma gobiernos, empresas, hogares y bancos. En nueve meses de 2026 creció más de 16 billones, con China y Estados Unidos a la cabeza. La deuda pública ya equivale a 95.1% del PIB mundial, y la de China subió casi 6 puntos, a 105%. Las emisiones de bonos ligadas a la IA pasaron de 540,000 millones de dólares.\n\nQué significa: tanta deuda vuelve sensibles a los gobiernos a las tasas de interés. Cuando suben, como pasó con la Fed este mes, pagar intereses quita dinero a otros gastos. El IIF prevé que podría pasar de 377 billones al cierre de diciembre.",
+    "fecha": "2026-12-19",
+    "fuente": {
+     "nombre": "Forbes Argentina: La deuda mundial alcanzó US$372 billones (8 dic 2026)",
+     "url": "https://www.forbesargentina.com/money/la-deuda-mundial-alcanzo-us-372-billones-podria-cerrar-2026-nuevo-maximo-historico-n104233"
+    },
+    "materia": "Economía y mercados",
+    "pilar": "patrimonio",
     "repaso": {
      "pregunta": "¿A cuánto llegó la deuda mundial en el tercer trimestre de 2026, según el IIF?",
      "respuesta": "A 372 billones de dólares, cerca de 311% del PIB mundial."
     },
-    "fecha": "2026-12-19"
+    "titulo": "El mundo debe 372 billones de dólares: más de tres veces todo lo que produce en un año",
+    "wiki": "Deuda pública"
    },
    {
     "claves": [
@@ -1279,6 +1285,45 @@
    }
   ],
   "El cosmos": [
+   {
+    "materia": "El cosmos",
+    "pilar": "futuro",
+    "epoca": "2026",
+    "titulo": "El telescopio Roman despegó casi un año antes de lo previsto",
+    "dato": "El 30 de agosto de 2026, un Falcon Heavy lanzó desde Florida el telescopio espacial Nancy Grace Roman. Su campo de visión es más de 100 veces mayor que el del Hubble. La fecha límite oficial era mayo de 2027.",
+    "explicacion": "En una industria donde los retrasos son la norma, Roman llegó antes y dentro del presupuesto, valuado en unos 4,300 millones de dólares. La NASA armó piezas en paralelo y por módulos. Su espejo de 2.4 metros viene de excedentes de satélites espía.\n\nVa a un punto a 1.6 millones de km de la Tierra, cerca del Webb. Mientras el Webb mira lejos y muy de cerca, Roman hará mapas enormes: la NASA espera miles de supernovas y decenas de miles de planetas. Su misión principal es medir la [[energía oscura|forma desconocida de energía que acelera la expansión del universo]].",
+    "fuente": {
+     "nombre": "Telemundo / AP: La NASA lanzó con éxito su nuevo telescopio espacial (30 ago 2026)",
+     "url": "https://www.telemundo.com/noticias/noticias-telemundo/ciencia-y-tecnologia/la-nasa-lanzo-con-exito-su-nuevo-telescopio-espacial-para-explorar-el-rcna595104"
+    },
+    "profundizar": {
+     "titulo": "NASA Ciencia: Telescopio espacial Nancy Grace Roman",
+     "url": "https://ciencia.nasa.gov/mission/telescopio-espacial-roman/"
+    },
+    "wiki": "Telescopio espacial Nancy Grace Roman",
+    "claves": [
+     {
+      "nombre": "Nancy Grace Roman",
+      "quien": "Astrónoma de la NASA llamada «la madre del Hubble».",
+      "wiki": "Nancy Grace Roman"
+     },
+     {
+      "nombre": "Falcon Heavy",
+      "quien": "El cohete de SpaceX que lo lanzó.",
+      "wiki": "Falcon Heavy"
+     },
+     {
+      "nombre": "Energía oscura",
+      "quien": "El gran misterio que Roman intentará medir.",
+      "wiki": "Energía oscura"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Cuándo despegó el telescopio Roman y qué lo hace especial?",
+     "respuesta": "El 30 de agosto de 2026, casi un año antes de lo previsto; su campo de visión es más de 100 veces el del Hubble."
+    },
+    "fecha": "2026-12-20"
+   },
    {
     "claves": [
      {
@@ -1384,51 +1429,10 @@
     },
     "titulo": "La Luna necesita su propia hora: ahí el tiempo corre más rápido",
     "wiki": "Tiempo universal coordinado"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Materia oscura",
-      "quien": "La materia invisible que el observatorio ayudará a mapear.",
-      "wiki": "Materia oscura"
-     },
-     {
-      "nombre": "Vera Rubin",
-      "quien": "La astrónoma que da nombre al observatorio.",
-      "wiki": "Vera Rubin"
-     }
-    ],
-    "dato": "El Observatorio Vera C. Rubin mostró sus primeras imágenes el 23 de junio de 2025. Su plan es fotografiar todo el cielo del sur cada 3 o 4 noches durante diez años.",
-    "epoca": "2035",
-    "explicacion": "Desde el cerro Pachón, en Chile, su cámara, la más grande construida para astronomía, genera unos 20 terabytes de datos por noche. Al repetir las mismas zonas una y otra vez, el proyecto LSST no hará una foto del cielo, sino una película: verá asteroides moverse, estrellas que explotan y cosas que cambian.\n\nLleva el nombre de [[Vera Rubin|Astrónoma estadounidense cuyas mediciones de galaxias dieron pruebas fuertes de la materia oscura.]]. Uno de sus objetivos es entender esa materia oscura y la energía oscura, que juntas serían cerca de 95% del universo.",
-    "fecha": "2026-12-08",
-    "fuente": {
-     "nombre": "NOIRLab: primeras imágenes del Observatorio Vera C. Rubin",
-     "url": "https://noirlab.edu/public/news/noirlab2521"
-    },
-    "materia": "El cosmos",
-    "pilar": "futuro",
-    "repaso": {
-     "pregunta": "¿Cada cuánto fotografiará el Observatorio Rubin el cielo del sur?",
-     "respuesta": "Cada 3 o 4 noches, durante diez años (proyecto LSST)."
-    },
-    "titulo": "Un telescopio en Chile hará la película del cielo durante diez años",
-    "wiki": "Vera Rubin"
    }
   ],
   "Etiqueta y protocolo": [
    {
-    "materia": "Etiqueta y protocolo",
-    "pilar": "gusto",
-    "epoca": "Siglo XIX",
-    "titulo": "Si olvidas pasar el oporto, te preguntarán por el obispo de Norwich",
-    "dato": "En las cenas formales británicas, el oporto se pasa siempre hacia la izquierda. Si alguien lo retiene, se le pregunta con cortesía: «¿Conoce usted al obispo de Norwich?».",
-    "explicacion": "La tradición se atribuye a Henry Bathurst, obispo de Norwich desde 1805, que vivió hasta los 93 años. Con la vista cansada y el hábito de dormirse en la mesa, las licoreras se le acumulaban junto al codo derecho. Otros la atribuyen a John Sheepshanks, obispo entre 1893 y 1910. La versión exacta está en disputa.\n\nLa regla tiene un juego de palabras marino: *pass the port to port* (en inglés, babor, el lado izquierdo de un barco, se dice *port*). Cada quien sirve a su vecino de la derecha y pasa la licorera a la izquierda. Lo elegante de la frase es que corrige sin acusar: nadie dice «se le olvidó».",
-    "fuente": {
-     "nombre": "Patrick Comerford: The Bishop of Norwich who forgot to pass the port",
-     "url": "https://www.patrickcomerford.com/2024/04/the-bishop-of-norwich-who-forgot-to.html"
-    },
-    "wiki": "Vino de Oporto",
     "claves": [
      {
       "nombre": "Norwich",
@@ -1441,11 +1445,22 @@
       "wiki": "Babor"
      }
     ],
+    "dato": "En las cenas formales británicas, el oporto se pasa siempre hacia la izquierda. Si alguien lo retiene, se le pregunta con cortesía: «¿Conoce usted al obispo de Norwich?».",
+    "epoca": "Siglo XIX",
+    "explicacion": "La tradición se atribuye a Henry Bathurst, obispo de Norwich desde 1805, que vivió hasta los 93 años. Con la vista cansada y el hábito de dormirse en la mesa, las licoreras se le acumulaban junto al codo derecho. Otros la atribuyen a John Sheepshanks, obispo entre 1893 y 1910. La versión exacta está en disputa.\n\nLa regla tiene un juego de palabras marino: *pass the port to port* (en inglés, babor, el lado izquierdo de un barco, se dice *port*). Cada quien sirve a su vecino de la derecha y pasa la licorera a la izquierda. Lo elegante de la frase es que corrige sin acusar: nadie dice «se le olvidó».",
+    "fecha": "2026-12-19",
+    "fuente": {
+     "nombre": "Patrick Comerford: The Bishop of Norwich who forgot to pass the port",
+     "url": "https://www.patrickcomerford.com/2024/04/the-bishop-of-norwich-who-forgot-to.html"
+    },
+    "materia": "Etiqueta y protocolo",
+    "pilar": "gusto",
     "repaso": {
      "pregunta": "¿Qué significa en una cena británica preguntar «¿Conoce al obispo de Norwich?»?",
      "respuesta": "Es una forma cortés de pedir que pases el oporto, que siempre circula hacia la izquierda."
     },
-    "fecha": "2026-12-19"
+    "titulo": "Si olvidas pasar el oporto, te preguntarán por el obispo de Norwich",
+    "wiki": "Vino de Oporto"
    },
    {
     "claves": [
@@ -1714,6 +1729,40 @@
   ],
   "Gastronomía, vino y destilados": [
    {
+    "materia": "Gastronomía, vino y destilados",
+    "pilar": "gusto",
+    "epoca": "2026",
+    "titulo": "Los recados mayas de Guatemala ya son patrimonio de la humanidad",
+    "dato": "El 1 de diciembre de 2026, la UNESCO inscribió en su lista de patrimonio cultural inmaterial los saberes para preparar los recados de las culturas mayas de Guatemala: salsas espesas de tomate, chile, cacao, masa de maíz y semillas como la pepitoria.",
+    "explicacion": "Un recado se tuesta, se muele en piedra y se cuece en olla de barro. Es la base de platos como el pepián y el jocón. Con la llegada de los españoles se le sumaron ajo, cebolla, canela y clavo: es una cocina de [[mestizaje|mezcla de culturas, en este caso indígena y europea]] que se sigue haciendo a mano.\n\nLa palabra le sonará familiar a quien conozca Yucatán, donde el recado rojo de achiote es indispensable. La UNESCO no protege una receta, sino un conocimiento vivo que pasa de generación en generación. La cocina tradicional mexicana recibió ese mismo reconocimiento en 2010.",
+    "fuente": {
+     "nombre": "Emisoras Unidas: Los recados mayas, patrimonio inmaterial de la humanidad (1 dic 2026)",
+     "url": "https://emisorasunidas.com/nacional/2026/12/01/los-recados-mayas-reconocidos-como-patrimonio-inmaterial-de-la-humanidad/"
+    },
+    "profundizar": {
+     "titulo": "Diario de Yucatán: Recado maya y la peregrinación al Cristo Negro, patrimonio de la humanidad",
+     "url": "https://www.yucatan.com.mx/mundo/2026/12/02/recado-maya-y-la-peregrinacion-al-cristo-negro-son-declarados-patrimonio-de-la-humanidad-por-unesco.html"
+    },
+    "wiki": "Patrimonio cultural inmaterial",
+    "claves": [
+     {
+      "nombre": "Pepián",
+      "quien": "Guiso guatemalteco que nace de un recado.",
+      "wiki": "Pepián"
+     },
+     {
+      "nombre": "Achiote",
+      "quien": "La semilla roja del recado yucateco.",
+      "wiki": "Bixa orellana"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Qué reconoció la UNESCO de Guatemala en diciembre de 2026?",
+     "respuesta": "Los saberes para preparar los recados de las culturas mayas, salsas de tomate, chile, cacao, maíz y semillas."
+    },
+    "fecha": "2026-12-20"
+   },
+   {
     "claves": [
      {
       "nombre": "Pelagra",
@@ -1819,42 +1868,6 @@
     },
     "titulo": "Londres tuvo una epidemia de ginebra, y una ley para frenarla",
     "wiki": "Ginebra (bebida)"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Persea americana",
-      "quien": "La especie del aguacate, nativa de Mesoamérica.",
-      "wiki": "Persea americana"
-     },
-     {
-      "nombre": "Michoacán",
-      "quien": "El estado que produce la mayor parte del aguacate mexicano.",
-      "wiki": "Michoacán"
-     }
-    ],
-    "dato": "Un cartero californiano, Rudolph Hass, plantó una semilla a finales de los años veinte y la patentó en 1935. Cada aguacate Hass del mundo viene de injertos de ese árbol.",
-    "epoca": "1935",
-    "explicacion": "Hass quería injertar otra variedad y no pudo; el árbol rebelde dio frutos de cáscara oscura y rugosa que sus hijos preferían. Las semillas no repiten la variedad, así que todos los árboles Hass son [[injertos|Técnica que une una rama de una planta al tronco de otra para copiar sus frutos.]]: clones del árbol madre de La Habra Heights, que murió en 2002.\n\nHoy México es el mayor productor del mundo, y Michoacán aporta cerca de tres cuartas partes de lo que cosecha el país. Un fruto mesoamericano conquistó el mundo gracias a una variedad nacida en California.",
-    "fecha": "2026-12-08",
-    "fuente": {
-     "nombre": "UC Riverside: breve historia del aguacate Hass",
-     "url": "https://avocado.ucr.edu/short-history-hass-avocado"
-    },
-    "imagen": {
-     "alt": "Aguacate Hass entero y partido a la mitad",
-     "credito": "Wikimedia Commons",
-     "pie": "Aguacate Hass: la cáscara oscura y rugosa que lo distingue.",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Avocado_Hass_-_single_and_halved.jpg?width=900"
-    },
-    "materia": "Gastronomía, vino y destilados",
-    "pilar": "gusto",
-    "repaso": {
-     "pregunta": "¿Por qué todos los aguacates Hass son clones de un solo árbol?",
-     "respuesta": "Porque la variedad solo se reproduce por injerto, y todos vienen del árbol madre de Rudolph Hass."
-    },
-    "titulo": "Todos los aguacates Hass vienen de un solo árbol",
-    "wiki": "Hass (variedad de Persea americana)"
    }
   ],
   "Historia y geopolítica": [
@@ -2268,17 +2281,6 @@
   ],
   "Liderazgo e influencia": [
    {
-    "materia": "Liderazgo e influencia",
-    "pilar": "caracter",
-    "epoca": "1913",
-    "titulo": "Mientras más gente jala la cuerda, menos jala cada uno",
-    "dato": "En 1913, el ingeniero agrónomo francés Maximilien Ringelmann publicó que las personas jalan menos fuerte una cuerda cuando lo hacen en grupo. Si uno solo jala 100, dos no jalan 200, sino cerca de 180.",
-    "explicacion": "Ringelmann pensó que el problema era de coordinación: nadie jala en el mismo instante. En 1974, Alan Ingham y su equipo vendaron los ojos a voluntarios y les hicieron creer que jalaban con otros que en realidad no existían. Aun solos, jalaban menos si creían estar en grupo. El problema era de motivación: la [[pereza social|tendencia a esforzarse menos cuando el aporte individual no se ve]].\n\nPara un líder, la conclusión es práctica: los equipos grandes diluyen la responsabilidad. Funciona hacer visible el aporte de cada quien, dar tareas con dueño claro y mantener los grupos pequeños.",
-    "fuente": {
-     "nombre": "FORRT: Social Loafing (Ringelmann Effect)",
-     "url": "https://forrt.org/open-social-psychology/chapter7.html"
-    },
-    "wiki": "Pereza social",
     "claves": [
      {
       "nombre": "Maximilien Ringelmann",
@@ -2291,11 +2293,22 @@
       "wiki": "Facilitación social"
      }
     ],
+    "dato": "En 1913, el ingeniero agrónomo francés Maximilien Ringelmann publicó que las personas jalan menos fuerte una cuerda cuando lo hacen en grupo. Si uno solo jala 100, dos no jalan 200, sino cerca de 180.",
+    "epoca": "1913",
+    "explicacion": "Ringelmann pensó que el problema era de coordinación: nadie jala en el mismo instante. En 1974, Alan Ingham y su equipo vendaron los ojos a voluntarios y les hicieron creer que jalaban con otros que en realidad no existían. Aun solos, jalaban menos si creían estar en grupo. El problema era de motivación: la [[pereza social|tendencia a esforzarse menos cuando el aporte individual no se ve]].\n\nPara un líder, la conclusión es práctica: los equipos grandes diluyen la responsabilidad. Funciona hacer visible el aporte de cada quien, dar tareas con dueño claro y mantener los grupos pequeños.",
+    "fecha": "2026-12-19",
+    "fuente": {
+     "nombre": "FORRT: Social Loafing (Ringelmann Effect)",
+     "url": "https://forrt.org/open-social-psychology/chapter7.html"
+    },
+    "materia": "Liderazgo e influencia",
+    "pilar": "caracter",
     "repaso": {
      "pregunta": "¿Qué demostró Ingham en 1974 sobre el efecto Ringelmann?",
      "respuesta": "Que la pérdida de esfuerzo en grupo es sobre todo de motivación: la gente jalaba menos solo por creer que estaba en grupo."
     },
-    "fecha": "2026-12-19"
+    "titulo": "Mientras más gente jala la cuerda, menos jala cada uno",
+    "wiki": "Pereza social"
    },
    {
     "claves": [
@@ -2545,6 +2558,40 @@
   ],
   "Mente y decisiones": [
    {
+    "materia": "Mente y decisiones",
+    "pilar": "mente",
+    "epoca": "1994",
+    "titulo": "El nombre del «fenómeno Baader-Meinhof» salió de la carta de un lector",
+    "dato": "Aprendes una palabra nueva y de pronto la ves en todas partes. Ese efecto se llama «Baader-Meinhof» por una carta de 1994 a la columna de lectores del *St. Paul Pioneer Press*: el autor oyó dos veces el nombre de ese grupo terrorista alemán en un día.",
+    "explicacion": "El nombre no tiene nada de científico; se quedó por popular. En 2005 el lingüista Arnold Zwicky lo bautizó con un término más preciso: [[ilusión de frecuencia|creer que algo se volvió más común solo porque ahora lo notas]]. El Diccionario Oxford lo incorporó en 2019.\n\nLo explican dos procesos. La [[atención selectiva|tendencia del cerebro a filtrar lo que considera relevante]] hace que notes lo nuevo. Después, el sesgo de confirmación te hace contar los casos que encajan. Útil en negocios: después de lanzar un producto, «verlo en todas partes» no prueba que el mercado haya crecido.",
+    "fuente": {
+     "nombre": "Language Log: «Frequency illusion» in the OED (2019)",
+     "url": "https://languagelog.ldc.upenn.edu/nll/?p=42180"
+    },
+    "profundizar": {
+     "titulo": "Terence Eden: What's the origin of the phrase Baader-Meinhof Phenomenon?",
+     "url": "https://shkspr.mobi/blog/2023/06/whats-the-origin-of-the-phrase-baader-meinhof-phenomenon/"
+    },
+    "wiki": "Sesgo de confirmación",
+    "claves": [
+     {
+      "nombre": "Atención selectiva",
+      "quien": "El filtro mental que hace que notes lo que acabas de aprender.",
+      "wiki": "Atención selectiva"
+     },
+     {
+      "nombre": "Fracción del Ejército Rojo",
+      "quien": "El grupo alemán, conocido como Baader-Meinhof, que dio nombre al efecto.",
+      "wiki": "Fracción del Ejército Rojo"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Qué nombre más preciso propuso Arnold Zwicky para el fenómeno Baader-Meinhof?",
+     "respuesta": "Ilusión de frecuencia (2005)."
+    },
+    "fecha": "2026-12-20"
+   },
+   {
     "claves": [
      {
       "nombre": "Daniel Ellsberg",
@@ -2644,57 +2691,10 @@
     },
     "titulo": "Repetir una frase la vuelve más creíble, aunque sepas la verdad",
     "wiki": "Sesgo cognitivo"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Sesgo cognitivo",
-      "quien": "La familia de atajos mentales a la que pertenece este efecto.",
-      "wiki": "Sesgo cognitivo"
-     },
-     {
-      "nombre": "Publicidad",
-      "quien": "La industria que más aprovecha la repetición.",
-      "wiki": "Publicidad"
-     }
-    ],
-    "dato": "En 1968, Robert Zajonc mostró palabras sin sentido y caracteres chinos de 0 a 25 veces. Cuantas más veces los veía la gente, mejor los calificaba, aunque no supiera qué significaban.",
-    "epoca": "1968",
-    "explicacion": "Es el [[efecto de mera exposición|Tendencia a preferir algo solo porque ya nos es familiar.]]. Zajonc lo probó también con fotos de rostros: la mayoría resultó más agradable tras verse más veces. La familiaridad se siente como seguridad, y la seguridad, como agrado.\n\nPor eso la publicidad repite, y por eso los jingles funcionan aunque nos parezcan tontos. Es también la defensa más útil de la temporada: cuando algo te gusta «sin razón», pregúntate cuántas veces lo has visto.",
-    "fecha": "2026-12-08",
-    "fuente": {
-     "nombre": "Universidad de Michigan (ISR): informe técnico de Zajonc sobre la mera exposición",
-     "url": "https://cdn.isr.umich.edu/pubFiles/historicPublications/Theattitudinaleffects_2360_.PDF"
-    },
-    "materia": "Mente y decisiones",
-    "pilar": "mente",
-    "repaso": {
-     "pregunta": "¿Qué mostró Zajonc en 1968 con palabras sin sentido?",
-     "respuesta": "Que cuantas más veces las veía la gente, mejor las calificaba: el efecto de mera exposición."
-    },
-    "titulo": "Te gusta más lo que ya viste, aunque no recuerdes haberlo visto",
-    "wiki": "Efecto de mera exposición"
    }
   ],
   "Música": [
    {
-    "materia": "Música",
-    "pilar": "cultura",
-    "epoca": "1829",
-    "titulo": "Un joven de 20 años rescató la Pasión según San Mateo del olvido",
-    "dato": "El 11 de marzo de 1829, Felix Mendelssohn, de 20 años, dirigió en Berlín la Pasión según San Mateo de Bach. Era la primera vez que se oía desde poco después de su estreno en Leipzig, en 1727.",
-    "explicacion": "Mendelssohn recibió una copia de la partitura de su abuela cuando era adolescente. Convenció a la Singakademie de Berlín, cuyo director, Carl Friedrich Zelter, dudaba que «un par de burros jóvenes» pudieran lograrlo. Cortó diez arias y seis corales, casi la mitad de la obra, y la dirigió desde el piano con un coro de 158 voces.\n\nUnas mil personas se quedaron fuera por falta de lugar. Hubo que repetirla el 21 de marzo, cumpleaños de Bach. Ese concierto arrancó el «renacimiento de Bach»: la idea de que la música del pasado se interpreta y se estudia, no solo se reemplaza por la nueva.",
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Felix_Mendelssohn_Bartholdy.jpg?width=900",
-     "alt": "Retrato de Felix Mendelssohn",
-     "pie": "Felix Mendelssohn retratado por Eduard Magnus en 1833.",
-     "credito": "Wikimedia Commons"
-    },
-    "fuente": {
-     "nombre": "Classical Music (BBC): How Mendelssohn brought the St Matthew Passion back to life",
-     "url": "https://www.classical-music.com/features/composers/how-mendelssohn-helped-bring-bachs-st-matthew-passion-back-to-life"
-    },
-    "wiki": "Pasión según San Mateo",
     "claves": [
      {
       "nombre": "Felix Mendelssohn",
@@ -2707,11 +2707,28 @@
       "wiki": "Johann Sebastian Bach"
      }
     ],
+    "dato": "El 11 de marzo de 1829, Felix Mendelssohn, de 20 años, dirigió en Berlín la Pasión según San Mateo de Bach. Era la primera vez que se oía desde poco después de su estreno en Leipzig, en 1727.",
+    "epoca": "1829",
+    "explicacion": "Mendelssohn recibió una copia de la partitura de su abuela cuando era adolescente. Convenció a la Singakademie de Berlín, cuyo director, Carl Friedrich Zelter, dudaba que «un par de burros jóvenes» pudieran lograrlo. Cortó diez arias y seis corales, casi la mitad de la obra, y la dirigió desde el piano con un coro de 158 voces.\n\nUnas mil personas se quedaron fuera por falta de lugar. Hubo que repetirla el 21 de marzo, cumpleaños de Bach. Ese concierto arrancó el «renacimiento de Bach»: la idea de que la música del pasado se interpreta y se estudia, no solo se reemplaza por la nueva.",
+    "fecha": "2026-12-19",
+    "fuente": {
+     "nombre": "Classical Music (BBC): How Mendelssohn brought the St Matthew Passion back to life",
+     "url": "https://www.classical-music.com/features/composers/how-mendelssohn-helped-bring-bachs-st-matthew-passion-back-to-life"
+    },
+    "imagen": {
+     "alt": "Retrato de Felix Mendelssohn",
+     "credito": "Wikimedia Commons",
+     "pie": "Felix Mendelssohn retratado por Eduard Magnus en 1833.",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Felix_Mendelssohn_Bartholdy.jpg?width=900"
+    },
+    "materia": "Música",
+    "pilar": "cultura",
     "repaso": {
      "pregunta": "¿Qué pasó el 11 de marzo de 1829 en Berlín?",
      "respuesta": "Mendelssohn, de 20 años, dirigió la Pasión según San Mateo de Bach y arrancó el renacimiento de Bach."
     },
-    "fecha": "2026-12-19"
+    "titulo": "Un joven de 20 años rescató la Pasión según San Mateo del olvido",
+    "wiki": "Pasión según San Mateo"
    },
    {
     "claves": [
@@ -2824,6 +2841,40 @@
   ],
   "Negocios y estrategia": [
    {
+    "materia": "Negocios y estrategia",
+    "pilar": "patrimonio",
+    "epoca": "1962",
+    "titulo": "Avis ganó dinero presumiendo que era el número dos",
+    "dato": "En 1962, Avis perdía 3.2 millones de dólares al año. Su agencia, Doyle Dane Bernbach, le propuso un anuncio que confesaba: «Somos el número 2. Nos esforzamos más». En un año ganaba 1.2 millones, su primera utilidad en más de una década.",
+    "explicacion": "Hertz tenía tres veces más autos y cinco veces más ingresos. En vez de fingir igualdad, Avis convirtió su desventaja en una promesa: el segundo tiene que trabajar más. La honestidad volvió creíble el mensaje.\n\nPara 1964, según *Time*, sus rentas habían subido 28% y su flota pasó de 16,600 a 36,000 autos. Es un caso clásico de [[posicionamiento|el lugar que una marca ocupa en la mente del cliente frente a sus competidores]]: no tienes que ser el primero si eres claro sobre por qué eres distinto.",
+    "fuente": {
+     "nombre": "Star Tribune / Slate: «We Try Harder», the most brilliant ad slogan of the 20th century",
+     "url": "https://www.startribune.com/avis-we-try-harder-most-brilliant-ad-slogan-of-20th-century/223173541/"
+    },
+    "profundizar": {
+     "titulo": "Time (1964): Advertising, Trying Harder",
+     "url": "https://time.com/archive/6872138/advertising-trying-harder"
+    },
+    "wiki": "Posicionamiento",
+    "claves": [
+     {
+      "nombre": "William Bernbach",
+      "quien": "Publicista fundador de DDB, la agencia de la campaña.",
+      "wiki": "William Bernbach"
+     },
+     {
+      "nombre": "Publicidad comparativa",
+      "quien": "Anunciarse en relación con un competidor.",
+      "wiki": "Publicidad comparativa"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Qué decía la campaña de Avis de 1962 y qué logró?",
+     "respuesta": "«Somos el número 2. Nos esforzamos más». Pasó de perder 3.2 millones a ganar 1.2 millones en un año."
+    },
+    "fecha": "2026-12-20"
+   },
+   {
     "claves": [
      {
       "nombre": "Lee Byung-chul",
@@ -2927,36 +2978,6 @@
     },
     "titulo": "Kleenex se vendía para desmaquillarse, no para la nariz",
     "wiki": "Kimberly-Clark"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Crisis del cuarzo",
-      "quien": "El golpe de los relojes de cuarzo asiáticos a la relojería mecánica suiza en los años setenta.",
-      "wiki": "Crisis del cuarzo"
-     },
-     {
-      "nombre": "Nicolas Hayek",
-      "quien": "Empresario (1928–2010) que encabezó la fusión y el grupo detrás del Swatch.",
-      "wiki": "Nicolas Hayek"
-     }
-    ],
-    "dato": "Los relojes de cuarzo baratos de Asia casi acabaron con la industria suiza: sus empleos cayeron de 90,000 en 1970 a 28,000 en 1978. La respuesta fue el Swatch, lanzado en Zúrich el 1 de marzo de 1983.",
-    "epoca": "1983",
-    "explicacion": "Un reloj convencional tenía unas 100 piezas. El Swatch bajó a 51 y se armaba en una línea automática. Así, Suiza pudo competir en precio: los 12 primeros modelos costaban de 39 a 50 francos. Y lo vendió como moda, no como instrumento: colores, colecciones, un reloj para cada ocasión.\n\nEse mismo año, Nicolas Hayek recomendó fusionar a los dos grandes grupos relojeros suizos, ASUAG y SSIH, ambos al borde de la liquidación. Nació la SMH, y en 1989 ya era el mayor fabricante de relojes del mundo. Lo barato financió lo caro: el grupo después sostuvo marcas como Omega.",
-    "fecha": "2026-12-03",
-    "fuente": {
-     "nombre": "Swissinfo: The Swatch celebrates its 20th birthday",
-     "url": "https://www.swissinfo.ch/eng/the-swatch-celebrates-its-20th-birthday/3183378"
-    },
-    "materia": "Negocios y estrategia",
-    "pilar": "patrimonio",
-    "repaso": {
-     "pregunta": "¿Cuántas piezas tenía el Swatch frente a un reloj convencional?",
-     "respuesta": "51 piezas frente a unas 100."
-    },
-    "titulo": "Un reloj de plástico de 51 piezas rescató a la relojería suiza",
-    "wiki": "Swatch"
    }
   ],
   "Oficios del lujo y estilo": [
@@ -3483,23 +3504,6 @@
   ],
   "Retórica y oratoria": [
    {
-    "materia": "Retórica y oratoria",
-    "pilar": "mente",
-    "epoca": "1971",
-    "titulo": "El discurso ecologista del jefe Seattle lo escribió un guionista en 1971",
-    "dato": "La frase «¿Cómo se puede comprar o vender el cielo?» no la dijo el jefe Seattle. La escribió en 1971 el guionista Ted Perry para *Home*, una película sobre ecología de 1972.",
-    "explicacion": "Seattle sí dio un discurso en 1854 ante el enviado del gobernador Isaac Stevens. Pero la única versión «original» la publicó el médico Henry A. Smith en el *Seattle Sunday Star* el 29 de octubre de 1887, más de 30 años después, y sus notas nunca aparecieron. Perry partió de ese texto y le agregó las líneas ecologistas, incluida la de los búfalos podridos vistos desde un tren.\n\nLa versión de Perry se difundió sin su nombre y se volvió libro infantil, póster y cita de discursos políticos. Es una lección de retórica: una frase atribuida a la voz correcta viaja más lejos que la misma frase con su autor real.",
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chief_seattle.jpg?width=900",
-     "alt": "Fotografía del jefe Seattle",
-     "pie": "Única fotografía conocida del jefe Seattle, 1864.",
-     "credito": "Wikimedia Commons"
-    },
-    "fuente": {
-     "nombre": "Snopes: Chief Seattle's speech",
-     "url": "https://www.snopes.com/quotes/seattle.asp"
-    },
-    "wiki": "Jefe Seattle",
     "claves": [
      {
       "nombre": "Seattle",
@@ -3512,6 +3516,22 @@
       "wiki": "Ecologismo"
      }
     ],
+    "dato": "La frase «¿Cómo se puede comprar o vender el cielo?» no la dijo el jefe Seattle. La escribió en 1971 el guionista Ted Perry para *Home*, una película sobre ecología de 1972.",
+    "epoca": "1971",
+    "explicacion": "Seattle sí dio un discurso en 1854 ante el enviado del gobernador Isaac Stevens. Pero la única versión «original» la publicó el médico Henry A. Smith en el *Seattle Sunday Star* el 29 de octubre de 1887, más de 30 años después, y sus notas nunca aparecieron. Perry partió de ese texto y le agregó las líneas ecologistas, incluida la de los búfalos podridos vistos desde un tren.\n\nLa versión de Perry se difundió sin su nombre y se volvió libro infantil, póster y cita de discursos políticos. Es una lección de retórica: una frase atribuida a la voz correcta viaja más lejos que la misma frase con su autor real.",
+    "fecha": "2026-12-19",
+    "fuente": {
+     "nombre": "Snopes: Chief Seattle's speech",
+     "url": "https://www.snopes.com/quotes/seattle.asp"
+    },
+    "imagen": {
+     "alt": "Fotografía del jefe Seattle",
+     "credito": "Wikimedia Commons",
+     "pie": "Única fotografía conocida del jefe Seattle, 1864.",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chief_seattle.jpg?width=900"
+    },
+    "materia": "Retórica y oratoria",
+    "pilar": "mente",
     "profundizar": {
      "titulo": "Universidad de Washington: comentario sobre el discurso del jefe Seattle",
      "url": "https://www.washington.edu/uwired/outreach/cspn/Website/Classroom%20Materials/Reading%20the%20Region/Texts%20by%20and%20about%20Natives/Commentary/5.html"
@@ -3520,7 +3540,8 @@
      "pregunta": "¿Quién escribió las famosas frases ecologistas atribuidas al jefe Seattle?",
      "respuesta": "El guionista Ted Perry, en 1971, para la película Home (1972)."
     },
-    "fecha": "2026-12-19"
+    "titulo": "El discurso ecologista del jefe Seattle lo escribió un guionista en 1971",
+    "wiki": "Jefe Seattle"
    },
    {
     "claves": [
@@ -3631,6 +3652,42 @@
   ],
   "Salud y longevidad": [
    {
+    "materia": "Salud y longevidad",
+    "pilar": "cuerpo",
+    "epoca": "1955",
+    "titulo": "«¿Se puede patentar el Sol?»: la vacuna de la polio no tuvo dueño",
+    "dato": "En 1955, el periodista Edward R. Murrow le preguntó en televisión a Jonas Salk quién era dueño de la patente de su vacuna contra la polio. Salk respondió: «La gente, diría yo. No hay patente. ¿Se podría patentar el Sol?».",
+    "explicacion": "La frase lo volvió un héroe y se convirtió en símbolo de la ciencia como bien público. La vacuna inactivada de Salk se aplicó masivamente desde ese mismo año.\n\nEl debate sigue vivo. Hoy las patentes financian buena parte de la investigación farmacéutica. El caso de Salk se cita a favor de la ciencia abierta y en contra; lo que no se discute es que la [[poliomielitis|enfermedad viral que puede causar parálisis, casi erradicada gracias a las vacunas]] pasó de epidemia a rareza.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/SalkatPitt.jpg?width=900",
+     "alt": "Jonas Salk en su laboratorio",
+     "pie": "Jonas Salk en la Universidad de Pittsburgh.",
+     "credito": "Wikimedia Commons"
+    },
+    "fuente": {
+     "nombre": "History of Vaccines: Vaccine Patents and Public Health (2021)",
+     "url": "https://historyofvaccines.org/blog/vaccine-patents-and-public-health/"
+    },
+    "wiki": "Jonas Salk",
+    "claves": [
+     {
+      "nombre": "Edward R. Murrow",
+      "quien": "El periodista de CBS que hizo la pregunta.",
+      "wiki": "Edward R. Murrow"
+     },
+     {
+      "nombre": "Poliomielitis",
+      "quien": "La enfermedad que la vacuna de Salk ayudó a contener.",
+      "wiki": "Poliomielitis"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Qué respondió Jonas Salk cuando le preguntaron quién era dueño de la patente de su vacuna?",
+     "respuesta": "«La gente. No hay patente. ¿Se podría patentar el Sol?» (1955)."
+    },
+    "fecha": "2026-12-20"
+   },
+   {
     "claves": [
      {
       "nombre": "Trasplante de riñón",
@@ -3728,42 +3785,6 @@
     },
     "titulo": "Dos inyecciones al año dieron 100% de protección contra el VIH en un ensayo",
     "wiki": "Profilaxis preexposición para el VIH"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Osteoporosis",
-      "quien": "Pérdida de masa ósea que vuelve frágiles los huesos.",
-      "wiki": "Osteoporosis"
-     },
-     {
-      "nombre": "Estación Espacial Internacional",
-      "quien": "Donde se estudia cómo el cuerpo cambia sin gravedad.",
-      "wiki": "Estación Espacial Internacional"
-     }
-    ],
-    "dato": "Durante misiones de cuatro a seis meses, los astronautas pierden entre 1% y 1.5% de su densidad ósea cada mes, según la NASA. En la Tierra, una persona mayor pierde algo parecido en un año.",
-    "epoca": "Hoy",
-    "explicacion": "El hueso es tejido vivo: se fabrica y se destruye todo el tiempo. Lo que le dice que se mantenga fuerte es la carga, el peso que soporta. En [[ingravidez|Estado en que un cuerpo no siente su propio peso, como en una nave en órbita.]], la columna y la cadera dejan de cargar y el cuerpo «decide» que ese hueso sobra.\n\nPor eso en la Estación Espacial Internacional se hace ejercicio unas dos horas al día, con caminadoras con arneses y aparatos de resistencia. La lección vale en la Tierra: el hueso responde a la carga, y el sedentarismo es una pequeña ingravidez.",
-    "fecha": "2026-12-12",
-    "fuente": {
-     "nombre": "NASA: riesgo de cambios óseos por vuelo espacial",
-     "url": "https://www.nasa.gov/reference/risk-of-spaceflight-induced-bone-changes/"
-    },
-    "imagen": {
-     "alt": "Astronauta en una caminadora de la Estación Espacial",
-     "credito": "Wikimedia Commons",
-     "pie": "André Kuipers corre sujeto con arneses en la Estación Espacial Internacional.",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ISS-30_André_Kuipers_exercises_on_the_COLBERT_treadmill.jpg?width=900"
-    },
-    "materia": "Salud y longevidad",
-    "pilar": "cuerpo",
-    "repaso": {
-     "pregunta": "¿Cuánta densidad ósea pierden los astronautas por mes, según la NASA?",
-     "respuesta": "Entre 1% y 1.5% en misiones de cuatro a seis meses."
-    },
-    "titulo": "En el espacio, un astronauta pierde en un mes el hueso de un año de vejez",
-    "wiki": "Ingravidez"
    }
   ]
  }

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19",
+ "actualizado": "2026-12-20",
  "lista": [
   {
    "episodios": [
@@ -315,14 +315,15 @@
      "titulo": "1945: Núremberg, juzgar a los vencidos con reglas"
     },
     {
-     "titulo": "1954: Brown contra el Consejo de Educación, el fin de «separados pero iguales»",
-     "fecha": "2026-12-19"
+     "fecha": "2026-12-19",
+     "titulo": "1954: Brown contra el Consejo de Educación, el fin de «separados pero iguales»"
     },
     {
-     "titulo": "Síntesis: lo que un juicio puede (y no puede) cambiar"
+     "titulo": "Síntesis: lo que un juicio puede (y no puede) cambiar",
+     "fecha": "2026-12-20"
     }
    ],
-   "estado": "en_curso",
+   "estado": "terminada",
    "id": "t10",
    "nota": "Empieza el 2026-12-15, después de t08 (cultura). Se evitaron el juicio de Galileo (Galileo salió en ediciones del 15 y 19 nov) y el de Eichmann (citado el 5 dic).",
    "numero": 10,
@@ -330,12 +331,32 @@
    "titulo": "Juicios que cambiaron el mundo"
   },
   {
-   "episodios": [],
-   "estado": "pendiente",
+   "episodios": [
+    {
+     "titulo": "1759: Wedgwood y la vajilla de la reina, el nacimiento de la marca moderna"
+    },
+    {
+     "titulo": "1915: Coca-Cola y la botella que se reconoce a oscuras"
+    },
+    {
+     "titulo": "1955: Marlboro, el vaquero que le cambió la identidad a un cigarro"
+    },
+    {
+     "titulo": "1971: Nike y el logo de 35 dólares"
+    },
+    {
+     "titulo": "1984: Apple y el comercial que se transmitió una sola vez en horario nacional"
+    },
+    {
+     "titulo": "Síntesis: qué hace que una marca sobreviva a su fundador"
+    }
+   ],
+   "estado": "en_curso",
    "id": "t11",
    "numero": 11,
    "para": "Las casas de lujo y lo que enseñan sobre el valor.",
-   "titulo": "Cómo se construye una marca que dura"
+   "titulo": "Cómo se construye una marca que dura",
+   "nota": "Empieza el 2026-12-21, después de t10 (derecho/mundo). Se evitaron Hermès, Chanel N.º 5, Louis Vuitton, Tiffany, Rolex, Cartier y New Coke, ya contados como facts o materias."
   },
   {
    "episodios": [],
