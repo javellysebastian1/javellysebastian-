@@ -1,0 +1,852 @@
+{
+ "schemaVersion": 6,
+ "id": "auxo-2026-12-21",
+ "numero": 60,
+ "fecha": "2026-12-21",
+ "disponibleDesde": "2026-12-21T08:00:00-06:00",
+ "titulo": "1759: Wedgwood y la vajilla de la reina, el nacimiento de la marca moderna",
+ "temporada": {
+  "id": "t11",
+  "numero": 11,
+  "titulo": "Cómo se construye una marca que dura",
+  "episodio": 1,
+  "totalEpisodios": 6
+ },
+ "portada": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Josiah_Wedgwood_by_George_Stubbs,_1780,_enamel_on_a_Wedgwood_ceramic_tablet_-_Wedgwood_Museum_-_Barlaston,_Stoke-on-Trent,_England_-_DSC09537.jpg?width=900",
+  "alt": "Retrato de Josiah Wedgwood pintado por George Stubbs sobre una placa de cerámica",
+  "pie": "Josiah Wedgwood, retratado por George Stubbs en 1780 sobre una placa de su propia cerámica.",
+  "credito": "Wikimedia Commons"
+ },
+ "calentamiento": [
+  {
+   "origen": "Edición #59",
+   "pregunta": "¿Qué hizo el gobernador Dukakis en 1977 con el caso Sacco y Vanzetti?",
+   "respuesta": "No los indultó: declaró que no tuvieron un juicio justo y creó un día en su memoria, el 23 de agosto."
+  },
+  {
+   "origen": "Edición #59",
+   "pregunta": "¿Por qué el tiro libre de Roberto Carlos en 1997 curvó más al final que al principio?",
+   "respuesta": "Porque el balón perdió velocidad pero conservó su giro; así la curva se cerró en espiral."
+  },
+  {
+   "origen": "Edición #59",
+   "pregunta": "¿Quién bautizó en 2005 la «ilusión de frecuencia», el efecto de ver en todas partes lo que acabas de aprender?",
+   "respuesta": "El lingüista Arnold Zwicky. El nombre popular, «Baader-Meinhof», salió de la carta de un lector en 1994."
+  }
+ ],
+ "noticias": [
+  {
+   "id": "n1",
+   "ambito": "mexico",
+   "ambitoTexto": "México",
+   "fecha": "2026-12-21",
+   "historiaEnCurso": {
+    "id": "tasas-banxico",
+    "titulo": "Tasas de Banxico y el peso",
+    "capitulo": 21,
+    "dondeIbamos": "El jueves 17, Banxico dejó su tasa en 6.25% y avisó que la mantendría «por un tiempo prolongado». El viernes 18, con alzas de tasas en Japón y Europa, el peso tocó los 20 por dólar."
+   },
+   "titular": "El peso empieza la semana de Navidad arriba de 20 por dólar",
+   "quePaso": "Según ABC Noticias, al inicio de la jornada de este lunes 21 de diciembre el dólar cotizaba en 20.1228 pesos en el mercado interbancario. Es un alza ligera de 0.06% frente al día anterior.\n\nEl máximo de las últimas 52 semanas es 20.1626 pesos, así que el tipo de cambio está a unos cuatro centavos de ese techo. En bancos y casas de cambio, la venta suele estar por encima del precio interbancario.",
+   "aMiQue": "Hecho: el peso lleva casi una semana arriba de 20 y muy cerca de su peor nivel del año.\n\nInterpretación: si importas insumos, botellas, etiquetas o maquinaria, tus costos de enero se calculan hoy. Para una marca premium, la tentación es subir precio; la otra opción es negociar con proveedores en pesos o cerrar coberturas para el primer trimestre. Lo que no conviene es presupuestar 2027 con el dólar de octubre.",
+   "contexto": "En septiembre el dólar costaba menos de 17.50 pesos. Desde entonces se juntaron tres cosas: Banxico bajó su tasa a 6.25%, la Fed subió la suya y otros bancos centrales también endurecieron. La diferencia de tasas que hacía atractivo al peso se achicó.",
+   "queVigilar": "La inflación de la primera quincena de diciembre (INEGI la publica en los próximos días) y si el dólar rompe el máximo de 20.16. Con mercados delgados por las fiestas, los movimientos pueden exagerarse.",
+   "fuentes": [
+    {
+     "nombre": "ABC Noticias: ¡Sin tregua! Dólar presiona al peso mexicano hoy 21 de diciembre",
+     "url": "https://abcnoticias.mx/negocios/2026/12/21/sin-tregua-dolar-presiona-al-peso-mexicano-hoy-21-de-diciembre-299103.html"
+    }
+   ]
+  },
+  {
+   "id": "n2",
+   "ambito": "mundo",
+   "ambitoTexto": "Mundo",
+   "fecha": "2026-12-20",
+   "titular": "Una fuga en tierra frena el vuelo 16 de Starship; hoy lo vuelven a intentar",
+   "quePaso": "El domingo 20 de diciembre, SpaceX canceló el lanzamiento del vuelo 16 de Starship en Starbase, al sur de Texas. Según la empresa, detectaron «una fuga importante en nuestro sistema de propelente del lado terrestre»: el problema estaba en la plataforma, no en el cohete.\n\nEl nuevo intento es hoy, lunes 21, con una ventana de 75 minutos que abre a las 15:00 hora de Texas, la misma hora que en Guadalajara. Si falla, queda el martes 22; si no, la pausa sigue hasta el 4 de enero.",
+   "aMiQue": "Hecho: la misión busca algo que nunca se ha hecho: atrapar en la torre las dos etapas del cohete en el mismo vuelo. El propulsor regresa unos seis minutos y medio después del despegue; la nave, casi un día después.\n\nInterpretación: un cohete que se reutiliza completo como un avión abarataría mucho poner satélites en órbita. Eso, con el tiempo, se traduce en internet satelital más barato en zonas rurales de Jalisco y en más competencia para las telefónicas.",
+   "contexto": "En el vuelo 15, el 13 de noviembre, la torre atrapó la nave por primera vez, pero el propulsor no alcanzó a volver por falta de combustible y terminó en el mar. Esta vez llevan 24 satélites Starlink de nueva generación. El gobierno de México ha dicho que restos de estas pruebas han llegado a costas mexicanas y que Profepa investiga.",
+   "queVigilar": "Si hoy despega y si la torre atrapa las dos etapas. También, qué dice Profepa sobre los restos en Tamaulipas.",
+   "fuentes": [
+    {
+     "nombre": "Infobae: Qué dijo SpaceX sobre la suspensión del vuelo de Starship (20 dic 2026)",
+     "url": "https://www.infobae.com/america/ciencia-america/2026/12/20/que-dijo-spacex-sobre-la-suspension-del-vuelo-de-starship-la-proxima-prueba-y-el-desafio-de-recuperar-todo-el-cohete/"
+    },
+    {
+     "nombre": "Ecosistema Startup: Starship, SpaceX reintenta hoy el vuelo 16 tras la fuga (21 dic 2026)",
+     "url": "https://ecosistemastartup.com/starship-spacex-reintenta-hoy-el-vuelo-16-tras-la-fuga/"
+    }
+   ]
+  }
+ ],
+ "historia": {
+  "tarjetas": [
+   {
+    "tipo": "adivina",
+    "gancho": "En 1765 la reina de Inglaterra le encargó un juego de té a un alfarero de pueblo. Lo que él pidió a cambio valió más que el pago.",
+    "contexto": "Josiah Wedgwood tenía 35 años, una pierna enferma y un taller rentado en Burslem, en el centro de Inglaterra. Había abierto su propio negocio en 1759. En 1765 llegó un pedido del palacio de St James's: un juego de té de loza color crema, con fondo dorado y flores verdes en relieve, para la reina Carlota.",
+    "pregunta": "¿Qué consiguió Wedgwood de la reina, además del pago?",
+    "opciones": [
+     "Un título de nobleza para él y sus hijos",
+     "Permiso para llamar a su loza «Queen's Ware» y firmar como «Alfarero de Su Majestad»",
+     "La exclusiva para venderle a toda la corte"
+    ]
+   },
+   {
+    "tipo": "historia",
+    "titulo": "El hijo número trece",
+    "texto": "Wedgwood nació en 1730 en una familia de alfareros. Fue el menor de trece hijos. A los nueve años dejó la escuela para trabajar en el torno. Una viruela de niño le dejó la rodilla derecha dañada para siempre.\n\nLa cerámica inglesa de entonces era tosca. Los ricos comían en porcelana china o alemana, como la de Meissen. Los pobres, en barro. En medio no había nada bueno. Wedgwood se obsesionó con una [[loza color crema|cerámica de barro claro y vidriado brillante, más barata que la porcelana y más fina que el barro común]] que fuera ligera, resistente y bonita.\n\nCuando llegó el pedido de la reina, puso todo en él. Envió el juego de té y, por si acaso, una caja de muestras. A la reina le gustó. Según una nota de 1766 que cita el Victoria and Albert Museum, ella le dio «su nombre y su patrocinio» y ordenó que esa loza se llamara *Queensware*.\n\nAhí estaba lo que estaba en juego. Un juego de té para la corte era un buen pedido. Pero el nombre de la reina, impreso en cada factura, podía valer una fortuna.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Plate_from_La_Grenouilliere_(Frog_Marsh)_service_for_Catherine_II_of_Russia_-_Wedgwood,_1774,_creamware_-_Brooklyn_Museum_-_DSC08997.JPG?width=900",
+     "alt": "Plato de loza color crema del servicio de la Rana, con una rana verde en el borde",
+     "pie": "Un plato del servicio de la Rana (1774), hecho en la misma loza color crema que la reina bautizó.",
+     "credito": "Wikimedia Commons"
+    }
+   },
+   {
+    "tipo": "giro",
+    "titulo": "La vajilla de la reina, en la mesa de todos",
+    "texto": "La respuesta es la segunda. Wedgwood obtuvo permiso para llamar a su loza «Queen's Ware» y para presentarse como «Alfarero de Su Majestad». Lo puso en facturas, pedidos y anuncios.\n\nLo sorprendente es lo que hizo después: no la vendió solo a la nobleza. Vendió la misma loza a precios accesibles a la clase media que crecía en las ciudades inglesas. El comerciante de Londres podía comer en «la vajilla de la reina». El prestigio venía de arriba; el volumen, de abajo.\n\nEn 1773 Catalina la Grande, emperatriz de Rusia, le encargó un servicio enorme: unas 950 piezas pintadas a mano con más de 1,200 vistas de paisajes británicos. Cada pieza llevaba una rana verde, por el nombre del palacio al que iba. Wedgwood casi no ganó dinero: el precio pactado fue de 2,290 libras y sus costos directos, de 2,612. Recibió al final poco más de 2,700.\n\nPero antes de enviarlo a Rusia, en junio de 1774, lo exhibió en su sala de Greek Street, en Londres, con boleto. Según su biografía, durante más de un mes «el mundo elegante» llenó las salas y bloqueó la calle con sus carruajes. La vajilla de Catalina fue su mejor anuncio.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Platter-FrogService-Wedgwood-BMA.jpg?width=900",
+     "alt": "Fuente ovalada del servicio de la Rana con un paisaje inglés pintado",
+     "pie": "Una fuente del servicio de la Rana, pintada con un paisaje británico.",
+     "credito": "Wikimedia Commons"
+    }
+   },
+   {
+    "tipo": "herramienta",
+    "nombre": "Prestigio arriba, volumen abajo",
+    "texto": "La idea de Wedgwood se puede usar hoy en tres pasos.\n\n**1. Consigue un aval que tu cliente admire.** No tiene que ser una reina. Puede ser un chef, un hotel, un médico reconocido o un evento. Lo importante es que tu cliente quiera parecerse a esa persona o ese lugar.\n\n**2. Haz visible el aval.** Wedgwood lo puso en cada factura. Un aval que nadie ve no vale nada. Nombre del producto, etiqueta, menú, empaque: ahí tiene que aparecer.\n\n**3. Vende el mismo producto a muchos más.** El aval se gana con pocos clientes muy visibles. El dinero se hace con muchos clientes que quieren lo mismo que ellos. Si el precio queda solo para la élite, te quedas con el prestigio y sin el negocio.\n\nUna advertencia: el aval tiene que ser real. Wedgwood sí le vendió a la reina. Inventar un respaldo es fraude y, además, se descubre."
+   },
+   {
+    "tipo": "dondeMas",
+    "titulo": "De Burslem a Guadalajara",
+    "texto": "**En una bebida lista para tomar.** Antes de estar en todos los anaqueles, una marca premium puede buscar cinco barras o restaurantes que la gente admire. Si la carta dice el nombre de tu bebida, cada cliente de esa barra se vuelve un vendedor. Después llega el supermercado, con la etiqueta que ya recuerdan.\n\n**En un suplemento.** El aval más poderoso no siempre es una celebridad. Para un producto de salud puede ser un profesional serio que lo usa y explica por qué. Igual que la reina con Wedgwood, el respaldo funciona si es verdadero y si se puede ver."
+   },
+   {
+    "tipo": "llevaloATuVida",
+    "pregunta": "¿Quién es la «reina Carlota» de tu marca: la persona o el lugar cuyo uso convencería a tus clientes, y qué tendrías que hacer para ganártelo de verdad?",
+    "texto": "Wedgwood no compró el aval: lo ganó con un producto mejor y con una caja de muestras enviada a tiempo."
+   },
+   {
+    "tipo": "paraRecordar",
+    "frase": "El prestigio se gana con pocos; la marca se hace con muchos."
+   }
+  ],
+  "paraProfundizar": {
+   "titulo": "Victoria and Albert Museum: Wedgwood, an introduction",
+   "url": "https://www.vam.ac.uk/articles/wedgwood-an-introduction",
+   "minutos": 8
+  },
+  "repaso": [
+   {
+    "pregunta": "¿Qué ganó Wedgwood con el pedido de la reina Carlota en 1765?",
+    "respuesta": "Permiso para llamar a su loza «Queen's Ware» y presentarse como «Alfarero de Su Majestad»."
+   },
+   {
+    "pregunta": "¿Por qué el servicio de la Rana fue un buen negocio aunque casi no dejó ganancia?",
+    "respuesta": "Porque Wedgwood lo exhibió en Londres en 1774 antes de enviarlo a Rusia, y las multitudes lo convirtieron en publicidad."
+   }
+  ],
+  "fuentes": [
+   {
+    "nombre": "Victoria and Albert Museum: Wedgwood, an introduction",
+    "url": "https://www.vam.ac.uk/articles/wedgwood-an-introduction"
+   },
+   {
+    "nombre": "Wikipedia: Frog Service",
+    "url": "https://en.wikipedia.org/wiki/Frog_Service"
+   },
+   {
+    "nombre": "Wikipedia: Josiah Wedgwood",
+    "url": "https://en.wikipedia.org/wiki/Josiah_Wedgwood"
+   },
+   {
+    "nombre": "History Hit: How did Josiah Wedgwood become one of Britain's greatest entrepreneurs?",
+    "url": "https://www.historyhit.com/how-did-josiah-wedgwood-become-one-of-britains-greatest-entrepreneurs"
+   }
+  ]
+ },
+ "materias": [
+  {
+   "materia": "Mente y decisiones",
+   "pilar": "mente",
+   "formato": "queHarias",
+   "titulo": "El premortem: imagina que tu lanzamiento ya fracasó",
+   "contexto": "Es la última junta antes de lanzar un producto en marzo. El plan está aprobado. Todos asienten. Nadie quiere ser el aguafiestas que pregunta qué puede salir mal, y el que tiene dudas prefiere callarse. Tienes 30 minutos.",
+   "pregunta": "¿Qué harías con esa media hora?",
+   "opciones": [
+    "Pedir a cada uno que vote, del 1 al 10, cuánto confía en el plan",
+    "Decir: «Es marzo de 2028 y el lanzamiento fue un desastre. Escriban, cada quien por su lado, por qué fracasó»",
+    "Invitar a un consultor externo para que revise el plan"
+   ],
+   "revelacion": "La segunda opción tiene nombre: [[premortem|ejercicio en el que el equipo supone que un proyecto ya fracasó y busca las causas antes de empezar]]. La propuso el psicólogo Gary Klein en *Harvard Business Review* en 2007. Un postmortem explica por qué murió el paciente; el premortem supone que ya murió y pregunta qué salió mal.\n\nFunciona por un truco mental. Klein cita un estudio de 1989 de Deborah Mitchell, Jay Russo y Nancy Pennington: imaginar que algo ya ocurrió aumentó en 30% la capacidad de identificar bien sus causas. Además, cambia los incentivos de la junta. Ya no gana quien parece más leal al plan, sino quien encuentra la falla más seria.\n\nEl método es simple. Cada quien escribe sus razones en silencio. Luego, empezando por el responsable del proyecto, cada uno lee una por turno hasta agotar la lista. Votar la confianza mide el ánimo, no los riesgos. Un consultor puede ayudar, pero no sabe lo que tu equipo calla.",
+   "idea": "Pregunta por qué fracasó antes de que fracase: el miedo a parecer pesimista se convierte en un servicio.",
+   "fuente": {
+    "nombre": "Gary Klein: Performing a Project Premortem (Harvard Business Review, 2007)",
+    "url": "https://comprobo24.github.io/assignments/performing_a_project_premortem.pdf"
+   },
+   "wiki": "Pensamiento de grupo",
+   "claves": [
+    {
+     "nombre": "Pensamiento de grupo",
+     "quien": "La tendencia de un equipo a buscar consenso y callar las dudas; el premortem la combate.",
+     "wiki": "Pensamiento de grupo"
+    },
+    {
+     "nombre": "Sesgo de confirmación",
+     "quien": "Buscar solo los datos que confirman lo que ya crees; en una junta, solo se oyen las razones a favor.",
+     "wiki": "Sesgo de confirmación"
+    },
+    {
+     "nombre": "Abogado del diablo",
+     "quien": "La figura que defiende la posición contraria a propósito; el premortem reparte ese papel entre todos.",
+     "wiki": "Abogado del diablo"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué pide hacer un premortem?",
+    "respuesta": "Suponer que el proyecto ya fracasó y que cada miembro del equipo escriba, por su lado, por qué."
+   }
+  },
+  {
+   "materia": "Liderazgo e influencia",
+   "pilar": "caracter",
+   "formato": "elCaso",
+   "titulo": "Indra Nooyi: la directora de PepsiCo que escribía a los padres de sus ejecutivos",
+   "contexto": "En 2006, Indra Nooyi se convirtió en directora general de PepsiCo. Fue a visitar a su madre a Madrás, en India. En la sala empezó a llegar un desfile de vecinos y conocidos. Saludaban a la madre y le decían: «Hizo usted un gran trabajo con su hija». A Nooyi, contó después, no le dirigieron «ni una palabra».",
+   "pregunta": "¿Qué hizo Nooyi con esa experiencia cuando volvió a PepsiCo?",
+   "opciones": [
+    "Pidió a Recursos Humanos más bonos para sus ejecutivos",
+    "Empezó a escribir cartas a los padres de sus ejecutivos para contarles cómo les iba a sus hijos",
+    "Organizó una cena anual con las familias de todos los empleados"
+   ],
+   "correcta": 1,
+   "revelacion": "Nooyi entendió que el éxito de sus ejecutivos también era de sus padres, y que nadie se los decía. Empezó por los padres de sus reportes directos. En una entrevista de 2014 con *Fortune*, en Davos, contó que amplió la idea a unas 200 personas de la empresa. Según CNBC, llegó a escribir más de 400 cartas al año.\n\nLas cartas decían, en concreto, qué hacía bien el hijo o la hija. Y los padres contestaron. Se abrió una conversación que nadie esperaba. Una madre, contó Nooyi, le dijo a su hijo sobre su jefa: «¡Es mi amiga!».\n\nLa lección no es copiar la carta. Es entender qué reconoce cada persona como valioso. A un ejecutivo de 50 años el bono ya no lo sorprende; que su madre lea que es bueno en su trabajo, sí. No hay un estudio sobre este método en particular, así que tómalo como lo que es: un caso, no una receta.",
+   "idea": "El mejor reconocimiento es el que llega a quien la persona quiere impresionar.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Indra_Nooyi_-_World_Economic_Forum_Annual_Meeting_Davos_2008.jpg?width=900",
+    "alt": "Indra Nooyi en el Foro Económico Mundial de Davos",
+    "pie": "Indra Nooyi en Davos, 2008, dos años después de asumir la dirección de PepsiCo.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "CNBC: Why PepsiCo CEO Indra Nooyi writes letters to her employees' parents (2017)",
+    "url": "https://www.cnbc.com/2017/02/01/why-pepsico-ceo-indra-nooyi-writes-letters-to-her-employees-parents.html"
+   },
+   "wiki": "Indra Nooyi",
+   "claves": [
+    {
+     "nombre": "Indra Nooyi",
+     "quien": "Directora general de PepsiCo de 2006 a 2018, nacida en Madrás.",
+     "wiki": "Indra Nooyi"
+    },
+    {
+     "nombre": "PepsiCo",
+     "quien": "La empresa de bebidas y botanas que dirigió durante doce años.",
+     "wiki": "PepsiCo"
+    },
+    {
+     "nombre": "Chennai",
+     "quien": "Nombre actual de Madrás, la ciudad donde ocurrió la escena que inspiró las cartas.",
+     "wiki": "Chennai"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿A quién le escribía cartas Indra Nooyi y por qué?",
+    "respuesta": "A los padres de sus ejecutivos, para reconocerles el éxito de sus hijos, después de ver que en India felicitaban a su madre por el de ella."
+   }
+  },
+  {
+   "materia": "Economía y mercados",
+   "pilar": "patrimonio",
+   "formato": "sigueDinero",
+   "titulo": "La mala moneda expulsa a la buena: la ley que Gresham no inventó",
+   "contexto": "Inglaterra, mediados del siglo XVI. Enrique VIII y su hijo Eduardo VI necesitaban dinero y bajaron la plata de las monedas nuevas. Fue la llamada «Gran Degradación». Una moneda vieja y una nueva valían lo mismo por ley, pero la vieja tenía más plata dentro.",
+   "pregunta": "Si tienes las dos en el bolsillo, ¿cuál gastas y cuál guardas?",
+   "opciones": [
+    "Gastas la vieja, que es mejor, y guardas la nueva",
+    "Gastas la nueva, con menos plata, y guardas o fundes la vieja",
+    "Da igual: valen lo mismo por ley"
+   ],
+   "correcta": 1,
+   "revelacion": "Gastas la mala y guardas la buena. Si todos hacen lo mismo, la moneda buena desaparece del comercio: se atesora, se funde o se va al extranjero. Es la [[ley de Gresham|principio según el cual, si dos monedas tienen el mismo valor legal pero distinto valor real, la de menos valor real circula y la otra desaparece]].\n\nLleva el nombre de Thomas Gresham, el financiero de la reina Isabel I. En 1558 le explicó por carta que la moneda buena y la mala no pueden circular juntas. Pero el nombre se lo puso hasta 1858 el economista escocés Henry Dunning Macleod. Y la idea era mucho más vieja: Nicolás Oresme la describió hacia 1357, y Aristófanes ya se quejaba en *Las ranas* de que Atenas usaba sus peores monedas y escondía las mejores.\n\nOjo con la condición: la ley funciona cuando el gobierno obliga a aceptar las dos al mismo precio. Si la gente puede elegir y negociar, pasa lo contrario: todos piden la moneda buena. Por eso en países con inflación alta la gente prefiere cobrar en dólares.",
+   "idea": "Cuando la ley obliga a fingir que dos cosas valen igual, la gente se queda con la mejor y paga con la peor.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Anthonis_Mor_-_Sir_Thomas_Gresham_-_WGA16185.jpg?width=900",
+    "alt": "Retrato de Thomas Gresham con ropa negra del siglo XVI",
+    "pie": "Sir Thomas Gresham, retratado por Anthonis Mor hacia 1560.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "EH.net: Gresham's Law, por George Selgin",
+    "url": "https://eh.net/encyclopedia/greshams-law/"
+   },
+   "wiki": "Ley de Gresham",
+   "claves": [
+    {
+     "nombre": "Thomas Gresham",
+     "quien": "Financiero de la corona inglesa; fundó la Bolsa Real de Londres.",
+     "wiki": "Thomas Gresham"
+    },
+    {
+     "nombre": "Nicolás Oresme",
+     "quien": "Filósofo francés del siglo XIV que describió el fenómeno dos siglos antes.",
+     "wiki": "Nicolás Oresme"
+    },
+    {
+     "nombre": "Las ranas",
+     "quien": "Comedia de Aristófanes (405 a. C.) donde aparece la queja por la mala moneda.",
+     "wiki": "Las ranas"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué dice la ley de Gresham y quién la bautizó?",
+    "respuesta": "Que la moneda mala expulsa a la buena cuando la ley obliga a aceptarlas al mismo valor. La bautizó Henry Dunning Macleod en 1858."
+   }
+  },
+  {
+   "materia": "Productos digitales escalables",
+   "pilar": "patrimonio",
+   "formato": "elCaso",
+   "titulo": "Stratechery, 2014: un solo autor, una suscripción y ningún periódico detrás",
+   "contexto": "Abril de 2014. Ben Thompson, un analista que había trabajado en Apple, Microsoft y Automattic, renuncia para escribir de tiempo completo desde Taipéi. Su blog, Stratechery, analiza estrategia de empresas tecnológicas. No tiene editorial, ni anunciantes grandes, ni equipo. Tiene lectores.",
+   "pregunta": "¿Cómo decidió cobrar?",
+   "opciones": [
+    "Puso todos los artículos detrás de un muro de pago",
+    "Dejó gratis los análisis largos y cobró por un correo diario con comentarios y acceso a la comunidad",
+    "Vendió un libro electrónico con sus mejores artículos"
+   ],
+   "correcta": 1,
+   "revelacion": "Thompson dejó abiertos sus dos artículos largos por semana, que le daban lectores nuevos. Cobró por lo que daba un valor extra. Según *The Next Web*, lanzó tres niveles: 5 dólares al mes (o 50 al año) para comentar; 10 al mes (o 100 al año) para recibir una lista diaria de enlaces con su análisis; y 30 al mes (o 300 al año) para la comunidad privada y el acceso directo a él. Con el tiempo lo simplificó en un correo diario de pago.\n\nEl producto escala porque escribir un correo para 200 personas cuesta lo mismo que para 20,000. El [[costo marginal|lo que cuesta producir una unidad más]] de un suscriptor nuevo es casi cero. Para abril de 2015, según Wikipedia, ya tenía más de 2,000 suscriptores de pago. La empresa no publica cifras actuales.\n\nLo que lo hizo funcionar fue un nicho que pagaba bien (directivos e inversionistas de tecnología), una voz propia y la constancia. Años antes de Substack, demostró que un solo autor podía vivir de sus lectores. No es una promesa: la mayoría de los boletines de pago no llega a esos números.",
+   "idea": "Regala lo que te da lectores; cobra por lo que les ahorra tiempo.",
+   "fuente": {
+    "nombre": "The Next Web: Tech blog Stratechery goes freemium (16 abr 2014)",
+    "url": "https://thenextweb.com/news/tech-blog-stratechery-goes-freemium-ben-thompson-strikes-indie-writer"
+   },
+   "wiki": "Boletín informativo",
+   "claves": [
+    {
+     "nombre": "Freemium",
+     "quien": "Modelo que regala una parte y cobra por la versión completa.",
+     "wiki": "Freemium"
+    },
+    {
+     "nombre": "Automattic",
+     "quien": "La empresa de WordPress, donde trabajaba Thompson antes de independizarse.",
+     "wiki": "Automattic"
+    },
+    {
+     "nombre": "Taipéi",
+     "quien": "La ciudad desde donde Thompson escribió Stratechery durante más de una década.",
+     "wiki": "Taipéi"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué dejó gratis Stratechery y por qué cobraba?",
+    "respuesta": "Dejó gratis los análisis largos y cobró por un correo diario con comentarios y acceso a la comunidad."
+   }
+  }
+ ],
+ "hechos": [
+  {
+   "materia": "Filosofía para vivir",
+   "pilar": "mente",
+   "epoca": "1703",
+   "titulo": "El filósofo del «mejor de los mundos» vio su sistema binario en un libro chino",
+   "dato": "Leibniz ideó el sistema de unos y ceros que usan hoy las computadoras. En 1703 recibió una carta de un jesuita en Pekín que le mostró algo inesperado: los 64 hexagramas del *I Ching* chino se podían leer como números binarios.",
+   "explicacion": "Leibniz escribió su sistema binario en un manuscrito de 1679. Para él no era solo matemática: veía en el 1 y el 0 una imagen de la creación, todo a partir de la unidad y la nada. El jesuita Joachim Bouvet le escribió desde Pekín el 4 de noviembre de 1701; la carta llegó el 1 de abril de 1703, con un grabado de los hexagramas atribuidos al mítico Fu Xi.\n\nLeibniz publicó entonces su [[aritmética binaria|sistema de numeración que usa solo dos cifras, 0 y 1]], y citó a los chinos como prueba de que la idea era universal. Los historiadores discuten si los antiguos chinos pensaban en números o solo en símbolos. Pero el encuentro muestra algo útil: a veces la confirmación de una idea viene de una tradición que nunca habrías ido a buscar.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Diagram_of_I_Ching_hexagrams_owned_by_Gottfried_Wilhelm_Leibniz,_1701.jpg?width=900",
+    "alt": "Diagrama circular y cuadrado de los 64 hexagramas del I Ching",
+    "pie": "El diagrama de hexagramas que Bouvet envió a Leibniz.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "History of Information: Leibniz expounds on binary arithmetic",
+    "url": "https://www.historyofinformation.com/detail.php?id=395"
+   },
+   "wiki": "Sistema binario",
+   "claves": [
+    {
+     "nombre": "Gottfried Wilhelm Leibniz",
+     "quien": "Filósofo y matemático alemán; coinventor del cálculo.",
+     "wiki": "Gottfried Wilhelm Leibniz"
+    },
+    {
+     "nombre": "I Ching",
+     "quien": "El «Libro de las mutaciones», texto clásico chino de 64 hexagramas.",
+     "wiki": "I Ching"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué relación vio Leibniz entre su sistema binario y el I Ching?",
+    "respuesta": "Que los 64 hexagramas podían leerse como números binarios; se lo mostró el jesuita Bouvet en una carta que llegó en 1703."
+   }
+  },
+  {
+   "materia": "Relaciones y vida social",
+   "pilar": "caracter",
+   "epoca": "1975",
+   "titulo": "Tres minutos de cara inmóvil bastan para que un bebé se derrumbe",
+   "dato": "En 1975, el psicólogo Edward Tronick pidió a madres que jugaran con su bebé y luego se quedaran con la cara inexpresiva. Los bebés pasaban del juego a la angustia en muy poco tiempo.",
+   "explicacion": "Tronick presentó el experimento ese año ante la Society for Research in Child Development. Primero la madre juega y responde. Luego deja la cara quieta, sin gestos. El bebé intenta recuperar la conexión: sonríe, señala, hace ruidos. Cuando no funciona, se pone serio, se inquieta y termina por voltear la cara.\n\nLo importante no es que los bebés sufran por un momento; se recuperan cuando la madre vuelve. Es lo que revela: desde los primeros meses, la relación es un ida y vuelta. No basta estar presente; hay que responder. Por eso una conversación con alguien que mira su teléfono se siente tan vacía.",
+   "fuente": {
+    "nombre": "Scientific American: Ed Tronick and the «Still Face Experiment»",
+    "url": "https://www.scientificamerican.com/blog/thoughtful-animal/ed-tronick-and-the-8220-still-face-experiment-8221/"
+   },
+   "wiki": "Teoría del apego",
+   "claves": [
+    {
+     "nombre": "Teoría del apego",
+     "quien": "La teoría que estudia el vínculo entre el bebé y quien lo cuida.",
+     "wiki": "Teoría del apego"
+    },
+    {
+     "nombre": "Psicología del desarrollo",
+     "quien": "La rama que estudia cómo cambiamos desde el nacimiento.",
+     "wiki": "Psicología del desarrollo"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué hacen los bebés en el experimento de la cara inmóvil?",
+    "respuesta": "Intentan recuperar la interacción; si no lo logran, se ponen serios, se angustian y voltean la cara."
+   }
+  },
+  {
+   "materia": "Deporte y aire libre",
+   "pilar": "cuerpo",
+   "epoca": "2019",
+   "titulo": "El primer maratón en menos de dos horas no es récord mundial",
+   "dato": "El 12 de octubre de 2019, en Viena, Eliud Kipchoge corrió los 42.195 km en 1:59:40.2. Fue el primero en bajar de dos horas. Pero esa marca nunca se ratificó como récord.",
+   "explicacion": "El evento se diseñó para lograr la marca, no para competir. Kipchoge corrió con 41 liebres que se turnaban en formación para cortarle el viento, detrás de un auto que proyectaba en el suelo el ritmo exacto con láser. Las bebidas se las daban en bicicleta. Nada de eso está permitido en una carrera oficial, y World Athletics lo dijo desde el principio.\n\nEl récord oficial siguió otro camino: en Chicago, en 2023, Kelvin Kiptum corrió en 2:00:35. La lección: un experimento controlado puede probar que algo es posible, aunque no cuente en la tabla. La barrera de las dos horas cayó primero en la cabeza de los corredores.",
+   "fuente": {
+    "nombre": "World Athletics: Eliud Kipchoge breaks two hours in Vienna (12 oct 2019)",
+    "url": "https://worldathletics.org/news/report/eliud-kipchoge-breaks-two-hours-vienna"
+   },
+   "wiki": "Eliud Kipchoge",
+   "claves": [
+    {
+     "nombre": "Eliud Kipchoge",
+     "quien": "Fondista keniano, doble campeón olímpico de maratón.",
+     "wiki": "Eliud Kipchoge"
+    },
+    {
+     "nombre": "Kelvin Kiptum",
+     "quien": "Keniano que en 2023 fijó el récord oficial de maratón en 2:00:35.",
+     "wiki": "Kelvin Kiptum"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Por qué el 1:59:40 de Kipchoge no es récord mundial?",
+    "respuesta": "Porque usó liebres rotativas, un auto guía con láser y avituallamiento en bicicleta, que no están permitidos en carreras oficiales."
+   }
+  },
+  {
+   "materia": "Literatura y mitología",
+   "pilar": "cultura",
+   "epoca": "Siglo XIV",
+   "titulo": "El *Cantar de mio Cid* sobrevivió en un solo manuscrito",
+   "dato": "El primer gran poema de la literatura española existe gracias a un único códice, guardado hoy en la Biblioteca Nacional de España. Le faltan páginas: tiene 74 de las 78 originales.",
+   "explicacion": "Al final del manuscrito, un copista firma: «Per Abbat le escrivió en el mes de mayo», en una fecha que corresponde a 1207. Pero esa fecha es la del modelo perdido que copió; el códice que conservamos se hizo probablemente entre 1320 y 1330. Del poema original, escrito hacia 1200, no queda nada más.\n\nPor eso el comienzo del *Cantar* se reconstruye con una crónica medieval: la primera hoja se perdió. Imagina cuánta literatura desapareció así, sin dejar copia. Lo que leemos de la Edad Media es lo que tuvo la suerte de sobrevivir.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cantar_de_mio_Cid_f._1r_(rep).jpg?width=900",
+    "alt": "Primera página del manuscrito del Cantar de mio Cid",
+    "pie": "Primera hoja conservada del códice del *Cantar de mio Cid*.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Camino del Cid: el códice de Vivar",
+    "url": "https://www.caminodelcid.org/en/cid-history-legend/song-el-cid/vivar-codex"
+   },
+   "wiki": "Cantar de mio Cid",
+   "claves": [
+    {
+     "nombre": "Per Abbat",
+     "quien": "El copista que firmó el manuscrito; su identidad sigue en discusión.",
+     "wiki": "Per Abbat"
+    },
+    {
+     "nombre": "Rodrigo Díaz de Vivar",
+     "quien": "El Cid real, caballero castellano del siglo XI.",
+     "wiki": "Rodrigo Díaz de Vivar"
+    },
+    {
+     "nombre": "Biblioteca Nacional de España",
+     "quien": "Donde se guarda hoy el códice.",
+     "wiki": "Biblioteca Nacional de España"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Cuántos manuscritos medievales del Cantar de mio Cid se conservan?",
+    "respuesta": "Solo uno, en la Biblioteca Nacional de España, con 74 de sus 78 hojas originales."
+   }
+  },
+  {
+   "materia": "Historia y geopolítica",
+   "pilar": "mundo",
+   "epoca": "c. 3200 a. C.",
+   "titulo": "Hoy, en Irlanda, el sol entra a una tumba más antigua que las pirámides",
+   "dato": "Cada año, alrededor del 21 de diciembre, la luz del amanecer recorre el pasillo de Newgrange, en Irlanda, e ilumina su cámara durante unos 17 minutos. La tumba se construyó hacia el 3200 a. C.",
+   "explicacion": "La luz entra por una abertura sobre la puerta, la [[caja de techo|abertura sobre la entrada de Newgrange que deja pasar el sol del solsticio hasta la cámara]]. Según el Museo Nacional de Irlanda, el arqueólogo Michael O'Kelly y su equipo fueron los primeros en presenciarlo, el 21 de diciembre de 1967. En la zona se decía que el sol entraba a la tumba, pero nadie lo había visto.\n\nHay un debate. En 2016, el arqueólogo Michael Gibbons sostuvo que la caja de techo es en parte una reconstrucción de las obras de O'Kelly. Otros especialistas, como Richard Hensey, responden que la alineación es original. Lo seguro: hace más de 5,000 años, un pueblo de agricultores sabía cuándo el sol empezaba a volver.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kerbstone_and_entrance_Newgrange_Tomb,_Co._Meath_-_geograph.org.uk_-_2244654.jpg?width=900",
+    "alt": "Entrada de Newgrange con la piedra tallada con espirales al frente",
+    "pie": "La entrada de Newgrange: sobre la puerta se ve la abertura por donde entra el sol.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Museo Nacional de Irlanda: The winter solstice at Newgrange",
+    "url": "https://museum.ie/en-IE/Collections-Research/Irish-Antiquities-Division-Collections/Irish-Antiquities-Articles/The-Winter-solstice-at-Newgrange"
+   },
+   "profundizar": {
+    "titulo": "CBS News: el debate sobre la caja de techo de Newgrange (2016)",
+    "url": "https://cbsnews.com/news/winter-solstice-newgrange-sun-trap-might-be-modern-invention"
+   },
+   "wiki": "Newgrange",
+   "claves": [
+    {
+     "nombre": "Solsticio",
+     "quien": "El día con menos horas de luz del año en el hemisferio norte; hoy es uno de ellos.",
+     "wiki": "Solsticio"
+    },
+    {
+     "nombre": "Brú na Bóinne",
+     "quien": "El conjunto de tumbas neolíticas del valle del Boyne, patrimonio de la humanidad.",
+     "wiki": "Brú na Bóinne"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué pasa en Newgrange alrededor del 21 de diciembre?",
+    "respuesta": "La luz del amanecer entra por una abertura sobre la puerta y llega hasta la cámara interior de la tumba, de unos 5,200 años."
+   }
+  },
+  {
+   "materia": "Productos digitales escalables",
+   "pilar": "patrimonio",
+   "epoca": "2026",
+   "titulo": "La IA generativa se adoptó más rápido que internet",
+   "dato": "Según el AI Index 2026 de la Universidad Stanford, la IA generativa llegó a 53% de adopción en tres años, más rápido que internet o la computadora personal en la misma etapa.",
+   "explicacion": "Internet necesitaba cables, módems y computadoras. La computadora personal costaba miles de dólares. La IA generativa llegó por el navegador o el teléfono que ya tenías, y muchas veces gratis. Cuando un producto digital no exige comprar nada nuevo, su adopción se mide en meses.\n\nEl mismo informe dice que el uso de IA en organizaciones pasó de 55% en 2023 a 88% en 2025. Para un emprendedor, la lección es doble: los productos que viajan sobre la infraestructura existente escalan muy rápido, y la competencia también. Lo difícil ya no es llegar al cliente, sino que se quede.",
+   "fuente": {
+    "nombre": "Stanford HAI: The 2026 AI Index Report, capítulo de economía",
+    "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report/economy"
+   },
+   "wiki": "Inteligencia artificial generativa",
+   "claves": [
+    {
+     "nombre": "Universidad Stanford",
+     "quien": "Su Instituto de IA Centrada en el Humano publica cada año el AI Index.",
+     "wiki": "Universidad Stanford"
+    },
+    {
+     "nombre": "ChatGPT",
+     "quien": "El chatbot lanzado en noviembre de 2022 que popularizó la IA generativa.",
+     "wiki": "ChatGPT"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué tan rápido se adoptó la IA generativa según el AI Index 2026?",
+    "respuesta": "Llegó a 53% de adopción en tres años, más rápido que internet o la computadora personal."
+   }
+  },
+  {
+   "materia": "IA y el futuro",
+   "pilar": "futuro",
+   "epoca": "2025",
+   "titulo": "En un año, las IA pasaron de fallar casi siempre a usar la computadora casi como una persona",
+   "dato": "En la prueba OSWorld, donde una IA debe hacer tareas reales en una computadora, la precisión subió de cerca de 5% en 2024 a 66.3% en 2025. Las personas logran 72.35%.",
+   "explicacion": "OSWorld no mide si una IA conversa bien, sino si sabe abrir programas, llenar formularios, mover archivos y terminar tareas de oficina. Es lo que se llama un [[agente|programa de IA que actúa por su cuenta en un entorno, no solo responde preguntas]]. El dato viene del AI Index 2026 de Stanford.\n\nOjo con dos cosas. Una prueba de laboratorio no es una oficina real, con sistemas viejos y excepciones. Y 66% también quiere decir que falla una de cada tres tareas. Pero el salto en un solo año explica por qué las empresas hablan de agentes: las tareas repetitivas de computadora son las primeras que cambian.",
+   "fuente": {
+    "nombre": "Stanford HAI: The 2026 AI Index Report",
+    "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report"
+   },
+   "wiki": "Agente inteligente (inteligencia artificial)",
+   "claves": [
+    {
+     "nombre": "Agente inteligente",
+     "quien": "Un sistema que percibe su entorno y actúa para cumplir un objetivo.",
+     "wiki": "Agente inteligente (inteligencia artificial)"
+    },
+    {
+     "nombre": "Universidad Stanford",
+     "quien": "Publica el AI Index, el informe anual de referencia sobre IA.",
+     "wiki": "Universidad Stanford"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Cuánto subió la precisión de las IA en OSWorld entre 2024 y 2025?",
+    "respuesta": "De cerca de 5% a 66.3%, frente a 72.35% de las personas."
+   }
+  },
+  {
+   "materia": "Oficios del lujo y estilo",
+   "pilar": "gusto",
+   "epoca": "1887",
+   "titulo": "Un huevo de Fabergé perdido casi termina fundido como chatarra",
+   "dato": "Un comerciante de chatarra de Estados Unidos compró en un mercado de pulgas un huevo de oro por unos 14,000 dólares, pensando en fundirlo. Era el Tercer Huevo Imperial de Fabergé, de 1887, valuado en millones.",
+   "explicacion": "Peter Carl Fabergé hizo 50 huevos imperiales para los zares de Rusia; este fue un regalo de Pascua de 1887 para la emperatriz María Fiódorovna. Tras la Revolución, varios se vendieron y se perdieron. El comerciante leyó un artículo en internet sobre los huevos perdidos y buscó a Kieran McCarthy, de la casa londinense Wartski, que lo reconoció de inmediato. Por dentro guarda un reloj Vacheron Constantin.\n\nLa historia, publicada en 2014, enseña algo sobre el lujo: el valor no está solo en el oro. El metal valía unos miles de dólares; la autoría, la historia y la rareza, millones. Por eso en el lujo la [[procedencia|historia documentada de quién tuvo un objeto y cuándo]] vale tanto como el material.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Third_Imperial_Egg.jpg?width=900",
+    "alt": "Huevo de oro sobre un pedestal con patas de león",
+    "pie": "El Tercer Huevo Imperial, de 1887.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "PBS NewsHour: Flea market find turns out to be original Fabergé worth millions (2014)",
+    "url": "https://www.pbs.org/newshour/arts/flea-market-find-turns-original-faberge-worth-millions"
+   },
+   "wiki": "Huevo de Fabergé",
+   "claves": [
+    {
+     "nombre": "Peter Carl Fabergé",
+     "quien": "Joyero de la corte rusa, creador de los huevos imperiales.",
+     "wiki": "Peter Carl Fabergé"
+    },
+    {
+     "nombre": "Alejandro III de Rusia",
+     "quien": "El zar que encargó el huevo de 1887 para su esposa.",
+     "wiki": "Alejandro III de Rusia"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Por cuánto compró el comerciante el Tercer Huevo Imperial y qué pensaba hacer con él?",
+    "respuesta": "Por unos 14,000 dólares, y pensaba fundirlo por su oro."
+   }
+  }
+ ],
+ "lectura": {
+  "libro": "Walden",
+  "autor": "Henry David Thoreau",
+  "capitulo": {
+   "numero": 6,
+   "total": 6,
+   "titulo": "Invierno, primavera y conclusión"
+  },
+  "minutos": 9,
+  "imagen": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Walden-winter.jpg?width=900",
+   "alt": "La laguna de Walden en invierno, cubierta de hielo y nieve",
+   "pie": "Walden en invierno: la laguna que Thoreau midió a través del hielo.",
+   "credito": "Wikimedia Commons"
+  },
+  "secciones": [
+   {
+    "tipo": "texto",
+    "texto": "¿Cuánto mide algo que todos dicen que no tiene fondo? En Concord se contaba que la laguna de Walden no tenía fondo. Muchos lo repetían; nadie lo había comprobado. En el invierno de 1846, Thoreau hizo lo que nadie: abrió agujeros en el hielo, bajó una piedra atada a un cordel y midió.\n\nEste último tramo de *Walden* reúne los capítulos finales del libro: el invierno, la llegada de la primavera y la conclusión. Es el cierre de dos años, dos meses y dos días en el bosque. Y es, también, la parte donde Thoreau explica por qué se fue."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "La laguna sí tenía fondo"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Thoreau midió con cuidado, desde la superficie congelada, en muchos puntos. Encontró la parte más honda: unos 31 metros. Lo cuenta con cierta ironía. Le parece notable que la gente haya creído tanto tiempo en una laguna sin fondo sin tomarse la molestia de sondearla.\n\nPero no se burla del misterio. Dice que agradece que la laguna sea profunda y pura, como un símbolo. Mientras los hombres crean en lo infinito, escribe, algunas lagunas se pensarán sin fondo. La lección es doble: mide lo que se puede medir, y conserva el asombro por lo que no."
+   },
+   {
+    "tipo": "cita",
+    "texto": "Estoy agradecido de que esta laguna se haya hecho profunda y pura como un símbolo.",
+    "fuente": "Walden, «La laguna en invierno»"
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Cien irlandeses cortando hielo"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Ese mismo invierno llegó a Walden una cuadrilla de unos cien trabajadores irlandeses. Venían a [[cosechar hielo|cortar bloques de hielo de lagos congelados para guardarlos y venderlos en verano]] para un comerciante. Cortaban bloques, los apilaban y los cubrían con heno. Parte de ese hielo viajaba en barco a lugares tan lejanos como Charleston, Nueva Orleans y Calcuta.\n\nThoreau imagina a un sacerdote en la India que bebe agua del pozo y encuentra ahí el agua de Walden. Le encanta la idea de que su laguna se mezcle con el agua sagrada del Ganges. El hombre que se había retirado a una cabaña descubre que su rincón estaba conectado con el mundo entero por el comercio."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Un científico con libreta"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Thoreau no solo admiraba el invierno: lo anotaba. Durante varios años registró el día en que el hielo de Walden se rompía por completo. También anotó cuándo florecían las plantas y cuándo volvían las aves. Parecía la manía de un solitario.\n\nSiglo y medio después, esas libretas se volvieron datos valiosos. El biólogo Richard Primack, de la Universidad de Boston, comparó las fechas de Thoreau con las de hoy. Muchas plantas de Concord florecen ahora más temprano que en su tiempo. Un hombre que miraba con paciencia dejó, sin saberlo, una de las mejores series sobre cómo cambia el clima en un lugar concreto.\n\nAhí hay una lección para cualquiera que dirija algo. Lo que se anota con constancia se vuelve evidencia. Lo que solo se recuerda se vuelve anécdota."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Visitas de invierno"
+   },
+   {
+    "tipo": "texto",
+    "texto": "El invierno también trae compañía. Thoreau cuenta que pocas personas llegaban hasta su cabaña con la nieve, pero que algunas valían la pena. Un poeta caminaba entre los ventisqueros solo para conversar. Un filósofo de pueblo, al que describe con cariño, pasaba largas tardes con él hablando de ideas.\n\nNo se las daba de ermitaño. Tenía tres sillas en la cabaña, escribe en otro capítulo: una para la soledad, dos para la amistad, tres para la sociedad. El bosque no era para huir de la gente, sino para elegir mejor las conversaciones."
+   },
+   {
+    "tipo": "pregunta",
+    "pregunta": "¿Qué descubrió Thoreau al sondear la laguna de Walden?",
+    "opciones": [
+     "Que de verdad no tenía fondo",
+     "Que tenía fondo, a unos 31 metros en su parte más honda",
+     "Que era menos profunda que un pozo"
+    ],
+    "correcta": 1,
+    "explicacion": "Midió a través del hielo y encontró la parte más profunda a unos 31 metros. La leyenda de la laguna sin fondo era falsa."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "La primavera en un talud de arena"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Cuando llega la primavera, Thoreau se queda fascinado con algo humilde: el talud de arena de las vías del tren. Al deshelarse, la arena y el barro bajan por la pendiente y forman figuras que parecen hojas, venas, ramas, pulmones. Le parece ver a la naturaleza trabajando en su taller, ensayando las formas de la vida.\n\nDe ahí saca una idea grande: la hoja es el patrón de todo. El mismo dibujo se repite en la arena, en las plantas y en el cuerpo. Es la mirada de un naturalista y de un poeta a la vez. Después vienen los gansos que vuelven, el hielo que se rompe y el primer gorrión. La primavera, escribe, es como la creación del mundo otra vez."
+   },
+   {
+    "tipo": "imagen",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Walden_Pond.jpg?width=900",
+    "alt": "La laguna de Walden rodeada de árboles",
+    "pie": "La laguna de Walden, en Concord, Massachusetts.",
+    "credito": "Wikimedia Commons"
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Por qué se fue"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Thoreau dejó la cabaña el 6 de septiembre de 1847. En la conclusión explica por qué con una frase que se volvió famosa. No se fue por fracaso ni por cansancio. Simplemente le pareció que tenía otras vidas que vivir y que no podía dedicarle más tiempo a esa.\n\nAdvierte algo que vio en sí mismo: en pocos días ya había marcado un sendero de su puerta a la orilla. Hasta en el bosque, dice, uno cae en una rutina. El experimento no era quedarse para siempre; era demostrar que se podía vivir de otro modo."
+   },
+   {
+    "tipo": "cita",
+    "texto": "Dejé el bosque por una razón tan buena como la que tuve para ir allí.",
+    "fuente": "Walden, «Conclusión»"
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Otro tambor"
+   },
+   {
+    "tipo": "texto",
+    "texto": "La conclusión está llena de frases que hoy se citan en discursos de graduación. La más conocida habla del ritmo propio. Si un hombre no lleva el paso de sus compañeros, quizá es porque oye otro tambor. Que camine al compás de la música que oye, aunque sea lejana.\n\nThoreau no pide aislarse ni despreciar a los demás. Pide algo más difícil: [[autenticidad|vivir de acuerdo con lo que uno piensa y valora, no con lo que se espera]]. Y lo une a una actitud ante la propia vida, por modesta que sea. No hay que despreciarla ni ponerle nombres feos; hay que vivirla de frente."
+   },
+   {
+    "tipo": "cita",
+    "texto": "Si un hombre no lleva el paso de sus compañeros, tal vez es porque oye un tambor distinto.",
+    "fuente": "Walden, «Conclusión»"
+   },
+   {
+    "tipo": "pregunta",
+    "pregunta": "¿Por qué dejó Thoreau la cabaña de Walden?",
+    "opciones": [
+     "Porque se arruinó y no pudo pagar su comida",
+     "Porque le pareció que tenía otras vidas que vivir",
+     "Porque el dueño del terreno lo echó"
+    ],
+    "correcta": 1,
+    "explicacion": "En la conclusión dice que se fue por una razón tan buena como la que tuvo para llegar: tenía otras vidas que vivir."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Castillos en el aire"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Otra frase de la conclusión parece escrita para emprendedores. Thoreau dice que si construiste castillos en el aire, tu trabajo no tiene por qué perderse: ahí es donde deben estar. Ahora, añade, ponles cimientos debajo.\n\nEs una defensa de la ambición, pero con trabajo. Soñar no es el error; el error es quedarse en el sueño. Y cierra con una petición que resume su carácter: antes que el amor, el dinero o la fama, quiere la verdad."
+   },
+   {
+    "tipo": "cita",
+    "texto": "Si has construido castillos en el aire, tu trabajo no tiene por qué perderse; ahí es donde deben estar. Ahora ponles los cimientos debajo.",
+    "fuente": "Walden, «Conclusión»"
+   },
+   {
+    "tipo": "nota",
+    "titulo": "Lo que dejó Walden",
+    "texto": "El libro se publicó en 1854 y vendió poco al principio. Con los años se volvió un clásico. Inspiró a naturalistas, a defensores de los parques nacionales y, con su ensayo *Desobediencia civil*, a líderes como Gandhi y Martin Luther King Jr."
+   },
+   {
+    "tipo": "texto",
+    "texto": "El libro termina con una imagen de amanecer. Thoreau cuenta la historia de un insecto que salió de una mesa de madera de manzano, donde el huevo llevaba sesenta años. Si eso puede pasar, ¿quién sabe qué vida dormida hay en nosotros?\n\nSu última línea es una promesa: hay más día por amanecer. El sol, escribe, es solo una estrella de la mañana. Después de seis capítulos, esa es la invitación de *Walden*: no mudarse a un bosque, sino despertar donde uno ya está."
+   }
+  ],
+  "paraLlevar": [
+   "Mide lo que se puede medir; conserva el asombro por lo que no.",
+   "Hasta en el bosque se forma una rutina: revisa tus senderos.",
+   "Camina al compás de la música que oyes, aunque sea lejana."
+  ],
+  "repaso": [
+   {
+    "pregunta": "¿Qué hacían los trabajadores irlandeses en Walden en el invierno de 1846–1847?",
+    "respuesta": "Cortaban bloques de hielo de la laguna para venderlos; parte viajaba en barco hasta lugares como Calcuta."
+   },
+   {
+    "pregunta": "¿Con qué imagen termina Walden?",
+    "respuesta": "Con la idea de que hay más día por amanecer: el sol es solo una estrella de la mañana."
+   }
+  ],
+  "proximo": "Walden terminó. Mañana empieza «Oráculo manual y arte de prudencia», de Baltasar Gracián (1647): capítulo 1.",
+  "fuentes": [
+   {
+    "nombre": "Proyecto Gutenberg: Walden (#205)",
+    "url": "https://www.gutenberg.org/ebooks/205"
+   },
+   {
+    "nombre": "Digital Thoreau: Walden, texto anotado",
+    "url": "https://digitalthoreau.org/walden/fluid/text/11.html"
+   }
+  ],
+  "nota": "Citas traducidas por AUXO a partir de la edición inglesa de dominio público de Walden (Proyecto Gutenberg #205)."
+ },
+ "palabra": {
+  "palabra": "Aquiescencia",
+  "categoria": "sustantivo femenino",
+  "pronunciacion": "a-quies-CEN-cia",
+  "definicion": "Consentimiento o aprobación que alguien da, a menudo sin palabras, para que otro haga algo.",
+  "origen": "Del latín *acquiescentia*, de *acquiescere*, «descansar, quedar tranquilo, asentir».",
+  "ejemplo": "Con la aquiescencia de la reina Carlota, Wedgwood bautizó su loza como «Queen's Ware».",
+  "repaso": {
+   "pregunta": "¿Qué significa «aquiescencia»?",
+   "respuesta": "Consentimiento o aprobación para que otro haga algo."
+  }
+ },
+ "frances": {
+  "frase": "Le client est roi.",
+  "traduccion": "El cliente es rey.",
+  "pronunciacion": "le cli-YÁN e RUÁ",
+  "uso": "Se usa en comercio y servicio para recordar que la experiencia del cliente manda. En una junta puede abrir una discusión sobre atención o devoluciones.",
+  "variante": "Con ironía, cuando un cliente exige demasiado: «Le client est roi… mais pas tyran» (el cliente es rey… pero no tirano).",
+  "repaso": {
+   "pregunta": "¿Cómo se dice «el cliente es rey» en francés?",
+   "respuesta": "Le client est roi."
+  }
+ },
+ "microexamen": [
+  {
+   "origen": "Historia",
+   "pregunta": "¿Qué hizo Wedgwood con el servicio de la Rana antes de enviarlo a Rusia?",
+   "opciones": [
+    "Lo exhibió en su sala de Londres con boleto, y se volvió un acontecimiento",
+    "Lo vendió a un noble inglés por el doble",
+    "Hizo una copia exacta para la reina Carlota"
+   ],
+   "correcta": 0,
+   "explicacion": "En junio de 1774 lo exhibió en Greek Street. La multitud convirtió un pedido casi sin ganancia en publicidad."
+  },
+  {
+   "origen": "Noticias",
+   "pregunta": "¿Por qué se suspendió el vuelo 16 de Starship el domingo 20?",
+   "opciones": [
+    "Por una falla en los motores del cohete",
+    "Por mal tiempo en el Golfo de México",
+    "Por una fuga en el sistema de propelente de la plataforma, en tierra"
+   ],
+   "correcta": 2,
+   "explicacion": "SpaceX informó de «una fuga importante» en su sistema de propelente del lado terrestre."
+  },
+  {
+   "origen": "Facts",
+   "pregunta": "¿Cuántos manuscritos medievales del Cantar de mio Cid se conservan?",
+   "opciones": [
+    "Tres, en Burgos, Madrid y Sevilla",
+    "Uno solo, en la Biblioteca Nacional de España",
+    "Ninguno: se conoce por crónicas"
+   ],
+   "correcta": 1,
+   "explicacion": "Solo hay un códice, de 74 hojas de las 78 originales, copiado probablemente entre 1320 y 1330."
+  }
+ ],
+ "libro": null,
+ "proximo": "1915: Coca-Cola y la botella que se reconoce a oscuras"
+}

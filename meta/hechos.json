@@ -1,25 +1,8 @@
 {
- "actualizado": "2026-12-20",
+ "actualizado": "2026-12-21",
  "materias": {
   "Arquitectura y diseño": [
    {
-    "materia": "Arquitectura y diseño",
-    "pilar": "cultura",
-    "epoca": "2002",
-    "titulo": "La Casa de la Cascada se estaba cayendo poco a poco",
-    "dato": "La casa más famosa de Frank Lloyd Wright, suspendida sobre una cascada en Pensilvania, tuvo que ser reforzada en 2002 con cables tensados: sus terrazas en voladizo se estaban hundiendo. La reparación costó unos 11.5 millones de dólares.",
-    "explicacion": "Wright terminó la casa en 1937 para la familia Kaufmann. Sus terrazas de concreto salen volando sobre el arroyo sin apoyos visibles: eso es un [[voladizo|elemento que sobresale y se apoya solo en uno de sus extremos]]. Desde el principio aparecieron grietas, y las terrazas se fueron curvando hacia abajo durante décadas.\n\nEn 2002, el organismo que la conserva pasó cables de acero tensados por dentro de la estructura para levantarla y sujetarla. La lección para cualquier diseño audaz: la belleza que desafía la física cobra intereses. Las obras maestras también necesitan mantenimiento.",
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fallingwater_2007.jpg?width=900",
-     "alt": "La Casa de la Cascada sobre el arroyo Bear Run",
-     "pie": "Fallingwater (Casa de la Cascada), Pensilvania.",
-     "credito": "Wikimedia Commons"
-    },
-    "fuente": {
-     "nombre": "Designing Buildings Wiki: Fallingwater",
-     "url": "https://www.designingbuildings.co.uk/wiki/Fallingwater"
-    },
-    "wiki": "Casa de la cascada",
     "claves": [
      {
       "nombre": "Frank Lloyd Wright",
@@ -32,11 +15,28 @@
       "wiki": "Voladizo"
      }
     ],
+    "dato": "La casa más famosa de Frank Lloyd Wright, suspendida sobre una cascada en Pensilvania, tuvo que ser reforzada en 2002 con cables tensados: sus terrazas en voladizo se estaban hundiendo. La reparación costó unos 11.5 millones de dólares.",
+    "epoca": "2002",
+    "explicacion": "Wright terminó la casa en 1937 para la familia Kaufmann. Sus terrazas de concreto salen volando sobre el arroyo sin apoyos visibles: eso es un [[voladizo|elemento que sobresale y se apoya solo en uno de sus extremos]]. Desde el principio aparecieron grietas, y las terrazas se fueron curvando hacia abajo durante décadas.\n\nEn 2002, el organismo que la conserva pasó cables de acero tensados por dentro de la estructura para levantarla y sujetarla. La lección para cualquier diseño audaz: la belleza que desafía la física cobra intereses. Las obras maestras también necesitan mantenimiento.",
+    "fecha": "2026-12-20",
+    "fuente": {
+     "nombre": "Designing Buildings Wiki: Fallingwater",
+     "url": "https://www.designingbuildings.co.uk/wiki/Fallingwater"
+    },
+    "imagen": {
+     "alt": "La Casa de la Cascada sobre el arroyo Bear Run",
+     "credito": "Wikimedia Commons",
+     "pie": "Fallingwater (Casa de la Cascada), Pensilvania.",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fallingwater_2007.jpg?width=900"
+    },
+    "materia": "Arquitectura y diseño",
+    "pilar": "cultura",
     "repaso": {
      "pregunta": "¿Por qué hubo que reforzar la Casa de la Cascada en 2002?",
      "respuesta": "Porque sus terrazas en voladizo se estaban hundiendo; se reforzaron con cables tensados (unos 11.5 millones de dólares)."
     },
-    "fecha": "2026-12-20"
+    "titulo": "La Casa de la Cascada se estaba cayendo poco a poco",
+    "wiki": "Casa de la cascada"
    },
    {
     "claves": [
@@ -759,6 +759,36 @@
   ],
   "Deporte y aire libre": [
    {
+    "materia": "Deporte y aire libre",
+    "pilar": "cuerpo",
+    "epoca": "2019",
+    "titulo": "El primer maratón en menos de dos horas no es récord mundial",
+    "dato": "El 12 de octubre de 2019, en Viena, Eliud Kipchoge corrió los 42.195 km en 1:59:40.2. Fue el primero en bajar de dos horas. Pero esa marca nunca se ratificó como récord.",
+    "explicacion": "El evento se diseñó para lograr la marca, no para competir. Kipchoge corrió con 41 liebres que se turnaban en formación para cortarle el viento, detrás de un auto que proyectaba en el suelo el ritmo exacto con láser. Las bebidas se las daban en bicicleta. Nada de eso está permitido en una carrera oficial, y World Athletics lo dijo desde el principio.\n\nEl récord oficial siguió otro camino: en Chicago, en 2023, Kelvin Kiptum corrió en 2:00:35. La lección: un experimento controlado puede probar que algo es posible, aunque no cuente en la tabla. La barrera de las dos horas cayó primero en la cabeza de los corredores.",
+    "fuente": {
+     "nombre": "World Athletics: Eliud Kipchoge breaks two hours in Vienna (12 oct 2019)",
+     "url": "https://worldathletics.org/news/report/eliud-kipchoge-breaks-two-hours-vienna"
+    },
+    "wiki": "Eliud Kipchoge",
+    "claves": [
+     {
+      "nombre": "Eliud Kipchoge",
+      "quien": "Fondista keniano, doble campeón olímpico de maratón.",
+      "wiki": "Eliud Kipchoge"
+     },
+     {
+      "nombre": "Kelvin Kiptum",
+      "quien": "Keniano que en 2023 fijó el récord oficial de maratón en 2:00:35.",
+      "wiki": "Kelvin Kiptum"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Por qué el 1:59:40 de Kipchoge no es récord mundial?",
+     "respuesta": "Porque usó liebres rotativas, un auto guía con láser y avituallamiento en bicicleta, que no están permitidos en carreras oficiales."
+    },
+    "fecha": "2026-12-21"
+   },
+   {
     "claves": [
      {
       "nombre": "Saque de esquina",
@@ -847,57 +877,10 @@
     },
     "titulo": "El maratón olímpico que se ganó descalzo",
     "wiki": "Abebe Bikila"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Copa Mundial de Fútbol de 1970",
-      "quien": "El Mundial de México, ganado por el Brasil de Pelé.",
-      "wiki": "Copa Mundial de Fútbol de 1970"
-     },
-     {
-      "nombre": "Telstar (satélite)",
-      "quien": "El satélite de 1962 que transmitió la primera señal de TV en vivo entre América y Europa.",
-      "wiki": "Telstar (satélite)"
-     }
-    ],
-    "dato": "El balón clásico de pentágonos negros y hexágonos blancos debutó en un Mundial en México 1970. Era así para que se viera en las televisiones en blanco y negro.",
-    "epoca": "1970",
-    "explicacion": "El Mundial de 1970 fue el primero transmitido en vivo a medio mundo. Adidas hizo su primer balón oficial: el Telstar, de 32 paneles de cuero, 12 pentágonos negros y 20 hexágonos blancos, un [[icosaedro truncado|Figura de 32 caras (12 pentágonos y 20 hexágonos) que se acerca mucho a una esfera.]]. Fue el primer balón mundialista con paneles negros (FIFA).\n\nEl contraste dejaba seguir el giro y la trayectoria en pantallas sin color. El nombre se explica de dos maneras: «la estrella de la televisión», según la FIFA, o el satélite Telstar de 1962. El diseño no era nuevo, pero el Mundial de México lo volvió el dibujo universal del balón de futbol.",
-    "fecha": "2026-12-13",
-    "fuente": {
-     "nombre": "FIFA: la historia del Telstar",
-     "url": "https://inside.fifa.com/en/news/telstar-story-fifa-world-cup-ball-3073424"
-    },
-    "imagen": {
-     "alt": "Balón Adidas Telstar de México 1970",
-     "credito": "Wikimedia Commons",
-     "pie": "El Telstar, balón oficial de México 1970.",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Adidas_Telstar_Mexico_1970_Official_ball.jpg?width=900"
-    },
-    "materia": "Deporte y aire libre",
-    "pilar": "cuerpo",
-    "repaso": {
-     "pregunta": "¿Por qué el balón Telstar de 1970 tenía paneles negros y blancos?",
-     "respuesta": "Para que se viera bien en las transmisiones de televisión en blanco y negro."
-    },
-    "titulo": "El balón blanco y negro se diseñó para la televisión de México 70",
-    "wiki": "Adidas Telstar"
    }
   ],
   "Derecho y poder": [
    {
-    "materia": "Derecho y poder",
-    "pilar": "mundo",
-    "epoca": "1600",
-    "titulo": "La constitución más antigua que sigue vigente es de 1600, y es de San Marino",
-    "dato": "El 8 de octubre de 1600, la pequeña república de San Marino dio fuerza de ley a sus estatutos. Esos textos siguen siendo la base de su orden jurídico, lo que la convierte probablemente en la constitución vigente más antigua de un Estado soberano.",
-    "explicacion": "El «probablemente» importa. La constitución de San Marino no es un solo documento: combina los estatutos de 1600 con la Declaración de los Derechos de los Ciudadanos de 1974, reformada en 2002. Por eso otros dicen que la más antigua en un solo texto es la de Estados Unidos, de 1787.\n\nLo interesante es la idea: una república de unos 61 km² sobrevivió cuatro siglos con reglas escritas y [[magistratura colegiada|gobierno a cargo de varias personas a la vez, como los dos capitanes regentes de San Marino]]. Las reglas viejas duran cuando se pueden reformar sin romperse.",
-    "fuente": {
-     "nombre": "Wikipedia: Constitution of San Marino",
-     "url": "https://en.wikipedia.org/wiki/Constitution_of_San_Marino"
-    },
-    "wiki": "San Marino",
     "claves": [
      {
       "nombre": "Capitanes regentes",
@@ -910,11 +893,22 @@
       "wiki": "Constitución de los Estados Unidos"
      }
     ],
+    "dato": "El 8 de octubre de 1600, la pequeña república de San Marino dio fuerza de ley a sus estatutos. Esos textos siguen siendo la base de su orden jurídico, lo que la convierte probablemente en la constitución vigente más antigua de un Estado soberano.",
+    "epoca": "1600",
+    "explicacion": "El «probablemente» importa. La constitución de San Marino no es un solo documento: combina los estatutos de 1600 con la Declaración de los Derechos de los Ciudadanos de 1974, reformada en 2002. Por eso otros dicen que la más antigua en un solo texto es la de Estados Unidos, de 1787.\n\nLo interesante es la idea: una república de unos 61 km² sobrevivió cuatro siglos con reglas escritas y [[magistratura colegiada|gobierno a cargo de varias personas a la vez, como los dos capitanes regentes de San Marino]]. Las reglas viejas duran cuando se pueden reformar sin romperse.",
+    "fecha": "2026-12-20",
+    "fuente": {
+     "nombre": "Wikipedia: Constitution of San Marino",
+     "url": "https://en.wikipedia.org/wiki/Constitution_of_San_Marino"
+    },
+    "materia": "Derecho y poder",
+    "pilar": "mundo",
     "repaso": {
      "pregunta": "¿Por qué se dice que San Marino tiene la constitución vigente más antigua?",
      "respuesta": "Porque sus estatutos de 1600 siguen siendo la base de su orden jurídico, junto con la Declaración de Derechos de 1974."
     },
-    "fecha": "2026-12-20"
+    "titulo": "La constitución más antigua que sigue vigente es de 1600, y es de San Marino",
+    "wiki": "San Marino"
    },
    {
     "claves": [
@@ -1028,17 +1022,6 @@
   ],
   "Disciplina y hábitos": [
    {
-    "materia": "Disciplina y hábitos",
-    "pilar": "caracter",
-    "epoca": "2012",
-    "titulo": "Obama solo usaba trajes grises o azules para no gastar decisiones",
-    "dato": "En 2012, Barack Obama le contó al escritor Michael Lewis que se deshizo de su ropa excepto los trajes grises y azules, «para no tener que pensar en qué ponerme».",
-    "explicacion": "Lewis lo publicó en *Vanity Fair* en octubre de 2012. Obama buscaba eliminar las decisiones triviales para guardar energía para las importantes. La idea venía de estudios sobre la [[fatiga de decisión|deterioro de la calidad de las decisiones después de tomar muchas seguidas]].\n\nOjo: la versión fuerte de esa teoría, que la voluntad es un músculo que se agota, no ha resistido bien las réplicas. Pero el hábito sigue siendo sensato por otra razón: cada rutina fija quita fricción. Elegir de antemano lo repetitivo (ropa, desayuno, horario) libera atención para lo que sí importa.",
-    "fuente": {
-     "nombre": "NPR: Inside Obama's decisions, from Libya to lunch (2012)",
-     "url": "https://www.npr.org/2012/09/11/160898373/inside-obamas-decisions-from-libya-to-lunch"
-    },
-    "wiki": "Barack Obama",
     "claves": [
      {
       "nombre": "Michael Lewis",
@@ -1051,11 +1034,22 @@
       "wiki": "Fatiga de decisión"
      }
     ],
+    "dato": "En 2012, Barack Obama le contó al escritor Michael Lewis que se deshizo de su ropa excepto los trajes grises y azules, «para no tener que pensar en qué ponerme».",
+    "epoca": "2012",
+    "explicacion": "Lewis lo publicó en *Vanity Fair* en octubre de 2012. Obama buscaba eliminar las decisiones triviales para guardar energía para las importantes. La idea venía de estudios sobre la [[fatiga de decisión|deterioro de la calidad de las decisiones después de tomar muchas seguidas]].\n\nOjo: la versión fuerte de esa teoría, que la voluntad es un músculo que se agota, no ha resistido bien las réplicas. Pero el hábito sigue siendo sensato por otra razón: cada rutina fija quita fricción. Elegir de antemano lo repetitivo (ropa, desayuno, horario) libera atención para lo que sí importa.",
+    "fecha": "2026-12-20",
+    "fuente": {
+     "nombre": "NPR: Inside Obama's decisions, from Libya to lunch (2012)",
+     "url": "https://www.npr.org/2012/09/11/160898373/inside-obamas-decisions-from-libya-to-lunch"
+    },
+    "materia": "Disciplina y hábitos",
+    "pilar": "caracter",
     "repaso": {
      "pregunta": "¿Por qué Obama solo usaba trajes grises o azules?",
      "respuesta": "Para eliminar decisiones triviales y no tener que pensar en qué ponerse."
     },
-    "fecha": "2026-12-20"
+    "titulo": "Obama solo usaba trajes grises o azules para no gastar decisiones",
+    "wiki": "Barack Obama"
    },
    {
     "claves": [
@@ -1286,21 +1280,6 @@
   ],
   "El cosmos": [
    {
-    "materia": "El cosmos",
-    "pilar": "futuro",
-    "epoca": "2026",
-    "titulo": "El telescopio Roman despegó casi un año antes de lo previsto",
-    "dato": "El 30 de agosto de 2026, un Falcon Heavy lanzó desde Florida el telescopio espacial Nancy Grace Roman. Su campo de visión es más de 100 veces mayor que el del Hubble. La fecha límite oficial era mayo de 2027.",
-    "explicacion": "En una industria donde los retrasos son la norma, Roman llegó antes y dentro del presupuesto, valuado en unos 4,300 millones de dólares. La NASA armó piezas en paralelo y por módulos. Su espejo de 2.4 metros viene de excedentes de satélites espía.\n\nVa a un punto a 1.6 millones de km de la Tierra, cerca del Webb. Mientras el Webb mira lejos y muy de cerca, Roman hará mapas enormes: la NASA espera miles de supernovas y decenas de miles de planetas. Su misión principal es medir la [[energía oscura|forma desconocida de energía que acelera la expansión del universo]].",
-    "fuente": {
-     "nombre": "Telemundo / AP: La NASA lanzó con éxito su nuevo telescopio espacial (30 ago 2026)",
-     "url": "https://www.telemundo.com/noticias/noticias-telemundo/ciencia-y-tecnologia/la-nasa-lanzo-con-exito-su-nuevo-telescopio-espacial-para-explorar-el-rcna595104"
-    },
-    "profundizar": {
-     "titulo": "NASA Ciencia: Telescopio espacial Nancy Grace Roman",
-     "url": "https://ciencia.nasa.gov/mission/telescopio-espacial-roman/"
-    },
-    "wiki": "Telescopio espacial Nancy Grace Roman",
     "claves": [
      {
       "nombre": "Nancy Grace Roman",
@@ -1318,11 +1297,26 @@
       "wiki": "Energía oscura"
      }
     ],
+    "dato": "El 30 de agosto de 2026, un Falcon Heavy lanzó desde Florida el telescopio espacial Nancy Grace Roman. Su campo de visión es más de 100 veces mayor que el del Hubble. La fecha límite oficial era mayo de 2027.",
+    "epoca": "2026",
+    "explicacion": "En una industria donde los retrasos son la norma, Roman llegó antes y dentro del presupuesto, valuado en unos 4,300 millones de dólares. La NASA armó piezas en paralelo y por módulos. Su espejo de 2.4 metros viene de excedentes de satélites espía.\n\nVa a un punto a 1.6 millones de km de la Tierra, cerca del Webb. Mientras el Webb mira lejos y muy de cerca, Roman hará mapas enormes: la NASA espera miles de supernovas y decenas de miles de planetas. Su misión principal es medir la [[energía oscura|forma desconocida de energía que acelera la expansión del universo]].",
+    "fecha": "2026-12-20",
+    "fuente": {
+     "nombre": "Telemundo / AP: La NASA lanzó con éxito su nuevo telescopio espacial (30 ago 2026)",
+     "url": "https://www.telemundo.com/noticias/noticias-telemundo/ciencia-y-tecnologia/la-nasa-lanzo-con-exito-su-nuevo-telescopio-espacial-para-explorar-el-rcna595104"
+    },
+    "materia": "El cosmos",
+    "pilar": "futuro",
+    "profundizar": {
+     "titulo": "NASA Ciencia: Telescopio espacial Nancy Grace Roman",
+     "url": "https://ciencia.nasa.gov/mission/telescopio-espacial-roman/"
+    },
     "repaso": {
      "pregunta": "¿Cuándo despegó el telescopio Roman y qué lo hace especial?",
      "respuesta": "El 30 de agosto de 2026, casi un año antes de lo previsto; su campo de visión es más de 100 veces el del Hubble."
     },
-    "fecha": "2026-12-20"
+    "titulo": "El telescopio Roman despegó casi un año antes de lo previsto",
+    "wiki": "Telescopio espacial Nancy Grace Roman"
    },
    {
     "claves": [
@@ -1580,6 +1574,42 @@
   ],
   "Filosofía para vivir": [
    {
+    "materia": "Filosofía para vivir",
+    "pilar": "mente",
+    "epoca": "1703",
+    "titulo": "El filósofo del «mejor de los mundos» vio su sistema binario en un libro chino",
+    "dato": "Leibniz ideó el sistema de unos y ceros que usan hoy las computadoras. En 1703 recibió una carta de un jesuita en Pekín que le mostró algo inesperado: los 64 hexagramas del *I Ching* chino se podían leer como números binarios.",
+    "explicacion": "Leibniz escribió su sistema binario en un manuscrito de 1679. Para él no era solo matemática: veía en el 1 y el 0 una imagen de la creación, todo a partir de la unidad y la nada. El jesuita Joachim Bouvet le escribió desde Pekín el 4 de noviembre de 1701; la carta llegó el 1 de abril de 1703, con un grabado de los hexagramas atribuidos al mítico Fu Xi.\n\nLeibniz publicó entonces su [[aritmética binaria|sistema de numeración que usa solo dos cifras, 0 y 1]], y citó a los chinos como prueba de que la idea era universal. Los historiadores discuten si los antiguos chinos pensaban en números o solo en símbolos. Pero el encuentro muestra algo útil: a veces la confirmación de una idea viene de una tradición que nunca habrías ido a buscar.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Diagram_of_I_Ching_hexagrams_owned_by_Gottfried_Wilhelm_Leibniz,_1701.jpg?width=900",
+     "alt": "Diagrama circular y cuadrado de los 64 hexagramas del I Ching",
+     "pie": "El diagrama de hexagramas que Bouvet envió a Leibniz.",
+     "credito": "Wikimedia Commons"
+    },
+    "fuente": {
+     "nombre": "History of Information: Leibniz expounds on binary arithmetic",
+     "url": "https://www.historyofinformation.com/detail.php?id=395"
+    },
+    "wiki": "Sistema binario",
+    "claves": [
+     {
+      "nombre": "Gottfried Wilhelm Leibniz",
+      "quien": "Filósofo y matemático alemán; coinventor del cálculo.",
+      "wiki": "Gottfried Wilhelm Leibniz"
+     },
+     {
+      "nombre": "I Ching",
+      "quien": "El «Libro de las mutaciones», texto clásico chino de 64 hexagramas.",
+      "wiki": "I Ching"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Qué relación vio Leibniz entre su sistema binario y el I Ching?",
+     "respuesta": "Que los 64 hexagramas podían leerse como números binarios; se lo mostró el jesuita Bouvet en una carta que llegó en 1703."
+    },
+    "fecha": "2026-12-21"
+   },
+   {
     "claves": [
      {
       "nombre": "Echar raíces",
@@ -1684,66 +1714,10 @@
     },
     "titulo": "Hipatia no murió por la ciencia: murió por la política",
     "wiki": "Hipatia"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Boecio",
-      "quien": "Filósofo y político romano; autor del libro.",
-      "wiki": "Boecio"
-     },
-     {
-      "nombre": "Teodorico el Grande",
-      "quien": "Rey ostrogodo de Italia que lo mandó encarcelar.",
-      "wiki": "Teodorico el Grande"
-     },
-     {
-      "nombre": "Geoffrey Chaucer",
-      "quien": "Poeta inglés que lo tradujo en el siglo XIV.",
-      "wiki": "Geoffrey Chaucer"
-     }
-    ],
-    "dato": "Boecio, que había sido el hombre más poderoso de la corte de Teodorico, escribió «La consolación de la filosofía» en prisión, acusado de traición y esperando su muerte. Se tradujo a casi todas las lenguas medievales.",
-    "epoca": "c. 524",
-    "explicacion": "En el libro, la Filosofía se le aparece como una mujer y le enseña que la [[Fortuna|En la tradición clásica, la diosa de la suerte; su rueda sube y baja a los hombres sin aviso.]] es una rueda: lo que te dio poder te lo puede quitar. La felicidad verdadera es lo que nadie puede arrebatar.\n\nAlfredo el Grande lo tradujo al inglés antiguo y Chaucer al inglés medio. Durante mil años fue el manual de quien lo perdía todo. Boecio fue ejecutado hacia 524–526.",
-    "fecha": "2026-12-09",
-    "fuente": {
-     "nombre": "Stanford Encyclopedia of Philosophy: Boethius",
-     "url": "https://plato.stanford.edu/entries/boethius/"
-    },
-    "imagen": {
-     "alt": "Inicial miniada con Boecio en prisión y la Filosofía",
-     "credito": "Wikimedia Commons",
-     "pie": "Boecio y la Filosofía en un manuscrito medieval.",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Boethius_initial_consolation_philosophy.jpg?width=900"
-    },
-    "materia": "Filosofía para vivir",
-    "pilar": "mente",
-    "repaso": {
-     "pregunta": "¿En qué circunstancias escribió Boecio «La consolación de la filosofía»?",
-     "respuesta": "En prisión, acusado de traición, esperando su ejecución (c. 524)."
-    },
-    "titulo": "El libro más leído de la Edad Media se escribió esperando la ejecución",
-    "wiki": "Consolación de la filosofía"
    }
   ],
   "Gastronomía, vino y destilados": [
    {
-    "materia": "Gastronomía, vino y destilados",
-    "pilar": "gusto",
-    "epoca": "2026",
-    "titulo": "Los recados mayas de Guatemala ya son patrimonio de la humanidad",
-    "dato": "El 1 de diciembre de 2026, la UNESCO inscribió en su lista de patrimonio cultural inmaterial los saberes para preparar los recados de las culturas mayas de Guatemala: salsas espesas de tomate, chile, cacao, masa de maíz y semillas como la pepitoria.",
-    "explicacion": "Un recado se tuesta, se muele en piedra y se cuece en olla de barro. Es la base de platos como el pepián y el jocón. Con la llegada de los españoles se le sumaron ajo, cebolla, canela y clavo: es una cocina de [[mestizaje|mezcla de culturas, en este caso indígena y europea]] que se sigue haciendo a mano.\n\nLa palabra le sonará familiar a quien conozca Yucatán, donde el recado rojo de achiote es indispensable. La UNESCO no protege una receta, sino un conocimiento vivo que pasa de generación en generación. La cocina tradicional mexicana recibió ese mismo reconocimiento en 2010.",
-    "fuente": {
-     "nombre": "Emisoras Unidas: Los recados mayas, patrimonio inmaterial de la humanidad (1 dic 2026)",
-     "url": "https://emisorasunidas.com/nacional/2026/12/01/los-recados-mayas-reconocidos-como-patrimonio-inmaterial-de-la-humanidad/"
-    },
-    "profundizar": {
-     "titulo": "Diario de Yucatán: Recado maya y la peregrinación al Cristo Negro, patrimonio de la humanidad",
-     "url": "https://www.yucatan.com.mx/mundo/2026/12/02/recado-maya-y-la-peregrinacion-al-cristo-negro-son-declarados-patrimonio-de-la-humanidad-por-unesco.html"
-    },
-    "wiki": "Patrimonio cultural inmaterial",
     "claves": [
      {
       "nombre": "Pepián",
@@ -1756,11 +1730,26 @@
       "wiki": "Bixa orellana"
      }
     ],
+    "dato": "El 1 de diciembre de 2026, la UNESCO inscribió en su lista de patrimonio cultural inmaterial los saberes para preparar los recados de las culturas mayas de Guatemala: salsas espesas de tomate, chile, cacao, masa de maíz y semillas como la pepitoria.",
+    "epoca": "2026",
+    "explicacion": "Un recado se tuesta, se muele en piedra y se cuece en olla de barro. Es la base de platos como el pepián y el jocón. Con la llegada de los españoles se le sumaron ajo, cebolla, canela y clavo: es una cocina de [[mestizaje|mezcla de culturas, en este caso indígena y europea]] que se sigue haciendo a mano.\n\nLa palabra le sonará familiar a quien conozca Yucatán, donde el recado rojo de achiote es indispensable. La UNESCO no protege una receta, sino un conocimiento vivo que pasa de generación en generación. La cocina tradicional mexicana recibió ese mismo reconocimiento en 2010.",
+    "fecha": "2026-12-20",
+    "fuente": {
+     "nombre": "Emisoras Unidas: Los recados mayas, patrimonio inmaterial de la humanidad (1 dic 2026)",
+     "url": "https://emisorasunidas.com/nacional/2026/12/01/los-recados-mayas-reconocidos-como-patrimonio-inmaterial-de-la-humanidad/"
+    },
+    "materia": "Gastronomía, vino y destilados",
+    "pilar": "gusto",
+    "profundizar": {
+     "titulo": "Diario de Yucatán: Recado maya y la peregrinación al Cristo Negro, patrimonio de la humanidad",
+     "url": "https://www.yucatan.com.mx/mundo/2026/12/02/recado-maya-y-la-peregrinacion-al-cristo-negro-son-declarados-patrimonio-de-la-humanidad-por-unesco.html"
+    },
     "repaso": {
      "pregunta": "¿Qué reconoció la UNESCO de Guatemala en diciembre de 2026?",
      "respuesta": "Los saberes para preparar los recados de las culturas mayas, salsas de tomate, chile, cacao, maíz y semillas."
     },
-    "fecha": "2026-12-20"
+    "titulo": "Los recados mayas de Guatemala ya son patrimonio de la humanidad",
+    "wiki": "Patrimonio cultural inmaterial"
    },
    {
     "claves": [
@@ -1872,6 +1861,46 @@
   ],
   "Historia y geopolítica": [
    {
+    "materia": "Historia y geopolítica",
+    "pilar": "mundo",
+    "epoca": "c. 3200 a. C.",
+    "titulo": "Hoy, en Irlanda, el sol entra a una tumba más antigua que las pirámides",
+    "dato": "Cada año, alrededor del 21 de diciembre, la luz del amanecer recorre el pasillo de Newgrange, en Irlanda, e ilumina su cámara durante unos 17 minutos. La tumba se construyó hacia el 3200 a. C.",
+    "explicacion": "La luz entra por una abertura sobre la puerta, la [[caja de techo|abertura sobre la entrada de Newgrange que deja pasar el sol del solsticio hasta la cámara]]. Según el Museo Nacional de Irlanda, el arqueólogo Michael O'Kelly y su equipo fueron los primeros en presenciarlo, el 21 de diciembre de 1967. En la zona se decía que el sol entraba a la tumba, pero nadie lo había visto.\n\nHay un debate. En 2016, el arqueólogo Michael Gibbons sostuvo que la caja de techo es en parte una reconstrucción de las obras de O'Kelly. Otros especialistas, como Richard Hensey, responden que la alineación es original. Lo seguro: hace más de 5,000 años, un pueblo de agricultores sabía cuándo el sol empezaba a volver.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kerbstone_and_entrance_Newgrange_Tomb,_Co._Meath_-_geograph.org.uk_-_2244654.jpg?width=900",
+     "alt": "Entrada de Newgrange con la piedra tallada con espirales al frente",
+     "pie": "La entrada de Newgrange: sobre la puerta se ve la abertura por donde entra el sol.",
+     "credito": "Wikimedia Commons"
+    },
+    "fuente": {
+     "nombre": "Museo Nacional de Irlanda: The winter solstice at Newgrange",
+     "url": "https://museum.ie/en-IE/Collections-Research/Irish-Antiquities-Division-Collections/Irish-Antiquities-Articles/The-Winter-solstice-at-Newgrange"
+    },
+    "profundizar": {
+     "titulo": "CBS News: el debate sobre la caja de techo de Newgrange (2016)",
+     "url": "https://cbsnews.com/news/winter-solstice-newgrange-sun-trap-might-be-modern-invention"
+    },
+    "wiki": "Newgrange",
+    "claves": [
+     {
+      "nombre": "Solsticio",
+      "quien": "El día con menos horas de luz del año en el hemisferio norte; hoy es uno de ellos.",
+      "wiki": "Solsticio"
+     },
+     {
+      "nombre": "Brú na Bóinne",
+      "quien": "El conjunto de tumbas neolíticas del valle del Boyne, patrimonio de la humanidad.",
+      "wiki": "Brú na Bóinne"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Qué pasa en Newgrange alrededor del 21 de diciembre?",
+     "respuesta": "La luz del amanecer entra por una abertura sobre la puerta y llega hasta la cámara interior de la tumba, de unos 5,200 años."
+    },
+    "fecha": "2026-12-21"
+   },
+   {
     "claves": [
      {
       "nombre": "Historia de Islandia",
@@ -1976,50 +2005,39 @@
     },
     "titulo": "Alemania le ofreció a México recuperar Texas",
     "wiki": "México durante la Primera Guerra Mundial"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Constantinopla",
-      "quien": "Su capital, hoy Estambul; cayó en 1453.",
-      "wiki": "Constantinopla"
-     },
-     {
-      "nombre": "Montesquieu",
-      "quien": "Filósofo francés que ayudó a difundir el término.",
-      "wiki": "Montesquieu"
-     },
-     {
-      "nombre": "Justiniano I",
-      "quien": "Emperador del siglo VI que se consideraba plenamente romano.",
-      "wiki": "Justiniano I"
-     }
-    ],
-    "dato": "Los habitantes del «Imperio bizantino» se llamaban a sí mismos romanos (rhomaioi) y a su Estado, Imperio de los romanos. El término «bizantino» lo introdujo el humanista alemán Hieronymus Wolf en 1557, más de un siglo después de la caída de Constantinopla.",
-    "epoca": "1557",
-    "explicacion": "Para ellos no había ruptura: eran el Imperio romano que siguió vivo en Oriente tras el 476. El nombre viene de Bizancio, la ciudad griega sobre la que se fundó Constantinopla.\n\nLa etiqueta se popularizó en los siglos XVII y XVIII, con autores como Montesquieu, y llevaba un juicio: separar a la «Roma verdadera» de un Oriente griego visto como decadente. Los nombres que usamos para el pasado también son argumentos.",
-    "fecha": "2026-12-09",
-    "fuente": {
-     "nombre": "Britannica: ¿cómo obtuvo su nombre el Imperio bizantino?",
-     "url": "https://www.britannica.com/question/How-did-the-Byzantine-Empire-get-its-name"
-    },
-    "imagen": {
-     "alt": "Mapa del Imperio romano de Oriente hacia el año 555",
-     "credito": "Wikimedia Commons",
-     "pie": "El Imperio romano de Oriente hacia 555, bajo Justiniano.",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Justinian555AD.png?width=900"
-    },
-    "materia": "Historia y geopolítica",
-    "pilar": "mundo",
-    "repaso": {
-     "pregunta": "¿Cómo se llamaban a sí mismos los «bizantinos»?",
-     "respuesta": "Romanos (rhomaioi)."
-    },
-    "titulo": "Ningún bizantino supo que era bizantino",
-    "wiki": "Imperio bizantino"
    }
   ],
   "IA y el futuro": [
+   {
+    "materia": "IA y el futuro",
+    "pilar": "futuro",
+    "epoca": "2025",
+    "titulo": "En un año, las IA pasaron de fallar casi siempre a usar la computadora casi como una persona",
+    "dato": "En la prueba OSWorld, donde una IA debe hacer tareas reales en una computadora, la precisión subió de cerca de 5% en 2024 a 66.3% en 2025. Las personas logran 72.35%.",
+    "explicacion": "OSWorld no mide si una IA conversa bien, sino si sabe abrir programas, llenar formularios, mover archivos y terminar tareas de oficina. Es lo que se llama un [[agente|programa de IA que actúa por su cuenta en un entorno, no solo responde preguntas]]. El dato viene del AI Index 2026 de Stanford.\n\nOjo con dos cosas. Una prueba de laboratorio no es una oficina real, con sistemas viejos y excepciones. Y 66% también quiere decir que falla una de cada tres tareas. Pero el salto en un solo año explica por qué las empresas hablan de agentes: las tareas repetitivas de computadora son las primeras que cambian.",
+    "fuente": {
+     "nombre": "Stanford HAI: The 2026 AI Index Report",
+     "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report"
+    },
+    "wiki": "Agente inteligente (inteligencia artificial)",
+    "claves": [
+     {
+      "nombre": "Agente inteligente",
+      "quien": "Un sistema que percibe su entorno y actúa para cumplir un objetivo.",
+      "wiki": "Agente inteligente (inteligencia artificial)"
+     },
+     {
+      "nombre": "Universidad Stanford",
+      "quien": "Publica el AI Index, el informe anual de referencia sobre IA.",
+      "wiki": "Universidad Stanford"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Cuánto subió la precisión de las IA en OSWorld entre 2024 y 2025?",
+     "respuesta": "De cerca de 5% a 66.3%, frente a 72.35% de las personas."
+    },
+    "fecha": "2026-12-21"
+   },
    {
     "claves": [
      {
@@ -2119,36 +2137,6 @@
     },
     "titulo": "«300 millones de empleos expuestos» no quiere decir 300 millones de despidos",
     "wiki": "Inteligencia artificial generativa"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Laboratorios Bell",
-      "quien": "El centro de investigación de AT&T donde se creó Audrey.",
-      "wiki": "Laboratorios Bell"
-     },
-     {
-      "nombre": "Aprendizaje automático",
-      "quien": "El enfoque que resolvió entender a cualquier hablante.",
-      "wiki": "Aprendizaje automático"
-     }
-    ],
-    "dato": "En 1952, los Laboratorios Bell presentaron «Audrey», que reconocía los dígitos del 0 al 9 dichos en voz alta, con 90% de precisión. Pero solo si hablaba su inventor.",
-    "epoca": "1952",
-    "explicacion": "Audrey ocupaba un rack de circuitos y comparaba la forma de las ondas de la voz con patrones guardados. Con otra persona, la precisión caía mucho: cada voz suena distinta.\n\nEse problema, entender a cualquiera, tardó medio siglo en resolverse y se logró con aprendizaje automático y enormes cantidades de voces grabadas. Hoy un asistente te entiende porque aprendió de millones de personas, no de una.",
-    "fecha": "2026-12-09",
-    "fuente": {
-     "nombre": "Computer History Museum: Audrey, la máquina que escuchaba",
-     "url": "https://computerhistory.org/blog/audrey/"
-    },
-    "materia": "IA y el futuro",
-    "pilar": "futuro",
-    "repaso": {
-     "pregunta": "¿Qué reconocía «Audrey» (1952) y cuál era su límite?",
-     "respuesta": "Los dígitos del 0 al 9; solo funcionaba bien con la voz de su inventor."
-    },
-    "titulo": "La primera máquina que entendía voces solo entendía la de su inventor",
-    "wiki": "Reconocimiento del habla"
    }
   ],
   "Inversión y finanzas personales": [
@@ -2413,6 +2401,47 @@
   ],
   "Literatura y mitología": [
    {
+    "materia": "Literatura y mitología",
+    "pilar": "cultura",
+    "epoca": "Siglo XIV",
+    "titulo": "El *Cantar de mio Cid* sobrevivió en un solo manuscrito",
+    "dato": "El primer gran poema de la literatura española existe gracias a un único códice, guardado hoy en la Biblioteca Nacional de España. Le faltan páginas: tiene 74 de las 78 originales.",
+    "explicacion": "Al final del manuscrito, un copista firma: «Per Abbat le escrivió en el mes de mayo», en una fecha que corresponde a 1207. Pero esa fecha es la del modelo perdido que copió; el códice que conservamos se hizo probablemente entre 1320 y 1330. Del poema original, escrito hacia 1200, no queda nada más.\n\nPor eso el comienzo del *Cantar* se reconstruye con una crónica medieval: la primera hoja se perdió. Imagina cuánta literatura desapareció así, sin dejar copia. Lo que leemos de la Edad Media es lo que tuvo la suerte de sobrevivir.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cantar_de_mio_Cid_f._1r_(rep).jpg?width=900",
+     "alt": "Primera página del manuscrito del Cantar de mio Cid",
+     "pie": "Primera hoja conservada del códice del *Cantar de mio Cid*.",
+     "credito": "Wikimedia Commons"
+    },
+    "fuente": {
+     "nombre": "Camino del Cid: el códice de Vivar",
+     "url": "https://www.caminodelcid.org/en/cid-history-legend/song-el-cid/vivar-codex"
+    },
+    "wiki": "Cantar de mio Cid",
+    "claves": [
+     {
+      "nombre": "Per Abbat",
+      "quien": "El copista que firmó el manuscrito; su identidad sigue en discusión.",
+      "wiki": "Per Abbat"
+     },
+     {
+      "nombre": "Rodrigo Díaz de Vivar",
+      "quien": "El Cid real, caballero castellano del siglo XI.",
+      "wiki": "Rodrigo Díaz de Vivar"
+     },
+     {
+      "nombre": "Biblioteca Nacional de España",
+      "quien": "Donde se guarda hoy el códice.",
+      "wiki": "Biblioteca Nacional de España"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Cuántos manuscritos medievales del Cantar de mio Cid se conservan?",
+     "respuesta": "Solo uno, en la Biblioteca Nacional de España, con 74 de sus 78 hojas originales."
+    },
+    "fecha": "2026-12-21"
+   },
+   {
     "claves": [
      {
       "nombre": "Arthur Conan Doyle",
@@ -2519,60 +2548,10 @@
     },
     "titulo": "Un 3 de diciembre, Agatha Christie desapareció 11 días",
     "wiki": "Agatha Christie"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Safo",
-      "quien": "Poeta griega de Lesbos (siglo VII a. C.) que Carson tradujo.",
-      "wiki": "Safo"
-     },
-     {
-      "nombre": "Gerión",
-      "quien": "El monstruo mítico que protagoniza Autobiography of Red.",
-      "wiki": "Gerión"
-     },
-     {
-      "nombre": "Premio Nobel de Literatura",
-      "quien": "El premio que la Academia Sueca otorga cada octubre.",
-      "wiki": "Premio Nobel de Literatura"
-     }
-    ],
-    "dato": "Anne Carson, canadiense, ganó el Nobel de Literatura 2026. Se enamoró del griego antiguo cuando, adolescente, encontró en una librería de Ontario un libro de Safo con el texto griego y la traducción inglesa enfrente.",
-    "epoca": "2026",
-    "explicacion": "La Academia Sueca premió una obra «audaz e inventiva» que, en «diálogo lúdico con la tradición clásica», creó formas nuevas. Carson enseñó latín y griego, tradujo a Safo y escribió *Autobiography of Red*, una novela en verso que convierte el mito de Heracles y el monstruo Gerión en una historia de amor moderna. En *Nox*, una elegía por su hermano, usó un poema de Catulo y un libro con forma de caja y páginas en acordeón.\n\nEl dato importa porque rompe un prejuicio: que los clásicos son museo. Una poeta del siglo VII a. C. le dio a una lectora del siglo XX el material para la literatura más nueva del XXI. Leer a los antiguos no es mirar atrás; puede ser la forma de inventar.",
-    "fecha": "2026-11-27",
-    "fuente": {
-     "nombre": "Nobel Prize Outreach: Text for students, Literature 2026",
-     "url": "https://www.nobelprize.org/educational/nobel-prize-lessons/text-for-students-literature-2026/"
-    },
-    "materia": "Literatura y mitología",
-    "pilar": "cultura",
-    "repaso": {
-     "pregunta": "¿Cómo descubrió Anne Carson el griego antiguo?",
-     "respuesta": "A los 15 años, con un libro de Safo bilingüe que encontró en una librería de Ontario."
-    },
-    "titulo": "El Nobel de 2026 fue para una profesora de griego que descubrió a Safo a los 15 años",
-    "wiki": "Anne Carson"
    }
   ],
   "Mente y decisiones": [
    {
-    "materia": "Mente y decisiones",
-    "pilar": "mente",
-    "epoca": "1994",
-    "titulo": "El nombre del «fenómeno Baader-Meinhof» salió de la carta de un lector",
-    "dato": "Aprendes una palabra nueva y de pronto la ves en todas partes. Ese efecto se llama «Baader-Meinhof» por una carta de 1994 a la columna de lectores del *St. Paul Pioneer Press*: el autor oyó dos veces el nombre de ese grupo terrorista alemán en un día.",
-    "explicacion": "El nombre no tiene nada de científico; se quedó por popular. En 2005 el lingüista Arnold Zwicky lo bautizó con un término más preciso: [[ilusión de frecuencia|creer que algo se volvió más común solo porque ahora lo notas]]. El Diccionario Oxford lo incorporó en 2019.\n\nLo explican dos procesos. La [[atención selectiva|tendencia del cerebro a filtrar lo que considera relevante]] hace que notes lo nuevo. Después, el sesgo de confirmación te hace contar los casos que encajan. Útil en negocios: después de lanzar un producto, «verlo en todas partes» no prueba que el mercado haya crecido.",
-    "fuente": {
-     "nombre": "Language Log: «Frequency illusion» in the OED (2019)",
-     "url": "https://languagelog.ldc.upenn.edu/nll/?p=42180"
-    },
-    "profundizar": {
-     "titulo": "Terence Eden: What's the origin of the phrase Baader-Meinhof Phenomenon?",
-     "url": "https://shkspr.mobi/blog/2023/06/whats-the-origin-of-the-phrase-baader-meinhof-phenomenon/"
-    },
-    "wiki": "Sesgo de confirmación",
     "claves": [
      {
       "nombre": "Atención selectiva",
@@ -2585,11 +2564,26 @@
       "wiki": "Fracción del Ejército Rojo"
      }
     ],
+    "dato": "Aprendes una palabra nueva y de pronto la ves en todas partes. Ese efecto se llama «Baader-Meinhof» por una carta de 1994 a la columna de lectores del *St. Paul Pioneer Press*: el autor oyó dos veces el nombre de ese grupo terrorista alemán en un día.",
+    "epoca": "1994",
+    "explicacion": "El nombre no tiene nada de científico; se quedó por popular. En 2005 el lingüista Arnold Zwicky lo bautizó con un término más preciso: [[ilusión de frecuencia|creer que algo se volvió más común solo porque ahora lo notas]]. El Diccionario Oxford lo incorporó en 2019.\n\nLo explican dos procesos. La [[atención selectiva|tendencia del cerebro a filtrar lo que considera relevante]] hace que notes lo nuevo. Después, el sesgo de confirmación te hace contar los casos que encajan. Útil en negocios: después de lanzar un producto, «verlo en todas partes» no prueba que el mercado haya crecido.",
+    "fecha": "2026-12-20",
+    "fuente": {
+     "nombre": "Language Log: «Frequency illusion» in the OED (2019)",
+     "url": "https://languagelog.ldc.upenn.edu/nll/?p=42180"
+    },
+    "materia": "Mente y decisiones",
+    "pilar": "mente",
+    "profundizar": {
+     "titulo": "Terence Eden: What's the origin of the phrase Baader-Meinhof Phenomenon?",
+     "url": "https://shkspr.mobi/blog/2023/06/whats-the-origin-of-the-phrase-baader-meinhof-phenomenon/"
+    },
     "repaso": {
      "pregunta": "¿Qué nombre más preciso propuso Arnold Zwicky para el fenómeno Baader-Meinhof?",
      "respuesta": "Ilusión de frecuencia (2005)."
     },
-    "fecha": "2026-12-20"
+    "titulo": "El nombre del «fenómeno Baader-Meinhof» salió de la carta de un lector",
+    "wiki": "Sesgo de confirmación"
    },
    {
     "claves": [
@@ -2841,21 +2835,6 @@
   ],
   "Negocios y estrategia": [
    {
-    "materia": "Negocios y estrategia",
-    "pilar": "patrimonio",
-    "epoca": "1962",
-    "titulo": "Avis ganó dinero presumiendo que era el número dos",
-    "dato": "En 1962, Avis perdía 3.2 millones de dólares al año. Su agencia, Doyle Dane Bernbach, le propuso un anuncio que confesaba: «Somos el número 2. Nos esforzamos más». En un año ganaba 1.2 millones, su primera utilidad en más de una década.",
-    "explicacion": "Hertz tenía tres veces más autos y cinco veces más ingresos. En vez de fingir igualdad, Avis convirtió su desventaja en una promesa: el segundo tiene que trabajar más. La honestidad volvió creíble el mensaje.\n\nPara 1964, según *Time*, sus rentas habían subido 28% y su flota pasó de 16,600 a 36,000 autos. Es un caso clásico de [[posicionamiento|el lugar que una marca ocupa en la mente del cliente frente a sus competidores]]: no tienes que ser el primero si eres claro sobre por qué eres distinto.",
-    "fuente": {
-     "nombre": "Star Tribune / Slate: «We Try Harder», the most brilliant ad slogan of the 20th century",
-     "url": "https://www.startribune.com/avis-we-try-harder-most-brilliant-ad-slogan-of-20th-century/223173541/"
-    },
-    "profundizar": {
-     "titulo": "Time (1964): Advertising, Trying Harder",
-     "url": "https://time.com/archive/6872138/advertising-trying-harder"
-    },
-    "wiki": "Posicionamiento",
     "claves": [
      {
       "nombre": "William Bernbach",
@@ -2868,11 +2847,26 @@
       "wiki": "Publicidad comparativa"
      }
     ],
+    "dato": "En 1962, Avis perdía 3.2 millones de dólares al año. Su agencia, Doyle Dane Bernbach, le propuso un anuncio que confesaba: «Somos el número 2. Nos esforzamos más». En un año ganaba 1.2 millones, su primera utilidad en más de una década.",
+    "epoca": "1962",
+    "explicacion": "Hertz tenía tres veces más autos y cinco veces más ingresos. En vez de fingir igualdad, Avis convirtió su desventaja en una promesa: el segundo tiene que trabajar más. La honestidad volvió creíble el mensaje.\n\nPara 1964, según *Time*, sus rentas habían subido 28% y su flota pasó de 16,600 a 36,000 autos. Es un caso clásico de [[posicionamiento|el lugar que una marca ocupa en la mente del cliente frente a sus competidores]]: no tienes que ser el primero si eres claro sobre por qué eres distinto.",
+    "fecha": "2026-12-20",
+    "fuente": {
+     "nombre": "Star Tribune / Slate: «We Try Harder», the most brilliant ad slogan of the 20th century",
+     "url": "https://www.startribune.com/avis-we-try-harder-most-brilliant-ad-slogan-of-20th-century/223173541/"
+    },
+    "materia": "Negocios y estrategia",
+    "pilar": "patrimonio",
+    "profundizar": {
+     "titulo": "Time (1964): Advertising, Trying Harder",
+     "url": "https://time.com/archive/6872138/advertising-trying-harder"
+    },
     "repaso": {
      "pregunta": "¿Qué decía la campaña de Avis de 1962 y qué logró?",
      "respuesta": "«Somos el número 2. Nos esforzamos más». Pasó de perder 3.2 millones a ganar 1.2 millones en un año."
     },
-    "fecha": "2026-12-20"
+    "titulo": "Avis ganó dinero presumiendo que era el número dos",
+    "wiki": "Posicionamiento"
    },
    {
     "claves": [
@@ -2982,6 +2976,42 @@
   ],
   "Oficios del lujo y estilo": [
    {
+    "materia": "Oficios del lujo y estilo",
+    "pilar": "gusto",
+    "epoca": "1887",
+    "titulo": "Un huevo de Fabergé perdido casi termina fundido como chatarra",
+    "dato": "Un comerciante de chatarra de Estados Unidos compró en un mercado de pulgas un huevo de oro por unos 14,000 dólares, pensando en fundirlo. Era el Tercer Huevo Imperial de Fabergé, de 1887, valuado en millones.",
+    "explicacion": "Peter Carl Fabergé hizo 50 huevos imperiales para los zares de Rusia; este fue un regalo de Pascua de 1887 para la emperatriz María Fiódorovna. Tras la Revolución, varios se vendieron y se perdieron. El comerciante leyó un artículo en internet sobre los huevos perdidos y buscó a Kieran McCarthy, de la casa londinense Wartski, que lo reconoció de inmediato. Por dentro guarda un reloj Vacheron Constantin.\n\nLa historia, publicada en 2014, enseña algo sobre el lujo: el valor no está solo en el oro. El metal valía unos miles de dólares; la autoría, la historia y la rareza, millones. Por eso en el lujo la [[procedencia|historia documentada de quién tuvo un objeto y cuándo]] vale tanto como el material.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Third_Imperial_Egg.jpg?width=900",
+     "alt": "Huevo de oro sobre un pedestal con patas de león",
+     "pie": "El Tercer Huevo Imperial, de 1887.",
+     "credito": "Wikimedia Commons"
+    },
+    "fuente": {
+     "nombre": "PBS NewsHour: Flea market find turns out to be original Fabergé worth millions (2014)",
+     "url": "https://www.pbs.org/newshour/arts/flea-market-find-turns-original-faberge-worth-millions"
+    },
+    "wiki": "Huevo de Fabergé",
+    "claves": [
+     {
+      "nombre": "Peter Carl Fabergé",
+      "quien": "Joyero de la corte rusa, creador de los huevos imperiales.",
+      "wiki": "Peter Carl Fabergé"
+     },
+     {
+      "nombre": "Alejandro III de Rusia",
+      "quien": "El zar que encargó el huevo de 1887 para su esposa.",
+      "wiki": "Alejandro III de Rusia"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Por cuánto compró el comerciante el Tercer Huevo Imperial y qué pensaba hacer con él?",
+     "respuesta": "Por unos 14,000 dólares, y pensaba fundirlo por su oro."
+    },
+    "fecha": "2026-12-21"
+   },
+   {
     "claves": [
      {
       "nombre": "Perlicultura",
@@ -3080,39 +3110,39 @@
     },
     "titulo": "La lana más fina del mundo estuvo a punto de desaparecer",
     "wiki": "Vicugna vicugna"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Economía circular",
-      "quien": "El modelo que la regla busca impulsar: reutilizar en vez de destruir.",
-      "wiki": "Economía circular"
-     },
-     {
-      "nombre": "Unión Europea",
-      "quien": "Aprobó la prohibición dentro de su reglamento de ecodiseño.",
-      "wiki": "Unión Europea"
-     }
-    ],
-    "dato": "Desde el 19 de julio de 2026, la Unión Europea prohíbe a las grandes empresas destruir ropa y calzado que no vendieron. Las medianas tendrán la misma obligación desde 2030; las pequeñas están exentas.",
-    "epoca": "2026",
-    "explicacion": "Durante años, varias casas de moda y de lujo destruyeron excedentes para que no acabaran rebajados y no abarataran la marca. La regla busca empujar a producir con más precisión y a reutilizar en vez de quemar.\n\nHay excepciones: productos inseguros, dañados o falsificados. El reto para el lujo ahora es encontrar salidas discretas, como el reciclaje, la reparación o la venta privada, sin perder exclusividad.",
-    "fecha": "2026-12-09",
-    "fuente": {
-     "nombre": "Comisión Europea: entra en aplicación la prohibición de destruir ropa y calzado sin vender",
-     "url": "https://environment.ec.europa.eu/news/ban-destruction-unsold-clothes-and-shoes-enters-application-2026-07-17_en"
-    },
-    "materia": "Oficios del lujo y estilo",
-    "pilar": "gusto",
-    "repaso": {
-     "pregunta": "¿Desde cuándo prohíbe la UE a las grandes empresas destruir ropa sin vender?",
-     "respuesta": "Desde el 19 de julio de 2026."
-    },
-    "titulo": "Desde julio, las grandes marcas no pueden destruir ropa sin vender en Europa",
-    "wiki": "Economía circular"
    }
   ],
   "Productos digitales escalables": [
+   {
+    "materia": "Productos digitales escalables",
+    "pilar": "patrimonio",
+    "epoca": "2026",
+    "titulo": "La IA generativa se adoptó más rápido que internet",
+    "dato": "Según el AI Index 2026 de la Universidad Stanford, la IA generativa llegó a 53% de adopción en tres años, más rápido que internet o la computadora personal en la misma etapa.",
+    "explicacion": "Internet necesitaba cables, módems y computadoras. La computadora personal costaba miles de dólares. La IA generativa llegó por el navegador o el teléfono que ya tenías, y muchas veces gratis. Cuando un producto digital no exige comprar nada nuevo, su adopción se mide en meses.\n\nEl mismo informe dice que el uso de IA en organizaciones pasó de 55% en 2023 a 88% en 2025. Para un emprendedor, la lección es doble: los productos que viajan sobre la infraestructura existente escalan muy rápido, y la competencia también. Lo difícil ya no es llegar al cliente, sino que se quede.",
+    "fuente": {
+     "nombre": "Stanford HAI: The 2026 AI Index Report, capítulo de economía",
+     "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report/economy"
+    },
+    "wiki": "Inteligencia artificial generativa",
+    "claves": [
+     {
+      "nombre": "Universidad Stanford",
+      "quien": "Su Instituto de IA Centrada en el Humano publica cada año el AI Index.",
+      "wiki": "Universidad Stanford"
+     },
+     {
+      "nombre": "ChatGPT",
+      "quien": "El chatbot lanzado en noviembre de 2022 que popularizó la IA generativa.",
+      "wiki": "ChatGPT"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Qué tan rápido se adoptó la IA generativa según el AI Index 2026?",
+     "respuesta": "Llegó a 53% de adopción en tres años, más rápido que internet o la computadora personal."
+    },
+    "fecha": "2026-12-21"
+   },
    {
     "claves": [
      {
@@ -3212,39 +3242,39 @@
     },
     "titulo": "Ocho personas pagaron 999.99 dólares por una app que no hacía nada",
     "wiki": "App Store (iOS)"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Publicidad en internet",
-      "quien": "El negocio que nació con estos anuncios y hoy financia buena parte de la web.",
-      "wiki": "Publicidad en Internet"
-     },
-     {
-      "nombre": "AT&T",
-      "quien": "La telefónica estadounidense que compró el anuncio.",
-      "wiki": "AT&T"
-     }
-    ],
-    "dato": "El 27 de octubre de 1994, la revista HotWired publicó un anuncio de AT&T: «¿Alguna vez has hecho clic con tu ratón aquí? Lo harás». Su promotor recuerda que 44% de quienes lo vieron le dieron clic.",
-    "epoca": "1994",
-    "explicacion": "Ese día HotWired estrenó 14 anuncios de 468 × 60 píxeles, de marcas como Volvo, Club Med y AT&T. AT&T pagó 30,000 dólares por tres meses. El clic no llevaba a vender nada: abría una página con museos en línea. La novedad era tal que la gente daba clic por curiosidad.\n\nEl 44% es un recuerdo de un fundador de la agencia, contado a mano porque no existían servidores de anuncios: tómalo como dato atribuido, no como medición. Y no fue del todo «el primero»: Prodigy ya mostraba anuncios parecidos. Lo que sí deja: la atención es escasa y se gasta. Lo nuevo atrae; lo repetido se vuelve invisible.",
-    "fecha": "2026-12-05",
-    "fuente": {
-     "nombre": "Digiday (2013): How the banner ad was born",
-     "url": "https://digiday.com/marketing/how-the-banner-ad-was-born"
-    },
-    "materia": "Productos digitales escalables",
-    "pilar": "patrimonio",
-    "repaso": {
-     "pregunta": "¿A dónde llevaba el clic del primer banner de AT&T?",
-     "respuesta": "A una página con museos en línea, no a vender un producto."
-    },
-    "titulo": "El primer banner de internet recibió 44% de clics, según quien lo vendió",
-    "wiki": "Banner"
    }
   ],
   "Relaciones y vida social": [
+   {
+    "materia": "Relaciones y vida social",
+    "pilar": "caracter",
+    "epoca": "1975",
+    "titulo": "Tres minutos de cara inmóvil bastan para que un bebé se derrumbe",
+    "dato": "En 1975, el psicólogo Edward Tronick pidió a madres que jugaran con su bebé y luego se quedaran con la cara inexpresiva. Los bebés pasaban del juego a la angustia en muy poco tiempo.",
+    "explicacion": "Tronick presentó el experimento ese año ante la Society for Research in Child Development. Primero la madre juega y responde. Luego deja la cara quieta, sin gestos. El bebé intenta recuperar la conexión: sonríe, señala, hace ruidos. Cuando no funciona, se pone serio, se inquieta y termina por voltear la cara.\n\nLo importante no es que los bebés sufran por un momento; se recuperan cuando la madre vuelve. Es lo que revela: desde los primeros meses, la relación es un ida y vuelta. No basta estar presente; hay que responder. Por eso una conversación con alguien que mira su teléfono se siente tan vacía.",
+    "fuente": {
+     "nombre": "Scientific American: Ed Tronick and the «Still Face Experiment»",
+     "url": "https://www.scientificamerican.com/blog/thoughtful-animal/ed-tronick-and-the-8220-still-face-experiment-8221/"
+    },
+    "wiki": "Teoría del apego",
+    "claves": [
+     {
+      "nombre": "Teoría del apego",
+      "quien": "La teoría que estudia el vínculo entre el bebé y quien lo cuida.",
+      "wiki": "Teoría del apego"
+     },
+     {
+      "nombre": "Psicología del desarrollo",
+      "quien": "La rama que estudia cómo cambiamos desde el nacimiento.",
+      "wiki": "Psicología del desarrollo"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Qué hacen los bebés en el experimento de la cara inmóvil?",
+     "respuesta": "Intentan recuperar la interacción; si no lo logran, se ponen serios, se angustian y voltean la cara."
+    },
+    "fecha": "2026-12-21"
+   },
    {
     "claves": [
      {
@@ -3338,36 +3368,6 @@
     },
     "titulo": "El trabajo te lo consigue el conocido, no el amigo",
     "wiki": "LinkedIn"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Risa",
-      "quien": "La conducta estudiada: más señal social que reacción al humor.",
-      "wiki": "Risa"
-     },
-     {
-      "nombre": "Robert Provine",
-      "quien": "Neurocientífico de la Universidad de Maryland que la midió en la calle.",
-      "wiki": "Robert Provine"
-     }
-    ],
-    "dato": "El neurocientífico Robert Provine observó miles de risas espontáneas. Encontró que reímos unas 30 veces más con otras personas que a solas, y que solo 10–15% de lo que precede a una risa tiene algo de gracioso.",
-    "epoca": "2000",
-    "explicacion": "La risa no es sobre todo una reacción al humor: es una señal social. Dice «estamos bien», «te escucho», «somos del mismo grupo». Por eso reímos tras frases como «nos vemos luego».\n\nProvine también vio que quien habla ríe más que quien escucha. En una junta o una cena, la risa compartida mide la confianza mejor que los chistes.",
-    "fecha": "2026-12-09",
-    "fuente": {
-     "nombre": "APA Monitor (2006): Laughing",
-     "url": "https://www.apa.org/monitor/jun06/laughing"
-    },
-    "materia": "Relaciones y vida social",
-    "pilar": "caracter",
-    "repaso": {
-     "pregunta": "Según Provine, ¿cuánto más reímos acompañados que solos?",
-     "respuesta": "Unas 30 veces más."
-    },
-    "titulo": "Reímos 30 veces más acompañados, y casi nunca por un chiste",
-    "wiki": "Robert Provine"
    }
   ],
   "Religiones y grandes textos": [
@@ -3652,23 +3652,6 @@
   ],
   "Salud y longevidad": [
    {
-    "materia": "Salud y longevidad",
-    "pilar": "cuerpo",
-    "epoca": "1955",
-    "titulo": "«¿Se puede patentar el Sol?»: la vacuna de la polio no tuvo dueño",
-    "dato": "En 1955, el periodista Edward R. Murrow le preguntó en televisión a Jonas Salk quién era dueño de la patente de su vacuna contra la polio. Salk respondió: «La gente, diría yo. No hay patente. ¿Se podría patentar el Sol?».",
-    "explicacion": "La frase lo volvió un héroe y se convirtió en símbolo de la ciencia como bien público. La vacuna inactivada de Salk se aplicó masivamente desde ese mismo año.\n\nEl debate sigue vivo. Hoy las patentes financian buena parte de la investigación farmacéutica. El caso de Salk se cita a favor de la ciencia abierta y en contra; lo que no se discute es que la [[poliomielitis|enfermedad viral que puede causar parálisis, casi erradicada gracias a las vacunas]] pasó de epidemia a rareza.",
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/SalkatPitt.jpg?width=900",
-     "alt": "Jonas Salk en su laboratorio",
-     "pie": "Jonas Salk en la Universidad de Pittsburgh.",
-     "credito": "Wikimedia Commons"
-    },
-    "fuente": {
-     "nombre": "History of Vaccines: Vaccine Patents and Public Health (2021)",
-     "url": "https://historyofvaccines.org/blog/vaccine-patents-and-public-health/"
-    },
-    "wiki": "Jonas Salk",
     "claves": [
      {
       "nombre": "Edward R. Murrow",
@@ -3681,11 +3664,28 @@
       "wiki": "Poliomielitis"
      }
     ],
+    "dato": "En 1955, el periodista Edward R. Murrow le preguntó en televisión a Jonas Salk quién era dueño de la patente de su vacuna contra la polio. Salk respondió: «La gente, diría yo. No hay patente. ¿Se podría patentar el Sol?».",
+    "epoca": "1955",
+    "explicacion": "La frase lo volvió un héroe y se convirtió en símbolo de la ciencia como bien público. La vacuna inactivada de Salk se aplicó masivamente desde ese mismo año.\n\nEl debate sigue vivo. Hoy las patentes financian buena parte de la investigación farmacéutica. El caso de Salk se cita a favor de la ciencia abierta y en contra; lo que no se discute es que la [[poliomielitis|enfermedad viral que puede causar parálisis, casi erradicada gracias a las vacunas]] pasó de epidemia a rareza.",
+    "fecha": "2026-12-20",
+    "fuente": {
+     "nombre": "History of Vaccines: Vaccine Patents and Public Health (2021)",
+     "url": "https://historyofvaccines.org/blog/vaccine-patents-and-public-health/"
+    },
+    "imagen": {
+     "alt": "Jonas Salk en su laboratorio",
+     "credito": "Wikimedia Commons",
+     "pie": "Jonas Salk en la Universidad de Pittsburgh.",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/SalkatPitt.jpg?width=900"
+    },
+    "materia": "Salud y longevidad",
+    "pilar": "cuerpo",
     "repaso": {
      "pregunta": "¿Qué respondió Jonas Salk cuando le preguntaron quién era dueño de la patente de su vacuna?",
      "respuesta": "«La gente. No hay patente. ¿Se podría patentar el Sol?» (1955)."
     },
-    "fecha": "2026-12-20"
+    "titulo": "«¿Se puede patentar el Sol?»: la vacuna de la polio no tuvo dueño",
+    "wiki": "Jonas Salk"
    },
    {
     "claves": [
