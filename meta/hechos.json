@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21",
+ "actualizado": "2026-12-22",
  "materias": {
   "Arquitectura y diseño": [
    {
@@ -303,6 +303,42 @@
   ],
   "Ciencia y tecnología": [
    {
+    "materia": "Ciencia y tecnología",
+    "pilar": "futuro",
+    "epoca": "2026",
+    "titulo": "El acelerador más grande del mundo se apagó en junio y volverá en 2030",
+    "dato": "El Gran Colisionador de Hadrones del CERN tuvo sus últimas colisiones el 27 de junio de 2026. Ahora está en una parada de hasta cuatro años para volver en 2030 con hasta diez veces más luminosidad.",
+    "explicacion": "Según el CERN, la «Parada Larga 3» empezó el 29 de junio de 2026. Se desmontan y reemplazan más de 1.2 kilómetros del anillo de 27 km para instalar imanes nuevos. El objetivo es el [[Gran colisionador de hadrones de alta luminosidad|versión mejorada del LHC que producirá muchas más colisiones de partículas por segundo]]. La [[luminosidad|en un acelerador, medida de cuántas colisiones puede producir en un tiempo dado]] subirá hasta diez veces, según la Academia Austriaca de Ciencias.\n\n¿Por qué apagar una máquina que funciona? Porque los fenómenos que buscan los físicos son rarísimos. Más colisiones permiten estudiar el bosón de Higgs con más precisión y buscar señales nuevas. El resto de los aceleradores del CERN volverá desde mediados de 2028; el LHC, hacia mediados de 2030.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/CERN_LHC_Tunnel1.jpg?width=900",
+     "alt": "Túnel del Gran Colisionador de Hadrones con su línea de imanes azules",
+     "pie": "El túnel del LHC, a unos 100 metros bajo la frontera entre Francia y Suiza.",
+     "credito": "Wikimedia Commons"
+    },
+    "fuente": {
+     "nombre": "CERN: Long Shutdown 3",
+     "url": "https://home.cern/science/long-shutdown-3/"
+    },
+    "wiki": "Gran colisionador de hadrones",
+    "claves": [
+     {
+      "nombre": "CERN",
+      "quien": "El laboratorio europeo de física de partículas, en Ginebra.",
+      "wiki": "Organización Europea para la Investigación Nuclear"
+     },
+     {
+      "nombre": "Bosón de Higgs",
+      "quien": "La partícula descubierta en el LHC en 2012 que la nueva versión estudiará a fondo.",
+      "wiki": "Bosón de Higgs"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Por qué se apagó el LHC en 2026?",
+     "respuesta": "Para convertirlo en el LHC de alta luminosidad, que volverá en 2030 con hasta diez veces más colisiones."
+    },
+    "fecha": "2026-12-22"
+   },
+   {
     "claves": [
      {
       "nombre": "Enantiómero",
@@ -411,49 +447,45 @@
     },
     "titulo": "IBM promete para 2029 una computadora cuántica con 200 qubits «lógicos»",
     "wiki": "Computación cuántica"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Fotolitografía",
-      "quien": "La técnica que dibuja los transistores con luz.",
-      "wiki": "Fotolitografía"
-     },
-     {
-      "nombre": "Industria de semiconductores",
-      "quien": "El sector que fija estos nombres comerciales.",
-      "wiki": "Industria de semiconductores"
-     }
-    ],
-    "dato": "TSMC confirmó que su proceso N2, llamado «de 2 nanómetros», entró en producción en volumen en el cuarto trimestre de 2025. Pero el nombre es una etiqueta comercial: las piezas reales del transistor miden varias veces más.",
-    "epoca": "2025",
-    "explicacion": "Hace unos veinte años, el nombre del proceso dejó de corresponder a una medida física, según IEEE Spectrum. La hoja de ruta de la industria (IRDS 2021) proyecta, para la etiqueta de «2.1 nm», una separación entre puertas de transistor de unos 45 nanómetros y entre pistas de metal de unos 20. El número pequeño solo dice «esta generación es más densa que la anterior»: N2 tiene alrededor de 15% más densidad que N3.\n\nPor eso los ingenieros proponen medir el progreso con otras cifras, como transistores por milímetro cuadrado. Lección útil fuera de los chips: cuando una cifra se vuelve marca, deja de ser una medida.",
-    "fecha": "2026-12-10",
-    "fuente": {
-     "nombre": "IEEE Spectrum: una mejor manera de medir el progreso en semiconductores",
-     "url": "https://spectrum.ieee.org/a-better-way-to-measure-progress-in-semiconductors"
-    },
-    "imagen": {
-     "alt": "Fábricas de TSMC en Hsinchu, Taiwán",
-     "credito": "Wikimedia Commons",
-     "pie": "Fábricas de TSMC en Hsinchu, Taiwán.",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/TSMC_fabs_in_Hsinchu_01.jpg?width=900"
-    },
-    "materia": "Ciencia y tecnología",
-    "pilar": "futuro",
-    "profundizar": {
-     "titulo": "Focus Taiwan: TSMC confirma la producción en volumen de N2",
-     "url": "https://focustaiwan.tw/sci-tech/202512300026"
-    },
-    "repaso": {
-     "pregunta": "¿Mide algo 2 nm en un chip «de 2 nanómetros»?",
-     "respuesta": "No: es una etiqueta comercial; las separaciones reales rondan decenas de nanómetros."
-    },
-    "titulo": "En un chip de «2 nanómetros» no hay nada que mida 2 nanómetros",
-    "wiki": "Taiwan Semiconductor Manufacturing Company"
    }
   ],
   "Cine y fotografía": [
+   {
+    "materia": "Cine y fotografía",
+    "pilar": "cultura",
+    "epoca": "1974",
+    "titulo": "El clásico navideño que se volvió clásico por un trámite olvidado",
+    "dato": "*Qué bello es vivir* (1946), de Frank Capra, perdió dinero en su estreno. Se volvió la película de Navidad por excelencia porque en 1974 nadie renovó su registro de derechos de autor, y las televisoras pudieron pasarla gratis durante años.",
+    "explicacion": "Según el blog de la Oficina de Derechos de Autor de la Biblioteca del Congreso, la película dejó una pérdida de 525,000 dólares. La ley de 1909 daba 28 años de protección renovables con un trámite. En 1974 no se presentó la renovación, y la película pasó al [[dominio público|situación de una obra que cualquiera puede usar sin pedir permiso ni pagar derechos]].\n\nLas televisoras la pasaron cada Navidad sin pagar regalías, y en unos 20 años se volvió un clásico. En 1993, la compañía Republic hizo valer los derechos que conservaba sobre el cuento original y sobre la música, y firmó un acuerdo exclusivo con la cadena NBC. Para entonces, la película ya era parte de la Navidad estadounidense.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/It's_A_Wonderful_Life.jpg?width=900",
+     "alt": "Escena de Qué bello es vivir con James Stewart y Donna Reed",
+     "pie": "James Stewart y Donna Reed en *Qué bello es vivir* (1946).",
+     "credito": "Wikimedia Commons"
+    },
+    "fuente": {
+     "nombre": "Library of Congress, Copyright Creativity: It's a Wonderful Life",
+     "url": "https://blogs.loc.gov/copyright/2017/12/its-a-wonderful-life/"
+    },
+    "wiki": "Qué bello es vivir",
+    "claves": [
+     {
+      "nombre": "Frank Capra",
+      "quien": "Director de la película, nacido en Sicilia; ganó tres Óscar como director.",
+      "wiki": "Frank Capra"
+     },
+     {
+      "nombre": "James Stewart",
+      "quien": "Protagonista; la consideraba su actuación favorita.",
+      "wiki": "James Stewart"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Por qué Qué bello es vivir se pasó tanto en televisión desde 1974?",
+     "respuesta": "Porque no se renovó su registro de derechos de autor y quedó en dominio público, así que las televisoras la pasaban sin pagar."
+    },
+    "fecha": "2026-12-22"
+   },
    {
     "claves": [
      {
@@ -560,45 +592,45 @@
     },
     "titulo": "Desde 2029, los Óscar dejarán la televisión abierta: se verán en YouTube",
     "wiki": "Premios Óscar"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "James Clerk Maxwell",
-      "quien": "Físico escocés (1831–1879) que unificó electricidad, magnetismo y luz.",
-      "wiki": "James Clerk Maxwell"
-     },
-     {
-      "nombre": "RGB",
-      "quien": "El modelo rojo-verde-azul con que hoy se forman los colores en las pantallas.",
-      "wiki": "RGB"
-     }
-    ],
-    "dato": "El 17 de mayo de 1861, James Clerk Maxwell, el físico del electromagnetismo, proyectó en Londres la primera fotografía en color: un listón de tela escocesa, compuesto con tres fotos tomadas con filtros rojo, verde y azul.",
-    "epoca": "1861",
-    "explicacion": "Maxwell quería probar una teoría: que el ojo ve todos los colores mezclando solo tres. El fotógrafo Thomas Sutton tomó las tres placas y Maxwell las proyectó encimadas, cada una con su filtro. Es el mismo principio de las pantallas actuales, que forman cada píxel con rojo, verde y azul.\n\nEl misterio vino después: las placas de la época casi no captaban el rojo. Un siglo más tarde se propuso que el experimento salió por suerte, porque los tintes rojos reflejaban luz ultravioleta. Un estudio de 2023 de Susanne Klein y Paul Elter cuestiona esa explicación. El primer color de la historia todavía tiene preguntas abiertas.",
-    "fecha": "2026-11-28",
-    "fuente": {
-     "nombre": "Heritage (MDPI), 2023: The Tartan Ribbon or Further Experiments of Maxwell's Disappointment/Sutton's Accident",
-     "url": "https://www.mdpi.com/2571-9408/6/2/54"
-    },
-    "imagen": {
-     "alt": "Fotografía antigua y algo borrosa de un listón de tela escocesa con colores rojo, verde y azul",
-     "credito": "Wikimedia Commons",
-     "pie": "El listón escocés de Maxwell y Sutton (1861), la primera fotografía en color.",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tartan_Ribbon.jpg?width=900"
-    },
-    "materia": "Cine y fotografía",
-    "pilar": "cultura",
-    "repaso": {
-     "pregunta": "¿Cómo se hizo la primera fotografía en color en 1861?",
-     "respuesta": "Con tres fotos de un listón escocés tomadas con filtros rojo, verde y azul y proyectadas encimadas (Maxwell y Sutton)."
-    },
-    "titulo": "La primera foto en color no la hizo un fotógrafo, sino un físico",
-    "wiki": "Fotografía en color"
    }
   ],
   "Ciudades del mundo": [
+   {
+    "materia": "Ciudades del mundo",
+    "pilar": "mundo",
+    "epoca": "2018",
+    "titulo": "Ciudad del Cabo puso fecha al día en que se cerrarían las llaves",
+    "dato": "En enero de 2018, Ciudad del Cabo anunció que, si nada cambiaba, el 21 de abril cerraría el agua de la red: el «Día Cero». Desde el 1 de febrero, cada persona quedó limitada a 50 litros al día. El Día Cero nunca llegó.",
+    "explicacion": "Tras tres años seguidos de lluvias muy escasas, las presas de la ciudad se vaciaban. Según la agencia oficial SAnews, la alcaldesa dijo que 60% de los habitantes usaba más de 87 litros diarios. La meta colectiva era bajar el consumo de toda la ciudad a 450 millones de litros al día durante 150 días.\n\nLa amenaza funcionó. Según el Pulitzer Center, la ciudad contrató tres plantas desaladoras de emergencia y recortó 60% el uso agrícola, pero el factor decisivo fue el cambio de hábitos de la gente. Volvieron las lluvias y el corte se evitó. Es un caso útil para Guadalajara: una fecha concreta mueve más que mil campañas de «cuida el agua».",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Theewaterskloof_sandscape_2018-03-11.jpg?width=900",
+     "alt": "Fondo seco y agrietado de la presa Theewaterskloof en 2018",
+     "pie": "La presa Theewaterskloof, principal fuente de Ciudad del Cabo, casi vacía en marzo de 2018.",
+     "credito": "Wikimedia Commons"
+    },
+    "fuente": {
+     "nombre": "SAnews: Cape residents limited to 50 litres of water (19 ene 2018)",
+     "url": "https://www.sanews.gov.za/node/37579"
+    },
+    "wiki": "Crisis del agua en Ciudad del Cabo",
+    "claves": [
+     {
+      "nombre": "Ciudad del Cabo",
+      "quien": "Segunda ciudad de Sudáfrica, entre el océano y la Montaña de la Mesa.",
+      "wiki": "Ciudad del Cabo"
+     },
+     {
+      "nombre": "Embalse de Theewaterskloof",
+      "quien": "La mayor presa que abastece a la ciudad; se volvió símbolo de la sequía.",
+      "wiki": "Embalse de Theewaterskloof"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Qué era el «Día Cero» de Ciudad del Cabo?",
+     "respuesta": "La fecha en que se cerraría el agua de la red si no bajaba el consumo; se fijó para abril de 2018 y se evitó."
+    },
+    "fecha": "2026-12-22"
+   },
    {
     "claves": [
      {
@@ -715,61 +747,10 @@
     },
     "titulo": "La Ciclovía de Bogotá cumple 52 años el martes y ya mide 141 km",
     "wiki": "Ciclovía"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Shinjuku",
-      "quien": "El barrio de Tokio que creció alrededor de la estación.",
-      "wiki": "Shinjuku"
-     },
-     {
-      "nombre": "Metro de Tokio",
-      "quien": "Una de las redes que pasan por ahí.",
-      "wiki": "Metro de Tokio"
-     }
-    ],
-    "dato": "La estación de Shinjuku, en Tokio, tiene el récord Guinness como la más transitada del mundo: un promedio de 2,704,703 pasajeros al día en 2022. Antes de la pandemia eran unos 3.5 millones.",
-    "epoca": "2022",
-    "explicacion": "Shinjuku no es una sola estación sino un nudo: la comparten cinco operadores de trenes y metro, entre ellos JR East, Odakyu, Keio, Toei y Tokyo Metro. Por eso sus cifras se suman y superan a cualquier otra estación del planeta.\n\nPara compararlo: Jalisco tenía unos 8.3 millones de habitantes en el censo de 2020, así que por Shinjuku pasa cada día el equivalente a un tercio del estado. Una ciudad no se mide solo por sus edificios, sino por cómo mueve a su gente.",
-    "fecha": "2026-12-10",
-    "fuente": {
-     "nombre": "Guinness World Records: estación más transitada",
-     "url": "https://www.guinnessworldrecords.com/world-records/Busiest-Station"
-    },
-    "imagen": {
-     "alt": "Entrada este de la estación de Shinjuku en 2023",
-     "credito": "Wikimedia Commons",
-     "pie": "La entrada este de la estación de Shinjuku.",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shinjuku-STA_East-entrance_2023.jpg?width=900"
-    },
-    "materia": "Ciudades del mundo",
-    "pilar": "mundo",
-    "profundizar": {
-     "titulo": "Nippon.com: las estaciones más transitadas de Japón",
-     "url": "https://www.nippon.com/en/articles/-/17339"
-    },
-    "repaso": {
-     "pregunta": "¿Cuántos pasajeros diarios registró Guinness en Shinjuku (2022)?",
-     "respuesta": "Un promedio de 2,704,703 al día."
-    },
-    "titulo": "Por una sola estación de Tokio pasan 2.7 millones de personas al día",
-    "wiki": "Estación de Shinjuku"
    }
   ],
   "Deporte y aire libre": [
    {
-    "materia": "Deporte y aire libre",
-    "pilar": "cuerpo",
-    "epoca": "2019",
-    "titulo": "El primer maratón en menos de dos horas no es récord mundial",
-    "dato": "El 12 de octubre de 2019, en Viena, Eliud Kipchoge corrió los 42.195 km en 1:59:40.2. Fue el primero en bajar de dos horas. Pero esa marca nunca se ratificó como récord.",
-    "explicacion": "El evento se diseñó para lograr la marca, no para competir. Kipchoge corrió con 41 liebres que se turnaban en formación para cortarle el viento, detrás de un auto que proyectaba en el suelo el ritmo exacto con láser. Las bebidas se las daban en bicicleta. Nada de eso está permitido en una carrera oficial, y World Athletics lo dijo desde el principio.\n\nEl récord oficial siguió otro camino: en Chicago, en 2023, Kelvin Kiptum corrió en 2:00:35. La lección: un experimento controlado puede probar que algo es posible, aunque no cuente en la tabla. La barrera de las dos horas cayó primero en la cabeza de los corredores.",
-    "fuente": {
-     "nombre": "World Athletics: Eliud Kipchoge breaks two hours in Vienna (12 oct 2019)",
-     "url": "https://worldathletics.org/news/report/eliud-kipchoge-breaks-two-hours-vienna"
-    },
-    "wiki": "Eliud Kipchoge",
     "claves": [
      {
       "nombre": "Eliud Kipchoge",
@@ -782,11 +763,22 @@
       "wiki": "Kelvin Kiptum"
      }
     ],
+    "dato": "El 12 de octubre de 2019, en Viena, Eliud Kipchoge corrió los 42.195 km en 1:59:40.2. Fue el primero en bajar de dos horas. Pero esa marca nunca se ratificó como récord.",
+    "epoca": "2019",
+    "explicacion": "El evento se diseñó para lograr la marca, no para competir. Kipchoge corrió con 41 liebres que se turnaban en formación para cortarle el viento, detrás de un auto que proyectaba en el suelo el ritmo exacto con láser. Las bebidas se las daban en bicicleta. Nada de eso está permitido en una carrera oficial, y World Athletics lo dijo desde el principio.\n\nEl récord oficial siguió otro camino: en Chicago, en 2023, Kelvin Kiptum corrió en 2:00:35. La lección: un experimento controlado puede probar que algo es posible, aunque no cuente en la tabla. La barrera de las dos horas cayó primero en la cabeza de los corredores.",
+    "fecha": "2026-12-21",
+    "fuente": {
+     "nombre": "World Athletics: Eliud Kipchoge breaks two hours in Vienna (12 oct 2019)",
+     "url": "https://worldathletics.org/news/report/eliud-kipchoge-breaks-two-hours-vienna"
+    },
+    "materia": "Deporte y aire libre",
+    "pilar": "cuerpo",
     "repaso": {
      "pregunta": "¿Por qué el 1:59:40 de Kipchoge no es récord mundial?",
      "respuesta": "Porque usó liebres rotativas, un auto guía con láser y avituallamiento en bicicleta, que no están permitidos en carreras oficiales."
     },
-    "fecha": "2026-12-21"
+    "titulo": "El primer maratón en menos de dos horas no es récord mundial",
+    "wiki": "Eliud Kipchoge"
    },
    {
     "claves": [
@@ -1427,6 +1419,42 @@
   ],
   "Etiqueta y protocolo": [
    {
+    "materia": "Etiqueta y protocolo",
+    "pilar": "gusto",
+    "epoca": "1847",
+    "titulo": "Los «crackers» de la cena inglesa empezaron como un dulce envuelto",
+    "dato": "En las cenas de Navidad británicas, cada invitado jala un tubo de papel que truena y suelta un sombrero, un chiste y un regalito. Lo inventó un confitero de Londres, Tom Smith, que lo patentó en 1847.",
+    "explicacion": "Según el Victoria and Albert Museum, Smith tenía tienda en Clerkenwell. En un viaje a París, en 1846 según Wikipedia, vio los *bonbons* franceses: almendras confitadas envueltas en papel de seda. Les agregó un mensaje de amor. Después cambió el dulce por pequeños regalos y, hacia 1860, añadió la tira que truena al jalarla. Primero los llamó «Bangs of Expectation».\n\nSu hijo Walter añadió los sombreros de papel. Por eso, en una mesa británica, la regla es clara: se jala el cracker con el vecino, cruzando los brazos si son muchos, y se usa el sombrero aunque uno se sienta ridículo. Hacia la década de 1890, la empresa de Smith ya empleaba a 2,000 personas.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Christmas_cracker_table.jpg?width=900",
+     "alt": "Mesa navideña con crackers envueltos junto a cada plato",
+     "pie": "Crackers listos en una mesa de Navidad: uno por invitado.",
+     "credito": "Wikimedia Commons"
+    },
+    "fuente": {
+     "nombre": "Victoria and Albert Museum: The Christmas cracker",
+     "url": "https://www.vam.ac.uk/articles/the-christmas-cracker"
+    },
+    "wiki": "Peladilla",
+    "claves": [
+     {
+      "nombre": "Peladilla",
+      "quien": "Almendra confitada, como el bombón francés que inspiró a Smith.",
+      "wiki": "Peladilla"
+     },
+     {
+      "nombre": "Clerkenwell",
+      "quien": "El barrio de Londres donde Smith tenía su confitería.",
+      "wiki": "Clerkenwell"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Quién inventó el cracker navideño y en qué se inspiró?",
+     "respuesta": "Tom Smith, confitero de Londres, inspirado en los bombones franceses envueltos en papel; lo patentó en 1847."
+    },
+    "fecha": "2026-12-22"
+   },
+   {
     "claves": [
      {
       "nombre": "Norwich",
@@ -1525,72 +1553,10 @@
     },
     "titulo": "El papel de regalo moderno nació porque se acabó el papel de seda",
     "wiki": "Regalo"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Ayuntamiento de Estocolmo",
-      "quien": "Donde está el Salón Azul del banquete.",
-      "wiki": "Ayuntamiento de Estocolmo"
-     },
-     {
-      "nombre": "Carlos XVI Gustavo de Suecia",
-      "quien": "El rey que entrega las medallas.",
-      "wiki": "Carlos XVI Gustavo de Suecia"
-     },
-     {
-      "nombre": "Fundación Nobel",
-      "quien": "La que organiza ceremonia y banquete.",
-      "wiki": "Fundación Nobel"
-     }
-    ],
-    "dato": "Cada 10 de diciembre, aniversario de la muerte de Alfred Nobel, el rey de Suecia entrega los premios en la Sala de Conciertos de Estocolmo. Esa misma mañana, los laureados ensayan cómo recibir la medalla y hacer la reverencia, sin el rey.",
-    "epoca": "2026",
-    "explicacion": "El código de vestimenta es el más formal que existe: frac con corbata blanca para los hombres y traje de noche para las mujeres; el traje nacional también se acepta. Para 2026 se esperan unos 1,560 invitados en la ceremonia, que empieza a las 16:00. Después viene el banquete en el Salón Azul del Ayuntamiento, para unas 1,250 personas en 2026.\n\nEl detalle: el Salón Azul no es azul. El arquitecto Ragnar Östberg pensaba pintarlo, pero al ver el ladrillo rojo cambió de idea, y el nombre se quedó. Y el de la Paz no se entrega en Estocolmo sino en Oslo, porque cuando murió Nobel, Suecia y Noruega estaban unidas.",
-    "fecha": "2026-12-10",
-    "fuente": {
-     "nombre": "NobelPrize.org: código de vestimenta",
-     "url": "https://www.nobelprize.org/ceremonies/dresscode/index.html"
-    },
-    "imagen": {
-     "alt": "Salón Azul del Ayuntamiento de Estocolmo",
-     "credito": "Wikimedia Commons",
-     "pie": "El Salón Azul de Estocolmo: de ladrillo rojo, sin una gota de pintura azul.",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Blå_hallen-Stockholm.jpg?width=900"
-    },
-    "materia": "Etiqueta y protocolo",
-    "pilar": "gusto",
-    "profundizar": {
-     "titulo": "Konserthuset: la ceremonia de entrega del Nobel",
-     "url": "https://konserthuset.se/en/about-us/our-operation/a-venue-for-award-ceremonies/the-nobel-prize-award-ceremony"
-    },
-    "repaso": {
-     "pregunta": "¿De qué color es el Salón Azul donde se celebra el banquete Nobel?",
-     "respuesta": "Rojo ladrillo: el arquitecto decidió no pintarlo, pero el nombre se quedó."
-    },
-    "titulo": "Hoy, los premios Nobel ensayan sus reverencias, y el rey no va al ensayo",
-    "wiki": "Premio Nobel"
    }
   ],
   "Filosofía para vivir": [
    {
-    "materia": "Filosofía para vivir",
-    "pilar": "mente",
-    "epoca": "1703",
-    "titulo": "El filósofo del «mejor de los mundos» vio su sistema binario en un libro chino",
-    "dato": "Leibniz ideó el sistema de unos y ceros que usan hoy las computadoras. En 1703 recibió una carta de un jesuita en Pekín que le mostró algo inesperado: los 64 hexagramas del *I Ching* chino se podían leer como números binarios.",
-    "explicacion": "Leibniz escribió su sistema binario en un manuscrito de 1679. Para él no era solo matemática: veía en el 1 y el 0 una imagen de la creación, todo a partir de la unidad y la nada. El jesuita Joachim Bouvet le escribió desde Pekín el 4 de noviembre de 1701; la carta llegó el 1 de abril de 1703, con un grabado de los hexagramas atribuidos al mítico Fu Xi.\n\nLeibniz publicó entonces su [[aritmética binaria|sistema de numeración que usa solo dos cifras, 0 y 1]], y citó a los chinos como prueba de que la idea era universal. Los historiadores discuten si los antiguos chinos pensaban en números o solo en símbolos. Pero el encuentro muestra algo útil: a veces la confirmación de una idea viene de una tradición que nunca habrías ido a buscar.",
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Diagram_of_I_Ching_hexagrams_owned_by_Gottfried_Wilhelm_Leibniz,_1701.jpg?width=900",
-     "alt": "Diagrama circular y cuadrado de los 64 hexagramas del I Ching",
-     "pie": "El diagrama de hexagramas que Bouvet envió a Leibniz.",
-     "credito": "Wikimedia Commons"
-    },
-    "fuente": {
-     "nombre": "History of Information: Leibniz expounds on binary arithmetic",
-     "url": "https://www.historyofinformation.com/detail.php?id=395"
-    },
-    "wiki": "Sistema binario",
     "claves": [
      {
       "nombre": "Gottfried Wilhelm Leibniz",
@@ -1603,11 +1569,28 @@
       "wiki": "I Ching"
      }
     ],
+    "dato": "Leibniz ideó el sistema de unos y ceros que usan hoy las computadoras. En 1703 recibió una carta de un jesuita en Pekín que le mostró algo inesperado: los 64 hexagramas del *I Ching* chino se podían leer como números binarios.",
+    "epoca": "1703",
+    "explicacion": "Leibniz escribió su sistema binario en un manuscrito de 1679. Para él no era solo matemática: veía en el 1 y el 0 una imagen de la creación, todo a partir de la unidad y la nada. El jesuita Joachim Bouvet le escribió desde Pekín el 4 de noviembre de 1701; la carta llegó el 1 de abril de 1703, con un grabado de los hexagramas atribuidos al mítico Fu Xi.\n\nLeibniz publicó entonces su [[aritmética binaria|sistema de numeración que usa solo dos cifras, 0 y 1]], y citó a los chinos como prueba de que la idea era universal. Los historiadores discuten si los antiguos chinos pensaban en números o solo en símbolos. Pero el encuentro muestra algo útil: a veces la confirmación de una idea viene de una tradición que nunca habrías ido a buscar.",
+    "fecha": "2026-12-21",
+    "fuente": {
+     "nombre": "History of Information: Leibniz expounds on binary arithmetic",
+     "url": "https://www.historyofinformation.com/detail.php?id=395"
+    },
+    "imagen": {
+     "alt": "Diagrama circular y cuadrado de los 64 hexagramas del I Ching",
+     "credito": "Wikimedia Commons",
+     "pie": "El diagrama de hexagramas que Bouvet envió a Leibniz.",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Diagram_of_I_Ching_hexagrams_owned_by_Gottfried_Wilhelm_Leibniz,_1701.jpg?width=900"
+    },
+    "materia": "Filosofía para vivir",
+    "pilar": "mente",
     "repaso": {
      "pregunta": "¿Qué relación vio Leibniz entre su sistema binario y el I Ching?",
      "respuesta": "Que los 64 hexagramas podían leerse como números binarios; se lo mostró el jesuita Bouvet en una carta que llegó en 1703."
     },
-    "fecha": "2026-12-21"
+    "titulo": "El filósofo del «mejor de los mundos» vio su sistema binario en un libro chino",
+    "wiki": "Sistema binario"
    },
    {
     "claves": [
@@ -1861,27 +1844,6 @@
   ],
   "Historia y geopolítica": [
    {
-    "materia": "Historia y geopolítica",
-    "pilar": "mundo",
-    "epoca": "c. 3200 a. C.",
-    "titulo": "Hoy, en Irlanda, el sol entra a una tumba más antigua que las pirámides",
-    "dato": "Cada año, alrededor del 21 de diciembre, la luz del amanecer recorre el pasillo de Newgrange, en Irlanda, e ilumina su cámara durante unos 17 minutos. La tumba se construyó hacia el 3200 a. C.",
-    "explicacion": "La luz entra por una abertura sobre la puerta, la [[caja de techo|abertura sobre la entrada de Newgrange que deja pasar el sol del solsticio hasta la cámara]]. Según el Museo Nacional de Irlanda, el arqueólogo Michael O'Kelly y su equipo fueron los primeros en presenciarlo, el 21 de diciembre de 1967. En la zona se decía que el sol entraba a la tumba, pero nadie lo había visto.\n\nHay un debate. En 2016, el arqueólogo Michael Gibbons sostuvo que la caja de techo es en parte una reconstrucción de las obras de O'Kelly. Otros especialistas, como Richard Hensey, responden que la alineación es original. Lo seguro: hace más de 5,000 años, un pueblo de agricultores sabía cuándo el sol empezaba a volver.",
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kerbstone_and_entrance_Newgrange_Tomb,_Co._Meath_-_geograph.org.uk_-_2244654.jpg?width=900",
-     "alt": "Entrada de Newgrange con la piedra tallada con espirales al frente",
-     "pie": "La entrada de Newgrange: sobre la puerta se ve la abertura por donde entra el sol.",
-     "credito": "Wikimedia Commons"
-    },
-    "fuente": {
-     "nombre": "Museo Nacional de Irlanda: The winter solstice at Newgrange",
-     "url": "https://museum.ie/en-IE/Collections-Research/Irish-Antiquities-Division-Collections/Irish-Antiquities-Articles/The-Winter-solstice-at-Newgrange"
-    },
-    "profundizar": {
-     "titulo": "CBS News: el debate sobre la caja de techo de Newgrange (2016)",
-     "url": "https://cbsnews.com/news/winter-solstice-newgrange-sun-trap-might-be-modern-invention"
-    },
-    "wiki": "Newgrange",
     "claves": [
      {
       "nombre": "Solsticio",
@@ -1894,11 +1856,32 @@
       "wiki": "Brú na Bóinne"
      }
     ],
+    "dato": "Cada año, alrededor del 21 de diciembre, la luz del amanecer recorre el pasillo de Newgrange, en Irlanda, e ilumina su cámara durante unos 17 minutos. La tumba se construyó hacia el 3200 a. C.",
+    "epoca": "c. 3200 a. C.",
+    "explicacion": "La luz entra por una abertura sobre la puerta, la [[caja de techo|abertura sobre la entrada de Newgrange que deja pasar el sol del solsticio hasta la cámara]]. Según el Museo Nacional de Irlanda, el arqueólogo Michael O'Kelly y su equipo fueron los primeros en presenciarlo, el 21 de diciembre de 1967. En la zona se decía que el sol entraba a la tumba, pero nadie lo había visto.\n\nHay un debate. En 2016, el arqueólogo Michael Gibbons sostuvo que la caja de techo es en parte una reconstrucción de las obras de O'Kelly. Otros especialistas, como Richard Hensey, responden que la alineación es original. Lo seguro: hace más de 5,000 años, un pueblo de agricultores sabía cuándo el sol empezaba a volver.",
+    "fecha": "2026-12-21",
+    "fuente": {
+     "nombre": "Museo Nacional de Irlanda: The winter solstice at Newgrange",
+     "url": "https://museum.ie/en-IE/Collections-Research/Irish-Antiquities-Division-Collections/Irish-Antiquities-Articles/The-Winter-solstice-at-Newgrange"
+    },
+    "imagen": {
+     "alt": "Entrada de Newgrange con la piedra tallada con espirales al frente",
+     "credito": "Wikimedia Commons",
+     "pie": "La entrada de Newgrange: sobre la puerta se ve la abertura por donde entra el sol.",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kerbstone_and_entrance_Newgrange_Tomb,_Co._Meath_-_geograph.org.uk_-_2244654.jpg?width=900"
+    },
+    "materia": "Historia y geopolítica",
+    "pilar": "mundo",
+    "profundizar": {
+     "titulo": "CBS News: el debate sobre la caja de techo de Newgrange (2016)",
+     "url": "https://cbsnews.com/news/winter-solstice-newgrange-sun-trap-might-be-modern-invention"
+    },
     "repaso": {
      "pregunta": "¿Qué pasa en Newgrange alrededor del 21 de diciembre?",
      "respuesta": "La luz del amanecer entra por una abertura sobre la puerta y llega hasta la cámara interior de la tumba, de unos 5,200 años."
     },
-    "fecha": "2026-12-21"
+    "titulo": "Hoy, en Irlanda, el sol entra a una tumba más antigua que las pirámides",
+    "wiki": "Newgrange"
    },
    {
     "claves": [
@@ -2009,17 +1992,6 @@
   ],
   "IA y el futuro": [
    {
-    "materia": "IA y el futuro",
-    "pilar": "futuro",
-    "epoca": "2025",
-    "titulo": "En un año, las IA pasaron de fallar casi siempre a usar la computadora casi como una persona",
-    "dato": "En la prueba OSWorld, donde una IA debe hacer tareas reales en una computadora, la precisión subió de cerca de 5% en 2024 a 66.3% en 2025. Las personas logran 72.35%.",
-    "explicacion": "OSWorld no mide si una IA conversa bien, sino si sabe abrir programas, llenar formularios, mover archivos y terminar tareas de oficina. Es lo que se llama un [[agente|programa de IA que actúa por su cuenta en un entorno, no solo responde preguntas]]. El dato viene del AI Index 2026 de Stanford.\n\nOjo con dos cosas. Una prueba de laboratorio no es una oficina real, con sistemas viejos y excepciones. Y 66% también quiere decir que falla una de cada tres tareas. Pero el salto en un solo año explica por qué las empresas hablan de agentes: las tareas repetitivas de computadora son las primeras que cambian.",
-    "fuente": {
-     "nombre": "Stanford HAI: The 2026 AI Index Report",
-     "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report"
-    },
-    "wiki": "Agente inteligente (inteligencia artificial)",
     "claves": [
      {
       "nombre": "Agente inteligente",
@@ -2032,11 +2004,22 @@
       "wiki": "Universidad Stanford"
      }
     ],
+    "dato": "En la prueba OSWorld, donde una IA debe hacer tareas reales en una computadora, la precisión subió de cerca de 5% en 2024 a 66.3% en 2025. Las personas logran 72.35%.",
+    "epoca": "2025",
+    "explicacion": "OSWorld no mide si una IA conversa bien, sino si sabe abrir programas, llenar formularios, mover archivos y terminar tareas de oficina. Es lo que se llama un [[agente|programa de IA que actúa por su cuenta en un entorno, no solo responde preguntas]]. El dato viene del AI Index 2026 de Stanford.\n\nOjo con dos cosas. Una prueba de laboratorio no es una oficina real, con sistemas viejos y excepciones. Y 66% también quiere decir que falla una de cada tres tareas. Pero el salto en un solo año explica por qué las empresas hablan de agentes: las tareas repetitivas de computadora son las primeras que cambian.",
+    "fecha": "2026-12-21",
+    "fuente": {
+     "nombre": "Stanford HAI: The 2026 AI Index Report",
+     "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report"
+    },
+    "materia": "IA y el futuro",
+    "pilar": "futuro",
     "repaso": {
      "pregunta": "¿Cuánto subió la precisión de las IA en OSWorld entre 2024 y 2025?",
      "respuesta": "De cerca de 5% a 66.3%, frente a 72.35% de las personas."
     },
-    "fecha": "2026-12-21"
+    "titulo": "En un año, las IA pasaron de fallar casi siempre a usar la computadora casi como una persona",
+    "wiki": "Agente inteligente (inteligencia artificial)"
    },
    {
     "claves": [
@@ -2141,6 +2124,36 @@
   ],
   "Inversión y finanzas personales": [
    {
+    "materia": "Inversión y finanzas personales",
+    "pilar": "patrimonio",
+    "epoca": "2030",
+    "titulo": "Para 2030, lo que se ahorra para tu retiro será más del doble que en 2020",
+    "dato": "La reforma de pensiones publicada en México en diciembre de 2020 sube poco a poco las aportaciones a las cuentas de retiro: de 6.5% del salario a 15% en 2030. Casi todo el aumento lo paga el patrón.",
+    "explicacion": "Según El Financiero, las aportaciones de patrón, trabajador y gobierno pasan de 6.5% a 15% del [[salario base de cotización|el salario con que se calculan las cuotas al IMSS e incluye prestaciones como aguinaldo y prima vacacional]]. El aumento empezó en 2023 y es mayor para los sueldos altos. La reforma también bajó las semanas de cotización necesarias para pensionarse de 1,250 a 750, que suben 25 cada año hasta llegar a 1,000 en 2031, y puso un tope a las comisiones de las Afores.\n\nPara un emprendedor tiene dos caras. Como trabajador, su cuenta crece más rápido por el interés compuesto. Como patrón, su costo por empleado formal sube cada enero hasta 2030. Conviene presupuestarlo desde ahora y no descubrirlo en la nómina.",
+    "fuente": {
+     "nombre": "El Financiero: Reforma de AMLO a las pensiones, cuánto ponen el gobierno, los empresarios y los trabajadores",
+     "url": "https://www.elfinanciero.com.mx/economia/2024/01/15/reforma-de-amlo-a-las-pensiones-cuanto-ponen-el-gobierno-los-empresarios-y-los-trabajadores/"
+    },
+    "wiki": "Administradoras de Fondos para el Retiro",
+    "claves": [
+     {
+      "nombre": "Consar",
+      "quien": "La comisión que regula y vigila a las Afores en México.",
+      "wiki": "Comisión Nacional del Sistema de Ahorro para el Retiro"
+     },
+     {
+      "nombre": "Instituto Mexicano del Seguro Social",
+      "quien": "El IMSS, que cobra las cuotas y otorga las pensiones de los trabajadores formales.",
+      "wiki": "Instituto Mexicano del Seguro Social"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Cuánto del salario se aportará a las cuentas de retiro en 2030, según la reforma de 2020?",
+     "respuesta": "15% del salario base de cotización, frente a 6.5% antes de la reforma."
+    },
+    "fecha": "2026-12-22"
+   },
+   {
     "claves": [
      {
       "nombre": "Banco Central Europeo",
@@ -2235,39 +2248,39 @@
     },
     "titulo": "El primer ETF no nació en Wall Street, sino en Toronto",
     "wiki": "Fondo cotizado"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Riesgo de tipo de interés",
-      "quien": "El riesgo de que suban las tasas y baje el precio de lo que ya tienes.",
-      "wiki": "Riesgo de tipo de interés"
-     },
-     {
-      "nombre": "Duración de Macaulay",
-      "quien": "La forma clásica de medir la sensibilidad de un bono a las tasas.",
-      "wiki": "Duración de Macaulay"
-     }
-    ],
-    "dato": "En 2020 Austria emitió un bono a 100 años con interés de 0.85%. Llegó a cotizar en unos 139 por cada 100 de valor y en octubre de 2023 cayó a unos 33.",
-    "epoca": "2020–2023",
-    "explicacion": "No hubo quiebra: Austria siguió pagando. El golpe vino de las tasas de interés. Cuando subieron en 2022, un bono que paga 0.85% durante un siglo dejó de valer lo mismo, porque los nuevos pagaban mucho más. Entre más lejano el vencimiento, más sensible es el precio a las tasas. A eso se le llama [[duración|Medida de cuánto cambia el precio de un bono cuando cambian las tasas de interés.]].\n\nLa lección es contraintuitiva: «sin riesgo de impago» no quiere decir «sin riesgo». Un bono largo puede perder tanto como una acción si las tasas suben. Esto explica un concepto; no es una recomendación de comprar o vender nada.",
-    "fecha": "2026-12-06",
-    "fuente": {
-     "nombre": "Saxo: The most infamous bond trade (ene 2024)",
-     "url": "https://www.home.saxo/content/articles/bonds/the-most-infamous-bond-trade-18012024"
-    },
-    "materia": "Inversión y finanzas personales",
-    "pilar": "patrimonio",
-    "repaso": {
-     "pregunta": "¿Por qué cayó el bono austriaco a 100 años si Austria siguió pagando?",
-     "respuesta": "Porque subieron las tasas: un bono largo con interés bajo pierde mucho valor cuando los nuevos pagan más."
-    },
-    "titulo": "Un bono «seguro» de Austria perdió más de tres cuartas partes de su precio",
-    "wiki": "Bono"
    }
   ],
   "Liderazgo e influencia": [
+   {
+    "materia": "Liderazgo e influencia",
+    "pilar": "caracter",
+    "epoca": "1930",
+    "titulo": "Gandhi caminó 24 días para recoger un puñado de lodo salado",
+    "dato": "El 12 de marzo de 1930 Gandhi salió a pie con unas decenas de seguidores hacia el mar. Llegó a Dandi el 5 de abril, tras 241 millas (unos 388 km). Al día siguiente levantó un trozo de lodo con sal. Ese gesto desató una desobediencia en la que unas 60,000 personas fueron arrestadas.",
+    "explicacion": "Según History.com, Gran Bretaña prohibía a los indios producir o vender sal y los obligaba a comprarla cara, con impuesto incluido. La sal era perfecta como símbolo: la necesitaba todo el mundo, ricos y pobres, y cualquiera entendía la injusticia. Gandhi avisó por carta al virrey Irwin y pidió, entre otras cosas, abolir el impuesto. Luego caminó, y la prensa contó cada etapa.\n\nAl levantar el lodo dijo: «Con esto estoy sacudiendo los cimientos del Imperio británico». En las semanas siguientes, miles produjeron sal ilegal en las costas; él mismo fue arrestado el 5 de mayo. Es un caso clásico de [[desobediencia civil|negarse en público y sin violencia a cumplir una ley que se considera injusta, aceptando el castigo]] y de liderazgo con un gesto simple: una acción que cualquiera podía imitar.",
+    "fuente": {
+     "nombre": "History.com: Gandhi's Salt March",
+     "url": "https://www.history.com/articles/gandhi-salt-march-india-british-colonial-rule"
+    },
+    "wiki": "Marcha de la sal",
+    "claves": [
+     {
+      "nombre": "Mahatma Gandhi",
+      "quien": "Líder de la independencia de la India y de la resistencia no violenta.",
+      "wiki": "Mahatma Gandhi"
+     },
+     {
+      "nombre": "Desobediencia civil",
+      "quien": "La estrategia de romper en público una ley injusta y aceptar el castigo.",
+      "wiki": "Desobediencia civil"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Por qué Gandhi eligió la sal para su protesta de 1930?",
+     "respuesta": "Porque los británicos prohibían a los indios producirla o venderla y la gravaban; todos la necesitaban y cualquiera entendía la injusticia."
+    },
+    "fecha": "2026-12-22"
+   },
    {
     "claves": [
      {
@@ -2361,63 +2374,10 @@
     },
     "titulo": "Solo 20% de los empleados del mundo está comprometido, y los jefes cayeron más",
     "wiki": "Gallup (empresa)"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Hermann Hesse",
-      "quien": "Novelista alemán, Nobel de Literatura 1946.",
-      "wiki": "Hermann Hesse"
-     },
-     {
-      "nombre": "Liderazgo",
-      "quien": "El concepto general que Greenleaf quiso redefinir.",
-      "wiki": "Liderazgo"
-     }
-    ],
-    "dato": "Robert K. Greenleaf, un ejecutivo de AT&T, acuñó la idea de *servant leadership* en su ensayo de 1970 «The Servant as Leader». La inspiración fue Leo, un criado de la novela *Viaje al Oriente*, de Hermann Hesse.",
-    "epoca": "1970",
-    "explicacion": "En la novela, Leo hace las tareas humildes de una expedición: carga, canta, anima. Cuando desaparece, el grupo se deshace. Al final se descubre que Leo era el jefe de la orden que organizaba el viaje. Greenleaf lo resumió: era siervo primero, y por eso líder.\n\nSu tesis: la autoridad que dura no nace del puesto, sino de servir a quienes guías. Hoy la idea se enseña en escuelas de negocios, aunque la evidencia sobre sus efectos varía según la empresa y cómo se mida.",
-    "fecha": "2026-12-10",
-    "fuente": {
-     "nombre": "Gonzaga University: Robert Greenleaf y el liderazgo de servicio",
-     "url": "https://www.gonzaga.edu/news-events/stories/robert-greenleaf-servant-leadership"
-    },
-    "imagen": {
-     "alt": "Hermann Hesse en 1927",
-     "credito": "Wikimedia Commons",
-     "pie": "Hermann Hesse en 1927, cinco años antes de publicar Viaje al Oriente.",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hermann_Hesse_1927_Photo_Gret_Widmann.jpg?width=900"
-    },
-    "materia": "Liderazgo e influencia",
-    "pilar": "caracter",
-    "repaso": {
-     "pregunta": "¿Qué personaje inspiró a Greenleaf la idea del liderazgo de servicio?",
-     "respuesta": "Leo, el criado de Viaje al Oriente de Hermann Hesse, que resultó ser el jefe de la orden."
-    },
-    "titulo": "El «liderazgo de servicio» salió de una novela de Hermann Hesse",
-    "wiki": "Viaje al Oriente"
    }
   ],
   "Literatura y mitología": [
    {
-    "materia": "Literatura y mitología",
-    "pilar": "cultura",
-    "epoca": "Siglo XIV",
-    "titulo": "El *Cantar de mio Cid* sobrevivió en un solo manuscrito",
-    "dato": "El primer gran poema de la literatura española existe gracias a un único códice, guardado hoy en la Biblioteca Nacional de España. Le faltan páginas: tiene 74 de las 78 originales.",
-    "explicacion": "Al final del manuscrito, un copista firma: «Per Abbat le escrivió en el mes de mayo», en una fecha que corresponde a 1207. Pero esa fecha es la del modelo perdido que copió; el códice que conservamos se hizo probablemente entre 1320 y 1330. Del poema original, escrito hacia 1200, no queda nada más.\n\nPor eso el comienzo del *Cantar* se reconstruye con una crónica medieval: la primera hoja se perdió. Imagina cuánta literatura desapareció así, sin dejar copia. Lo que leemos de la Edad Media es lo que tuvo la suerte de sobrevivir.",
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cantar_de_mio_Cid_f._1r_(rep).jpg?width=900",
-     "alt": "Primera página del manuscrito del Cantar de mio Cid",
-     "pie": "Primera hoja conservada del códice del *Cantar de mio Cid*.",
-     "credito": "Wikimedia Commons"
-    },
-    "fuente": {
-     "nombre": "Camino del Cid: el códice de Vivar",
-     "url": "https://www.caminodelcid.org/en/cid-history-legend/song-el-cid/vivar-codex"
-    },
-    "wiki": "Cantar de mio Cid",
     "claves": [
      {
       "nombre": "Per Abbat",
@@ -2435,11 +2395,28 @@
       "wiki": "Biblioteca Nacional de España"
      }
     ],
+    "dato": "El primer gran poema de la literatura española existe gracias a un único códice, guardado hoy en la Biblioteca Nacional de España. Le faltan páginas: tiene 74 de las 78 originales.",
+    "epoca": "Siglo XIV",
+    "explicacion": "Al final del manuscrito, un copista firma: «Per Abbat le escrivió en el mes de mayo», en una fecha que corresponde a 1207. Pero esa fecha es la del modelo perdido que copió; el códice que conservamos se hizo probablemente entre 1320 y 1330. Del poema original, escrito hacia 1200, no queda nada más.\n\nPor eso el comienzo del *Cantar* se reconstruye con una crónica medieval: la primera hoja se perdió. Imagina cuánta literatura desapareció así, sin dejar copia. Lo que leemos de la Edad Media es lo que tuvo la suerte de sobrevivir.",
+    "fecha": "2026-12-21",
+    "fuente": {
+     "nombre": "Camino del Cid: el códice de Vivar",
+     "url": "https://www.caminodelcid.org/en/cid-history-legend/song-el-cid/vivar-codex"
+    },
+    "imagen": {
+     "alt": "Primera página del manuscrito del Cantar de mio Cid",
+     "credito": "Wikimedia Commons",
+     "pie": "Primera hoja conservada del códice del *Cantar de mio Cid*.",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cantar_de_mio_Cid_f._1r_(rep).jpg?width=900"
+    },
+    "materia": "Literatura y mitología",
+    "pilar": "cultura",
     "repaso": {
      "pregunta": "¿Cuántos manuscritos medievales del Cantar de mio Cid se conservan?",
      "respuesta": "Solo uno, en la Biblioteca Nacional de España, con 74 de sus 78 hojas originales."
     },
-    "fecha": "2026-12-21"
+    "titulo": "El *Cantar de mio Cid* sobrevivió en un solo manuscrito",
+    "wiki": "Cantar de mio Cid"
    },
    {
     "claves": [
@@ -2976,23 +2953,6 @@
   ],
   "Oficios del lujo y estilo": [
    {
-    "materia": "Oficios del lujo y estilo",
-    "pilar": "gusto",
-    "epoca": "1887",
-    "titulo": "Un huevo de Fabergé perdido casi termina fundido como chatarra",
-    "dato": "Un comerciante de chatarra de Estados Unidos compró en un mercado de pulgas un huevo de oro por unos 14,000 dólares, pensando en fundirlo. Era el Tercer Huevo Imperial de Fabergé, de 1887, valuado en millones.",
-    "explicacion": "Peter Carl Fabergé hizo 50 huevos imperiales para los zares de Rusia; este fue un regalo de Pascua de 1887 para la emperatriz María Fiódorovna. Tras la Revolución, varios se vendieron y se perdieron. El comerciante leyó un artículo en internet sobre los huevos perdidos y buscó a Kieran McCarthy, de la casa londinense Wartski, que lo reconoció de inmediato. Por dentro guarda un reloj Vacheron Constantin.\n\nLa historia, publicada en 2014, enseña algo sobre el lujo: el valor no está solo en el oro. El metal valía unos miles de dólares; la autoría, la historia y la rareza, millones. Por eso en el lujo la [[procedencia|historia documentada de quién tuvo un objeto y cuándo]] vale tanto como el material.",
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Third_Imperial_Egg.jpg?width=900",
-     "alt": "Huevo de oro sobre un pedestal con patas de león",
-     "pie": "El Tercer Huevo Imperial, de 1887.",
-     "credito": "Wikimedia Commons"
-    },
-    "fuente": {
-     "nombre": "PBS NewsHour: Flea market find turns out to be original Fabergé worth millions (2014)",
-     "url": "https://www.pbs.org/newshour/arts/flea-market-find-turns-original-faberge-worth-millions"
-    },
-    "wiki": "Huevo de Fabergé",
     "claves": [
      {
       "nombre": "Peter Carl Fabergé",
@@ -3005,11 +2965,28 @@
       "wiki": "Alejandro III de Rusia"
      }
     ],
+    "dato": "Un comerciante de chatarra de Estados Unidos compró en un mercado de pulgas un huevo de oro por unos 14,000 dólares, pensando en fundirlo. Era el Tercer Huevo Imperial de Fabergé, de 1887, valuado en millones.",
+    "epoca": "1887",
+    "explicacion": "Peter Carl Fabergé hizo 50 huevos imperiales para los zares de Rusia; este fue un regalo de Pascua de 1887 para la emperatriz María Fiódorovna. Tras la Revolución, varios se vendieron y se perdieron. El comerciante leyó un artículo en internet sobre los huevos perdidos y buscó a Kieran McCarthy, de la casa londinense Wartski, que lo reconoció de inmediato. Por dentro guarda un reloj Vacheron Constantin.\n\nLa historia, publicada en 2014, enseña algo sobre el lujo: el valor no está solo en el oro. El metal valía unos miles de dólares; la autoría, la historia y la rareza, millones. Por eso en el lujo la [[procedencia|historia documentada de quién tuvo un objeto y cuándo]] vale tanto como el material.",
+    "fecha": "2026-12-21",
+    "fuente": {
+     "nombre": "PBS NewsHour: Flea market find turns out to be original Fabergé worth millions (2014)",
+     "url": "https://www.pbs.org/newshour/arts/flea-market-find-turns-original-faberge-worth-millions"
+    },
+    "imagen": {
+     "alt": "Huevo de oro sobre un pedestal con patas de león",
+     "credito": "Wikimedia Commons",
+     "pie": "El Tercer Huevo Imperial, de 1887.",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Third_Imperial_Egg.jpg?width=900"
+    },
+    "materia": "Oficios del lujo y estilo",
+    "pilar": "gusto",
     "repaso": {
      "pregunta": "¿Por cuánto compró el comerciante el Tercer Huevo Imperial y qué pensaba hacer con él?",
      "respuesta": "Por unos 14,000 dólares, y pensaba fundirlo por su oro."
     },
-    "fecha": "2026-12-21"
+    "titulo": "Un huevo de Fabergé perdido casi termina fundido como chatarra",
+    "wiki": "Huevo de Fabergé"
    },
    {
     "claves": [
@@ -3114,17 +3091,6 @@
   ],
   "Productos digitales escalables": [
    {
-    "materia": "Productos digitales escalables",
-    "pilar": "patrimonio",
-    "epoca": "2026",
-    "titulo": "La IA generativa se adoptó más rápido que internet",
-    "dato": "Según el AI Index 2026 de la Universidad Stanford, la IA generativa llegó a 53% de adopción en tres años, más rápido que internet o la computadora personal en la misma etapa.",
-    "explicacion": "Internet necesitaba cables, módems y computadoras. La computadora personal costaba miles de dólares. La IA generativa llegó por el navegador o el teléfono que ya tenías, y muchas veces gratis. Cuando un producto digital no exige comprar nada nuevo, su adopción se mide en meses.\n\nEl mismo informe dice que el uso de IA en organizaciones pasó de 55% en 2023 a 88% en 2025. Para un emprendedor, la lección es doble: los productos que viajan sobre la infraestructura existente escalan muy rápido, y la competencia también. Lo difícil ya no es llegar al cliente, sino que se quede.",
-    "fuente": {
-     "nombre": "Stanford HAI: The 2026 AI Index Report, capítulo de economía",
-     "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report/economy"
-    },
-    "wiki": "Inteligencia artificial generativa",
     "claves": [
      {
       "nombre": "Universidad Stanford",
@@ -3137,11 +3103,22 @@
       "wiki": "ChatGPT"
      }
     ],
+    "dato": "Según el AI Index 2026 de la Universidad Stanford, la IA generativa llegó a 53% de adopción en tres años, más rápido que internet o la computadora personal en la misma etapa.",
+    "epoca": "2026",
+    "explicacion": "Internet necesitaba cables, módems y computadoras. La computadora personal costaba miles de dólares. La IA generativa llegó por el navegador o el teléfono que ya tenías, y muchas veces gratis. Cuando un producto digital no exige comprar nada nuevo, su adopción se mide en meses.\n\nEl mismo informe dice que el uso de IA en organizaciones pasó de 55% en 2023 a 88% en 2025. Para un emprendedor, la lección es doble: los productos que viajan sobre la infraestructura existente escalan muy rápido, y la competencia también. Lo difícil ya no es llegar al cliente, sino que se quede.",
+    "fecha": "2026-12-21",
+    "fuente": {
+     "nombre": "Stanford HAI: The 2026 AI Index Report, capítulo de economía",
+     "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report/economy"
+    },
+    "materia": "Productos digitales escalables",
+    "pilar": "patrimonio",
     "repaso": {
      "pregunta": "¿Qué tan rápido se adoptó la IA generativa según el AI Index 2026?",
      "respuesta": "Llegó a 53% de adopción en tres años, más rápido que internet o la computadora personal."
     },
-    "fecha": "2026-12-21"
+    "titulo": "La IA generativa se adoptó más rápido que internet",
+    "wiki": "Inteligencia artificial generativa"
    },
    {
     "claves": [
@@ -3246,17 +3223,6 @@
   ],
   "Relaciones y vida social": [
    {
-    "materia": "Relaciones y vida social",
-    "pilar": "caracter",
-    "epoca": "1975",
-    "titulo": "Tres minutos de cara inmóvil bastan para que un bebé se derrumbe",
-    "dato": "En 1975, el psicólogo Edward Tronick pidió a madres que jugaran con su bebé y luego se quedaran con la cara inexpresiva. Los bebés pasaban del juego a la angustia en muy poco tiempo.",
-    "explicacion": "Tronick presentó el experimento ese año ante la Society for Research in Child Development. Primero la madre juega y responde. Luego deja la cara quieta, sin gestos. El bebé intenta recuperar la conexión: sonríe, señala, hace ruidos. Cuando no funciona, se pone serio, se inquieta y termina por voltear la cara.\n\nLo importante no es que los bebés sufran por un momento; se recuperan cuando la madre vuelve. Es lo que revela: desde los primeros meses, la relación es un ida y vuelta. No basta estar presente; hay que responder. Por eso una conversación con alguien que mira su teléfono se siente tan vacía.",
-    "fuente": {
-     "nombre": "Scientific American: Ed Tronick and the «Still Face Experiment»",
-     "url": "https://www.scientificamerican.com/blog/thoughtful-animal/ed-tronick-and-the-8220-still-face-experiment-8221/"
-    },
-    "wiki": "Teoría del apego",
     "claves": [
      {
       "nombre": "Teoría del apego",
@@ -3269,11 +3235,22 @@
       "wiki": "Psicología del desarrollo"
      }
     ],
+    "dato": "En 1975, el psicólogo Edward Tronick pidió a madres que jugaran con su bebé y luego se quedaran con la cara inexpresiva. Los bebés pasaban del juego a la angustia en muy poco tiempo.",
+    "epoca": "1975",
+    "explicacion": "Tronick presentó el experimento ese año ante la Society for Research in Child Development. Primero la madre juega y responde. Luego deja la cara quieta, sin gestos. El bebé intenta recuperar la conexión: sonríe, señala, hace ruidos. Cuando no funciona, se pone serio, se inquieta y termina por voltear la cara.\n\nLo importante no es que los bebés sufran por un momento; se recuperan cuando la madre vuelve. Es lo que revela: desde los primeros meses, la relación es un ida y vuelta. No basta estar presente; hay que responder. Por eso una conversación con alguien que mira su teléfono se siente tan vacía.",
+    "fecha": "2026-12-21",
+    "fuente": {
+     "nombre": "Scientific American: Ed Tronick and the «Still Face Experiment»",
+     "url": "https://www.scientificamerican.com/blog/thoughtful-animal/ed-tronick-and-the-8220-still-face-experiment-8221/"
+    },
+    "materia": "Relaciones y vida social",
+    "pilar": "caracter",
     "repaso": {
      "pregunta": "¿Qué hacen los bebés en el experimento de la cara inmóvil?",
      "respuesta": "Intentan recuperar la interacción; si no lo logran, se ponen serios, se angustian y voltean la cara."
     },
-    "fecha": "2026-12-21"
+    "titulo": "Tres minutos de cara inmóvil bastan para que un bebé se derrumbe",
+    "wiki": "Teoría del apego"
    },
    {
     "claves": [
@@ -3504,6 +3481,41 @@
   ],
   "Retórica y oratoria": [
    {
+    "materia": "Retórica y oratoria",
+    "pilar": "mente",
+    "epoca": "1867",
+    "titulo": "La frase más famosa de Juárez venía en un manifiesto escrito, y tenía padre filosófico",
+    "dato": "«El respeto al derecho ajeno es la paz» suele recordarse como un grito de Juárez. Viene de un manifiesto fechado el 15 de julio de 1867, al volver a la capital tras la caída del imperio de Maximiliano. Y la idea tiene raíces en Kant.",
+    "explicacion": "La frase completa es: «Entre los individuos, como entre las naciones, el respeto al derecho ajeno es la paz». Juárez la escribió en el manifiesto con que anunció la restauración de la República. El cierre funciona como un [[apotegma|dicho breve y sentencioso que resume una enseñanza]]: corto, simétrico y fácil de repetir. Por eso sobrevivió al resto del texto, que casi nadie recuerda.\n\nSegún Infobae, varios expertos ven detrás el pensamiento de Immanuel Kant en *La paz perpetua*, que hacía del respeto al derecho el único principio posible de la paz. No es plagio: es una idea europea condensada para un momento mexicano. Lección retórica: una frase perdura cuando aplica la misma regla a lo pequeño y a lo grande, a las personas y a las naciones.",
+    "fuente": {
+     "nombre": "Cultura Genial: El respeto al derecho ajeno es la paz, quién lo dijo y qué significa",
+     "url": "https://www.culturagenial.com/es/el-respeto-al-derecho-ajeno-es-la-paz/"
+    },
+    "wiki": "Benito Juárez",
+    "claves": [
+     {
+      "nombre": "Benito Juárez",
+      "quien": "Presidente de México que encabezó la República contra la intervención francesa.",
+      "wiki": "Benito Juárez"
+     },
+     {
+      "nombre": "Immanuel Kant",
+      "quien": "Filósofo alemán; su ensayo La paz perpetua (1795) se cita como inspiración de la frase.",
+      "wiki": "Immanuel Kant"
+     },
+     {
+      "nombre": "Segundo Imperio Mexicano",
+      "quien": "El imperio de Maximiliano, cuya caída en 1867 precedió al manifiesto.",
+      "wiki": "Segundo Imperio mexicano"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿De qué documento viene «el respeto al derecho ajeno es la paz»?",
+     "respuesta": "Del manifiesto de Juárez del 15 de julio de 1867, al volver a la capital tras la caída del imperio de Maximiliano."
+    },
+    "fecha": "2026-12-22"
+   },
+   {
     "claves": [
      {
       "nombre": "Seattle",
@@ -3612,45 +3624,39 @@
     },
     "titulo": "Roosevelt dio su discurso con una bala en el pecho",
     "wiki": "Intento de asesinato de Theodore Roosevelt"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Premio Nobel de Literatura",
-      "quien": "Faulkner recibió el de 1949, entregado en 1950.",
-      "wiki": "Premio Nobel de Literatura"
-     },
-     {
-      "nombre": "El ruido y la furia",
-      "quien": "Su novela más conocida (1929).",
-      "wiki": "El ruido y la furia"
-     }
-    ],
-    "dato": "El 10 de diciembre de 1950, William Faulkner dio en Estocolmo su discurso del Nobel: «Me niego a aceptar el fin del hombre». Habló rápido, lejos del micrófono y con su suave acento sureño; en la sala apenas se le oyó.",
-    "epoca": "1950",
-    "explicacion": "El discurso se volvió famoso al publicarse en la prensa, no en la sala. En el papel, su idea brillaba: en plena Guerra Fría y con miedo a la bomba, Faulkner dijo que el hombre no solo resistirá, sino que prevalecerá, porque tiene alma, compasión y capacidad de sacrificio.\n\nLa lección para un orador es doble. Un texto fuerte sobrevive a una mala entrega, pero solo si llega a escribirse y circular. Y si quieres que te escuchen en vivo, la voz, el ritmo y el micrófono importan tanto como la idea.",
-    "fecha": "2026-12-10",
-    "fuente": {
-     "nombre": "NobelPrize.org: discurso de William Faulkner en el banquete",
-     "url": "https://nobelprize.org/prizes/literature/1949/faulkner/speech"
-    },
-    "imagen": {
-     "alt": "Retrato de William Faulkner",
-     "credito": "Wikimedia Commons",
-     "pie": "William Faulkner fotografiado por Carl Van Vechten.",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carl_Van_Vechten_-_William_Faulkner.jpg?width=900"
-    },
-    "materia": "Retórica y oratoria",
-    "pilar": "mente",
-    "repaso": {
-     "pregunta": "¿Qué frase central dijo Faulkner en su discurso del Nobel de 1950?",
-     "respuesta": "«Me niego a aceptar el fin del hombre»; el hombre no solo resistirá, prevalecerá."
-    },
-    "titulo": "El discurso Nobel más citado casi nadie lo oyó",
-    "wiki": "William Faulkner"
    }
   ],
   "Salud y longevidad": [
+   {
+    "materia": "Salud y longevidad",
+    "pilar": "cuerpo",
+    "epoca": "1971",
+    "titulo": "Agua, sal y azúcar: el remedio que ha salvado unos 70 millones de vidas",
+    "dato": "En 1971, en campos de refugiados de la guerra de Bangladesh, casi 30% de los enfermos de cólera morían al principio. Con una solución de sal y azúcar en agua, la mortalidad bajó a menos de 4% en pocos meses.",
+    "explicacion": "El cólera mata por deshidratación: el cuerpo pierde agua y sales por la diarrea. Beber agua sola no basta, porque el intestino enfermo no la retiene. Pero, como explica Our World in Data, las células del intestino tienen receptores que absorben azúcar de forma activa, y el sodio es clave para ese proceso. Al entrar juntos, arrastran el agua con ellos.\n\nLos primeros ensayos se hicieron en Daca a fines de los años sesenta. En 1971 el médico Dilip Mahalanabis la usó en los campos de refugiados. Según Our World in Data, la [[terapia de rehidratación oral|tratamiento de la deshidratación con una solución de agua, sales y azúcar en proporciones exactas]] ha salvado unos 70 millones de vidas desde fines de los setenta y cuesta alrededor de 50 centavos de dólar. *The Lancet* la llamó uno de los mayores avances médicos del siglo XX.",
+    "fuente": {
+     "nombre": "Our World in Data: Oral rehydration therapy, a low-tech solution that has saved millions of lives",
+     "url": "https://ourworldindata.org/oral-rehydration-therapy"
+    },
+    "wiki": "Sales de rehidratación oral",
+    "claves": [
+     {
+      "nombre": "Cólera",
+      "quien": "Infección intestinal que mata por deshidratación; contra ella se probó el suero oral.",
+      "wiki": "Cólera"
+     },
+     {
+      "nombre": "Deshidratación",
+      "quien": "La pérdida de agua y sales del cuerpo; es lo que mata en el cólera y lo que corrige el suero.",
+      "wiki": "Deshidratación"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Por qué el suero oral lleva azúcar además de sal?",
+     "respuesta": "Porque el intestino absorbe el azúcar junto con el sodio de forma activa, y juntos arrastran el agua al cuerpo."
+    },
+    "fecha": "2026-12-22"
+   },
    {
     "claves": [
      {
@@ -3751,40 +3757,6 @@
     },
     "titulo": "Un alga que busca la luz dio un interruptor para las neuronas",
     "wiki": "Optogenética"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Truvada",
-      "quien": "La pastilla diaria con la que empezó la profilaxis contra el VIH en 2012.",
-      "wiki": "Truvada"
-     },
-     {
-      "nombre": "Organización Mundial de la Salud",
-      "quien": "Recomendó el lenacapavir en julio de 2025.",
-      "wiki": "Organización Mundial de la Salud"
-     }
-    ],
-    "dato": "En el ensayo PURPOSE 1, ninguna de las 2,134 mujeres que recibieron lenacapavir cada seis meses se infectó de VIH. La FDA lo aprobó en junio de 2025 y la OMS lo recomendó un mes después.",
-    "epoca": "2025",
-    "explicacion": "El lenacapavir, de Gilead, se vende en Estados Unidos como Yeztugo y se aprobó el 18 de junio de 2025 como la primera [[profilaxis preexposición|Medicamento que toma una persona sin VIH para evitar infectarse.]] que basta aplicar dos veces al año. En un segundo ensayo, PURPOSE 2, hubo 2 infecciones entre 2,179 participantes: 99.9% no se infectó. La OMS lo recomendó el 14 de julio de 2025.\n\nLa clave es la adherencia: una pastilla diaria se olvida; una inyección semestral, casi no. En septiembre de 2025 la Fundación Gates y otros socios anunciaron versiones genéricas a unos 40 dólares por persona al año para países de ingresos bajos, con suministro a gran escala desde 2027. No es una vacuna ni una cura: es prevención que hay que renovar.",
-    "fecha": "2026-12-14",
-    "fuente": {
-     "nombre": "OMS: recomienda el lenacapavir inyectable para prevenir el VIH (14 jul 2025)",
-     "url": "https://who.int/news/item/14-07-2025-who-recommends-injectable-lenacapavir-for-hiv-prevention"
-    },
-    "materia": "Salud y longevidad",
-    "pilar": "cuerpo",
-    "profundizar": {
-     "titulo": "Gilead: Yeztugo, la primera prevención aprobada cada seis meses",
-     "url": "https://www.gilead.com/news/news-details/2025/yeztugo-lenacapavir-is-now-the-first-and-only-fda-approved-hiv-prevention-option-offering-6-months-of-protection"
-    },
-    "repaso": {
-     "pregunta": "¿Qué resultado tuvo el lenacapavir en el ensayo PURPOSE 1?",
-     "respuesta": "Cero infecciones de VIH entre 2,134 mujeres que lo recibieron cada seis meses."
-    },
-    "titulo": "Dos inyecciones al año dieron 100% de protección contra el VIH en un ensayo",
-    "wiki": "Profilaxis preexposición para el VIH"
    }
   ]
  }
