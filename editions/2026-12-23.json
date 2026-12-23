@@ -1,0 +1,937 @@
+{
+ "schemaVersion": 6,
+ "id": "auxo-2026-12-23",
+ "numero": 62,
+ "fecha": "2026-12-23",
+ "disponibleDesde": "2026-12-23T08:00:00-06:00",
+ "titulo": "1955: Marlboro, el vaquero que le cambió la identidad a un cigarro",
+ "temporada": {
+  "id": "t11",
+  "numero": 11,
+  "titulo": "Cómo se construye una marca que dura",
+  "episodio": 3,
+  "totalEpisodios": 6
+ },
+ "portada": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marlboro_red_Old_pack.jpg?width=900",
+  "alt": "Cajetilla antigua de Marlboro roja y blanca",
+  "pie": "Marlboro en 1955: mismo nombre, nueva caja, nuevo cliente.",
+  "credito": "Wikimedia Commons"
+ },
+ "calentamiento": [
+  {
+   "pregunta": "¿En qué se inspiró el equipo de Root Glass para la forma de la botella?",
+   "respuesta": "En una ilustración de la mazorca del cacao que encontraron en una biblioteca de Terre Haute.",
+   "origen": "Edición #61"
+  },
+  {
+   "pregunta": "¿Por qué Qué bello es vivir se pasó tanto en televisión desde 1974?",
+   "respuesta": "Porque no se renovó su registro de derechos de autor y quedó en dominio público, así que las televisoras la pasaban sin pagar.",
+   "origen": "Edición #61"
+  },
+  {
+   "pregunta": "¿Qué dos trabajos puede hacer un transistor?",
+   "respuesta": "Amplificar una señal y funcionar como interruptor que deja pasar o corta la corriente.",
+   "origen": "Edición #61"
+  }
+ ],
+ "noticias": [
+  {
+   "id": "starship-doble-captura",
+   "ambito": "mundo",
+   "ambitoTexto": "Mundo",
+   "fecha": "2026-12-22",
+   "historiaEnCurso": {
+    "id": "starship-2026",
+    "titulo": "Starship y la recuperación completa del cohete",
+    "capitulo": 3,
+    "dondeIbamos": "El lunes 21 la torre de Starbase atrapó el propulsor del vuelo 16. La nave seguía en órbita con 24 satélites Starlink y su captura estaba prevista para el martes."
+   },
+   "titular": "SpaceX atrapa las dos etapas de Starship en el mismo vuelo por primera vez",
+   "quePaso": "El martes 22 de diciembre, la torre de Starbase, en Texas, atrapó la nave Ship 43 a las 19:45 UTC. Volvía tras unas 22.5 horas y 14 órbitas. Un día antes, la misma torre había atrapado el propulsor, unos 6.5 minutos después del despegue. Según SpaceX, nadie había recuperado antes un sistema de lanzamiento orbital completo. Musk escribió que «ambos están en buen estado y volverán a volar».",
+   "aMiQue": "Hecho: un cohete que se recupera entero se puede volver a usar, como un avión. SpaceX no ha dicho cuándo volverán a volar estas piezas.\n\nInterpretación: si la reutilización funciona, el costo de poner cada kilo en órbita debería bajar. Eso puede abaratar el internet satelital, que en México ya usan negocios en zonas sin fibra. Para un emprendedor, la lección es de economía pura: cuando lo caro se reutiliza, el costo de la siguiente unidad se desploma.",
+   "contexto": "La nave soltó 24 satélites Starlink V3 en su primera órbita; SpaceX dice que todos responden. Para volver, encendió un motor para salir de órbita y tres para enderezarse y caer en los brazos de la torre. El administrador de la NASA, Jared Isaacman, habló de «un umbral extraordinario». Según la AP, Starship le ha costado a SpaceX más de 15,000 millones de dólares.",
+   "queVigilar": "Cuándo vuelven a volar el propulsor y la nave, el primer lanzamiento desde Florida (la AP lo ve posible a fines de enero) y los ensayos de Artemis III para la NASA.",
+   "fuentes": [
+    {
+     "nombre": "The Next Web: SpaceX catches both Starship stages on one flight for the first time",
+     "url": "https://thenextweb.com/news/starship-double-catch-flight-16-full-recovery"
+    },
+    {
+     "nombre": "Universe Today: SpaceX catches Starship booster",
+     "url": "https://www.universetoday.com/articles/spacex-catches-starship-booster-setting-stage-for-a-rocket-milestone"
+    }
+   ]
+  },
+  {
+   "id": "peso-mejor-dia",
+   "ambito": "mexico",
+   "ambitoTexto": "México",
+   "fecha": "2026-12-21",
+   "historiaEnCurso": {
+    "id": "tasas-banxico",
+    "titulo": "Tasas de Banxico y el peso",
+    "capitulo": 23,
+    "dondeIbamos": "El lunes por la mañana el peso había bajado de 20 por dólar, después de una semana en la que el dólar llegó a su máximo del año, 20.16."
+   },
+   "titular": "El peso tuvo su mejor día desde noviembre y cerró en 19.93 por dólar",
+   "quePaso": "El lunes 21 de diciembre el dólar cerró en 19.93 pesos, según Banxico. El peso ganó 1%, su mejor jornada desde el 4 de noviembre. La causa principal fue un dólar más débil en el mundo: el índice DXY cayó 0.30%. Aun así, en el año el dólar acumula una subida de cerca de 12%, de 17.95 a más de 20.",
+   "aMiQue": "Hecho: el peso sigue muy por debajo de donde empezó el año. Un día bueno no borra un 12% de subida del dólar.\n\nInterpretación: para quien importa botellas, insumos o empaques, días como este son ventanas para cubrir compras de enero. Para quien vende en pesos, conviene fijar los precios de 2027 pensando en un dólar cerca de 20, no de 18.",
+   "contexto": "El peso cruzó la barrera de 20 por dólar el 10 de diciembre, por primera vez desde abril de 2025. Banxico tiene su tasa en 6.25% y la Fed subió la suya en diciembre. Esa diferencia, que se ha achicado, pesa sobre el atractivo del peso.",
+   "queVigilar": "El dato de inflación PCE de Estados Unidos de este miércoles 23 y la inflación de México de la primera quincena de diciembre.",
+   "fuentes": [
+    {
+     "nombre": "Expansión: Dólar cierra en 19.93 pesos; moneda mexicana tiene su mejor jornada desde el 4 de noviembre",
+     "url": "https://expansion.mx/mercados/2026/12/21/dolar-cierra-en-19-93-pesos-moneda-mexicana-tiene-su-mejor-jornada-desde-el-4-de-noviembre"
+    }
+   ]
+  }
+ ],
+ "historia": {
+  "tarjetas": [
+   {
+    "tipo": "adivina",
+    "gancho": "En 1954 Marlboro tenía menos del 1% del mercado y se anunciaba para mujeres. Tres años después era otra marca, sin cambiar de nombre.",
+    "contexto": "Marlboro nació en 1924 como un cigarro «de lujo» para mujeres. Su lema era «Mild as May», suave como mayo. Tenía una boquilla roja para que no se notara el lápiz labial. En 1954 casi nadie lo fumaba: alrededor de 0.25% del mercado de Estados Unidos. Philip Morris quería un cigarro con filtro para hombres, pero el filtro tenía fama de «cosa de mujeres». Llamó a una agencia de Chicago, Leo Burnett.",
+    "pregunta": "¿Qué cambió Philip Morris para rescatar a Marlboro?",
+    "opciones": [
+     "La mezcla de tabaco: hizo un cigarro mucho más fuerte",
+     "A quién le hablaba: mismo nombre, filtro, una caja nueva y un vaquero",
+     "El precio: lo vendió a la mitad que la competencia"
+    ],
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marlboro_red_Old_pack.jpg?width=900",
+     "alt": "Cajetilla roja y blanca de Marlboro de diseño antiguo",
+     "pie": "La cajetilla de cartón rígido con tapa abatible llegó con el relanzamiento de 1955.",
+     "credito": "Wikimedia Commons"
+    }
+   },
+   {
+    "tipo": "historia",
+    "titulo": "Un cigarro para damas que nadie quería",
+    "texto": "Chicago, 1954. Philip Morris tiene un problema y una oportunidad. Desde 1952 y 1953 empezaron a circular estudios y artículos que ligaban el cigarro con el cáncer. Muchos fumadores buscaban cigarros con [[filtro|boquilla de fibra que retiene parte del humo; entonces se vendía como más «seguro», aunque no lo era]]. Pero los cigarros con filtro se veían como un producto para mujeres.\n\nMarlboro era el peor punto de partida posible. Se había lanzado en 1924 como «el cigarro de lujo de Estados Unidos», con lemas como «Mild as May». Había tenido una boquilla de color marfil y otra roja, la «beauty tip», para disimular las marcas de labial. Antes de la Segunda Guerra Mundial vendía menos del 1% del tabaco del país.\n\nLeo Burnett y su redactor Draper Daniels tomaron el encargo. Buscaron una imagen de hombre que nadie discutiera. Probaron varias: el marinero, el obrero, el policía, el bombero, el ejecutivo, todos con un tatuaje en el dorso de la mano. Una foto de un vaquero texano en la revista *Life*, de 1949, les dio una pista.\n\nEn enero de 1955 salió el nuevo Marlboro. Traía filtro, el mismo nombre y una caja distinta: rígida, con tapa abatible, la *flip-top*. La había patentado la firma británica Molins, y el diseño gráfico, con el triángulo rojo, era de Frank Gianninoto. El lema lo decía todo: «Filter, Flavor, Flip-top box».",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul_Hornung_-_Marlboro,_the_filter_cigarette_with_the_unfiltered_taste,_1962.jpg?width=900",
+     "alt": "Anuncio de Marlboro de 1962 con un jugador de futbol americano",
+     "pie": "Anuncio de 1962: «el cigarro con filtro y sabor sin filtro». La campaña usaba hombres rudos para quitarle al filtro la fama de femenino.",
+     "credito": "Wikimedia Commons"
+    }
+   },
+   {
+    "tipo": "giro",
+    "titulo": "Lo que cambió fue el significado",
+    "texto": "La respuesta es la segunda. El tabaco no fue la clave y el precio tampoco. Lo que cambió fue a quién le hablaba la marca y qué decía de quien la fumaba.\n\nBurnett lo explicaba con pocas palabras. Según un estudio publicado en el *American Journal of Public Health* en 2013, para él el vaquero era «universal», [[viril|propio del varón; aquí, que transmite fuerza y aplomo masculinos]] «sin ser vulgar», y representaba «calidad sin esnobismo». En 1957 el vaquero ya había desplazado a los otros personajes. En 1963 nació «Marlboro Country», un paisaje entero en lugar de un hombre.\n\nLas cifras fueron enormes. Según el recuento de Quartr, Marlboro pasó de unos 6,400 millones de cigarros vendidos en 1955 a 19,500 millones en 1957, y de 0.25% del mercado en 1954 a 4.5% en 1958. En 1972 ya era la marca de tabaco más vendida del mundo. Ojo con una cifra que circula: «de 5,000 a 20,000 millones de dólares». Esas cantidades corresponden a cigarros, no a dólares.\n\nY aquí está la otra mitad del giro. Al menos cuatro hombres que aparecieron como vaqueros de Marlboro murieron de enfermedades ligadas al tabaco. Wayne McLaren murió de cáncer de pulmón en 1992, a los 51 años, después de hacer campaña contra el cigarro. Según su madre, sus últimas palabras fueron: «El tabaco te mata, y yo soy la prueba». El mismo poder que construyó la marca sirvió para vender un producto que mata.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marlboro_advertisement.png?width=900",
+     "alt": "Anuncio impreso de cigarros Marlboro",
+     "pie": "Un anuncio de Marlboro. El vaquero convirtió un producto en un paisaje y una identidad.",
+     "credito": "Wikimedia Commons"
+    }
+   },
+   {
+    "tipo": "herramienta",
+    "nombre": "Reposicionar: cambiar el significado sin cambiar el nombre",
+    "texto": "El caso Marlboro es el ejemplo clásico de [[reposicionamiento|estrategia para cambiar el lugar que una marca ocupa en la mente del cliente: para quién es, qué promete y contra quién compite]]. Sirve para cualquier producto que se volvió invisible o quedó encasillado.\n\n**1. Nombra el prejuicio.** ¿Qué cree el cliente que lo aleja? En Marlboro era «el filtro es para mujeres». No lo discutas con datos: cámbialo con una imagen.\n\n**2. Elige un símbolo que nadie discuta.** Burnett buscó el hombre más universal posible. Tu símbolo debe entenderse sin explicación, en un segundo.\n\n**3. Haz que el producto toque la promesa.** La caja rígida y el filtro hacían visible el cambio en la mano del cliente. Un reposicionamiento que solo vive en el anuncio no dura.\n\n**4. Sé constante.** El vaquero duró décadas. Un símbolo que cambia cada año no se vuelve de nadie.\n\n**5. Pregunta qué estás vendiendo.** La misma técnica sirve para vender salud o para esconder un daño. El límite no está en la herramienta, está en el producto."
+   },
+   {
+    "tipo": "dondeMas",
+    "titulo": "Dónde más aparece",
+    "texto": "**En el mezcal.** Durante décadas se vio como bebida de cantina y de pueblo. En los últimos veinte años muchas marcas lo reposicionaron con botellas sobrias, nombres de maestros mezcaleros y relatos de origen. El líquido seguía siendo agave destilado; cambió lo que decía de quien lo pide.\n\n**En una bebida lista para tomar.** Una marca RTD puede nacer encasillada como «bebida de fiesta barata». El camino de Marlboro sugiere no pelear con argumentos, sino elegir un mundo: un lugar, un momento o un tipo de persona que el cliente quiera ser. Y hacer que la lata o la botella lo cuenten sin texto.\n\n**En un suplemento premium.** Si el prejuicio es «eso es para gente enferma», la imagen debe mostrar a alguien sano que se cuida. Siempre dentro de lo que la regulación sanitaria permite decir."
+   },
+   {
+    "tipo": "llevaloATuVida",
+    "pregunta": "¿Qué prejuicio tiene hoy tu cliente sobre tu producto, y qué imagen podría desarmarlo sin decir una palabra?",
+    "texto": "Escribe el prejuicio en una frase corta. Luego elige una sola imagen que lo contradiga y pruébala con cinco clientes."
+   },
+   {
+    "tipo": "paraRecordar",
+    "frase": "Una marca no cambia cuando cambia el producto, sino cuando cambia lo que dice de quien la usa."
+   }
+  ],
+  "paraProfundizar": {
+   "titulo": "Quartr: Making the Marlboro Man (en inglés)",
+   "url": "https://quartr.com/insights/edge/making-the-marlboro-man",
+   "minutos": 15
+  },
+  "repaso": [
+   {
+    "pregunta": "¿Por qué Marlboro necesitaba un cambio en 1954?",
+    "respuesta": "Tenía alrededor de 0.25% del mercado, se asociaba con mujeres y Philip Morris quería un cigarro con filtro que atrajera a los hombres."
+   },
+   {
+    "pregunta": "¿Qué tres cosas anunciaba el lema de 1955?",
+    "respuesta": "Filtro, sabor y la caja con tapa abatible: «Filter, Flavor, Flip-top box»."
+   }
+  ],
+  "fuentes": [
+   {
+    "nombre": "American Journal of Public Health (2013): From Promotion to Cessation",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3673252"
+   },
+   {
+    "nombre": "Quartr: Making the Marlboro Man",
+    "url": "https://quartr.com/insights/edge/making-the-marlboro-man"
+   },
+   {
+    "nombre": "Smithsonian NMAH: Marlboro Advertising Collection",
+    "url": "https://si.edu/object/archives/sova-nmah-ac-0198"
+   },
+   {
+    "nombre": "Stanford SRITA: Marlboro Men",
+    "url": "https://tobacco.stanford.edu/cigarettes/filter-safety-myths/marlboro-men/"
+   },
+   {
+    "nombre": "Seattle Times (1992): Wayne McLaren",
+    "url": "https://archive.seattletimes.com/archive/19920724/1503707/wayne-mclaren-former-marlboro-man-who-became-anti-smoking-crusader"
+   }
+  ]
+ },
+ "materias": [
+  {
+   "materia": "Retórica y oratoria",
+   "pilar": "mente",
+   "formato": "desarmado",
+   "titulo": "Berlín, 1987: «Señor Gorbachov, derribe este muro», la frase que sus asesores quisieron borrar",
+   "contexto": "12 de junio de 1987. Ronald Reagan habla frente a la Puerta de Brandeburgo, con el Muro de Berlín a su espalda. Lo escuchan decenas de miles de personas. El redactor del discurso es Peter Robinson. El Departamento de Estado y el Consejo de Seguridad Nacional le mandaron al menos siete borradores alternativos, todos sin la frase central. El secretario de Estado, George Shultz, se opuso en persona.",
+   "pregunta": "¿Qué recurso hace que la frase final pegue tan fuerte?",
+   "opciones": [
+    "Una cifra impactante sobre los muertos en el Muro",
+    "Tres condiciones en escalera y luego dos órdenes directas, de menor a mayor, a una persona con nombre",
+    "Una cita en alemán de un poeta berlinés"
+   ],
+   "correcta": 1,
+   "revelacion": "El pasaje dice: «Secretario General Gorbachov, si busca la paz, si busca la prosperidad para la Unión Soviética y Europa del Este, si busca la liberalización: venga a esta puerta. Señor Gorbachov, abra esta puerta. Señor Gorbachov, derribe este muro».\n\nDesarmado: primero tres «si busca» en [[anáfora|repetición de una palabra o frase al inicio de varias oraciones seguidas]], que suben de lo general a lo concreto. Luego tres órdenes que crecen: venir, abrir, derribar. Y todo dirigido a un hombre con nombre, no a «la Unión Soviética». Robinson había propuesto decirlo en alemán; se quedó en inglés. Reagan sí dijo en alemán «Es gibt nur ein Berlin»: solo hay un Berlín.\n\nEl giro: en su momento casi nadie le hizo caso. La agencia soviética TASS lo llamó «abiertamente provocador» y la prensa lo cubrió poco. Cobró fama después del 9 de noviembre de 1989, cuando cayó el Muro. Lección: una frase concreta y dirigida espera su momento; una frase vaga no tiene momento.",
+   "idea": "Hablarle a una persona con nombre convierte una postura en un reto que todos recuerdan.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Photograph_of_President_Reagan_giving_a_speech_at_the_Berlin_Wall,_Brandenburg_Gate,_Federal_Republic_of_Germany_-_NARA_-_198585.jpg?width=900",
+    "alt": "Ronald Reagan habla en un podio frente a la Puerta de Brandeburgo",
+    "pie": "Reagan en la Puerta de Brandeburgo, el 12 de junio de 1987.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "National Archives (Prologue, 2007): «Tear Down This Wall»",
+    "url": "https://www.archives.gov/publications/prologue/2007/summer/berlin.html"
+   },
+   "wiki": "Muro de Berlín",
+   "claves": [
+    {
+     "nombre": "Puerta de Brandeburgo",
+     "quien": "El monumento de Berlín junto al Muro donde Reagan dio el discurso.",
+     "wiki": "Puerta de Brandeburgo"
+    },
+    {
+     "nombre": "Mijaíl Gorbachov",
+     "quien": "Líder soviético al que Reagan se dirigió por su nombre.",
+     "wiki": "Mijaíl Gorbachov"
+    },
+    {
+     "nombre": "Caída del Muro de Berlín",
+     "quien": "El 9 de noviembre de 1989, cuando la frase de Reagan se volvió famosa.",
+     "wiki": "Caída del muro de Berlín"
+    }
+   ],
+   "profundizar": {
+    "titulo": "American Presidency Project: texto completo del discurso (en inglés)",
+    "url": "https://www.presidency.ucsb.edu/documents/remarks-east-west-relations-the-brandenburg-gate-west-berlin"
+   },
+   "repaso": {
+    "pregunta": "¿Cómo recibió la prensa soviética el discurso de Reagan en 1987?",
+    "respuesta": "La agencia TASS lo llamó «abiertamente provocador»; la frase solo se volvió célebre tras la caída del Muro en 1989."
+   }
+  },
+  {
+   "materia": "Salud y longevidad",
+   "pilar": "cuerpo",
+   "formato": "mitoRealidad",
+   "titulo": "¿El azúcar pone hiperactivos a los niños? Lo que pasó cuando a las mamás se les mintió",
+   "contexto": "Posadas, piñatas y dulces. Casi todos los padres juran que el azúcar acelera a sus hijos. En 1994, en la Universidad de Kentucky, Daniel Hoover y Richard Milich reunieron a 35 niños de 5 a 7 años cuyas mamás decían que eran «sensibles al azúcar». A todos les dieron una bebida con aspartame, sin azúcar. A la mitad de las mamás les dijeron que su hijo había tomado mucha azúcar.",
+   "pregunta": "¿Mito o realidad: el azúcar provoca hiperactividad en los niños?",
+   "opciones": [
+    "Realidad: está bien demostrado",
+    "Mito: los estudios controlados no lo encuentran"
+   ],
+   "correcta": 1,
+   "revelacion": "Es mito, al menos en promedio. Las mamás que creían que su hijo había tomado azúcar lo calificaron como más hiperactivo. También lo vigilaron más de cerca y lo criticaron más. Los niños no habían tomado azúcar.\n\nEn 1995, la revista *JAMA* publicó un [[metaanálisis|estudio que combina los resultados de muchos estudios para sacar una conclusión más sólida]] de Wolraich y su equipo: 16 reportes con 23 estudios en los que ni niños ni observadores sabían quién recibía azúcar. Conclusión: el azúcar no afecta la conducta ni el desempeño mental de los niños. Los autores dejaron una nota honesta: no se puede descartar un efecto pequeño o en algunos niños.\n\nLo que sí acelera a los niños es el contexto: fiestas, otros niños, desvelos y la emoción del momento. El azúcar tiene otros problemas bien probados, como las caries y el exceso de calorías. Pero la hiperactividad está, sobre todo, en los ojos de quien mira.",
+   "idea": "Lo que esperamos ver cambia lo que vemos: incluso en nuestros propios hijos.",
+   "fuente": {
+    "nombre": "Wolraich, Wilson y White, JAMA 1995 (PubMed)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/7474248/"
+   },
+   "wiki": "Sesgo del observador",
+   "claves": [
+    {
+     "nombre": "Sustancia placebo",
+     "quien": "Lo que recibieron todos los niños del estudio de 1994: una bebida sin azúcar.",
+     "wiki": "Sustancia placebo"
+    },
+    {
+     "nombre": "TDAH",
+     "quien": "Trastorno con el que se suele asociar, sin respaldo sólido, el consumo de azúcar.",
+     "wiki": "Trastorno por déficit de atención con hiperactividad"
+    }
+   ],
+   "profundizar": {
+    "titulo": "Hoover y Milich (1994): Effects of sugar ingestion expectancies on mother-child interactions",
+    "url": "https://uknowledge.uky.edu/psychology_facpub/13"
+   },
+   "repaso": {
+    "pregunta": "¿Qué recibieron en realidad los niños del estudio de Hoover y Milich?",
+    "respuesta": "Un placebo con aspartame; aun así, las mamás que creían que habían tomado azúcar los vieron más hiperactivos."
+   }
+  },
+  {
+   "materia": "Gastronomía, vino y destilados",
+   "pilar": "gusto",
+   "formato": "sigueDinero",
+   "titulo": "Azafrán: por qué un kilo cuesta miles de dólares y en Núremberg se castigaba con la hoguera",
+   "contexto": "Cada flor de *Crocus sativus* tiene tres [[estigmas|la parte de la flor que recibe el polen; en el azafrán son tres hebras rojas]] rojos. Hay que cosecharlos a mano, uno por uno, en las pocas semanas de otoño en que florece. Secos, pierden cerca del 80% de su peso.",
+   "pregunta": "¿Cuántas flores se necesitan, aproximadamente, para un kilo de azafrán?",
+   "opciones": [
+    "Unas 5,000",
+    "Unas 25,000",
+    "Entre 150,000 y 200,000"
+   ],
+   "correcta": 2,
+   "revelacion": "Hacen falta entre 150,000 y 200,000 flores por kilo. Según la Universidad de Cambridge, eso supone más de 400 horas de trabajo. Ahí está todo el precio: casi no hay máquina que reemplace los dedos. Irán produce alrededor del 90% del azafrán del mundo. El precio va de unos 1,100 a más de 10,000 dólares por kilo, según la calidad y el punto de venta.\n\nCuando algo vale tanto, aparece el fraude. En la Edad Media se mezclaba con cúrcuma, cártamo (el «azafrán bastardo»), fibras teñidas y hasta crin de caballo. Núremberg creó un código de inspección, el *Safranschou*. A los adulteradores se les multaba, encarcelaba y, en casos extremos, se les quemaba vivos. En el siglo XIV hubo incluso una «guerra del azafrán» de 14 semanas, que empezó con el robo de un cargamento.\n\nPara reconocer el bueno: hebras enteras, rojas, con la punta en forma de trompeta. Si es barato o viene en polvo sin marca, desconfía.",
+   "idea": "El precio de un lujo suele ser el precio de las horas humanas que no se pueden ahorrar.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Crocus_sativus_-_Saffron_crocus_-_Safran_01.JPG?width=900",
+    "alt": "Flor morada de azafrán con sus estigmas rojos",
+    "pie": "Flor de *Crocus sativus*: los tres hilos rojos son el azafrán.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "University of Cambridge: Saffron",
+    "url": "https://www.cam.ac.uk/stories/saffron"
+   },
+   "wiki": "Historia del azafrán",
+   "claves": [
+    {
+     "nombre": "Crocus sativus",
+     "quien": "La planta de la que se obtiene el azafrán.",
+     "wiki": "Crocus sativus"
+    },
+    {
+     "nombre": "Comercio del azafrán",
+     "quien": "Cómo se produce, se vende y se adultera la especia más cara.",
+     "wiki": "Comercio y uso del azafrán"
+    }
+   ],
+   "profundizar": {
+    "titulo": "JSTOR Daily: Saffron, the story of the world's most expensive spice (en inglés)",
+    "url": "https://daily.jstor.org/saffron-the-story-of-the-worlds-most-expensive-spice/"
+   },
+   "repaso": {
+    "pregunta": "¿Qué país produce cerca del 90% del azafrán del mundo?",
+    "respuesta": "Irán."
+   }
+  },
+  {
+   "materia": "Productos digitales escalables",
+   "pilar": "patrimonio",
+   "formato": "elCaso",
+   "titulo": "Domestika: cursos creativos a 10 dólares y una valuación de 1,300 millones",
+   "contexto": "Domestika nació en 2002 en España como una comunidad en línea de diseñadores e ilustradores. Años después empezó a vender cursos grabados por creativos y se mudó a Berkeley, California. En enero de 2022 levantó 110 millones de dólares con una valuación de 1,300 millones; lideró Zeev Ventures. Tenía más de 8 millones de miembros y más de 2,000 cursos en seis idiomas.",
+   "pregunta": "¿Cómo cobraba Domestika, a diferencia de muchas plataformas de cursos?",
+   "opciones": [
+    "Solo con una suscripción mensual de todo incluido",
+    "Curso por curso, a precios bajos (de 10 a 15 dólares en promedio) y con acceso de por vida",
+    "Gratis, con publicidad dentro de los videos"
+   ],
+   "correcta": 1,
+   "revelacion": "Vendía cada curso por separado, con un precio promedio de 10 a 15 dólares y acceso para siempre. Su director, Julio G. Cotorruelo, lo dijo a TechCrunch: «No creemos en un modelo de todo lo que puedas comer». Producir un curso cuesta una vez; venderlo a la persona un millón casi no cuesta nada. Por eso podía cobrar poco y venderlo en seis idiomas.\n\nPero el [[coste marginal|lo que cuesta producir o atender a un cliente más]] casi cero no protege de todo. Después de la ronda de 2022 llegaron los recortes. En febrero de 2023 anunció un despido colectivo de 89 de sus 198 empleados en España, y parte de las tareas se pasaría a herramientas de IA. También hubo quejas de usuarios que no lograban cancelar su suscripción Plus.\n\nLección: un catálogo digital escala sin límite, pero el gasto en anuncios, personal y crecimiento sí tiene límite. Lo que escala es el producto, no necesariamente la empresa.",
+   "idea": "El producto digital escala solo; la empresa que lo vende, no.",
+   "fuente": {
+    "nombre": "TechCrunch (2022): Domestika raises $110M on a $1.3B valuation",
+    "url": "https://techcrunch.com/2022/01/27/domestika-raises-110m-on-a-1-3b-valuation-to-expand-its-learning-community-for-creative-types/"
+   },
+   "wiki": "Aprendizaje electrónico",
+   "claves": [
+    {
+     "nombre": "Coste marginal",
+     "quien": "Lo que cuesta vender un curso más; en Domestika, casi nada.",
+     "wiki": "Coste marginal"
+    },
+    {
+     "nombre": "Hotmart",
+     "quien": "Otra plataforma de cursos, con un modelo distinto: el creador vende y los afiliados promueven.",
+     "wiki": "Hotmart"
+    }
+   ],
+   "profundizar": {
+    "titulo": "El Salto: Domestika y el ERE de 2023",
+    "url": "https://www.elsaltodiario.com/laboral/domestika-sustituye-creatividad-inteligencia-artificial-ere-casi-mitad-plantilla"
+   },
+   "repaso": {
+    "pregunta": "¿Cuál era el precio promedio de un curso de Domestika según TechCrunch?",
+    "respuesta": "De 10 a 15 dólares, curso por curso, con acceso de por vida."
+   }
+  }
+ ],
+ "hechos": [
+  {
+   "materia": "Mente y decisiones",
+   "pilar": "mente",
+   "epoca": "1974",
+   "titulo": "La paradoja de Abilene: un viaje que nadie quería y todos aceptaron",
+   "dato": "En 1974 el profesor Jerry B. Harvey contó un domingo de calor en Coleman, Texas. Su familia manejó 53 millas, sin aire acondicionado, para cenar mal en Abilene. Al volver descubrieron que ninguno de los cuatro quería ir.",
+   "explicacion": "El suegro lo propuso creyendo que los demás se aburrían. Cada uno dijo que sí para no incomodar a los otros. Harvey llamó a esto «la administración del acuerdo»: un grupo puede decidir algo que nadie quiere porque todos callan su desacuerdo.\n\nNo es lo mismo que el [[pensamiento de grupo|cuando la presión por estar de acuerdo impide que un grupo piense con crítica]]. En Abilene no hay presión: hay miedo a ser el único que dice que no. Lección para una junta: pregunta en privado o por escrito antes de votar en voz alta.",
+   "fuente": {
+    "nombre": "Jerry B. Harvey: The Abilene Paradox (texto del artículo)",
+    "url": "https://palousemindfulness.com/docs/Abilene-Paradox.pdf"
+   },
+   "wiki": "Paradoja de Abilene",
+   "claves": [
+    {
+     "nombre": "Pensamiento de grupo",
+     "quien": "Fenómeno vecino: el grupo deja de pensar con crítica por mantener la armonía.",
+     "wiki": "Pensamiento grupal"
+    },
+    {
+     "nombre": "Falsificación de preferencias",
+     "quien": "Decir en público lo contrario de lo que uno quiere en privado.",
+     "wiki": "Falsificación de preferencias"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué es la paradoja de Abilene?",
+    "respuesta": "Cuando un grupo acuerda algo que ninguno de sus miembros quiere, porque cada uno calla su desacuerdo para no incomodar."
+   }
+  },
+  {
+   "materia": "Disciplina y hábitos",
+   "pilar": "caracter",
+   "epoca": "c. 530",
+   "titulo": "Antes de las fábricas, los monjes ya vivían al minuto",
+   "dato": "La Regla de san Benito, escrita hacia 530–540, fijó para los monjes horas de oración, trabajo y lectura. Su capítulo 48 empieza: «La ociosidad es enemiga del alma». El historiador Lewis Mumford sostuvo que esa disciplina ayudó a crear el reloj mecánico.",
+   "explicacion": "Los monasterios necesitaban rezar a horas fijas, incluso de noche, y los relojes de agua se congelaban en invierno. Los primeros relojes mecánicos tocaban campanas en vez de mostrar una carátula; la palabra inglesa *clock* viene del latín *clocca*, campana. Mumford, en *Técnica y civilización* (1934), vio ahí el origen del tiempo disciplinado.\n\nLos historiadores matizan: el reloj mecánico apareció en el siglo XIII en un entorno más amplio, con ciudades, iglesias y trabajadores que querían cobrar por hora. Pero la idea de fondo sigue en pie: un horario fijo libera a la voluntad de decidir cada vez.",
+   "fuente": {
+    "nombre": "Museum of the History of Science, Oxford: los relojes y los monasterios",
+    "url": "https://www.cabinet.ox.ac.uk/node/14501"
+   },
+   "wiki": "Regla de san Benito",
+   "claves": [
+    {
+     "nombre": "Técnica y civilización",
+     "quien": "Libro de Lewis Mumford (1934) que puso al reloj en el centro de la era moderna.",
+     "wiki": "Técnica y civilización"
+    },
+    {
+     "nombre": "Orden de San Benito",
+     "quien": "La orden que vivía según esa regla y difundió sus horarios por Europa.",
+     "wiki": "Orden de San Benito"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Con qué frase empieza el capítulo 48 de la Regla de san Benito?",
+    "respuesta": "«La ociosidad es enemiga del alma»."
+   }
+  },
+  {
+   "materia": "Deporte y aire libre",
+   "pilar": "cuerpo",
+   "epoca": "2025",
+   "titulo": "La dueña del récord mundial de maratón está suspendida, y el récord sigue vigente",
+   "dato": "Ruth Chepngetich corrió el maratón de Chicago en 2:09:56 el 13 de octubre de 2024, récord mundial femenino. En octubre de 2025 recibió tres años de suspensión por dopaje. El récord no se le quitó.",
+   "explicacion": "Su muestra positiva, por un diurético llamado hidroclorotiazida, es del 14 de marzo de 2025. La Unidad de Integridad del Atletismo solo anula los resultados posteriores a esa fecha, y la marca de Chicago es anterior. La sanción era de cuatro años; se redujo a tres porque admitió la falta pronto.\n\nLa historia deja una pregunta incómoda: un récord puede ser legal sin ser confiable. Algunos medios especializados señalan que la Unidad aún podría revisarlo si prueba dopaje intencional antes de 2025.",
+   "fuente": {
+    "nombre": "Athletics Integrity Unit: comunicado sobre la sanción a Chepngetich (2025)",
+    "url": "https://www.athleticsintegrity.org/downloads/pdfs/other/Press-Release_Howman-Nobody-Above-the-Rules-%E2%80%93-AIU-Bans-Chepngetich-for-3-Years.pdf"
+   },
+   "wiki": "Maratón de Chicago",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ruth_Chepngetich_(2021_Chichago_Marathon).jpg?width=900",
+    "alt": "Ruth Chepngetich corriendo en el maratón de Chicago",
+    "pie": "Ruth Chepngetich en el maratón de Chicago de 2021.",
+    "credito": "Wikimedia Commons"
+   },
+   "claves": [
+    {
+     "nombre": "Maratón de Chicago",
+     "quien": "La carrera donde se corrió el récord, una de las más rápidas del mundo.",
+     "wiki": "Maratón de Chicago"
+    },
+    {
+     "nombre": "Grandes maratones",
+     "quien": "El circuito de las seis carreras de maratón más importantes.",
+     "wiki": "Grandes Maratones"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Por qué no se le quitó a Chepngetich el récord mundial de maratón?",
+    "respuesta": "Porque su muestra positiva es de marzo de 2025 y solo se anulan resultados posteriores; el récord de Chicago es de octubre de 2024."
+   }
+  },
+  {
+   "materia": "Arte y pintura",
+   "pilar": "cultura",
+   "epoca": "2026",
+   "titulo": "México frenó en Nueva York la subasta de un cuadro de Frida",
+   "dato": "El 17 de noviembre de 2026, Christie's retiró de una subasta en Nueva York *Congreso de los pueblos por la paz*, de Frida Kahlo, a petición del INBAL. Un año antes, *El sueño (La cama)* se vendió en 54.7 millones de dólares, récord para una artista mujer.",
+   "explicacion": "Un decreto de 1984 declaró toda la obra de Kahlo [[monumento artístico|categoría legal mexicana que protege obras y prohíbe su exportación definitiva]]. Las obras que están en México no pueden salir para siempre; por eso su mercado se partió en dos. Lo que ya estaba fuera se vende mucho más caro: *El sueño* se subastó en Sotheby's el 20 de noviembre de 2025 y superó el récord de Georgia O'Keeffe, de 44.4 millones.\n\nEn el caso de Christie's, el INBAL citó la ley de monumentos, el decreto de 1984 y dudas sobre la procedencia del cuadro. Mientras tanto, la Suprema Corte revisa si ese decreto excede las facultades del Ejecutivo. La decisión puede cambiar el valor de cada Frida que hay en México.",
+   "fuente": {
+    "nombre": "Publimetro: Frida Kahlo, frenan subasta de cuadro valuado en 35 mdd (2026)",
+    "url": "https://www.publimetro.com.mx/noticias/2026/11/18/frida-kahlo-frenan-subasta-de-cuadro-valuado-en-35-mdd/"
+   },
+   "wiki": "Frida Kahlo",
+   "claves": [
+    {
+     "nombre": "Frida Kahlo",
+     "quien": "Pintora mexicana; su obra es monumento artístico desde 1984.",
+     "wiki": "Frida Kahlo"
+    },
+    {
+     "nombre": "Las dos Fridas",
+     "quien": "Una de sus obras más conocidas, que se conserva en México.",
+     "wiki": "Las dos Fridas"
+    }
+   ],
+   "profundizar": {
+    "titulo": "Artnet: el récord de El sueño (La cama) en Sotheby's (en inglés)",
+    "url": "https://news.artnet.com/market/frida-kahlo-el-sueno-sothebys-auction-2690737"
+   },
+   "repaso": {
+    "pregunta": "¿Por qué una obra de Frida que está en México no puede venderse para siempre al extranjero?",
+    "respuesta": "Porque un decreto de 1984 declaró toda su obra monumento artístico, lo que prohíbe su exportación definitiva."
+   }
+  },
+  {
+   "materia": "Derecho y poder",
+   "pilar": "mundo",
+   "epoca": "1876",
+   "titulo": "La marca registrada número 1 del Reino Unido es un triángulo rojo de cerveza",
+   "dato": "El 1 de enero de 1876, el primer día en que se pudo registrar una marca en el Reino Unido, el triángulo rojo de la cervecería Bass se convirtió en la marca número 1. En enero de 2026 la oficina británica celebró sus 150 años.",
+   "explicacion": "La Ley de Registro de Marcas de 1875 entró en vigor a la medianoche del 31 de diciembre. Antes, defender un nombre o un logo contra copias era un pleito caro y lento. Con el registro, la marca se volvió un bien con número, fecha y dueño. Bass se quedó también con los registros 2 y 3.\n\nCircula la historia de un empleado que pasó la noche formado frente a la oficina para ganar el primer lugar. La propia oficina británica la cuenta como «leyenda». Lo que sí es cierto: el triángulo fue tan reconocible que Manet lo pintó en las botellas de *Un bar del Folies-Bergère*.",
+   "fuente": {
+    "nombre": "UK IPO blog (2026): The red triangle that made history",
+    "url": "https://ipo.blog.gov.uk/2026/01/08/the-red-triangle-that-made-history-celebrating-150-years-of-uk-trade-mark-no-1/"
+   },
+   "wiki": "Cervecería Bass",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bass_logo_oldest_trademark.svg?width=900",
+    "alt": "Triángulo rojo de la cervecería Bass",
+    "pie": "El triángulo rojo de Bass, marca registrada número 1 del Reino Unido.",
+    "credito": "Wikimedia Commons"
+   },
+   "claves": [
+    {
+     "nombre": "Cervecería Bass",
+     "quien": "La cervecera de Burton upon Trent dueña del triángulo rojo.",
+     "wiki": "Cervecería Bass"
+    },
+    {
+     "nombre": "Un bar del Folies-Bergère",
+     "quien": "Cuadro de Manet (1882) donde aparecen botellas con el triángulo de Bass.",
+     "wiki": "Un bar del Folies-Bergère"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Cuál fue la primera marca registrada del Reino Unido y cuándo?",
+    "respuesta": "El triángulo rojo de la cervecería Bass, el 1 de enero de 1876."
+   }
+  },
+  {
+   "materia": "Economía y mercados",
+   "pilar": "patrimonio",
+   "epoca": "1606",
+   "titulo": "Los primeros accionistas cobraron su dividendo en especias",
+   "dato": "La acción más antigua que se conserva es un recibo de 1606 de la Compañía Neerlandesa de las Indias Orientales (VOC). Su dueño, Pieter Harmensz, era mensajero de la ciudad de Enkhuizen. Y el primer dividendo de la compañía, en 1610, se pagó en macis.",
+   "explicacion": "La VOC se fundó el 20 de marzo de 1602 y vendió participaciones a cualquiera que quisiera invertir. Esas participaciones se compraban y vendían entre particulares: así nació la bolsa de Ámsterdam. El recibo de Harmensz, por 150 florines, lo encontró en 2010 un estudiante en el archivo de Hoorn. Al reverso se anotaron dividendos hasta 1650.\n\nEl dividendo de 1610 se pagó en [[macis|la capa roja que envuelve la nuez moscada; se usa como especia]], por un valor de 75% del capital. Tenía lógica: la compañía era rica en especias y pobre en efectivo. Un dividendo no siempre fue dinero; fue una parte de lo que la empresa producía.",
+   "fuente": {
+    "nombre": "Westfries Archief: The oldest share",
+    "url": "https://westfriesarchief.nl/historie/thema-s/geld-en-handel/the-oldest-share"
+   },
+   "wiki": "Compañía Neerlandesa de las Indias Orientales",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/VOC_aandeel_9_september_1606.jpg?width=900",
+    "alt": "Documento manuscrito de una acción de la VOC de 1606",
+    "pie": "El recibo de 1606 de Pieter Harmensz, la acción más antigua que se conoce.",
+    "credito": "Wikimedia Commons"
+   },
+   "claves": [
+    {
+     "nombre": "VOC",
+     "quien": "La compañía comercial neerlandesa fundada en 1602, primera en vender acciones al público.",
+     "wiki": "Compañía Neerlandesa de las Indias Orientales"
+    },
+    {
+     "nombre": "Comercio de especias",
+     "quien": "El negocio que hizo rica a la VOC y que pagó sus primeros dividendos.",
+     "wiki": "Especia"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿En qué pagó la VOC su primer dividendo, en 1610?",
+    "respuesta": "En macis, una especia, por un valor de 75% del capital."
+   }
+  },
+  {
+   "materia": "El cosmos",
+   "pilar": "futuro",
+   "epoca": "2024",
+   "titulo": "La noche en que hubo auroras sobre la Ciudad de México",
+   "dato": "El 10 de mayo de 2024 la Tierra sufrió la primera tormenta geomagnética de nivel G5, el máximo, desde 2003. Según la Gaceta UNAM, hubo auroras visibles en Michoacán, Querétaro y la Ciudad de México.",
+   "explicacion": "Varias eyecciones de masa del Sol chocaron con el campo magnético de la Tierra. La tormenta duró más de 39 horas. Las auroras suelen verse cerca de los polos; esta vez bajaron hasta latitudes tropicales. La NASA la llamó también «tormenta Gannon», en memoria de la física Jennifer Gannon.\n\nNo fue casualidad. El 15 de octubre de 2024, la NASA y la NOAA anunciaron que el Sol había entrado en el [[máximo solar|la fase de mayor actividad del ciclo de unos 11 años del Sol, con más manchas y erupciones]] de su ciclo 25. Estas tormentas pueden afectar satélites, GPS y redes eléctricas: el clima espacial ya es un riesgo de negocio.",
+   "fuente": {
+    "nombre": "Gaceta UNAM: Auroras boreales en México, de 1859 a mayo de 2024",
+    "url": "https://www.gaceta.unam.mx/auroras-boreales-en-mexico-del-evento-carrington-de-1859-a-la-tormenta-de-mayo-de-2024/"
+   },
+   "wiki": "Tormentas solares de mayo de 2024",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/May_10_2024_Solar_Storm_Aurora_Borealis_near_Minneapolis.jpg?width=900",
+    "alt": "Aurora rosa y verde sobre un cielo nocturno",
+    "pie": "Aurora del 10 de mayo de 2024 cerca de Minneapolis, Estados Unidos.",
+    "credito": "Wikimedia Commons"
+   },
+   "claves": [
+    {
+     "nombre": "Tormenta geomagnética",
+     "quien": "Perturbación del campo magnético de la Tierra causada por el viento solar.",
+     "wiki": "Tormenta solar"
+    },
+    {
+     "nombre": "Aurora polar",
+     "quien": "Luces en el cielo que aparecen cuando partículas del Sol chocan con la atmósfera.",
+     "wiki": "Aurora polar"
+    }
+   ],
+   "profundizar": {
+    "titulo": "NASA: el Sol alcanza la fase de máximo en su ciclo (2024, en inglés)",
+    "url": "https://science.nasa.gov/science-research/heliophysics/nasa-noaa-sun-reaches-maximum-phase-in-11-year-solar-cycle/"
+   },
+   "repaso": {
+    "pregunta": "¿Qué tuvo de especial la tormenta solar del 10 de mayo de 2024?",
+    "respuesta": "Fue la primera de nivel G5 desde 2003 y produjo auroras visibles incluso en el centro de México."
+   }
+  },
+  {
+   "materia": "Gastronomía, vino y destilados",
+   "pilar": "gusto",
+   "epoca": "c. 300 a. C.",
+   "titulo": "El pavo de Navidad es mexicano, y en inglés se llama como un país por error",
+   "dato": "El pavo que se sirve en Navidad desciende del guajolote domesticado en Mesoamérica. En inglés se llama *turkey* porque los europeos lo confundieron con la gallina de Guinea, que llegaba a través de mercaderes turcos.",
+   "explicacion": "En El Mirador, en el Petén de Guatemala, se hallaron restos de guajolotes mexicanos de entre 300 a. C. y 100 d. C. El estudio de Thornton y su equipo (2012) los llama la evidencia indirecta más antigua de crianza en cautiverio en Mesoamérica: las aves venían de fuera de la región maya, quizá como mercancía.\n\nCuando el ave americana llegó a Europa en el siglo XVI, ya se conocía a la gallina de Guinea como *turkey-cock*. Las dos se confundieron y el nombre se quedó con la americana. En español, «guajolote» viene del náhuatl. Así, la cena navideña de medio mundo tiene un ingrediente mexicano con nombre de un imperio que nunca lo crió.",
+   "fuente": {
+    "nombre": "Thornton et al., PLoS ONE 2012",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3414452"
+   },
+   "wiki": "Meleagris gallopavo",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wild_turkey_eastern_us.jpg?width=900",
+    "alt": "Guajolote silvestre macho con las plumas de la cola abiertas",
+    "pie": "Guajolote silvestre, pariente del pavo doméstico.",
+    "credito": "Wikimedia Commons"
+   },
+   "claves": [
+    {
+     "nombre": "Guajolote doméstico",
+     "quien": "La forma domesticada del ave, que hoy se cría en todo el mundo.",
+     "wiki": "Meleagris gallopavo domesticus"
+    },
+    {
+     "nombre": "El Mirador",
+     "quien": "Ciudad maya del Petén donde se hallaron los restos de guajolote.",
+     "wiki": "El Mirador (ciudad maya)"
+    }
+   ],
+   "profundizar": {
+    "titulo": "Scientific American: el vínculo lingüístico entre el ave y el país (en inglés)",
+    "url": "https://www.scientificamerican.com/blog/food-matters/talkin-turkey-the-linguistic-link-between-the-bird-and-the-country/"
+   },
+   "repaso": {
+    "pregunta": "¿Por qué el pavo se llama *turkey* en inglés?",
+    "respuesta": "Porque los europeos lo confundieron con la gallina de Guinea, que llegaba por mercaderes turcos y ya se llamaba turkey-cock."
+   }
+  }
+ ],
+ "lectura": {
+  "libro": "Oráculo manual y arte de prudencia",
+  "autor": "Baltasar Gracián",
+  "capitulo": {
+   "numero": 2,
+   "total": 6,
+   "titulo": "Elegir, esperar y parecer (aforismos 51 a 100)"
+  },
+  "minutos": 9,
+  "imagen": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Oráculo_manual_y_arte_de_prudencia.jpg?width=900",
+   "alt": "Portada antigua del Oráculo manual y arte de prudencia",
+   "pie": "Portada del *Oráculo manual y arte de prudencia* (Huesca, 1647).",
+   "credito": "Wikimedia Commons"
+  },
+  "secciones": [
+   {
+    "tipo": "texto",
+    "texto": "Imagina que alguien te da cincuenta reglas para tratar con la gente, y que la primera dice que casi todo depende de elegir bien. No de trabajar más, ni de saber más: de elegir. Así arranca la segunda parte del *Oráculo manual*. Si en el primer capítulo Gracián nos enseñó a ser persona, en este nos enseña a movernos entre personas: cuándo esperar, cuándo decir que no, cómo usar a los enemigos y por qué la apariencia pesa casi tanto como la verdad."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Elegir bien es la mitad de la vida"
+   },
+   {
+    "tipo": "texto",
+    "texto": "El aforismo 51 se titula «Hombre de buena elección». Para Gracián, el estudio y el talento no bastan. Hay gente muy preparada que siempre elige mal: el socio equivocado, la oferta equivocada, el momento equivocado. Lo que salva no es el título, sino el [[dictamen|juicio u opinión que uno se forma sobre algo para decidir]]."
+   },
+   {
+    "tipo": "cita",
+    "texto": "Lo más se vive de ella. Supone el buen gusto y el rectísimo dictamen, que no bastan el estudio ni el ingenio.",
+    "fuente": "Oráculo manual, aforismo 51"
+   },
+   {
+    "tipo": "texto",
+    "texto": "La frase es dura y precisa. Casi todo lo que vivimos sale de lo que elegimos. Y elegir requiere dos cosas que no se compran: buen gusto, para distinguir lo mejor, y buen juicio, para no engañarse. Para alguien que dirige marcas, el aforismo se traduce fácil: un buen proveedor, un buen empleado y un buen cliente valen más que diez buenas ideas."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Saber esperar"
+   },
+   {
+    "tipo": "texto",
+    "texto": "El aforismo 55, «Hombre de espera», es uno de los más bellos del libro. Gracián describe al que sabe esperar como alguien de «gran corazón». No es pasividad. Es dominio de sí: no apresurarse, no dejarse llevar por la pasión del momento. El tiempo, dice en otra parte del mismo aforismo, hace más que la fuerza."
+   },
+   {
+    "tipo": "cita",
+    "texto": "Arguye gran corazón, con ensanches de sufrimiento. Nunca apresurarse ni apasionarse.",
+    "fuente": "Oráculo manual, aforismo 55"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Dos aforismos después, el 57, completa la idea con tres palabras: «Harto presto, si bien». Es decir, lo que se hace bien llega suficientemente pronto. Los antiguos lo decían en latín, *festina lente*: apresúrate despacio. Gracián lo dice como un comerciante: lo rápido y mal hecho sale caro."
+   },
+   {
+    "tipo": "pregunta",
+    "pregunta": "¿Qué quiere decir Gracián con «Harto presto, si bien»?",
+    "opciones": [
+     "Que conviene hacerlo todo lo más rápido posible",
+     "Que lo que se hace bien llega lo bastante pronto",
+     "Que hay que esperar siempre a que otro decida"
+    ],
+    "correcta": 1,
+    "explicacion": "El aforismo 57 defiende pensar antes de actuar: lo bien hecho llega a tiempo, aunque tarde un poco más. Es la vieja idea del festina lente, apresurarse despacio."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Salir por la puerta correcta"
+   },
+   {
+    "tipo": "texto",
+    "texto": "El aforismo 59, «Hombre de buen dejo», habla de cómo terminan las cosas. Gracián usa una imagen de casa con dos puertas: la de la fortuna."
+   },
+   {
+    "tipo": "cita",
+    "texto": "En casa de la fortuna, si se entra por la puerta del placer, se sale por la del pesar, y al contrario.",
+    "fuente": "Oráculo manual, aforismo 59"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Lo que importa, dice, no es cómo empieza algo, sino el «dejo», el sabor que deja al final. Un negocio que empieza con aplausos y termina en pleito se recuerda por el pleito. Uno que empieza con esfuerzo y termina bien se recuerda por el final. Por eso aconseja cuidar las salidas: de un empleo, de una sociedad, de una negociación. La gente olvida cómo llegaste, pero recuerda cómo te fuiste."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Saber decir que no"
+   },
+   {
+    "tipo": "texto",
+    "texto": "El aforismo 70, «Saber negar», es casi un manual de negociación. Empieza con una frase que cualquier emprendedor debería tener a la vista."
+   },
+   {
+    "tipo": "cita",
+    "texto": "No todo se ha de conceder, ni a todos.",
+    "fuente": "Oráculo manual, aforismo 70"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Pero Gracián no defiende el no seco. Explica que importa tanto como saber conceder, y que el modo cambia todo. Un no bien dicho, con cortesía y con alguna esperanza, se agradece más que un sí desabrido. Sugiere incluso negar poco a poco, para que el otro no reciba el golpe de golpe. Es la misma idea del primer capítulo: la forma también es fondo."
+   },
+   {
+    "tipo": "imagen",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Prólogo_y_f1r_del_Oráculo_manual.jpg?width=900",
+    "alt": "Páginas antiguas impresas del Oráculo manual",
+    "pie": "Prólogo y primera hoja del *Oráculo manual*, en la edición de 1647.",
+    "credito": "Wikimedia Commons"
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Salir del laberinto con una broma"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Hay aforismos que sorprenden por lo modernos. El 73, «Saber usar del desliz», recomienda la gracia como herramienta. Cuando una conversación se enreda, un [[donaire|gracia y agudeza en lo que se dice]] a tiempo puede sacarte del aprieto mejor que un argumento. Gracián lo llama «el desempeño de los cuerdos»: la salida elegante de los sensatos."
+   },
+   {
+    "tipo": "texto",
+    "texto": "No es invitación a evadir todo con chistes. Es reconocer que hay momentos en que la razón no destraba nada y el humor sí. Quien ha estado en una junta tensa sabe que una buena frase puede bajar la temperatura del cuarto."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Los enemigos también sirven"
+   },
+   {
+    "tipo": "texto",
+    "texto": "El aforismo 84, «Saber usar de los enemigos», usa una imagen que se recuerda: un cuchillo se puede tomar por el filo o por el mango."
+   },
+   {
+    "tipo": "cita",
+    "texto": "Todas las cosas se han de saber tomar, no por el corte, que ofendan, sino por la empuñadura, que defiendan.",
+    "fuente": "Oráculo manual, aforismo 84"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Para Gracián, un rival es un espejo honesto. El amigo calla tus defectos; el enemigo los anuncia. Si lo escuchas, te obliga a corregirte. Más vale un competidor que te mantiene despierto que un mercado donde nadie te exige nada."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Conocerse antes de mandar"
+   },
+   {
+    "tipo": "texto",
+    "texto": "El aforismo 89 se titula, con la ortografía de su tiempo, «Comprehensión de sí». Empieza con una lista seca de lo que hay que conocer de uno mismo."
+   },
+   {
+    "tipo": "cita",
+    "texto": "En el genio, en el ingenio; en dictámenes, en afectos.",
+    "fuente": "Oráculo manual, aforismo 89"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Es decir: el carácter, la inteligencia, las opiniones y las emociones. Gracián sostiene que nadie puede gobernarse sin antes entenderse. Hay que saber de qué somos capaces y dónde flaqueamos, igual que un general cuenta sus tropas antes de la batalla. Es una idea que la psicología moderna repite con otras palabras: quien conoce sus sesgos decide mejor. Para un líder, conocer el propio temperamento es el primer paso para no imponerlo a todos."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Las cosas pasan por lo que parecen"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Y llegamos a uno de los aforismos más citados de todo el libro, el 99, «Realidad y apariencia». Es la idea más incómoda del capítulo, y la que más conecta con la historia de hoy sobre Marlboro."
+   },
+   {
+    "tipo": "cita",
+    "texto": "Las cosas no pasan por lo que son, sino por lo que parecen.",
+    "fuente": "Oráculo manual, aforismo 99"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Gracián no dice que la verdad no importe. Dice que, en el trato humano, nadie ve el fondo: casi todos juzgan por lo que ven. Por eso tener razón no basta si parece que no la tienes. El vaquero de Marlboro lo demostró de la peor manera: cambió lo que un producto parecía, no lo que era. El aforismo explica el poder de la imagen; no lo justifica."
+   },
+   {
+    "tipo": "pregunta",
+    "pregunta": "Según el aforismo 99, ¿por qué no basta con tener razón?",
+    "opciones": [
+     "Porque la verdad cambia con el tiempo",
+     "Porque la mayoría juzga por lo que ve, no por lo que es",
+     "Porque siempre gana quien habla más fuerte"
+    ],
+    "correcta": 1,
+    "explicacion": "«Las cosas no pasan por lo que son, sino por lo que parecen»: casi todos juzgan por la apariencia. Gracián pide cuidar ambas, la realidad y la apariencia."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "El hombre que vale por muchos"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Cerca del final del capítulo aparece el ideal de Gracián en el aforismo 93, «Hombre universal»: alguien compuesto «de toda perfección», que «vale por muchos». Es la versión barroca de lo que esta app llama el hombre completo: alguien que sabe de gustos y de números, de personas y de libros, y que con eso hace más agradable la vida de los demás."
+   },
+   {
+    "tipo": "texto",
+    "texto": "El capítulo cierra con el aforismo 100, que pide ser «varón desengañado: cristiano sabio, cortesano filósofo», y remata con una advertencia: serlo, pero no parecerlo, y mucho menos presumirlo. Después de tanto hablar de la apariencia, Gracián termina pidiendo lo contrario: que la sabiduría no se exhiba."
+   },
+   {
+    "tipo": "nota",
+    "titulo": "Una lectura con cuidado",
+    "texto": "Gracián escribe para la corte del siglo XVII, donde la imagen podía salvar o hundir una vida. Sus consejos sobre la apariencia describen cómo funciona el mundo; no son permiso para engañar. Él mismo cierra pidiendo sabiduría sin presunción."
+   },
+   {
+    "tipo": "texto",
+    "texto": "En el próximo capítulo, los aforismos 101 a 150: la reputación, los amigos y el arte de no gastar todo el crédito de una vez."
+   }
+  ],
+  "paraLlevar": [
+   "Casi todo lo que vives sale de lo que eliges: cuida el juicio más que el esfuerzo.",
+   "Un no bien dicho se agradece más que un sí desabrido.",
+   "Las cosas pasan por lo que parecen: cuida la realidad y también su apariencia."
+  ],
+  "repaso": [
+   {
+    "pregunta": "¿Qué dos cosas requiere elegir bien, según el aforismo 51?",
+    "respuesta": "Buen gusto y recto dictamen (buen juicio); el estudio y el ingenio no bastan."
+   },
+   {
+    "pregunta": "¿Qué imagen usa Gracián en el aforismo 84 para hablar de los enemigos?",
+    "respuesta": "Tomar las cosas por la empuñadura, que defiende, y no por el filo, que ofende."
+   }
+  ],
+  "proximo": "Capítulo 3: aforismos 101 a 150. La reputación, los amigos y el arte de no gastar todo el crédito de una vez.",
+  "fuentes": [
+   {
+    "nombre": "Biblioteca Virtual Miguel de Cervantes: Oráculo manual y arte de prudencia (Huesca, 1647)",
+    "url": "https://www.cervantesvirtual.com/obra-visor/oraculo-manual-y-arte-de-prudencia--0/html/fedb3724-82b1-11df-acc7-002185ce6064_2.html"
+   },
+   {
+    "nombre": "Edición bilingüe del Oráculo manual (texto en español de dominio público)",
+    "url": "https://jasonperry.github.io/ox-hugo/oraculo-parallel.pdf"
+   }
+  ],
+  "nota": "Citas tomadas por AUXO del original en español de dominio público (Huesca, Juan Nogués, 1647), con ortografía modernizada."
+ },
+ "palabra": {
+  "palabra": "Arquetipo",
+  "categoria": "sustantivo masculino",
+  "pronunciacion": "ar-ke-TI-po",
+  "definicion": "Modelo original y ejemplar del que se derivan otros; imagen o figura que una cultura reconoce de inmediato.",
+  "origen": "Del latín *archetypum*, y este del griego *archétypon*, de *arché*, «principio», y *týpos*, «modelo, marca».",
+  "ejemplo": "Leo Burnett eligió al vaquero porque era el arquetipo de hombre que nadie discutía.",
+  "repaso": {
+   "pregunta": "¿Qué significa «arquetipo»?",
+   "respuesta": "Un modelo original y ejemplar; una figura que una cultura reconoce de inmediato."
+  }
+ },
+ "frances": {
+  "frase": "C'est une valeur sûre.",
+  "traduccion": "Es una apuesta segura (algo de valor probado).",
+  "pronunciacion": "se TÜN va-LÖR SÜR",
+  "uso": "Se dice de un producto, una marca, un restaurante o una persona que no falla. En negocios: «Ce fournisseur, c'est une valeur sûre» (este proveedor no falla).",
+  "variante": "Para lo contrario: «C'est un pari risqué» (es una apuesta arriesgada).",
+  "repaso": {
+   "pregunta": "¿Cómo dirías en francés «es una apuesta segura»?",
+   "respuesta": "C'est une valeur sûre."
+  }
+ },
+ "microexamen": [
+  {
+   "origen": "Historia",
+   "pregunta": "¿Qué hizo Leo Burnett para que el filtro de Marlboro dejara de verse como «cosa de mujeres»?",
+   "opciones": [
+    "Cambió la mezcla de tabaco por una más fuerte",
+    "Bajó el precio a la mitad",
+    "Asoció la marca con hombres rudos, sobre todo el vaquero, y una caja rígida nueva"
+   ],
+   "correcta": 2,
+   "explicacion": "El producto casi no cambió. Cambió el significado: hombres tatuados, luego el vaquero, y la caja con tapa abatible de 1955."
+  },
+  {
+   "origen": "Noticias",
+   "pregunta": "¿Qué logró SpaceX por primera vez con el vuelo 16 de Starship?",
+   "opciones": [
+    "Atrapar con la torre tanto el propulsor como la nave del mismo vuelo",
+    "Llevar astronautas a la Luna",
+    "Lanzar desde Florida"
+   ],
+   "correcta": 0,
+   "explicacion": "La torre atrapó el propulsor el 21 de diciembre y la nave el 22, tras unas 22.5 horas en órbita: la primera recuperación completa de un cohete orbital."
+  },
+  {
+   "origen": "Facts",
+   "pregunta": "¿En qué pagó la VOC su primer dividendo, en 1610?",
+   "opciones": [
+    "En monedas de oro",
+    "En macis, una especia",
+    "En nuevas acciones"
+   ],
+   "correcta": 1,
+   "explicacion": "La compañía tenía especias de sobra y poco efectivo: pagó en macis, por un valor de 75% del capital."
+  }
+ ],
+ "libro": null,
+ "proximo": "1971: Nike y el logo de 35 dólares"
+}

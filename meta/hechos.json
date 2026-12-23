@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22",
+ "actualizado": "2026-12-23",
  "materias": {
   "Arquitectura y diseño": [
    {
@@ -158,6 +158,40 @@
   ],
   "Arte y pintura": [
    {
+    "materia": "Arte y pintura",
+    "pilar": "cultura",
+    "epoca": "2026",
+    "titulo": "México frenó en Nueva York la subasta de un cuadro de Frida",
+    "dato": "El 17 de noviembre de 2026, Christie's retiró de una subasta en Nueva York *Congreso de los pueblos por la paz*, de Frida Kahlo, a petición del INBAL. Un año antes, *El sueño (La cama)* se vendió en 54.7 millones de dólares, récord para una artista mujer.",
+    "explicacion": "Un decreto de 1984 declaró toda la obra de Kahlo [[monumento artístico|categoría legal mexicana que protege obras y prohíbe su exportación definitiva]]. Las obras que están en México no pueden salir para siempre; por eso su mercado se partió en dos. Lo que ya estaba fuera se vende mucho más caro: *El sueño* se subastó en Sotheby's el 20 de noviembre de 2025 y superó el récord de Georgia O'Keeffe, de 44.4 millones.\n\nEn el caso de Christie's, el INBAL citó la ley de monumentos, el decreto de 1984 y dudas sobre la procedencia del cuadro. Mientras tanto, la Suprema Corte revisa si ese decreto excede las facultades del Ejecutivo. La decisión puede cambiar el valor de cada Frida que hay en México.",
+    "fuente": {
+     "nombre": "Publimetro: Frida Kahlo, frenan subasta de cuadro valuado en 35 mdd (2026)",
+     "url": "https://www.publimetro.com.mx/noticias/2026/11/18/frida-kahlo-frenan-subasta-de-cuadro-valuado-en-35-mdd/"
+    },
+    "wiki": "Frida Kahlo",
+    "claves": [
+     {
+      "nombre": "Frida Kahlo",
+      "quien": "Pintora mexicana; su obra es monumento artístico desde 1984.",
+      "wiki": "Frida Kahlo"
+     },
+     {
+      "nombre": "Las dos Fridas",
+      "quien": "Una de sus obras más conocidas, que se conserva en México.",
+      "wiki": "Las dos Fridas"
+     }
+    ],
+    "profundizar": {
+     "titulo": "Artnet: el récord de El sueño (La cama) en Sotheby's (en inglés)",
+     "url": "https://news.artnet.com/market/frida-kahlo-el-sueno-sothebys-auction-2690737"
+    },
+    "repaso": {
+     "pregunta": "¿Por qué una obra de Frida que está en México no puede venderse para siempre al extranjero?",
+     "respuesta": "Porque un decreto de 1984 declaró toda su obra monumento artístico, lo que prohíbe su exportación definitiva."
+    },
+    "fecha": "2026-12-23"
+   },
+   {
     "claves": [
      {
       "nombre": "Lapislázuli",
@@ -263,63 +297,10 @@
     },
     "titulo": "Picasso prohibió que el Guernica entrara a España sin libertades",
     "wiki": "Guernica (cuadro)"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Johannes Vermeer",
-      "quien": "Pintor holandés de Delft (1632–1675), maestro de la luz; dejó solo unas 35 obras.",
-      "wiki": "Johannes Vermeer"
-     },
-     {
-      "nombre": "Barroco",
-      "quien": "El periodo artístico del siglo XVII al que pertenece la obra.",
-      "wiki": "Barroco"
-     }
-    ],
-    "dato": "En febrero y marzo de 2018, el Mauritshuis de La Haya estudió el cuadro de Vermeer con escáneres. Descubrió pestañas diminutas que ya no se ven y que el fondo negro fue una cortina verde.",
-    "epoca": "c. 1665",
-    "explicacion": "El verde se oscureció con los siglos por cambios químicos en la pintura, y por eso hoy vemos a la joven sobre un fondo oscuro. Los investigadores también comprobaron que la perla es una ilusión: unos toques translúcidos de blanco, sin el gancho que la colgaría de la oreja.\n\nLa lección para mirar arte antiguo: lo que vemos no es exactamente lo que el pintor pintó. El tiempo también es un autor. Y la perla demuestra el genio de Vermeer: con dos pinceladas de luz, el ojo inventa una joya entera.",
-    "fecha": "2026-11-29",
-    "fuente": {
-     "nombre": "Mauritshuis: Closer to Vermeer and the Girl (comunicado, 28 de abril de 2020)",
-     "url": "https://mauritshuis.nl/en/press-releases/closer-to-vermeer-and-the-girl"
-    },
-    "imagen": {
-     "alt": "Retrato de una joven con turbante azul y amarillo y un gran pendiente de perla",
-     "credito": "Wikimedia Commons",
-     "pie": "«La joven de la perla», de Johannes Vermeer (c. 1665), en el Mauritshuis de La Haya.",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Meisje_met_de_parel.jpg?width=900"
-    },
-    "materia": "Arte y pintura",
-    "pilar": "cultura",
-    "repaso": {
-     "pregunta": "¿Qué descubrió la investigación de 2018 sobre «La joven de la perla»?",
-     "respuesta": "Que tenía pestañas, que el fondo era una cortina verde y que la perla es una ilusión sin gancho."
-    },
-    "titulo": "La joven de la perla tenía pestañas y una cortina verde detrás",
-    "wiki": "La joven de la perla"
    }
   ],
   "Ciencia y tecnología": [
    {
-    "materia": "Ciencia y tecnología",
-    "pilar": "futuro",
-    "epoca": "2026",
-    "titulo": "El acelerador más grande del mundo se apagó en junio y volverá en 2030",
-    "dato": "El Gran Colisionador de Hadrones del CERN tuvo sus últimas colisiones el 27 de junio de 2026. Ahora está en una parada de hasta cuatro años para volver en 2030 con hasta diez veces más luminosidad.",
-    "explicacion": "Según el CERN, la «Parada Larga 3» empezó el 29 de junio de 2026. Se desmontan y reemplazan más de 1.2 kilómetros del anillo de 27 km para instalar imanes nuevos. El objetivo es el [[Gran colisionador de hadrones de alta luminosidad|versión mejorada del LHC que producirá muchas más colisiones de partículas por segundo]]. La [[luminosidad|en un acelerador, medida de cuántas colisiones puede producir en un tiempo dado]] subirá hasta diez veces, según la Academia Austriaca de Ciencias.\n\n¿Por qué apagar una máquina que funciona? Porque los fenómenos que buscan los físicos son rarísimos. Más colisiones permiten estudiar el bosón de Higgs con más precisión y buscar señales nuevas. El resto de los aceleradores del CERN volverá desde mediados de 2028; el LHC, hacia mediados de 2030.",
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/CERN_LHC_Tunnel1.jpg?width=900",
-     "alt": "Túnel del Gran Colisionador de Hadrones con su línea de imanes azules",
-     "pie": "El túnel del LHC, a unos 100 metros bajo la frontera entre Francia y Suiza.",
-     "credito": "Wikimedia Commons"
-    },
-    "fuente": {
-     "nombre": "CERN: Long Shutdown 3",
-     "url": "https://home.cern/science/long-shutdown-3/"
-    },
-    "wiki": "Gran colisionador de hadrones",
     "claves": [
      {
       "nombre": "CERN",
@@ -332,11 +313,28 @@
       "wiki": "Bosón de Higgs"
      }
     ],
+    "dato": "El Gran Colisionador de Hadrones del CERN tuvo sus últimas colisiones el 27 de junio de 2026. Ahora está en una parada de hasta cuatro años para volver en 2030 con hasta diez veces más luminosidad.",
+    "epoca": "2026",
+    "explicacion": "Según el CERN, la «Parada Larga 3» empezó el 29 de junio de 2026. Se desmontan y reemplazan más de 1.2 kilómetros del anillo de 27 km para instalar imanes nuevos. El objetivo es el [[Gran colisionador de hadrones de alta luminosidad|versión mejorada del LHC que producirá muchas más colisiones de partículas por segundo]]. La [[luminosidad|en un acelerador, medida de cuántas colisiones puede producir en un tiempo dado]] subirá hasta diez veces, según la Academia Austriaca de Ciencias.\n\n¿Por qué apagar una máquina que funciona? Porque los fenómenos que buscan los físicos son rarísimos. Más colisiones permiten estudiar el bosón de Higgs con más precisión y buscar señales nuevas. El resto de los aceleradores del CERN volverá desde mediados de 2028; el LHC, hacia mediados de 2030.",
+    "fecha": "2026-12-22",
+    "fuente": {
+     "nombre": "CERN: Long Shutdown 3",
+     "url": "https://home.cern/science/long-shutdown-3/"
+    },
+    "imagen": {
+     "alt": "Túnel del Gran Colisionador de Hadrones con su línea de imanes azules",
+     "credito": "Wikimedia Commons",
+     "pie": "El túnel del LHC, a unos 100 metros bajo la frontera entre Francia y Suiza.",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/CERN_LHC_Tunnel1.jpg?width=900"
+    },
+    "materia": "Ciencia y tecnología",
+    "pilar": "futuro",
     "repaso": {
      "pregunta": "¿Por qué se apagó el LHC en 2026?",
      "respuesta": "Para convertirlo en el LHC de alta luminosidad, que volverá en 2030 con hasta diez veces más colisiones."
     },
-    "fecha": "2026-12-22"
+    "titulo": "El acelerador más grande del mundo se apagó en junio y volverá en 2030",
+    "wiki": "Gran colisionador de hadrones"
    },
    {
     "claves": [
@@ -451,23 +449,6 @@
   ],
   "Cine y fotografía": [
    {
-    "materia": "Cine y fotografía",
-    "pilar": "cultura",
-    "epoca": "1974",
-    "titulo": "El clásico navideño que se volvió clásico por un trámite olvidado",
-    "dato": "*Qué bello es vivir* (1946), de Frank Capra, perdió dinero en su estreno. Se volvió la película de Navidad por excelencia porque en 1974 nadie renovó su registro de derechos de autor, y las televisoras pudieron pasarla gratis durante años.",
-    "explicacion": "Según el blog de la Oficina de Derechos de Autor de la Biblioteca del Congreso, la película dejó una pérdida de 525,000 dólares. La ley de 1909 daba 28 años de protección renovables con un trámite. En 1974 no se presentó la renovación, y la película pasó al [[dominio público|situación de una obra que cualquiera puede usar sin pedir permiso ni pagar derechos]].\n\nLas televisoras la pasaron cada Navidad sin pagar regalías, y en unos 20 años se volvió un clásico. En 1993, la compañía Republic hizo valer los derechos que conservaba sobre el cuento original y sobre la música, y firmó un acuerdo exclusivo con la cadena NBC. Para entonces, la película ya era parte de la Navidad estadounidense.",
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/It's_A_Wonderful_Life.jpg?width=900",
-     "alt": "Escena de Qué bello es vivir con James Stewart y Donna Reed",
-     "pie": "James Stewart y Donna Reed en *Qué bello es vivir* (1946).",
-     "credito": "Wikimedia Commons"
-    },
-    "fuente": {
-     "nombre": "Library of Congress, Copyright Creativity: It's a Wonderful Life",
-     "url": "https://blogs.loc.gov/copyright/2017/12/its-a-wonderful-life/"
-    },
-    "wiki": "Qué bello es vivir",
     "claves": [
      {
       "nombre": "Frank Capra",
@@ -480,11 +461,28 @@
       "wiki": "James Stewart"
      }
     ],
+    "dato": "*Qué bello es vivir* (1946), de Frank Capra, perdió dinero en su estreno. Se volvió la película de Navidad por excelencia porque en 1974 nadie renovó su registro de derechos de autor, y las televisoras pudieron pasarla gratis durante años.",
+    "epoca": "1974",
+    "explicacion": "Según el blog de la Oficina de Derechos de Autor de la Biblioteca del Congreso, la película dejó una pérdida de 525,000 dólares. La ley de 1909 daba 28 años de protección renovables con un trámite. En 1974 no se presentó la renovación, y la película pasó al [[dominio público|situación de una obra que cualquiera puede usar sin pedir permiso ni pagar derechos]].\n\nLas televisoras la pasaron cada Navidad sin pagar regalías, y en unos 20 años se volvió un clásico. En 1993, la compañía Republic hizo valer los derechos que conservaba sobre el cuento original y sobre la música, y firmó un acuerdo exclusivo con la cadena NBC. Para entonces, la película ya era parte de la Navidad estadounidense.",
+    "fecha": "2026-12-22",
+    "fuente": {
+     "nombre": "Library of Congress, Copyright Creativity: It's a Wonderful Life",
+     "url": "https://blogs.loc.gov/copyright/2017/12/its-a-wonderful-life/"
+    },
+    "imagen": {
+     "alt": "Escena de Qué bello es vivir con James Stewart y Donna Reed",
+     "credito": "Wikimedia Commons",
+     "pie": "James Stewart y Donna Reed en *Qué bello es vivir* (1946).",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/It's_A_Wonderful_Life.jpg?width=900"
+    },
+    "materia": "Cine y fotografía",
+    "pilar": "cultura",
     "repaso": {
      "pregunta": "¿Por qué Qué bello es vivir se pasó tanto en televisión desde 1974?",
      "respuesta": "Porque no se renovó su registro de derechos de autor y quedó en dominio público, así que las televisoras la pasaban sin pagar."
     },
-    "fecha": "2026-12-22"
+    "titulo": "El clásico navideño que se volvió clásico por un trámite olvidado",
+    "wiki": "Qué bello es vivir"
    },
    {
     "claves": [
@@ -596,23 +594,6 @@
   ],
   "Ciudades del mundo": [
    {
-    "materia": "Ciudades del mundo",
-    "pilar": "mundo",
-    "epoca": "2018",
-    "titulo": "Ciudad del Cabo puso fecha al día en que se cerrarían las llaves",
-    "dato": "En enero de 2018, Ciudad del Cabo anunció que, si nada cambiaba, el 21 de abril cerraría el agua de la red: el «Día Cero». Desde el 1 de febrero, cada persona quedó limitada a 50 litros al día. El Día Cero nunca llegó.",
-    "explicacion": "Tras tres años seguidos de lluvias muy escasas, las presas de la ciudad se vaciaban. Según la agencia oficial SAnews, la alcaldesa dijo que 60% de los habitantes usaba más de 87 litros diarios. La meta colectiva era bajar el consumo de toda la ciudad a 450 millones de litros al día durante 150 días.\n\nLa amenaza funcionó. Según el Pulitzer Center, la ciudad contrató tres plantas desaladoras de emergencia y recortó 60% el uso agrícola, pero el factor decisivo fue el cambio de hábitos de la gente. Volvieron las lluvias y el corte se evitó. Es un caso útil para Guadalajara: una fecha concreta mueve más que mil campañas de «cuida el agua».",
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Theewaterskloof_sandscape_2018-03-11.jpg?width=900",
-     "alt": "Fondo seco y agrietado de la presa Theewaterskloof en 2018",
-     "pie": "La presa Theewaterskloof, principal fuente de Ciudad del Cabo, casi vacía en marzo de 2018.",
-     "credito": "Wikimedia Commons"
-    },
-    "fuente": {
-     "nombre": "SAnews: Cape residents limited to 50 litres of water (19 ene 2018)",
-     "url": "https://www.sanews.gov.za/node/37579"
-    },
-    "wiki": "Crisis del agua en Ciudad del Cabo",
     "claves": [
      {
       "nombre": "Ciudad del Cabo",
@@ -625,11 +606,28 @@
       "wiki": "Embalse de Theewaterskloof"
      }
     ],
+    "dato": "En enero de 2018, Ciudad del Cabo anunció que, si nada cambiaba, el 21 de abril cerraría el agua de la red: el «Día Cero». Desde el 1 de febrero, cada persona quedó limitada a 50 litros al día. El Día Cero nunca llegó.",
+    "epoca": "2018",
+    "explicacion": "Tras tres años seguidos de lluvias muy escasas, las presas de la ciudad se vaciaban. Según la agencia oficial SAnews, la alcaldesa dijo que 60% de los habitantes usaba más de 87 litros diarios. La meta colectiva era bajar el consumo de toda la ciudad a 450 millones de litros al día durante 150 días.\n\nLa amenaza funcionó. Según el Pulitzer Center, la ciudad contrató tres plantas desaladoras de emergencia y recortó 60% el uso agrícola, pero el factor decisivo fue el cambio de hábitos de la gente. Volvieron las lluvias y el corte se evitó. Es un caso útil para Guadalajara: una fecha concreta mueve más que mil campañas de «cuida el agua».",
+    "fecha": "2026-12-22",
+    "fuente": {
+     "nombre": "SAnews: Cape residents limited to 50 litres of water (19 ene 2018)",
+     "url": "https://www.sanews.gov.za/node/37579"
+    },
+    "imagen": {
+     "alt": "Fondo seco y agrietado de la presa Theewaterskloof en 2018",
+     "credito": "Wikimedia Commons",
+     "pie": "La presa Theewaterskloof, principal fuente de Ciudad del Cabo, casi vacía en marzo de 2018.",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Theewaterskloof_sandscape_2018-03-11.jpg?width=900"
+    },
+    "materia": "Ciudades del mundo",
+    "pilar": "mundo",
     "repaso": {
      "pregunta": "¿Qué era el «Día Cero» de Ciudad del Cabo?",
      "respuesta": "La fecha en que se cerraría el agua de la red si no bajaba el consumo; se fijó para abril de 2018 y se evitó."
     },
-    "fecha": "2026-12-22"
+    "titulo": "Ciudad del Cabo puso fecha al día en que se cerrarían las llaves",
+    "wiki": "Crisis del agua en Ciudad del Cabo"
    },
    {
     "claves": [
@@ -751,6 +749,42 @@
   ],
   "Deporte y aire libre": [
    {
+    "materia": "Deporte y aire libre",
+    "pilar": "cuerpo",
+    "epoca": "2025",
+    "titulo": "La dueña del récord mundial de maratón está suspendida, y el récord sigue vigente",
+    "dato": "Ruth Chepngetich corrió el maratón de Chicago en 2:09:56 el 13 de octubre de 2024, récord mundial femenino. En octubre de 2025 recibió tres años de suspensión por dopaje. El récord no se le quitó.",
+    "explicacion": "Su muestra positiva, por un diurético llamado hidroclorotiazida, es del 14 de marzo de 2025. La Unidad de Integridad del Atletismo solo anula los resultados posteriores a esa fecha, y la marca de Chicago es anterior. La sanción era de cuatro años; se redujo a tres porque admitió la falta pronto.\n\nLa historia deja una pregunta incómoda: un récord puede ser legal sin ser confiable. Algunos medios especializados señalan que la Unidad aún podría revisarlo si prueba dopaje intencional antes de 2025.",
+    "fuente": {
+     "nombre": "Athletics Integrity Unit: comunicado sobre la sanción a Chepngetich (2025)",
+     "url": "https://www.athleticsintegrity.org/downloads/pdfs/other/Press-Release_Howman-Nobody-Above-the-Rules-%E2%80%93-AIU-Bans-Chepngetich-for-3-Years.pdf"
+    },
+    "wiki": "Maratón de Chicago",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ruth_Chepngetich_(2021_Chichago_Marathon).jpg?width=900",
+     "alt": "Ruth Chepngetich corriendo en el maratón de Chicago",
+     "pie": "Ruth Chepngetich en el maratón de Chicago de 2021.",
+     "credito": "Wikimedia Commons"
+    },
+    "claves": [
+     {
+      "nombre": "Maratón de Chicago",
+      "quien": "La carrera donde se corrió el récord, una de las más rápidas del mundo.",
+      "wiki": "Maratón de Chicago"
+     },
+     {
+      "nombre": "Grandes maratones",
+      "quien": "El circuito de las seis carreras de maratón más importantes.",
+      "wiki": "Grandes Maratones"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Por qué no se le quitó a Chepngetich el récord mundial de maratón?",
+     "respuesta": "Porque su muestra positiva es de marzo de 2025 y solo se anulan resultados posteriores; el récord de Chicago es de octubre de 2024."
+    },
+    "fecha": "2026-12-23"
+   },
+   {
     "claves": [
      {
       "nombre": "Eliud Kipchoge",
@@ -839,39 +873,45 @@
     },
     "titulo": "La suela de Nike salió de la wafflera de la esposa del entrenador",
     "wiki": "Bill Bowerman"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Juegos Olímpicos de Roma 1960",
-      "quien": "Los Juegos donde Bikila corrió descalzo.",
-      "wiki": "Juegos Olímpicos de Roma 1960"
-     },
-     {
-      "nombre": "Maratón en los Juegos Olímpicos",
-      "quien": "La prueba que Bikila ganó dos veces seguidas, 1960 y 1964.",
-      "wiki": "Maratón en los Juegos Olímpicos"
-     }
-    ],
-    "dato": "En Roma 1960, el etíope Abebe Bikila corrió el maratón descalzo y ganó con récord mundial: 2:15:16.2. Fue el primer campeón olímpico de la África subsahariana.",
-    "epoca": "1960",
-    "explicacion": "Bikila compró tenis nuevos en Roma, pero no le quedaban y le sacaban ampollas. Decidió correr como entrenaba en Etiopía: sin zapatos. La carrera terminó de noche, junto al Arco de Constantino, con soldados iluminando la Vía Apia con antorchas.\n\nCuatro años después ganó en Tokio, ya con zapatos, apenas unas cinco semanas después de una operación de apendicitis. Fue el primero en ganar dos maratones olímpicos seguidos.",
-    "fecha": "2026-12-15",
-    "fuente": {
-     "nombre": "Olympics.com: Bikila, descalzo, gana el maratón",
-     "url": "https://olympics.com/en/news/barefooted-bikila-steps-in-for-heroic-marathon-triumph"
-    },
-    "materia": "Deporte y aire libre",
-    "pilar": "cuerpo",
-    "repaso": {
-     "pregunta": "¿Por qué Bikila corrió descalzo en Roma 1960?",
-     "respuesta": "Los tenis que compró en Roma no le quedaban; decidió correr como entrenaba en Etiopía."
-    },
-    "titulo": "El maratón olímpico que se ganó descalzo",
-    "wiki": "Abebe Bikila"
    }
   ],
   "Derecho y poder": [
+   {
+    "materia": "Derecho y poder",
+    "pilar": "mundo",
+    "epoca": "1876",
+    "titulo": "La marca registrada número 1 del Reino Unido es un triángulo rojo de cerveza",
+    "dato": "El 1 de enero de 1876, el primer día en que se pudo registrar una marca en el Reino Unido, el triángulo rojo de la cervecería Bass se convirtió en la marca número 1. En enero de 2026 la oficina británica celebró sus 150 años.",
+    "explicacion": "La Ley de Registro de Marcas de 1875 entró en vigor a la medianoche del 31 de diciembre. Antes, defender un nombre o un logo contra copias era un pleito caro y lento. Con el registro, la marca se volvió un bien con número, fecha y dueño. Bass se quedó también con los registros 2 y 3.\n\nCircula la historia de un empleado que pasó la noche formado frente a la oficina para ganar el primer lugar. La propia oficina británica la cuenta como «leyenda». Lo que sí es cierto: el triángulo fue tan reconocible que Manet lo pintó en las botellas de *Un bar del Folies-Bergère*.",
+    "fuente": {
+     "nombre": "UK IPO blog (2026): The red triangle that made history",
+     "url": "https://ipo.blog.gov.uk/2026/01/08/the-red-triangle-that-made-history-celebrating-150-years-of-uk-trade-mark-no-1/"
+    },
+    "wiki": "Cervecería Bass",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bass_logo_oldest_trademark.svg?width=900",
+     "alt": "Triángulo rojo de la cervecería Bass",
+     "pie": "El triángulo rojo de Bass, marca registrada número 1 del Reino Unido.",
+     "credito": "Wikimedia Commons"
+    },
+    "claves": [
+     {
+      "nombre": "Cervecería Bass",
+      "quien": "La cervecera de Burton upon Trent dueña del triángulo rojo.",
+      "wiki": "Cervecería Bass"
+     },
+     {
+      "nombre": "Un bar del Folies-Bergère",
+      "quien": "Cuadro de Manet (1882) donde aparecen botellas con el triángulo de Bass.",
+      "wiki": "Un bar del Folies-Bergère"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Cuál fue la primera marca registrada del Reino Unido y cuándo?",
+     "respuesta": "El triángulo rojo de la cervecería Bass, el 1 de enero de 1876."
+    },
+    "fecha": "2026-12-23"
+   },
    {
     "claves": [
      {
@@ -970,49 +1010,39 @@
     },
     "titulo": "27 estudiantes de Derecho llevaron el clima a la Corte Internacional",
     "wiki": "Corte Internacional de Justicia"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Ramsés II",
-      "quien": "Faraón egipcio que firmó el tratado tras la batalla de Qadesh.",
-      "wiki": "Ramsés II"
-     },
-     {
-      "nombre": "Hattusili III",
-      "quien": "Rey hitita, la otra firma del pacto.",
-      "wiki": "Hattusili III"
-     }
-    ],
-    "dato": "Hacia 1259 a. C., Ramsés II de Egipto y Hattusili III de los hititas firmaron un tratado de paz. La ONU lo llama «el tratado de paz más antiguo conocido», y una copia en cobre cuelga cerca de la sala del Consejo de Seguridad.",
-    "epoca": "c. 1259 a. C.",
-    "explicacion": "Tras años de guerra, incluida la batalla de Qadesh, los dos imperios pactaron no agredirse, ayudarse contra enemigos y devolverse a los fugitivos. Sobrevivieron las dos versiones: la egipcia, en jeroglíficos en templos, y la hitita, en tablillas de barro en acadio, la lengua diplomática de la época.\n\nLo notable es que cada bando contó la historia a su favor: en Egipto, los hititas pidieron la paz; en la versión hitita, fue al revés. La réplica la regaló Turquía a la ONU en 1970. En 2026 apareció en Hattusa un fragmento nuevo, sobre las cláusulas de los que huían, según Smithsonian.",
-    "fecha": "2026-12-11",
-    "fuente": {
-     "nombre": "ONU: regalo del Tratado de Qadesh",
-     "url": "https://www.un.org/ungifts/node/615"
-    },
-    "imagen": {
-     "alt": "Tablilla hitita del Tratado de Qadesh",
-     "credito": "Wikimedia Commons",
-     "pie": "La tablilla hitita del tratado, en el Museo Arqueológico de Estambul.",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Istanbul_-_Museo_archeol._-_Trattato_di_Qadesh_fra_ittiti_ed_egizi_(1269_a.C.)_-_Foto_G._Dall'Orto_28-5-2006.jpg?width=900"
-    },
-    "materia": "Derecho y poder",
-    "pilar": "mundo",
-    "profundizar": {
-     "titulo": "Smithsonian: hallan un nuevo fragmento del tratado (2026)",
-     "url": "https://www.smithsonianmag.com/smart-news/researchers-in-turkey-have-unearthed-an-ancient-fragment-inscribed-with-the-worlds-oldest-peace-treaty-180989554/"
-    },
-    "repaso": {
-     "pregunta": "¿Dónde está la réplica del Tratado de Qadesh y quién la regaló?",
-     "respuesta": "En la sede de la ONU en Nueva York; la regaló Turquía en 1970."
-    },
-    "titulo": "En la ONU cuelga una copia del tratado de paz más antiguo",
-    "wiki": "Tratado de Qadesh"
    }
   ],
   "Disciplina y hábitos": [
+   {
+    "materia": "Disciplina y hábitos",
+    "pilar": "caracter",
+    "epoca": "c. 530",
+    "titulo": "Antes de las fábricas, los monjes ya vivían al minuto",
+    "dato": "La Regla de san Benito, escrita hacia 530–540, fijó para los monjes horas de oración, trabajo y lectura. Su capítulo 48 empieza: «La ociosidad es enemiga del alma». El historiador Lewis Mumford sostuvo que esa disciplina ayudó a crear el reloj mecánico.",
+    "explicacion": "Los monasterios necesitaban rezar a horas fijas, incluso de noche, y los relojes de agua se congelaban en invierno. Los primeros relojes mecánicos tocaban campanas en vez de mostrar una carátula; la palabra inglesa *clock* viene del latín *clocca*, campana. Mumford, en *Técnica y civilización* (1934), vio ahí el origen del tiempo disciplinado.\n\nLos historiadores matizan: el reloj mecánico apareció en el siglo XIII en un entorno más amplio, con ciudades, iglesias y trabajadores que querían cobrar por hora. Pero la idea de fondo sigue en pie: un horario fijo libera a la voluntad de decidir cada vez.",
+    "fuente": {
+     "nombre": "Museum of the History of Science, Oxford: los relojes y los monasterios",
+     "url": "https://www.cabinet.ox.ac.uk/node/14501"
+    },
+    "wiki": "Regla de san Benito",
+    "claves": [
+     {
+      "nombre": "Técnica y civilización",
+      "quien": "Libro de Lewis Mumford (1934) que puso al reloj en el centro de la era moderna.",
+      "wiki": "Técnica y civilización"
+     },
+     {
+      "nombre": "Orden de San Benito",
+      "quien": "La orden que vivía según esa regla y difundió sus horarios por Europa.",
+      "wiki": "Orden de San Benito"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Con qué frase empieza el capítulo 48 de la Regla de san Benito?",
+     "respuesta": "«La ociosidad es enemiga del alma»."
+    },
+    "fecha": "2026-12-23"
+   },
    {
     "claves": [
      {
@@ -1102,45 +1132,45 @@
     },
     "titulo": "Los que tienen más autocontrol no resisten más: se tientan menos",
     "wiki": "Autocontrol (habilidad)"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Mijaíl Barýshnikov",
-      "quien": "Bailarín para quien Tharp creó Push Comes to Shove (1976).",
-      "wiki": "Mijaíl Barýshnikov"
-     },
-     {
-      "nombre": "Danza moderna",
-      "quien": "La tradición desde la que Tharp mezcló ballet, jazz y pop.",
-      "wiki": "Danza moderna"
-     }
-    ],
-    "dato": "La coreógrafa Twyla Tharp se levanta a las 5:30, se pone su ropa de ejercicio y toma un taxi a un gimnasio de Manhattan. En su libro de 2003 aclara: «El ritual no es el ejercicio… el ritual es el taxi».",
-    "epoca": "2003",
-    "explicacion": "Tharp, que creó coreografías para Barýshnikov y el American Ballet Theatre, escribió *The Creative Habit* para explicar su disciplina. Su idea: lo difícil no es entrenar dos horas, sino empezar. Si el primer paso es automático y pequeño (decirle una dirección al taxista), el resto ocurre solo.\n\nEs la misma lógica de los hábitos que estudian los psicólogos: un disparador fijo vale más que la motivación del día. Para ella, el taxi es un compromiso que ya no se discute. Una vez dentro, la decisión está tomada.",
-    "fecha": "2026-12-11",
-    "fuente": {
-     "nombre": "James Clear: la rutina de Twyla Tharp",
-     "url": "https://jamesclear.com/twyla-tharp"
-    },
-    "imagen": {
-     "alt": "Retrato de Twyla Tharp",
-     "credito": "Wikimedia Commons",
-     "pie": "Twyla Tharp, coreógrafa estadounidense.",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Twyla_Tharp.jpg?width=900"
-    },
-    "materia": "Disciplina y hábitos",
-    "pilar": "caracter",
-    "repaso": {
-     "pregunta": "¿Cuál es, según Twyla Tharp, su verdadero ritual?",
-     "respuesta": "Tomar el taxi al gimnasio a las 5:30, no el ejercicio en sí."
-    },
-    "titulo": "El ritual de Twyla Tharp no es el ejercicio: es el taxi",
-    "wiki": "Danza moderna"
    }
   ],
   "Economía y mercados": [
+   {
+    "materia": "Economía y mercados",
+    "pilar": "patrimonio",
+    "epoca": "1606",
+    "titulo": "Los primeros accionistas cobraron su dividendo en especias",
+    "dato": "La acción más antigua que se conserva es un recibo de 1606 de la Compañía Neerlandesa de las Indias Orientales (VOC). Su dueño, Pieter Harmensz, era mensajero de la ciudad de Enkhuizen. Y el primer dividendo de la compañía, en 1610, se pagó en macis.",
+    "explicacion": "La VOC se fundó el 20 de marzo de 1602 y vendió participaciones a cualquiera que quisiera invertir. Esas participaciones se compraban y vendían entre particulares: así nació la bolsa de Ámsterdam. El recibo de Harmensz, por 150 florines, lo encontró en 2010 un estudiante en el archivo de Hoorn. Al reverso se anotaron dividendos hasta 1650.\n\nEl dividendo de 1610 se pagó en [[macis|la capa roja que envuelve la nuez moscada; se usa como especia]], por un valor de 75% del capital. Tenía lógica: la compañía era rica en especias y pobre en efectivo. Un dividendo no siempre fue dinero; fue una parte de lo que la empresa producía.",
+    "fuente": {
+     "nombre": "Westfries Archief: The oldest share",
+     "url": "https://westfriesarchief.nl/historie/thema-s/geld-en-handel/the-oldest-share"
+    },
+    "wiki": "Compañía Neerlandesa de las Indias Orientales",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/VOC_aandeel_9_september_1606.jpg?width=900",
+     "alt": "Documento manuscrito de una acción de la VOC de 1606",
+     "pie": "El recibo de 1606 de Pieter Harmensz, la acción más antigua que se conoce.",
+     "credito": "Wikimedia Commons"
+    },
+    "claves": [
+     {
+      "nombre": "VOC",
+      "quien": "La compañía comercial neerlandesa fundada en 1602, primera en vender acciones al público.",
+      "wiki": "Compañía Neerlandesa de las Indias Orientales"
+     },
+     {
+      "nombre": "Comercio de especias",
+      "quien": "El negocio que hizo rica a la VOC y que pagó sus primeros dividendos.",
+      "wiki": "Especia"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿En qué pagó la VOC su primer dividendo, en 1610?",
+     "respuesta": "En macis, una especia, por un valor de 75% del capital."
+    },
+    "fecha": "2026-12-23"
+   },
    {
     "claves": [
      {
@@ -1234,43 +1264,49 @@
     },
     "titulo": "El salario mínimo en México se multiplicó por 3.5 desde 2018",
     "wiki": "Comisión Nacional de los Salarios Mínimos"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Banco Central Europeo",
-      "quien": "El banco central del euro, con sede en Fráncfort.",
-      "wiki": "Banco Central Europeo"
-     },
-     {
-      "nombre": "Moneda digital",
-      "quien": "Todo dinero que existe solo en forma electrónica.",
-      "wiki": "Moneda digital"
-     }
-    ],
-    "dato": "El Banco Central Europeo se prepara para emitir, si se aprueba la ley, un euro digital hacia 2029. El 2 de diciembre de 2026 informó que su piloto empezará en la segunda mitad de 2027.",
-    "epoca": "2029",
-    "explicacion": "Hoy, el dinero en tu app bancaria no es dinero del banco central: es una deuda de tu banco contigo. El único dinero público que puede tocar la gente es el efectivo. Un euro digital sería [[moneda digital de banco central|Dinero electrónico emitido directamente por el banco central, no por un banco comercial.]]: efectivo, pero en el celular. El BCE habla de límites de saldo para que la gente no vacíe los bancos.\n\nEn el piloto de 2027 participarán el BCE, 19 bancos centrales y 36 proveedores de pagos y comercios, con un euro digital de prueba sin curso legal. La decisión final depende del Consejo y del Parlamento Europeo, que siguen negociando la ley. Es una proyección con condiciones, no un hecho cumplido.",
-    "fecha": "2026-12-07",
-    "fuente": {
-     "nombre": "Banco Central Europeo: informe de avance del euro digital (2 dic 2026)",
-     "url": "https://ecb.europa.eu/press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html"
-    },
-    "materia": "Economía y mercados",
-    "pilar": "patrimonio",
-    "profundizar": {
-     "titulo": "BCE: el Eurosistema pasa a la siguiente fase del euro digital (30 oct 2025)",
-     "url": "https://ecb.europa.eu/press/pr/date/2025/html/ecb.pr251030~8c5b5beef0.en.html"
-    },
-    "repaso": {
-     "pregunta": "¿Qué diferencia al euro digital del dinero en tu app bancaria?",
-     "respuesta": "Sería dinero del banco central, como el efectivo; el saldo bancario es una deuda del banco contigo."
-    },
-    "titulo": "El euro digital podría llegar en 2029, y será dinero del banco central",
-    "wiki": "Moneda digital de Banco Central"
    }
   ],
   "El cosmos": [
+   {
+    "materia": "El cosmos",
+    "pilar": "futuro",
+    "epoca": "2024",
+    "titulo": "La noche en que hubo auroras sobre la Ciudad de México",
+    "dato": "El 10 de mayo de 2024 la Tierra sufrió la primera tormenta geomagnética de nivel G5, el máximo, desde 2003. Según la Gaceta UNAM, hubo auroras visibles en Michoacán, Querétaro y la Ciudad de México.",
+    "explicacion": "Varias eyecciones de masa del Sol chocaron con el campo magnético de la Tierra. La tormenta duró más de 39 horas. Las auroras suelen verse cerca de los polos; esta vez bajaron hasta latitudes tropicales. La NASA la llamó también «tormenta Gannon», en memoria de la física Jennifer Gannon.\n\nNo fue casualidad. El 15 de octubre de 2024, la NASA y la NOAA anunciaron que el Sol había entrado en el [[máximo solar|la fase de mayor actividad del ciclo de unos 11 años del Sol, con más manchas y erupciones]] de su ciclo 25. Estas tormentas pueden afectar satélites, GPS y redes eléctricas: el clima espacial ya es un riesgo de negocio.",
+    "fuente": {
+     "nombre": "Gaceta UNAM: Auroras boreales en México, de 1859 a mayo de 2024",
+     "url": "https://www.gaceta.unam.mx/auroras-boreales-en-mexico-del-evento-carrington-de-1859-a-la-tormenta-de-mayo-de-2024/"
+    },
+    "wiki": "Tormentas solares de mayo de 2024",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/May_10_2024_Solar_Storm_Aurora_Borealis_near_Minneapolis.jpg?width=900",
+     "alt": "Aurora rosa y verde sobre un cielo nocturno",
+     "pie": "Aurora del 10 de mayo de 2024 cerca de Minneapolis, Estados Unidos.",
+     "credito": "Wikimedia Commons"
+    },
+    "claves": [
+     {
+      "nombre": "Tormenta geomagnética",
+      "quien": "Perturbación del campo magnético de la Tierra causada por el viento solar.",
+      "wiki": "Tormenta solar"
+     },
+     {
+      "nombre": "Aurora polar",
+      "quien": "Luces en el cielo que aparecen cuando partículas del Sol chocan con la atmósfera.",
+      "wiki": "Aurora polar"
+     }
+    ],
+    "profundizar": {
+     "titulo": "NASA: el Sol alcanza la fase de máximo en su ciclo (2024, en inglés)",
+     "url": "https://science.nasa.gov/science-research/heliophysics/nasa-noaa-sun-reaches-maximum-phase-in-11-year-solar-cycle/"
+    },
+    "repaso": {
+     "pregunta": "¿Qué tuvo de especial la tormenta solar del 10 de mayo de 2024?",
+     "respuesta": "Fue la primera de nivel G5 desde 2003 y produjo auroras visibles incluso en el centro de México."
+    },
+    "fecha": "2026-12-23"
+   },
    {
     "claves": [
      {
@@ -1375,67 +1411,10 @@
     },
     "titulo": "Un cometa de otra estrella cruzó el sistema solar en 2025",
     "wiki": "Objeto interestelar"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Tiempo terrestre",
-      "quien": "La escala de tiempo de referencia en la superficie de la Tierra.",
-      "wiki": "Tiempo terrestre"
-     },
-     {
-      "nombre": "Programa Artemis",
-      "quien": "Las misiones de la NASA que necesitarán la hora lunar.",
-      "wiki": "Programa Artemis"
-     }
-    ],
-    "dato": "Un reloj en la Luna se adelanta, en promedio, 58.7 millonésimas de segundo por día frente a uno en la Tierra. Por eso la Casa Blanca pidió a la NASA una estrategia para una hora lunar a más tardar el 31 de diciembre de 2026.",
-    "epoca": "2026",
-    "explicacion": "Es la relatividad de Einstein: donde la gravedad es más débil, el tiempo pasa un poco más rápido. 58.7 microsegundos parecen nada, pero para navegar la luz recorre unos 17 kilómetros en ese tiempo. Sin corregirlo, un sistema de posicionamiento lunar se desviaría kilómetros cada día.\n\nLa Unión Astronómica Internacional ya pidió a las agencias un estándar común, y en 2024 físicos del NIST publicaron los cálculos. Con las misiones Artemis y otras naciones rumbo a la Luna, la hora lunar es un tema de ingeniería y de diplomacia: alguien tiene que acordar qué hora es allá.",
-    "fecha": "2026-12-11",
-    "fuente": {
-     "nombre": "NASA: tiempo lunar",
-     "url": "https://www.nasa.gov/communicating-with-missions/lunar-time/"
-    },
-    "imagen": {
-     "alt": "La Tierra saliendo sobre el horizonte de la Luna",
-     "credito": "Wikimedia Commons",
-     "pie": "Salida de la Tierra, fotografiada por el Apolo 8 el 24 de diciembre de 1968.",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/NASA-Apollo8-Dec24-Earthrise.jpg?width=900"
-    },
-    "materia": "El cosmos",
-    "pilar": "futuro",
-    "profundizar": {
-     "titulo": "AIP: el estándar de tiempo lunar toma forma",
-     "url": "https://www.aip.org/fyi/lunar-time-standard-taking-shape"
-    },
-    "repaso": {
-     "pregunta": "¿Cuánto se adelanta al día un reloj en la Luna y por qué?",
-     "respuesta": "Unos 58.7 microsegundos; la gravedad lunar es más débil y el tiempo corre más rápido (relatividad)."
-    },
-    "titulo": "La Luna necesita su propia hora: ahí el tiempo corre más rápido",
-    "wiki": "Tiempo universal coordinado"
    }
   ],
   "Etiqueta y protocolo": [
    {
-    "materia": "Etiqueta y protocolo",
-    "pilar": "gusto",
-    "epoca": "1847",
-    "titulo": "Los «crackers» de la cena inglesa empezaron como un dulce envuelto",
-    "dato": "En las cenas de Navidad británicas, cada invitado jala un tubo de papel que truena y suelta un sombrero, un chiste y un regalito. Lo inventó un confitero de Londres, Tom Smith, que lo patentó en 1847.",
-    "explicacion": "Según el Victoria and Albert Museum, Smith tenía tienda en Clerkenwell. En un viaje a París, en 1846 según Wikipedia, vio los *bonbons* franceses: almendras confitadas envueltas en papel de seda. Les agregó un mensaje de amor. Después cambió el dulce por pequeños regalos y, hacia 1860, añadió la tira que truena al jalarla. Primero los llamó «Bangs of Expectation».\n\nSu hijo Walter añadió los sombreros de papel. Por eso, en una mesa británica, la regla es clara: se jala el cracker con el vecino, cruzando los brazos si son muchos, y se usa el sombrero aunque uno se sienta ridículo. Hacia la década de 1890, la empresa de Smith ya empleaba a 2,000 personas.",
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Christmas_cracker_table.jpg?width=900",
-     "alt": "Mesa navideña con crackers envueltos junto a cada plato",
-     "pie": "Crackers listos en una mesa de Navidad: uno por invitado.",
-     "credito": "Wikimedia Commons"
-    },
-    "fuente": {
-     "nombre": "Victoria and Albert Museum: The Christmas cracker",
-     "url": "https://www.vam.ac.uk/articles/the-christmas-cracker"
-    },
-    "wiki": "Peladilla",
     "claves": [
      {
       "nombre": "Peladilla",
@@ -1448,11 +1427,28 @@
       "wiki": "Clerkenwell"
      }
     ],
+    "dato": "En las cenas de Navidad británicas, cada invitado jala un tubo de papel que truena y suelta un sombrero, un chiste y un regalito. Lo inventó un confitero de Londres, Tom Smith, que lo patentó en 1847.",
+    "epoca": "1847",
+    "explicacion": "Según el Victoria and Albert Museum, Smith tenía tienda en Clerkenwell. En un viaje a París, en 1846 según Wikipedia, vio los *bonbons* franceses: almendras confitadas envueltas en papel de seda. Les agregó un mensaje de amor. Después cambió el dulce por pequeños regalos y, hacia 1860, añadió la tira que truena al jalarla. Primero los llamó «Bangs of Expectation».\n\nSu hijo Walter añadió los sombreros de papel. Por eso, en una mesa británica, la regla es clara: se jala el cracker con el vecino, cruzando los brazos si son muchos, y se usa el sombrero aunque uno se sienta ridículo. Hacia la década de 1890, la empresa de Smith ya empleaba a 2,000 personas.",
+    "fecha": "2026-12-22",
+    "fuente": {
+     "nombre": "Victoria and Albert Museum: The Christmas cracker",
+     "url": "https://www.vam.ac.uk/articles/the-christmas-cracker"
+    },
+    "imagen": {
+     "alt": "Mesa navideña con crackers envueltos junto a cada plato",
+     "credito": "Wikimedia Commons",
+     "pie": "Crackers listos en una mesa de Navidad: uno por invitado.",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Christmas_cracker_table.jpg?width=900"
+    },
+    "materia": "Etiqueta y protocolo",
+    "pilar": "gusto",
     "repaso": {
      "pregunta": "¿Quién inventó el cracker navideño y en qué se inspiró?",
      "respuesta": "Tom Smith, confitero de Londres, inspirado en los bombones franceses envueltos en papel; lo patentó en 1847."
     },
-    "fecha": "2026-12-22"
+    "titulo": "Los «crackers» de la cena inglesa empezaron como un dulce envuelto",
+    "wiki": "Peladilla"
    },
    {
     "claves": [
@@ -1701,6 +1697,46 @@
   ],
   "Gastronomía, vino y destilados": [
    {
+    "materia": "Gastronomía, vino y destilados",
+    "pilar": "gusto",
+    "epoca": "c. 300 a. C.",
+    "titulo": "El pavo de Navidad es mexicano, y en inglés se llama como un país por error",
+    "dato": "El pavo que se sirve en Navidad desciende del guajolote domesticado en Mesoamérica. En inglés se llama *turkey* porque los europeos lo confundieron con la gallina de Guinea, que llegaba a través de mercaderes turcos.",
+    "explicacion": "En El Mirador, en el Petén de Guatemala, se hallaron restos de guajolotes mexicanos de entre 300 a. C. y 100 d. C. El estudio de Thornton y su equipo (2012) los llama la evidencia indirecta más antigua de crianza en cautiverio en Mesoamérica: las aves venían de fuera de la región maya, quizá como mercancía.\n\nCuando el ave americana llegó a Europa en el siglo XVI, ya se conocía a la gallina de Guinea como *turkey-cock*. Las dos se confundieron y el nombre se quedó con la americana. En español, «guajolote» viene del náhuatl. Así, la cena navideña de medio mundo tiene un ingrediente mexicano con nombre de un imperio que nunca lo crió.",
+    "fuente": {
+     "nombre": "Thornton et al., PLoS ONE 2012",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3414452"
+    },
+    "wiki": "Meleagris gallopavo",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wild_turkey_eastern_us.jpg?width=900",
+     "alt": "Guajolote silvestre macho con las plumas de la cola abiertas",
+     "pie": "Guajolote silvestre, pariente del pavo doméstico.",
+     "credito": "Wikimedia Commons"
+    },
+    "claves": [
+     {
+      "nombre": "Guajolote doméstico",
+      "quien": "La forma domesticada del ave, que hoy se cría en todo el mundo.",
+      "wiki": "Meleagris gallopavo domesticus"
+     },
+     {
+      "nombre": "El Mirador",
+      "quien": "Ciudad maya del Petén donde se hallaron los restos de guajolote.",
+      "wiki": "El Mirador (ciudad maya)"
+     }
+    ],
+    "profundizar": {
+     "titulo": "Scientific American: el vínculo lingüístico entre el ave y el país (en inglés)",
+     "url": "https://www.scientificamerican.com/blog/food-matters/talkin-turkey-the-linguistic-link-between-the-bird-and-the-country/"
+    },
+    "repaso": {
+     "pregunta": "¿Por qué el pavo se llama *turkey* en inglés?",
+     "respuesta": "Porque los europeos lo confundieron con la gallina de Guinea, que llegaba por mercaderes turcos y ya se llamaba turkey-cock."
+    },
+    "fecha": "2026-12-23"
+   },
+   {
     "claves": [
      {
       "nombre": "Pepián",
@@ -1804,42 +1840,6 @@
     },
     "titulo": "El kétchup empezó como una salsa de pescado fermentado",
     "wiki": "Kétchup"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "William Hogarth",
-      "quien": "Pintor y grabador inglés; hizo Gin Lane y Beer Street en 1751.",
-      "wiki": "William Hogarth"
-     },
-     {
-      "nombre": "Enebro",
-      "quien": "La baya que da a la ginebra su sabor.",
-      "wiki": "Juniperus communis"
-     }
-    ],
-    "dato": "En la primera mitad del siglo XVIII, Londres vivió la «locura de la ginebra». En el barrio de St Giles, una de cada cinco casas vendía ginebra, según el Museo de Londres. La Ley de la Ginebra de 1751 ayudó a frenarla.",
-    "epoca": "1751",
-    "explicacion": "La ginebra llegó de Holanda y el gobierno favoreció su destilación para dar salida al grano inglés. Era barata, fuerte y sin control. Hacia 1723, los londinenses bebían en promedio una pinta (570 ml) por semana, según el Museo de Londres. El Parlamento intentó impuestos en 1729, 1736 y 1743, sin éxito.\n\nLa ley de 1751 obligó a vender solo en locales establecidos, de renta alta. Ese año William Hogarth publicó *Gin Lane*, un grabado de una calle arruinada por la bebida, como parte de una campaña del novelista Henry Fielding. Los historiadores atribuyen buena parte de la caída también al alza del precio del grano.",
-    "fecha": "2026-12-11",
-    "fuente": {
-     "nombre": "Museo de Londres: la locura de la ginebra",
-     "url": "https://www.londonmuseum.org.uk/collections/london-stories/gin-craze-ruin-1700s-london/"
-    },
-    "imagen": {
-     "alt": "Grabado Gin Lane de William Hogarth",
-     "credito": "Wikimedia Commons",
-     "pie": "Gin Lane (1751), de William Hogarth: la propaganda visual contra la ginebra.",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/William_Hogarth_-_Gin_Lane.jpg?width=900"
-    },
-    "materia": "Gastronomía, vino y destilados",
-    "pilar": "gusto",
-    "repaso": {
-     "pregunta": "¿Qué ley y qué grabado de 1751 se asocian al fin de la locura de la ginebra?",
-     "respuesta": "La Ley de la Ginebra de 1751 y Gin Lane, de Hogarth."
-    },
-    "titulo": "Londres tuvo una epidemia de ginebra, y una ley para frenarla",
-    "wiki": "Ginebra (bebida)"
    }
   ],
   "Historia y geopolítica": [
@@ -2124,17 +2124,6 @@
   ],
   "Inversión y finanzas personales": [
    {
-    "materia": "Inversión y finanzas personales",
-    "pilar": "patrimonio",
-    "epoca": "2030",
-    "titulo": "Para 2030, lo que se ahorra para tu retiro será más del doble que en 2020",
-    "dato": "La reforma de pensiones publicada en México en diciembre de 2020 sube poco a poco las aportaciones a las cuentas de retiro: de 6.5% del salario a 15% en 2030. Casi todo el aumento lo paga el patrón.",
-    "explicacion": "Según El Financiero, las aportaciones de patrón, trabajador y gobierno pasan de 6.5% a 15% del [[salario base de cotización|el salario con que se calculan las cuotas al IMSS e incluye prestaciones como aguinaldo y prima vacacional]]. El aumento empezó en 2023 y es mayor para los sueldos altos. La reforma también bajó las semanas de cotización necesarias para pensionarse de 1,250 a 750, que suben 25 cada año hasta llegar a 1,000 en 2031, y puso un tope a las comisiones de las Afores.\n\nPara un emprendedor tiene dos caras. Como trabajador, su cuenta crece más rápido por el interés compuesto. Como patrón, su costo por empleado formal sube cada enero hasta 2030. Conviene presupuestarlo desde ahora y no descubrirlo en la nómina.",
-    "fuente": {
-     "nombre": "El Financiero: Reforma de AMLO a las pensiones, cuánto ponen el gobierno, los empresarios y los trabajadores",
-     "url": "https://www.elfinanciero.com.mx/economia/2024/01/15/reforma-de-amlo-a-las-pensiones-cuanto-ponen-el-gobierno-los-empresarios-y-los-trabajadores/"
-    },
-    "wiki": "Administradoras de Fondos para el Retiro",
     "claves": [
      {
       "nombre": "Consar",
@@ -2147,11 +2136,22 @@
       "wiki": "Instituto Mexicano del Seguro Social"
      }
     ],
+    "dato": "La reforma de pensiones publicada en México en diciembre de 2020 sube poco a poco las aportaciones a las cuentas de retiro: de 6.5% del salario a 15% en 2030. Casi todo el aumento lo paga el patrón.",
+    "epoca": "2030",
+    "explicacion": "Según El Financiero, las aportaciones de patrón, trabajador y gobierno pasan de 6.5% a 15% del [[salario base de cotización|el salario con que se calculan las cuotas al IMSS e incluye prestaciones como aguinaldo y prima vacacional]]. El aumento empezó en 2023 y es mayor para los sueldos altos. La reforma también bajó las semanas de cotización necesarias para pensionarse de 1,250 a 750, que suben 25 cada año hasta llegar a 1,000 en 2031, y puso un tope a las comisiones de las Afores.\n\nPara un emprendedor tiene dos caras. Como trabajador, su cuenta crece más rápido por el interés compuesto. Como patrón, su costo por empleado formal sube cada enero hasta 2030. Conviene presupuestarlo desde ahora y no descubrirlo en la nómina.",
+    "fecha": "2026-12-22",
+    "fuente": {
+     "nombre": "El Financiero: Reforma de AMLO a las pensiones, cuánto ponen el gobierno, los empresarios y los trabajadores",
+     "url": "https://www.elfinanciero.com.mx/economia/2024/01/15/reforma-de-amlo-a-las-pensiones-cuanto-ponen-el-gobierno-los-empresarios-y-los-trabajadores/"
+    },
+    "materia": "Inversión y finanzas personales",
+    "pilar": "patrimonio",
     "repaso": {
      "pregunta": "¿Cuánto del salario se aportará a las cuentas de retiro en 2030, según la reforma de 2020?",
      "respuesta": "15% del salario base de cotización, frente a 6.5% antes de la reforma."
     },
-    "fecha": "2026-12-22"
+    "titulo": "Para 2030, lo que se ahorra para tu retiro será más del doble que en 2020",
+    "wiki": "Administradoras de Fondos para el Retiro"
    },
    {
     "claves": [
@@ -2252,17 +2252,6 @@
   ],
   "Liderazgo e influencia": [
    {
-    "materia": "Liderazgo e influencia",
-    "pilar": "caracter",
-    "epoca": "1930",
-    "titulo": "Gandhi caminó 24 días para recoger un puñado de lodo salado",
-    "dato": "El 12 de marzo de 1930 Gandhi salió a pie con unas decenas de seguidores hacia el mar. Llegó a Dandi el 5 de abril, tras 241 millas (unos 388 km). Al día siguiente levantó un trozo de lodo con sal. Ese gesto desató una desobediencia en la que unas 60,000 personas fueron arrestadas.",
-    "explicacion": "Según History.com, Gran Bretaña prohibía a los indios producir o vender sal y los obligaba a comprarla cara, con impuesto incluido. La sal era perfecta como símbolo: la necesitaba todo el mundo, ricos y pobres, y cualquiera entendía la injusticia. Gandhi avisó por carta al virrey Irwin y pidió, entre otras cosas, abolir el impuesto. Luego caminó, y la prensa contó cada etapa.\n\nAl levantar el lodo dijo: «Con esto estoy sacudiendo los cimientos del Imperio británico». En las semanas siguientes, miles produjeron sal ilegal en las costas; él mismo fue arrestado el 5 de mayo. Es un caso clásico de [[desobediencia civil|negarse en público y sin violencia a cumplir una ley que se considera injusta, aceptando el castigo]] y de liderazgo con un gesto simple: una acción que cualquiera podía imitar.",
-    "fuente": {
-     "nombre": "History.com: Gandhi's Salt March",
-     "url": "https://www.history.com/articles/gandhi-salt-march-india-british-colonial-rule"
-    },
-    "wiki": "Marcha de la sal",
     "claves": [
      {
       "nombre": "Mahatma Gandhi",
@@ -2275,11 +2264,22 @@
       "wiki": "Desobediencia civil"
      }
     ],
+    "dato": "El 12 de marzo de 1930 Gandhi salió a pie con unas decenas de seguidores hacia el mar. Llegó a Dandi el 5 de abril, tras 241 millas (unos 388 km). Al día siguiente levantó un trozo de lodo con sal. Ese gesto desató una desobediencia en la que unas 60,000 personas fueron arrestadas.",
+    "epoca": "1930",
+    "explicacion": "Según History.com, Gran Bretaña prohibía a los indios producir o vender sal y los obligaba a comprarla cara, con impuesto incluido. La sal era perfecta como símbolo: la necesitaba todo el mundo, ricos y pobres, y cualquiera entendía la injusticia. Gandhi avisó por carta al virrey Irwin y pidió, entre otras cosas, abolir el impuesto. Luego caminó, y la prensa contó cada etapa.\n\nAl levantar el lodo dijo: «Con esto estoy sacudiendo los cimientos del Imperio británico». En las semanas siguientes, miles produjeron sal ilegal en las costas; él mismo fue arrestado el 5 de mayo. Es un caso clásico de [[desobediencia civil|negarse en público y sin violencia a cumplir una ley que se considera injusta, aceptando el castigo]] y de liderazgo con un gesto simple: una acción que cualquiera podía imitar.",
+    "fecha": "2026-12-22",
+    "fuente": {
+     "nombre": "History.com: Gandhi's Salt March",
+     "url": "https://www.history.com/articles/gandhi-salt-march-india-british-colonial-rule"
+    },
+    "materia": "Liderazgo e influencia",
+    "pilar": "caracter",
     "repaso": {
      "pregunta": "¿Por qué Gandhi eligió la sal para su protesta de 1930?",
      "respuesta": "Porque los británicos prohibían a los indios producirla o venderla y la gravaban; todos la necesitaban y cualquiera entendía la injusticia."
     },
-    "fecha": "2026-12-22"
+    "titulo": "Gandhi caminó 24 días para recoger un puñado de lodo salado",
+    "wiki": "Marcha de la sal"
    },
    {
     "claves": [
@@ -2529,6 +2529,36 @@
   ],
   "Mente y decisiones": [
    {
+    "materia": "Mente y decisiones",
+    "pilar": "mente",
+    "epoca": "1974",
+    "titulo": "La paradoja de Abilene: un viaje que nadie quería y todos aceptaron",
+    "dato": "En 1974 el profesor Jerry B. Harvey contó un domingo de calor en Coleman, Texas. Su familia manejó 53 millas, sin aire acondicionado, para cenar mal en Abilene. Al volver descubrieron que ninguno de los cuatro quería ir.",
+    "explicacion": "El suegro lo propuso creyendo que los demás se aburrían. Cada uno dijo que sí para no incomodar a los otros. Harvey llamó a esto «la administración del acuerdo»: un grupo puede decidir algo que nadie quiere porque todos callan su desacuerdo.\n\nNo es lo mismo que el [[pensamiento de grupo|cuando la presión por estar de acuerdo impide que un grupo piense con crítica]]. En Abilene no hay presión: hay miedo a ser el único que dice que no. Lección para una junta: pregunta en privado o por escrito antes de votar en voz alta.",
+    "fuente": {
+     "nombre": "Jerry B. Harvey: The Abilene Paradox (texto del artículo)",
+     "url": "https://palousemindfulness.com/docs/Abilene-Paradox.pdf"
+    },
+    "wiki": "Paradoja de Abilene",
+    "claves": [
+     {
+      "nombre": "Pensamiento de grupo",
+      "quien": "Fenómeno vecino: el grupo deja de pensar con crítica por mantener la armonía.",
+      "wiki": "Pensamiento grupal"
+     },
+     {
+      "nombre": "Falsificación de preferencias",
+      "quien": "Decir en público lo contrario de lo que uno quiere en privado.",
+      "wiki": "Falsificación de preferencias"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Qué es la paradoja de Abilene?",
+     "respuesta": "Cuando un grupo acuerda algo que ninguno de sus miembros quiere, porque cada uno calla su desacuerdo para no incomodar."
+    },
+    "fecha": "2026-12-23"
+   },
+   {
     "claves": [
      {
       "nombre": "Atención selectiva",
@@ -2632,36 +2662,6 @@
     },
     "titulo": "Casi un tercio de los números reales empieza con 1",
     "wiki": "Ley de Benford"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Memoria implícita",
-      "quien": "El recuerdo sin conciencia que hace que algo «nos suene».",
-      "wiki": "Memoria implícita"
-     },
-     {
-      "nombre": "Técnicas de propaganda",
-      "quien": "La repetición es una de las más antiguas.",
-      "wiki": "Técnicas de propaganda"
-     }
-    ],
-    "dato": "En 1977, tres psicólogos demostraron que una afirmación repetida se juzga más verdadera que una nueva. En 2015 se descubrió algo peor: pasa incluso cuando la persona ya sabe la respuesta correcta.",
-    "epoca": "1977",
-    "explicacion": "Hasher, Goldstein y Toppino mostraron a estudiantes frases dudosas en tres sesiones, con semanas de diferencia. Las que se repetían subían de credibilidad. Se llama [[efecto de verdad ilusoria|Tendencia a creer más lo que hemos oído muchas veces.]]: el cerebro confunde «me suena» con «es cierto», porque lo familiar se procesa con menos esfuerzo.\n\nFazio y su equipo (2015) probaron frases como «el sari es la falda escocesa». Aunque los participantes sabían que era el kilt, la repetición las hacía parecer más verdaderas. Lo que protege no es saber, sino detenerse a comprobar. Por eso la publicidad y la propaganda repiten.",
-    "fecha": "2026-12-11",
-    "fuente": {
-     "nombre": "PubMed: Fazio et al. (2015), Knowledge does not protect against illusory truth",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/26301795/"
-    },
-    "materia": "Mente y decisiones",
-    "pilar": "mente",
-    "repaso": {
-     "pregunta": "¿Saber la respuesta correcta te protege del efecto de verdad ilusoria?",
-     "respuesta": "No del todo: Fazio (2015) mostró que la repetición engaña incluso a quien sabe; protege detenerse a comprobar."
-    },
-    "titulo": "Repetir una frase la vuelve más creíble, aunque sepas la verdad",
-    "wiki": "Sesgo cognitivo"
    }
   ],
   "Música": [
@@ -3481,17 +3481,6 @@
   ],
   "Retórica y oratoria": [
    {
-    "materia": "Retórica y oratoria",
-    "pilar": "mente",
-    "epoca": "1867",
-    "titulo": "La frase más famosa de Juárez venía en un manifiesto escrito, y tenía padre filosófico",
-    "dato": "«El respeto al derecho ajeno es la paz» suele recordarse como un grito de Juárez. Viene de un manifiesto fechado el 15 de julio de 1867, al volver a la capital tras la caída del imperio de Maximiliano. Y la idea tiene raíces en Kant.",
-    "explicacion": "La frase completa es: «Entre los individuos, como entre las naciones, el respeto al derecho ajeno es la paz». Juárez la escribió en el manifiesto con que anunció la restauración de la República. El cierre funciona como un [[apotegma|dicho breve y sentencioso que resume una enseñanza]]: corto, simétrico y fácil de repetir. Por eso sobrevivió al resto del texto, que casi nadie recuerda.\n\nSegún Infobae, varios expertos ven detrás el pensamiento de Immanuel Kant en *La paz perpetua*, que hacía del respeto al derecho el único principio posible de la paz. No es plagio: es una idea europea condensada para un momento mexicano. Lección retórica: una frase perdura cuando aplica la misma regla a lo pequeño y a lo grande, a las personas y a las naciones.",
-    "fuente": {
-     "nombre": "Cultura Genial: El respeto al derecho ajeno es la paz, quién lo dijo y qué significa",
-     "url": "https://www.culturagenial.com/es/el-respeto-al-derecho-ajeno-es-la-paz/"
-    },
-    "wiki": "Benito Juárez",
     "claves": [
      {
       "nombre": "Benito Juárez",
@@ -3509,11 +3498,22 @@
       "wiki": "Segundo Imperio mexicano"
      }
     ],
+    "dato": "«El respeto al derecho ajeno es la paz» suele recordarse como un grito de Juárez. Viene de un manifiesto fechado el 15 de julio de 1867, al volver a la capital tras la caída del imperio de Maximiliano. Y la idea tiene raíces en Kant.",
+    "epoca": "1867",
+    "explicacion": "La frase completa es: «Entre los individuos, como entre las naciones, el respeto al derecho ajeno es la paz». Juárez la escribió en el manifiesto con que anunció la restauración de la República. El cierre funciona como un [[apotegma|dicho breve y sentencioso que resume una enseñanza]]: corto, simétrico y fácil de repetir. Por eso sobrevivió al resto del texto, que casi nadie recuerda.\n\nSegún Infobae, varios expertos ven detrás el pensamiento de Immanuel Kant en *La paz perpetua*, que hacía del respeto al derecho el único principio posible de la paz. No es plagio: es una idea europea condensada para un momento mexicano. Lección retórica: una frase perdura cuando aplica la misma regla a lo pequeño y a lo grande, a las personas y a las naciones.",
+    "fecha": "2026-12-22",
+    "fuente": {
+     "nombre": "Cultura Genial: El respeto al derecho ajeno es la paz, quién lo dijo y qué significa",
+     "url": "https://www.culturagenial.com/es/el-respeto-al-derecho-ajeno-es-la-paz/"
+    },
+    "materia": "Retórica y oratoria",
+    "pilar": "mente",
     "repaso": {
      "pregunta": "¿De qué documento viene «el respeto al derecho ajeno es la paz»?",
      "respuesta": "Del manifiesto de Juárez del 15 de julio de 1867, al volver a la capital tras la caída del imperio de Maximiliano."
     },
-    "fecha": "2026-12-22"
+    "titulo": "La frase más famosa de Juárez venía en un manifiesto escrito, y tenía padre filosófico",
+    "wiki": "Benito Juárez"
    },
    {
     "claves": [
@@ -3628,17 +3628,6 @@
   ],
   "Salud y longevidad": [
    {
-    "materia": "Salud y longevidad",
-    "pilar": "cuerpo",
-    "epoca": "1971",
-    "titulo": "Agua, sal y azúcar: el remedio que ha salvado unos 70 millones de vidas",
-    "dato": "En 1971, en campos de refugiados de la guerra de Bangladesh, casi 30% de los enfermos de cólera morían al principio. Con una solución de sal y azúcar en agua, la mortalidad bajó a menos de 4% en pocos meses.",
-    "explicacion": "El cólera mata por deshidratación: el cuerpo pierde agua y sales por la diarrea. Beber agua sola no basta, porque el intestino enfermo no la retiene. Pero, como explica Our World in Data, las células del intestino tienen receptores que absorben azúcar de forma activa, y el sodio es clave para ese proceso. Al entrar juntos, arrastran el agua con ellos.\n\nLos primeros ensayos se hicieron en Daca a fines de los años sesenta. En 1971 el médico Dilip Mahalanabis la usó en los campos de refugiados. Según Our World in Data, la [[terapia de rehidratación oral|tratamiento de la deshidratación con una solución de agua, sales y azúcar en proporciones exactas]] ha salvado unos 70 millones de vidas desde fines de los setenta y cuesta alrededor de 50 centavos de dólar. *The Lancet* la llamó uno de los mayores avances médicos del siglo XX.",
-    "fuente": {
-     "nombre": "Our World in Data: Oral rehydration therapy, a low-tech solution that has saved millions of lives",
-     "url": "https://ourworldindata.org/oral-rehydration-therapy"
-    },
-    "wiki": "Sales de rehidratación oral",
     "claves": [
      {
       "nombre": "Cólera",
@@ -3651,11 +3640,22 @@
       "wiki": "Deshidratación"
      }
     ],
+    "dato": "En 1971, en campos de refugiados de la guerra de Bangladesh, casi 30% de los enfermos de cólera morían al principio. Con una solución de sal y azúcar en agua, la mortalidad bajó a menos de 4% en pocos meses.",
+    "epoca": "1971",
+    "explicacion": "El cólera mata por deshidratación: el cuerpo pierde agua y sales por la diarrea. Beber agua sola no basta, porque el intestino enfermo no la retiene. Pero, como explica Our World in Data, las células del intestino tienen receptores que absorben azúcar de forma activa, y el sodio es clave para ese proceso. Al entrar juntos, arrastran el agua con ellos.\n\nLos primeros ensayos se hicieron en Daca a fines de los años sesenta. En 1971 el médico Dilip Mahalanabis la usó en los campos de refugiados. Según Our World in Data, la [[terapia de rehidratación oral|tratamiento de la deshidratación con una solución de agua, sales y azúcar en proporciones exactas]] ha salvado unos 70 millones de vidas desde fines de los setenta y cuesta alrededor de 50 centavos de dólar. *The Lancet* la llamó uno de los mayores avances médicos del siglo XX.",
+    "fecha": "2026-12-22",
+    "fuente": {
+     "nombre": "Our World in Data: Oral rehydration therapy, a low-tech solution that has saved millions of lives",
+     "url": "https://ourworldindata.org/oral-rehydration-therapy"
+    },
+    "materia": "Salud y longevidad",
+    "pilar": "cuerpo",
     "repaso": {
      "pregunta": "¿Por qué el suero oral lleva azúcar además de sal?",
      "respuesta": "Porque el intestino absorbe el azúcar junto con el sodio de forma activa, y juntos arrastran el agua al cuerpo."
     },
-    "fecha": "2026-12-22"
+    "titulo": "Agua, sal y azúcar: el remedio que ha salvado unos 70 millones de vidas",
+    "wiki": "Sales de rehidratación oral"
    },
    {
     "claves": [
