@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23",
+ "actualizado": "2026-12-24",
  "materias": {
   "Arquitectura y diseño": [
    {
@@ -158,17 +158,6 @@
   ],
   "Arte y pintura": [
    {
-    "materia": "Arte y pintura",
-    "pilar": "cultura",
-    "epoca": "2026",
-    "titulo": "México frenó en Nueva York la subasta de un cuadro de Frida",
-    "dato": "El 17 de noviembre de 2026, Christie's retiró de una subasta en Nueva York *Congreso de los pueblos por la paz*, de Frida Kahlo, a petición del INBAL. Un año antes, *El sueño (La cama)* se vendió en 54.7 millones de dólares, récord para una artista mujer.",
-    "explicacion": "Un decreto de 1984 declaró toda la obra de Kahlo [[monumento artístico|categoría legal mexicana que protege obras y prohíbe su exportación definitiva]]. Las obras que están en México no pueden salir para siempre; por eso su mercado se partió en dos. Lo que ya estaba fuera se vende mucho más caro: *El sueño* se subastó en Sotheby's el 20 de noviembre de 2025 y superó el récord de Georgia O'Keeffe, de 44.4 millones.\n\nEn el caso de Christie's, el INBAL citó la ley de monumentos, el decreto de 1984 y dudas sobre la procedencia del cuadro. Mientras tanto, la Suprema Corte revisa si ese decreto excede las facultades del Ejecutivo. La decisión puede cambiar el valor de cada Frida que hay en México.",
-    "fuente": {
-     "nombre": "Publimetro: Frida Kahlo, frenan subasta de cuadro valuado en 35 mdd (2026)",
-     "url": "https://www.publimetro.com.mx/noticias/2026/11/18/frida-kahlo-frenan-subasta-de-cuadro-valuado-en-35-mdd/"
-    },
-    "wiki": "Frida Kahlo",
     "claves": [
      {
       "nombre": "Frida Kahlo",
@@ -181,6 +170,16 @@
       "wiki": "Las dos Fridas"
      }
     ],
+    "dato": "El 17 de noviembre de 2026, Christie's retiró de una subasta en Nueva York *Congreso de los pueblos por la paz*, de Frida Kahlo, a petición del INBAL. Un año antes, *El sueño (La cama)* se vendió en 54.7 millones de dólares, récord para una artista mujer.",
+    "epoca": "2026",
+    "explicacion": "Un decreto de 1984 declaró toda la obra de Kahlo [[monumento artístico|categoría legal mexicana que protege obras y prohíbe su exportación definitiva]]. Las obras que están en México no pueden salir para siempre; por eso su mercado se partió en dos. Lo que ya estaba fuera se vende mucho más caro: *El sueño* se subastó en Sotheby's el 20 de noviembre de 2025 y superó el récord de Georgia O'Keeffe, de 44.4 millones.\n\nEn el caso de Christie's, el INBAL citó la ley de monumentos, el decreto de 1984 y dudas sobre la procedencia del cuadro. Mientras tanto, la Suprema Corte revisa si ese decreto excede las facultades del Ejecutivo. La decisión puede cambiar el valor de cada Frida que hay en México.",
+    "fecha": "2026-12-23",
+    "fuente": {
+     "nombre": "Publimetro: Frida Kahlo, frenan subasta de cuadro valuado en 35 mdd (2026)",
+     "url": "https://www.publimetro.com.mx/noticias/2026/11/18/frida-kahlo-frenan-subasta-de-cuadro-valuado-en-35-mdd/"
+    },
+    "materia": "Arte y pintura",
+    "pilar": "cultura",
     "profundizar": {
      "titulo": "Artnet: el récord de El sueño (La cama) en Sotheby's (en inglés)",
      "url": "https://news.artnet.com/market/frida-kahlo-el-sueno-sothebys-auction-2690737"
@@ -189,7 +188,8 @@
      "pregunta": "¿Por qué una obra de Frida que está en México no puede venderse para siempre al extranjero?",
      "respuesta": "Porque un decreto de 1984 declaró toda su obra monumento artístico, lo que prohíbe su exportación definitiva."
     },
-    "fecha": "2026-12-23"
+    "titulo": "México frenó en Nueva York la subasta de un cuadro de Frida",
+    "wiki": "Frida Kahlo"
    },
    {
     "claves": [
@@ -749,23 +749,6 @@
   ],
   "Deporte y aire libre": [
    {
-    "materia": "Deporte y aire libre",
-    "pilar": "cuerpo",
-    "epoca": "2025",
-    "titulo": "La dueña del récord mundial de maratón está suspendida, y el récord sigue vigente",
-    "dato": "Ruth Chepngetich corrió el maratón de Chicago en 2:09:56 el 13 de octubre de 2024, récord mundial femenino. En octubre de 2025 recibió tres años de suspensión por dopaje. El récord no se le quitó.",
-    "explicacion": "Su muestra positiva, por un diurético llamado hidroclorotiazida, es del 14 de marzo de 2025. La Unidad de Integridad del Atletismo solo anula los resultados posteriores a esa fecha, y la marca de Chicago es anterior. La sanción era de cuatro años; se redujo a tres porque admitió la falta pronto.\n\nLa historia deja una pregunta incómoda: un récord puede ser legal sin ser confiable. Algunos medios especializados señalan que la Unidad aún podría revisarlo si prueba dopaje intencional antes de 2025.",
-    "fuente": {
-     "nombre": "Athletics Integrity Unit: comunicado sobre la sanción a Chepngetich (2025)",
-     "url": "https://www.athleticsintegrity.org/downloads/pdfs/other/Press-Release_Howman-Nobody-Above-the-Rules-%E2%80%93-AIU-Bans-Chepngetich-for-3-Years.pdf"
-    },
-    "wiki": "Maratón de Chicago",
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ruth_Chepngetich_(2021_Chichago_Marathon).jpg?width=900",
-     "alt": "Ruth Chepngetich corriendo en el maratón de Chicago",
-     "pie": "Ruth Chepngetich en el maratón de Chicago de 2021.",
-     "credito": "Wikimedia Commons"
-    },
     "claves": [
      {
       "nombre": "Maratón de Chicago",
@@ -778,11 +761,28 @@
       "wiki": "Grandes Maratones"
      }
     ],
+    "dato": "Ruth Chepngetich corrió el maratón de Chicago en 2:09:56 el 13 de octubre de 2024, récord mundial femenino. En octubre de 2025 recibió tres años de suspensión por dopaje. El récord no se le quitó.",
+    "epoca": "2025",
+    "explicacion": "Su muestra positiva, por un diurético llamado hidroclorotiazida, es del 14 de marzo de 2025. La Unidad de Integridad del Atletismo solo anula los resultados posteriores a esa fecha, y la marca de Chicago es anterior. La sanción era de cuatro años; se redujo a tres porque admitió la falta pronto.\n\nLa historia deja una pregunta incómoda: un récord puede ser legal sin ser confiable. Algunos medios especializados señalan que la Unidad aún podría revisarlo si prueba dopaje intencional antes de 2025.",
+    "fecha": "2026-12-23",
+    "fuente": {
+     "nombre": "Athletics Integrity Unit: comunicado sobre la sanción a Chepngetich (2025)",
+     "url": "https://www.athleticsintegrity.org/downloads/pdfs/other/Press-Release_Howman-Nobody-Above-the-Rules-%E2%80%93-AIU-Bans-Chepngetich-for-3-Years.pdf"
+    },
+    "imagen": {
+     "alt": "Ruth Chepngetich corriendo en el maratón de Chicago",
+     "credito": "Wikimedia Commons",
+     "pie": "Ruth Chepngetich en el maratón de Chicago de 2021.",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ruth_Chepngetich_(2021_Chichago_Marathon).jpg?width=900"
+    },
+    "materia": "Deporte y aire libre",
+    "pilar": "cuerpo",
     "repaso": {
      "pregunta": "¿Por qué no se le quitó a Chepngetich el récord mundial de maratón?",
      "respuesta": "Porque su muestra positiva es de marzo de 2025 y solo se anulan resultados posteriores; el récord de Chicago es de octubre de 2024."
     },
-    "fecha": "2026-12-23"
+    "titulo": "La dueña del récord mundial de maratón está suspendida, y el récord sigue vigente",
+    "wiki": "Maratón de Chicago"
    },
    {
     "claves": [
@@ -877,23 +877,6 @@
   ],
   "Derecho y poder": [
    {
-    "materia": "Derecho y poder",
-    "pilar": "mundo",
-    "epoca": "1876",
-    "titulo": "La marca registrada número 1 del Reino Unido es un triángulo rojo de cerveza",
-    "dato": "El 1 de enero de 1876, el primer día en que se pudo registrar una marca en el Reino Unido, el triángulo rojo de la cervecería Bass se convirtió en la marca número 1. En enero de 2026 la oficina británica celebró sus 150 años.",
-    "explicacion": "La Ley de Registro de Marcas de 1875 entró en vigor a la medianoche del 31 de diciembre. Antes, defender un nombre o un logo contra copias era un pleito caro y lento. Con el registro, la marca se volvió un bien con número, fecha y dueño. Bass se quedó también con los registros 2 y 3.\n\nCircula la historia de un empleado que pasó la noche formado frente a la oficina para ganar el primer lugar. La propia oficina británica la cuenta como «leyenda». Lo que sí es cierto: el triángulo fue tan reconocible que Manet lo pintó en las botellas de *Un bar del Folies-Bergère*.",
-    "fuente": {
-     "nombre": "UK IPO blog (2026): The red triangle that made history",
-     "url": "https://ipo.blog.gov.uk/2026/01/08/the-red-triangle-that-made-history-celebrating-150-years-of-uk-trade-mark-no-1/"
-    },
-    "wiki": "Cervecería Bass",
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bass_logo_oldest_trademark.svg?width=900",
-     "alt": "Triángulo rojo de la cervecería Bass",
-     "pie": "El triángulo rojo de Bass, marca registrada número 1 del Reino Unido.",
-     "credito": "Wikimedia Commons"
-    },
     "claves": [
      {
       "nombre": "Cervecería Bass",
@@ -906,11 +889,28 @@
       "wiki": "Un bar del Folies-Bergère"
      }
     ],
+    "dato": "El 1 de enero de 1876, el primer día en que se pudo registrar una marca en el Reino Unido, el triángulo rojo de la cervecería Bass se convirtió en la marca número 1. En enero de 2026 la oficina británica celebró sus 150 años.",
+    "epoca": "1876",
+    "explicacion": "La Ley de Registro de Marcas de 1875 entró en vigor a la medianoche del 31 de diciembre. Antes, defender un nombre o un logo contra copias era un pleito caro y lento. Con el registro, la marca se volvió un bien con número, fecha y dueño. Bass se quedó también con los registros 2 y 3.\n\nCircula la historia de un empleado que pasó la noche formado frente a la oficina para ganar el primer lugar. La propia oficina británica la cuenta como «leyenda». Lo que sí es cierto: el triángulo fue tan reconocible que Manet lo pintó en las botellas de *Un bar del Folies-Bergère*.",
+    "fecha": "2026-12-23",
+    "fuente": {
+     "nombre": "UK IPO blog (2026): The red triangle that made history",
+     "url": "https://ipo.blog.gov.uk/2026/01/08/the-red-triangle-that-made-history-celebrating-150-years-of-uk-trade-mark-no-1/"
+    },
+    "imagen": {
+     "alt": "Triángulo rojo de la cervecería Bass",
+     "credito": "Wikimedia Commons",
+     "pie": "El triángulo rojo de Bass, marca registrada número 1 del Reino Unido.",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bass_logo_oldest_trademark.svg?width=900"
+    },
+    "materia": "Derecho y poder",
+    "pilar": "mundo",
     "repaso": {
      "pregunta": "¿Cuál fue la primera marca registrada del Reino Unido y cuándo?",
      "respuesta": "El triángulo rojo de la cervecería Bass, el 1 de enero de 1876."
     },
-    "fecha": "2026-12-23"
+    "titulo": "La marca registrada número 1 del Reino Unido es un triángulo rojo de cerveza",
+    "wiki": "Cervecería Bass"
    },
    {
     "claves": [
@@ -1014,17 +1014,6 @@
   ],
   "Disciplina y hábitos": [
    {
-    "materia": "Disciplina y hábitos",
-    "pilar": "caracter",
-    "epoca": "c. 530",
-    "titulo": "Antes de las fábricas, los monjes ya vivían al minuto",
-    "dato": "La Regla de san Benito, escrita hacia 530–540, fijó para los monjes horas de oración, trabajo y lectura. Su capítulo 48 empieza: «La ociosidad es enemiga del alma». El historiador Lewis Mumford sostuvo que esa disciplina ayudó a crear el reloj mecánico.",
-    "explicacion": "Los monasterios necesitaban rezar a horas fijas, incluso de noche, y los relojes de agua se congelaban en invierno. Los primeros relojes mecánicos tocaban campanas en vez de mostrar una carátula; la palabra inglesa *clock* viene del latín *clocca*, campana. Mumford, en *Técnica y civilización* (1934), vio ahí el origen del tiempo disciplinado.\n\nLos historiadores matizan: el reloj mecánico apareció en el siglo XIII en un entorno más amplio, con ciudades, iglesias y trabajadores que querían cobrar por hora. Pero la idea de fondo sigue en pie: un horario fijo libera a la voluntad de decidir cada vez.",
-    "fuente": {
-     "nombre": "Museum of the History of Science, Oxford: los relojes y los monasterios",
-     "url": "https://www.cabinet.ox.ac.uk/node/14501"
-    },
-    "wiki": "Regla de san Benito",
     "claves": [
      {
       "nombre": "Técnica y civilización",
@@ -1037,11 +1026,22 @@
       "wiki": "Orden de San Benito"
      }
     ],
+    "dato": "La Regla de san Benito, escrita hacia 530–540, fijó para los monjes horas de oración, trabajo y lectura. Su capítulo 48 empieza: «La ociosidad es enemiga del alma». El historiador Lewis Mumford sostuvo que esa disciplina ayudó a crear el reloj mecánico.",
+    "epoca": "c. 530",
+    "explicacion": "Los monasterios necesitaban rezar a horas fijas, incluso de noche, y los relojes de agua se congelaban en invierno. Los primeros relojes mecánicos tocaban campanas en vez de mostrar una carátula; la palabra inglesa *clock* viene del latín *clocca*, campana. Mumford, en *Técnica y civilización* (1934), vio ahí el origen del tiempo disciplinado.\n\nLos historiadores matizan: el reloj mecánico apareció en el siglo XIII en un entorno más amplio, con ciudades, iglesias y trabajadores que querían cobrar por hora. Pero la idea de fondo sigue en pie: un horario fijo libera a la voluntad de decidir cada vez.",
+    "fecha": "2026-12-23",
+    "fuente": {
+     "nombre": "Museum of the History of Science, Oxford: los relojes y los monasterios",
+     "url": "https://www.cabinet.ox.ac.uk/node/14501"
+    },
+    "materia": "Disciplina y hábitos",
+    "pilar": "caracter",
     "repaso": {
      "pregunta": "¿Con qué frase empieza el capítulo 48 de la Regla de san Benito?",
      "respuesta": "«La ociosidad es enemiga del alma»."
     },
-    "fecha": "2026-12-23"
+    "titulo": "Antes de las fábricas, los monjes ya vivían al minuto",
+    "wiki": "Regla de san Benito"
    },
    {
     "claves": [
@@ -1136,23 +1136,6 @@
   ],
   "Economía y mercados": [
    {
-    "materia": "Economía y mercados",
-    "pilar": "patrimonio",
-    "epoca": "1606",
-    "titulo": "Los primeros accionistas cobraron su dividendo en especias",
-    "dato": "La acción más antigua que se conserva es un recibo de 1606 de la Compañía Neerlandesa de las Indias Orientales (VOC). Su dueño, Pieter Harmensz, era mensajero de la ciudad de Enkhuizen. Y el primer dividendo de la compañía, en 1610, se pagó en macis.",
-    "explicacion": "La VOC se fundó el 20 de marzo de 1602 y vendió participaciones a cualquiera que quisiera invertir. Esas participaciones se compraban y vendían entre particulares: así nació la bolsa de Ámsterdam. El recibo de Harmensz, por 150 florines, lo encontró en 2010 un estudiante en el archivo de Hoorn. Al reverso se anotaron dividendos hasta 1650.\n\nEl dividendo de 1610 se pagó en [[macis|la capa roja que envuelve la nuez moscada; se usa como especia]], por un valor de 75% del capital. Tenía lógica: la compañía era rica en especias y pobre en efectivo. Un dividendo no siempre fue dinero; fue una parte de lo que la empresa producía.",
-    "fuente": {
-     "nombre": "Westfries Archief: The oldest share",
-     "url": "https://westfriesarchief.nl/historie/thema-s/geld-en-handel/the-oldest-share"
-    },
-    "wiki": "Compañía Neerlandesa de las Indias Orientales",
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/VOC_aandeel_9_september_1606.jpg?width=900",
-     "alt": "Documento manuscrito de una acción de la VOC de 1606",
-     "pie": "El recibo de 1606 de Pieter Harmensz, la acción más antigua que se conoce.",
-     "credito": "Wikimedia Commons"
-    },
     "claves": [
      {
       "nombre": "VOC",
@@ -1165,11 +1148,28 @@
       "wiki": "Especia"
      }
     ],
+    "dato": "La acción más antigua que se conserva es un recibo de 1606 de la Compañía Neerlandesa de las Indias Orientales (VOC). Su dueño, Pieter Harmensz, era mensajero de la ciudad de Enkhuizen. Y el primer dividendo de la compañía, en 1610, se pagó en macis.",
+    "epoca": "1606",
+    "explicacion": "La VOC se fundó el 20 de marzo de 1602 y vendió participaciones a cualquiera que quisiera invertir. Esas participaciones se compraban y vendían entre particulares: así nació la bolsa de Ámsterdam. El recibo de Harmensz, por 150 florines, lo encontró en 2010 un estudiante en el archivo de Hoorn. Al reverso se anotaron dividendos hasta 1650.\n\nEl dividendo de 1610 se pagó en [[macis|la capa roja que envuelve la nuez moscada; se usa como especia]], por un valor de 75% del capital. Tenía lógica: la compañía era rica en especias y pobre en efectivo. Un dividendo no siempre fue dinero; fue una parte de lo que la empresa producía.",
+    "fecha": "2026-12-23",
+    "fuente": {
+     "nombre": "Westfries Archief: The oldest share",
+     "url": "https://westfriesarchief.nl/historie/thema-s/geld-en-handel/the-oldest-share"
+    },
+    "imagen": {
+     "alt": "Documento manuscrito de una acción de la VOC de 1606",
+     "credito": "Wikimedia Commons",
+     "pie": "El recibo de 1606 de Pieter Harmensz, la acción más antigua que se conoce.",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/VOC_aandeel_9_september_1606.jpg?width=900"
+    },
+    "materia": "Economía y mercados",
+    "pilar": "patrimonio",
     "repaso": {
      "pregunta": "¿En qué pagó la VOC su primer dividendo, en 1610?",
      "respuesta": "En macis, una especia, por un valor de 75% del capital."
     },
-    "fecha": "2026-12-23"
+    "titulo": "Los primeros accionistas cobraron su dividendo en especias",
+    "wiki": "Compañía Neerlandesa de las Indias Orientales"
    },
    {
     "claves": [
@@ -1268,23 +1268,6 @@
   ],
   "El cosmos": [
    {
-    "materia": "El cosmos",
-    "pilar": "futuro",
-    "epoca": "2024",
-    "titulo": "La noche en que hubo auroras sobre la Ciudad de México",
-    "dato": "El 10 de mayo de 2024 la Tierra sufrió la primera tormenta geomagnética de nivel G5, el máximo, desde 2003. Según la Gaceta UNAM, hubo auroras visibles en Michoacán, Querétaro y la Ciudad de México.",
-    "explicacion": "Varias eyecciones de masa del Sol chocaron con el campo magnético de la Tierra. La tormenta duró más de 39 horas. Las auroras suelen verse cerca de los polos; esta vez bajaron hasta latitudes tropicales. La NASA la llamó también «tormenta Gannon», en memoria de la física Jennifer Gannon.\n\nNo fue casualidad. El 15 de octubre de 2024, la NASA y la NOAA anunciaron que el Sol había entrado en el [[máximo solar|la fase de mayor actividad del ciclo de unos 11 años del Sol, con más manchas y erupciones]] de su ciclo 25. Estas tormentas pueden afectar satélites, GPS y redes eléctricas: el clima espacial ya es un riesgo de negocio.",
-    "fuente": {
-     "nombre": "Gaceta UNAM: Auroras boreales en México, de 1859 a mayo de 2024",
-     "url": "https://www.gaceta.unam.mx/auroras-boreales-en-mexico-del-evento-carrington-de-1859-a-la-tormenta-de-mayo-de-2024/"
-    },
-    "wiki": "Tormentas solares de mayo de 2024",
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/May_10_2024_Solar_Storm_Aurora_Borealis_near_Minneapolis.jpg?width=900",
-     "alt": "Aurora rosa y verde sobre un cielo nocturno",
-     "pie": "Aurora del 10 de mayo de 2024 cerca de Minneapolis, Estados Unidos.",
-     "credito": "Wikimedia Commons"
-    },
     "claves": [
      {
       "nombre": "Tormenta geomagnética",
@@ -1297,6 +1280,22 @@
       "wiki": "Aurora polar"
      }
     ],
+    "dato": "El 10 de mayo de 2024 la Tierra sufrió la primera tormenta geomagnética de nivel G5, el máximo, desde 2003. Según la Gaceta UNAM, hubo auroras visibles en Michoacán, Querétaro y la Ciudad de México.",
+    "epoca": "2024",
+    "explicacion": "Varias eyecciones de masa del Sol chocaron con el campo magnético de la Tierra. La tormenta duró más de 39 horas. Las auroras suelen verse cerca de los polos; esta vez bajaron hasta latitudes tropicales. La NASA la llamó también «tormenta Gannon», en memoria de la física Jennifer Gannon.\n\nNo fue casualidad. El 15 de octubre de 2024, la NASA y la NOAA anunciaron que el Sol había entrado en el [[máximo solar|la fase de mayor actividad del ciclo de unos 11 años del Sol, con más manchas y erupciones]] de su ciclo 25. Estas tormentas pueden afectar satélites, GPS y redes eléctricas: el clima espacial ya es un riesgo de negocio.",
+    "fecha": "2026-12-23",
+    "fuente": {
+     "nombre": "Gaceta UNAM: Auroras boreales en México, de 1859 a mayo de 2024",
+     "url": "https://www.gaceta.unam.mx/auroras-boreales-en-mexico-del-evento-carrington-de-1859-a-la-tormenta-de-mayo-de-2024/"
+    },
+    "imagen": {
+     "alt": "Aurora rosa y verde sobre un cielo nocturno",
+     "credito": "Wikimedia Commons",
+     "pie": "Aurora del 10 de mayo de 2024 cerca de Minneapolis, Estados Unidos.",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/May_10_2024_Solar_Storm_Aurora_Borealis_near_Minneapolis.jpg?width=900"
+    },
+    "materia": "El cosmos",
+    "pilar": "futuro",
     "profundizar": {
      "titulo": "NASA: el Sol alcanza la fase de máximo en su ciclo (2024, en inglés)",
      "url": "https://science.nasa.gov/science-research/heliophysics/nasa-noaa-sun-reaches-maximum-phase-in-11-year-solar-cycle/"
@@ -1305,7 +1304,8 @@
      "pregunta": "¿Qué tuvo de especial la tormenta solar del 10 de mayo de 2024?",
      "respuesta": "Fue la primera de nivel G5 desde 2003 y produjo auroras visibles incluso en el centro de México."
     },
-    "fecha": "2026-12-23"
+    "titulo": "La noche en que hubo auroras sobre la Ciudad de México",
+    "wiki": "Tormentas solares de mayo de 2024"
    },
    {
     "claves": [
@@ -1553,6 +1553,42 @@
   ],
   "Filosofía para vivir": [
    {
+    "materia": "Filosofía para vivir",
+    "pilar": "mente",
+    "epoca": "Siglo XVIII",
+    "titulo": "Kant dio un curso de geografía durante 40 años",
+    "dato": "El filósofo de la *Crítica de la razón pura* enseñó geografía física desde 1756 hasta 1796. Lo daba con sus propios apuntes, sin libro de texto.",
+    "explicacion": "Kant pasó casi toda su vida en Königsberg, en Prusia, y aun así describía a sus alumnos mares, montañas y pueblos lejanos. Lo hacía leyendo relatos de viajeros y comparándolos. Para él, conocer el mundo era parte de pensar bien: la teoría sin datos de la realidad se queda en el aire.\n\nSus notas circularon copiadas a mano por los estudiantes. En 1802 un antiguo alumno, Friedrich Theodor Rink, las editó como libro. La lección: hasta el pensador más abstracto se alimentaba de [[empirismo|la idea de que el conocimiento parte de la experiencia y la observación]] ajeno.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Immanuel_Kant_-_Gemaelde_1.jpg?width=900",
+     "alt": "Retrato al óleo de Immanuel Kant",
+     "pie": "Immanuel Kant, profesor en Königsberg durante más de cuatro décadas.",
+     "credito": "Wikimedia Commons"
+    },
+    "fuente": {
+     "nombre": "Steve Naragon (Manchester University): Kant's Lectures on Physical Geography",
+     "url": "https://users.manchester.edu/FacStaff/SSNaragon/Kant/Notes/notesGeography.htm"
+    },
+    "wiki": "Immanuel Kant",
+    "claves": [
+     {
+      "nombre": "Königsberg",
+      "quien": "Ciudad prusiana donde Kant nació, enseñó y murió; hoy es Kaliningrado, en Rusia.",
+      "wiki": "Königsberg"
+     },
+     {
+      "nombre": "Geografía física",
+      "quien": "La materia que Kant enseñó durante cuatro décadas.",
+      "wiki": "Geografía física"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Qué materia, además de filosofía, enseñó Kant durante unos 40 años?",
+     "respuesta": "Geografía física, con sus propios apuntes y sin libro de texto."
+    },
+    "fecha": "2026-12-24"
+   },
+   {
     "claves": [
      {
       "nombre": "Gottfried Wilhelm Leibniz",
@@ -1653,67 +1689,10 @@
     },
     "titulo": "Schopenhauer puso su clase a la misma hora que Hegel",
     "wiki": "Arthur Schopenhauer"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Cirilo de Alejandría",
-      "quien": "Obispo rival de Orestes; su bando veía a Hipatia como amenaza.",
-      "wiki": "Cirilo de Alejandría"
-     },
-     {
-      "nombre": "Orestes",
-      "quien": "Prefecto romano de Egipto, aliado de Hipatia.",
-      "wiki": "Orestes (prefecto)"
-     }
-    ],
-    "dato": "La filósofa de Alejandría suele presentarse como mártir de la ciencia frente a la religión. Los historiadores cuentan otra historia: la mató una turba en medio de una pelea de poder entre dos cristianos.",
-    "epoca": "415",
-    "explicacion": "[[Hipatia|Filósofa y matemática de Alejandría (c. 355/370–415); enseñó filosofía neoplatónica a paganos y cristianos.]] era consejera de Orestes, el prefecto romano. Su rival era Cirilo, el obispo. Para el bando de Cirilo, ella era el obstáculo entre los dos. En 415 una turba la asesinó; no hay prueba de que Cirilo lo ordenara (National Geographic).\n\nTampoco es cierto que con ella ardiera la Biblioteca de Alejandría: lo que quedaba se destruyó en 391, 24 años antes. Lo que su caso enseña es otra cosa: quien media entre dos poderosos puede volverse el blanco de ambos.",
-    "fecha": "2026-12-12",
-    "fuente": {
-     "nombre": "National Geographic: el asesinato de Hipatia",
-     "url": "https://www.nationalgeographic.com/premium/article/murder-hypatia-philosopher-alexandria"
-    },
-    "imagen": {
-     "alt": "Hipatia según Charles William Mitchell",
-     "credito": "Wikimedia Commons",
-     "pie": "Hipatia imaginada por Charles William Mitchell en 1885.",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hypatia_(Charles_William_Mitchell).jpg?width=900"
-    },
-    "materia": "Filosofía para vivir",
-    "pilar": "mente",
-    "profundizar": {
-     "titulo": "World History Encyclopedia: Hipatia de Alejandría",
-     "url": "https://www.worldhistory.org/article/76/hypatia-of-alexandria-the-passing-of-philosophy-to/"
-    },
-    "repaso": {
-     "pregunta": "¿En qué conflicto murió Hipatia en 415?",
-     "respuesta": "En la pelea de poder entre el prefecto Orestes y el obispo Cirilo, no en una guerra entre ciencia y religión."
-    },
-    "titulo": "Hipatia no murió por la ciencia: murió por la política",
-    "wiki": "Hipatia"
    }
   ],
   "Gastronomía, vino y destilados": [
    {
-    "materia": "Gastronomía, vino y destilados",
-    "pilar": "gusto",
-    "epoca": "c. 300 a. C.",
-    "titulo": "El pavo de Navidad es mexicano, y en inglés se llama como un país por error",
-    "dato": "El pavo que se sirve en Navidad desciende del guajolote domesticado en Mesoamérica. En inglés se llama *turkey* porque los europeos lo confundieron con la gallina de Guinea, que llegaba a través de mercaderes turcos.",
-    "explicacion": "En El Mirador, en el Petén de Guatemala, se hallaron restos de guajolotes mexicanos de entre 300 a. C. y 100 d. C. El estudio de Thornton y su equipo (2012) los llama la evidencia indirecta más antigua de crianza en cautiverio en Mesoamérica: las aves venían de fuera de la región maya, quizá como mercancía.\n\nCuando el ave americana llegó a Europa en el siglo XVI, ya se conocía a la gallina de Guinea como *turkey-cock*. Las dos se confundieron y el nombre se quedó con la americana. En español, «guajolote» viene del náhuatl. Así, la cena navideña de medio mundo tiene un ingrediente mexicano con nombre de un imperio que nunca lo crió.",
-    "fuente": {
-     "nombre": "Thornton et al., PLoS ONE 2012",
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3414452"
-    },
-    "wiki": "Meleagris gallopavo",
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wild_turkey_eastern_us.jpg?width=900",
-     "alt": "Guajolote silvestre macho con las plumas de la cola abiertas",
-     "pie": "Guajolote silvestre, pariente del pavo doméstico.",
-     "credito": "Wikimedia Commons"
-    },
     "claves": [
      {
       "nombre": "Guajolote doméstico",
@@ -1726,6 +1705,22 @@
       "wiki": "El Mirador (ciudad maya)"
      }
     ],
+    "dato": "El pavo que se sirve en Navidad desciende del guajolote domesticado en Mesoamérica. En inglés se llama *turkey* porque los europeos lo confundieron con la gallina de Guinea, que llegaba a través de mercaderes turcos.",
+    "epoca": "c. 300 a. C.",
+    "explicacion": "En El Mirador, en el Petén de Guatemala, se hallaron restos de guajolotes mexicanos de entre 300 a. C. y 100 d. C. El estudio de Thornton y su equipo (2012) los llama la evidencia indirecta más antigua de crianza en cautiverio en Mesoamérica: las aves venían de fuera de la región maya, quizá como mercancía.\n\nCuando el ave americana llegó a Europa en el siglo XVI, ya se conocía a la gallina de Guinea como *turkey-cock*. Las dos se confundieron y el nombre se quedó con la americana. En español, «guajolote» viene del náhuatl. Así, la cena navideña de medio mundo tiene un ingrediente mexicano con nombre de un imperio que nunca lo crió.",
+    "fecha": "2026-12-23",
+    "fuente": {
+     "nombre": "Thornton et al., PLoS ONE 2012",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3414452"
+    },
+    "imagen": {
+     "alt": "Guajolote silvestre macho con las plumas de la cola abiertas",
+     "credito": "Wikimedia Commons",
+     "pie": "Guajolote silvestre, pariente del pavo doméstico.",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wild_turkey_eastern_us.jpg?width=900"
+    },
+    "materia": "Gastronomía, vino y destilados",
+    "pilar": "gusto",
     "profundizar": {
      "titulo": "Scientific American: el vínculo lingüístico entre el ave y el país (en inglés)",
      "url": "https://www.scientificamerican.com/blog/food-matters/talkin-turkey-the-linguistic-link-between-the-bird-and-the-country/"
@@ -1734,7 +1729,8 @@
      "pregunta": "¿Por qué el pavo se llama *turkey* en inglés?",
      "respuesta": "Porque los europeos lo confundieron con la gallina de Guinea, que llegaba por mercaderes turcos y ya se llamaba turkey-cock."
     },
-    "fecha": "2026-12-23"
+    "titulo": "El pavo de Navidad es mexicano, y en inglés se llama como un país por error",
+    "wiki": "Meleagris gallopavo"
    },
    {
     "claves": [
@@ -1844,6 +1840,51 @@
   ],
   "Historia y geopolítica": [
    {
+    "materia": "Historia y geopolítica",
+    "pilar": "mundo",
+    "epoca": "1814",
+    "titulo": "La batalla más famosa de la guerra de 1812 se peleó cuando ya se había firmado la paz",
+    "dato": "El Tratado de Gante se firmó el 24 de diciembre de 1814. La Batalla de Nueva Orleans, que hizo célebre a Andrew Jackson, fue el 8 de enero de 1815.",
+    "explicacion": "La noticia del tratado tardó unas seis semanas en cruzar el Atlántico en barco. Por eso los estadounidenses recibieron casi al mismo tiempo la noticia de la victoria y la de la paz. El Senado aprobó el tratado por unanimidad el 16 de febrero de 1815, y la guerra terminó oficialmente al día siguiente.\n\nEl tratado no le dio territorio a nadie: devolvió las fronteras de antes de la guerra, lo que los diplomáticos llaman [[statu quo ante bellum|«el estado en que estaban las cosas antes de la guerra»]]. Pero la coincidencia de fechas hizo que muchos estadounidenses recordaran la guerra como un triunfo, y Jackson llegó a la presidencia en 1829.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Amédée_Forestier_-_Signing_of_Treaty_of_Ghent_(1814).jpg?width=900",
+     "alt": "Pintura de diplomáticos británicos y estadounidenses dándose la mano en la firma del tratado",
+     "pie": "La firma del Tratado de Gante en Nochebuena de 1814, según Amédée Forestier.",
+     "credito": "Wikimedia Commons"
+    },
+    "fuente": {
+     "nombre": "Senado de EE. UU.: Senate Approves Treaty of Ghent",
+     "url": "https://www.senate.gov/about/powers-procedures/treaties/senate-approves-treaty-of-ghent.htm"
+    },
+    "wiki": "Tratado de Gante",
+    "claves": [
+     {
+      "nombre": "Batalla de Nueva Orleans",
+      "quien": "Victoria estadounidense del 8 de enero de 1815, posterior al tratado.",
+      "wiki": "Batalla de Nueva Orleans"
+     },
+     {
+      "nombre": "Andrew Jackson",
+      "quien": "General que ganó en Nueva Orleans y luego fue presidente.",
+      "wiki": "Andrew Jackson"
+     },
+     {
+      "nombre": "Guerra de 1812",
+      "quien": "Conflicto entre Estados Unidos y el Reino Unido de 1812 a 1815.",
+      "wiki": "Guerra anglo-estadounidense de 1812"
+     }
+    ],
+    "profundizar": {
+     "titulo": "National Park Service: The Treaty of Ghent (en inglés)",
+     "url": "https://www.nps.gov/jela/learn/historyculture/the-treaty-of-ghent.htm"
+    },
+    "repaso": {
+     "pregunta": "¿Por qué se peleó la Batalla de Nueva Orleans después de firmada la paz?",
+     "respuesta": "Porque la noticia del Tratado de Gante (24 dic 1814) tardó unas seis semanas en llegar por mar."
+    },
+    "fecha": "2026-12-24"
+   },
+   {
     "claves": [
      {
       "nombre": "Solsticio",
@@ -1948,49 +1989,43 @@
     },
     "titulo": "México perdió una isla por el fallo de un rey italiano",
     "wiki": "Isla de Clipperton"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Venustiano Carranza",
-      "quien": "Presidente de México que rechazó la oferta alemana.",
-      "wiki": "Venustiano Carranza"
-     },
-     {
-      "nombre": "Habitación 40",
-      "quien": "Los criptógrafos británicos que descifraron el telegrama.",
-      "wiki": "Habitación 40"
-     }
-    ],
-    "dato": "En enero de 1917, el canciller alemán Arthur Zimmermann envió un telegrama cifrado: si México se aliaba con Alemania, recuperaría Texas, Nuevo México y Arizona.",
-    "epoca": "1917",
-    "explicacion": "El plan era distraer a Estados Unidos con una guerra en su frontera. Pero los británicos de la [[Habitación 40|Oficina de criptografía de la Marina británica que descifró códigos alemanes en la Primera Guerra Mundial.]] lo descifraron. El 1 de marzo de 1917 apareció en la prensa estadounidense y empujó a EE. UU. a entrar a la guerra.\n\nVenustiano Carranza pidió un estudio a sus militares: México no tenía fuerza para pelear con su vecino. Rechazó la oferta. Un telegrama pensado para usar a México terminó acelerando la derrota de quien lo envió.",
-    "fecha": "2026-12-12",
-    "fuente": {
-     "nombre": "Archivos Nacionales de EE. UU.: el telegrama Zimmermann",
-     "url": "https://www.archives.gov/milestone-documents/zimmermann-telegram"
-    },
-    "imagen": {
-     "alt": "El telegrama Zimmermann cifrado",
-     "credito": "Wikimedia Commons",
-     "pie": "El telegrama cifrado de Zimmermann, enero de 1917.",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Zimmermann_Telegram.jpeg?width=900"
-    },
-    "materia": "Historia y geopolítica",
-    "pilar": "mundo",
-    "profundizar": {
-     "titulo": "Prologue (NARA): el telegrama que cambió la guerra",
-     "url": "https://www.archives.gov/publications/prologue/2016/winter/zimmermann-telegram.html"
-    },
-    "repaso": {
-     "pregunta": "¿Qué le ofrecía a México el telegrama Zimmermann?",
-     "respuesta": "Recuperar Texas, Nuevo México y Arizona si se aliaba con Alemania; Carranza lo rechazó."
-    },
-    "titulo": "Alemania le ofreció a México recuperar Texas",
-    "wiki": "México durante la Primera Guerra Mundial"
    }
   ],
   "IA y el futuro": [
+   {
+    "materia": "IA y el futuro",
+    "pilar": "futuro",
+    "epoca": "2026",
+    "titulo": "Las tareas que una IA logra terminar se duplican cada 3.6 meses",
+    "dato": "En marzo de 2025 los mejores modelos resolvían tareas de alrededor de 1 hora de trabajo humano. En noviembre de 2026, METR estima hasta 27 horas en un subconjunto de sus pruebas.",
+    "explicacion": "METR mide el «horizonte temporal»: qué tan larga puede ser una tarea, medida en lo que tardaría una persona experta, para que el modelo la complete con éxito la mitad de las veces. Su estimación combinada es que ese horizonte se duplica cada 3.6 meses.\n\nEl propio METR advierte que hay mucha incertidumbre: los tiempos humanos son estimaciones y quedan pocas tareas largas para medir. Por eso no conviene extrapolar a ciegas. Aun así, la [[tendencia exponencial|crecimiento en el que la cantidad se multiplica por el mismo factor en cada periodo]] explica por qué el trabajo de oficina cambia tan rápido.",
+    "fuente": {
+     "nombre": "METR: AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure (20 nov 2026)",
+     "url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/"
+    },
+    "wiki": "Inteligencia artificial",
+    "claves": [
+     {
+      "nombre": "Ley de Moore",
+      "quien": "Otra regla de duplicación periódica, la de los transistores en un chip.",
+      "wiki": "Ley de Moore"
+     },
+     {
+      "nombre": "Agente inteligente",
+      "quien": "Sistema que actúa por su cuenta en varios pasos; es lo que estas pruebas miden.",
+      "wiki": "Agente inteligente (inteligencia artificial)"
+     }
+    ],
+    "profundizar": {
+     "titulo": "MIT Technology Review: The most misunderstood graph in AI just got a major update (en inglés)",
+     "url": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-AI-just-got-a-major-update/"
+    },
+    "repaso": {
+     "pregunta": "¿Qué mide el «horizonte temporal» de METR?",
+     "respuesta": "La duración (en tiempo humano) de las tareas que un modelo completa con éxito la mitad de las veces."
+    },
+    "fecha": "2026-12-24"
+   },
    {
     "claves": [
      {
@@ -2090,36 +2125,6 @@
     },
     "titulo": "Los taxis sin conductor ya hacen medio millón de viajes por semana",
     "wiki": "Waymo"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Goldman Sachs",
-      "quien": "Banco de inversión que publicó la estimación en marzo de 2023.",
-      "wiki": "Goldman Sachs"
-     },
-     {
-      "nombre": "Automatización",
-      "quien": "Hacer con máquinas tareas que antes hacían personas.",
-      "wiki": "Automatización"
-     }
-    ],
-    "dato": "En 2023, Goldman Sachs calculó que la IA generativa podría exponer a la automatización el equivalente a 300 millones de empleos de tiempo completo. Muchos titulares lo tradujeron como «300 millones de empleos perdidos».",
-    "epoca": "2023",
-    "explicacion": "«Expuesto» significa que parte de las tareas de un puesto las podría hacer una IA. El propio informe dice que no todo ese trabajo se traducirá en despidos: la mayoría de los empleos serían complementados, no sustituidos. Calcula además que podría subir el PIB mundial 7% en diez años.\n\nCerca de dos tercios de las ocupaciones de EE. UU. tienen alguna tarea expuesta. La pregunta útil no es «¿mi puesto desaparece?», sino «¿qué parte de mi trabajo hará una máquina y qué haré con ese tiempo?». Es una proyección, no una certeza.",
-    "fecha": "2026-12-12",
-    "fuente": {
-     "nombre": "Goldman Sachs: la IA generativa podría elevar el PIB global 7%",
-     "url": "https://www.goldmansachs.com/insights/articles/generative-ai-could-raise-global-gdp-by-7-percent"
-    },
-    "materia": "IA y el futuro",
-    "pilar": "futuro",
-    "repaso": {
-     "pregunta": "¿Qué significa que un empleo esté «expuesto» a la IA, según Goldman Sachs?",
-     "respuesta": "Que parte de sus tareas podría automatizarse; la mayoría se complementaría, no se perdería."
-    },
-    "titulo": "«300 millones de empleos expuestos» no quiere decir 300 millones de despidos",
-    "wiki": "Inteligencia artificial generativa"
    }
   ],
   "Inversión y finanzas personales": [
@@ -2529,17 +2534,6 @@
   ],
   "Mente y decisiones": [
    {
-    "materia": "Mente y decisiones",
-    "pilar": "mente",
-    "epoca": "1974",
-    "titulo": "La paradoja de Abilene: un viaje que nadie quería y todos aceptaron",
-    "dato": "En 1974 el profesor Jerry B. Harvey contó un domingo de calor en Coleman, Texas. Su familia manejó 53 millas, sin aire acondicionado, para cenar mal en Abilene. Al volver descubrieron que ninguno de los cuatro quería ir.",
-    "explicacion": "El suegro lo propuso creyendo que los demás se aburrían. Cada uno dijo que sí para no incomodar a los otros. Harvey llamó a esto «la administración del acuerdo»: un grupo puede decidir algo que nadie quiere porque todos callan su desacuerdo.\n\nNo es lo mismo que el [[pensamiento de grupo|cuando la presión por estar de acuerdo impide que un grupo piense con crítica]]. En Abilene no hay presión: hay miedo a ser el único que dice que no. Lección para una junta: pregunta en privado o por escrito antes de votar en voz alta.",
-    "fuente": {
-     "nombre": "Jerry B. Harvey: The Abilene Paradox (texto del artículo)",
-     "url": "https://palousemindfulness.com/docs/Abilene-Paradox.pdf"
-    },
-    "wiki": "Paradoja de Abilene",
     "claves": [
      {
       "nombre": "Pensamiento de grupo",
@@ -2552,11 +2546,22 @@
       "wiki": "Falsificación de preferencias"
      }
     ],
+    "dato": "En 1974 el profesor Jerry B. Harvey contó un domingo de calor en Coleman, Texas. Su familia manejó 53 millas, sin aire acondicionado, para cenar mal en Abilene. Al volver descubrieron que ninguno de los cuatro quería ir.",
+    "epoca": "1974",
+    "explicacion": "El suegro lo propuso creyendo que los demás se aburrían. Cada uno dijo que sí para no incomodar a los otros. Harvey llamó a esto «la administración del acuerdo»: un grupo puede decidir algo que nadie quiere porque todos callan su desacuerdo.\n\nNo es lo mismo que el [[pensamiento de grupo|cuando la presión por estar de acuerdo impide que un grupo piense con crítica]]. En Abilene no hay presión: hay miedo a ser el único que dice que no. Lección para una junta: pregunta en privado o por escrito antes de votar en voz alta.",
+    "fecha": "2026-12-23",
+    "fuente": {
+     "nombre": "Jerry B. Harvey: The Abilene Paradox (texto del artículo)",
+     "url": "https://palousemindfulness.com/docs/Abilene-Paradox.pdf"
+    },
+    "materia": "Mente y decisiones",
+    "pilar": "mente",
     "repaso": {
      "pregunta": "¿Qué es la paradoja de Abilene?",
      "respuesta": "Cuando un grupo acuerda algo que ninguno de sus miembros quiere, porque cada uno calla su desacuerdo para no incomodar."
     },
-    "fecha": "2026-12-23"
+    "titulo": "La paradoja de Abilene: un viaje que nadie quería y todos aceptaron",
+    "wiki": "Paradoja de Abilene"
    },
    {
     "claves": [
@@ -2812,6 +2817,36 @@
   ],
   "Negocios y estrategia": [
    {
+    "materia": "Negocios y estrategia",
+    "pilar": "patrimonio",
+    "epoca": "1974",
+    "titulo": "En Japón, la cena de Navidad es pollo de KFC por una campaña de 1974",
+    "dato": "En 1974 KFC lanzó en Japón el lema «Kurisumasu ni wa Kentakkii» («¡Kentucky para Navidad!»). Hoy Nochebuena es su día de mayores ventas del año en ese país.",
+    "explicacion": "Japón no tenía una tradición navideña propia, porque es un país de mayoría no cristiana. Según la revista Smithsonian, KFC vio una oportunidad cuando un grupo de extranjeros, sin pavo disponible, eligió pollo frito. La empresa lanzó un menú de Navidad con pollo y vino por 2,920 yenes.\n\nLa jugada fue llenar un hueco: una fiesta nueva sin costumbres fijas. Hoy muchas familias hacen su pedido con semanas de anticipación. Es un caso de [[categoría de consumo|el momento o la necesidad en que el cliente piensa al comprar, más allá del producto]] creada por una marca: no compitió contra el pavo, inventó el ritual.",
+    "fuente": {
+     "nombre": "Smithsonian Magazine: Why Japan Is Obsessed With Kentucky Fried Chicken on Christmas",
+     "url": "https://www.smithsonianmag.com/arts-culture/why-japan-is-obsessed-with-kentucky-fried-chicken-on-christmas-1-161666960"
+    },
+    "wiki": "KFC",
+    "claves": [
+     {
+      "nombre": "Navidad",
+      "quien": "Fiesta que en Japón se vive sobre todo como celebración comercial y de pareja.",
+      "wiki": "Navidad"
+     },
+     {
+      "nombre": "Mercadotecnia",
+      "quien": "La disciplina que estudia cómo una marca crea demanda, como aquí.",
+      "wiki": "Mercadotecnia"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Cómo se volvió KFC la cena de Navidad en Japón?",
+     "respuesta": "Con una campaña de 1974, «Kentucky para Navidad», que llenó el hueco de una fiesta sin tradición culinaria propia."
+    },
+    "fecha": "2026-12-24"
+   },
+   {
     "claves": [
      {
       "nombre": "William Bernbach",
@@ -2919,39 +2954,43 @@
     },
     "titulo": "Una constructora japonesa duró 1,428 años como empresa independiente",
     "wiki": "Kongō Gumi"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Marca vulgarizada",
-      "quien": "Lo que le pasó a Kleenex: su nombre se volvió genérico.",
-      "wiki": "Marca vulgarizada"
-     },
-     {
-      "nombre": "Pañuelo",
-      "quien": "El objeto de tela que Kleenex reemplazó en millones de bolsillos.",
-      "wiki": "Pañuelo"
-     }
-    ],
-    "dato": "En 1924, Kimberly-Clark lanzó Kleenex como toallita para quitar crema facial. Los clientes la usaban para sonarse. En 1930 cambió de mensaje y sus ventas se duplicaron en un año.",
-    "epoca": "1924",
-    "explicacion": "El material nació en la Primera Guerra Mundial: el Cellucotton se usaba en vendajes y en filtros de máscaras antigás. Después de la guerra sobraba, y la empresa buscó un uso civil. Lo anunció con estrellas de cine como desmaquillante.\n\nLas cartas de los clientes contaban otra historia. En 1930 la empresa lo vendió como «el pañuelo que puedes tirar». La lección: el mercado te dice para qué sirve tu producto. Hoy «klínex» es una [[marca vulgarizada|Marca tan popular que el público la usa como nombre genérico del producto.]].",
-    "fecha": "2026-12-08",
-    "fuente": {
-     "nombre": "Kimberly-Clark: evolución del pañuelo facial (PDF)",
-     "url": "https://www.kimberly-clark.com/-/media/kimberly/pdf/innovation/ProductEvol_FacialTissue_umbracoFile.pdf?rev=-1"
-    },
-    "materia": "Negocios y estrategia",
-    "pilar": "patrimonio",
-    "repaso": {
-     "pregunta": "¿Para qué se lanzó Kleenex en 1924?",
-     "respuesta": "Como toallita para quitar crema facial; en 1930 se reposicionó como pañuelo desechable."
-    },
-    "titulo": "Kleenex se vendía para desmaquillarse, no para la nariz",
-    "wiki": "Kimberly-Clark"
    }
   ],
   "Oficios del lujo y estilo": [
+   {
+    "materia": "Oficios del lujo y estilo",
+    "pilar": "gusto",
+    "epoca": "2026",
+    "titulo": "El lujo perdió 85 millones de compradores desde 2022, y aun así no se encogió",
+    "dato": "Según Bain y Altagamma (noviembre de 2026), quienes compran bienes personales de lujo bajaron de unos 400 millones en 2022 a 315 millones en 2026.",
+    "explicacion": "El mercado total se mantuvo en unos 1.5 billones de euros. ¿Cómo, con menos clientes? Porque los mejores clientes gastan más (unos 780,000 millones, más de la mitad del total) y porque subieron los precios: en América, cerca de tres cuartas partes del crecimiento del primer semestre vino de precios, no de volumen.\n\nTambién cambió qué se compra. La joyería creció 8–10% y los zapatos cayeron 3–5%. Las experiencias, como hoteles, cenas y viajes, ya suman 533,000 millones de euros. La conclusión de Bain: el lujo «está redefiniendo sus fronteras». Para una marca premium, subir precios tiene un límite: el [[cliente aspiracional|quien compra lujo de vez en cuando y es el primero en irse cuando suben los precios]] se va.",
+    "fuente": {
+     "nombre": "Bain & Company (PR Newswire vía Yahoo Finance): Global luxury holds steady at €1.5 trillion",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/global-luxury-holds-steady-1-111500424.html"
+    },
+    "wiki": "Lujo",
+    "claves": [
+     {
+      "nombre": "Bain & Company",
+      "quien": "Consultora que publica cada año, con Altagamma, el estudio de referencia del lujo.",
+      "wiki": "Bain & Company"
+     },
+     {
+      "nombre": "Joyería",
+      "quien": "La categoría que más creció en 2026 según el estudio.",
+      "wiki": "Joyería"
+     }
+    ],
+    "profundizar": {
+     "titulo": "La Revue du Luxe: Altagamma-Bain, mercado del lujo 2026 (en inglés)",
+     "url": "https://larevueduluxe.com/en/luxury-news/altagamma-bain-global-luxury-market-2026/"
+    },
+    "repaso": {
+     "pregunta": "¿Cómo se sostuvo el mercado del lujo en 2026 con menos compradores?",
+     "respuesta": "Porque los mejores clientes gastan más y subieron los precios; los compradores bajaron de unos 400 millones (2022) a 315 millones."
+    },
+    "fecha": "2026-12-24"
+   },
    {
     "claves": [
      {
@@ -3047,46 +3086,6 @@
     },
     "titulo": "Un reloj de bolsillo de 1933 se vendió en 24 millones de dólares",
     "wiki": "Patek Philippe"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Chaccu",
-      "quien": "La captura y esquila comunitaria que viene de los incas.",
-      "wiki": "Chaccu"
-     },
-     {
-      "nombre": "CITES",
-      "quien": "Convención que regula el comercio de especies amenazadas.",
-      "wiki": "Convención sobre el Comercio Internacional de Especies Amenazadas de Fauna y Flora Silvestres"
-     }
-    ],
-    "dato": "La fibra de vicuña mide unas 12 micras, más fina que la cachemira. A mediados de los años 60 quedaban entre 6,000 y 10,000 vicuñas; hoy son unas 350,000.",
-    "epoca": "Siglo XX",
-    "explicacion": "La vicuña es salvaje: no se cría, se captura y se suelta. Los incas la esquilaban en el [[chaccu|Captura comunitaria andina: se arrea a las vicuñas a un corral, se esquilan y se liberan.]], cada pocos años. Con la Colonia y la caza con armas de fuego, se mataba al animal para quitarle la lana, y casi se extinguió.\n\nLa salvó volver a la regla antigua: el chaccu, con comercio regulado por CITES y ganancias para las comunidades. Cada animal da unos 200 gramos cada dos años. Por eso un saco de vicuña cuesta miles de dólares: no hay forma de producir más rápido.",
-    "fecha": "2026-12-12",
-    "fuente": {
-     "nombre": "Smithsonian: la ceremonia andina que salva a la vicuña",
-     "url": "https://www.smithsonianmag.com/travel/how-an-ancestral-peruvian-ceremony-is-saving-the-once-endangered-vicuna-180986933/"
-    },
-    "imagen": {
-     "alt": "Vicuña en el Chimborazo, Ecuador",
-     "credito": "Wikimedia Commons",
-     "pie": "Una vicuña en las faldas del Chimborazo, en Ecuador.",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vicuña_-_Chimborazo,_Ecuador.jpg?width=900"
-    },
-    "materia": "Oficios del lujo y estilo",
-    "pilar": "gusto",
-    "profundizar": {
-     "titulo": "ITC (ONU): cómo el comercio salvó a la vicuña",
-     "url": "https://intracen.org/news-and-events/news/how-trade-helped-save-the-andean-vicuna-from-extinction"
-    },
-    "repaso": {
-     "pregunta": "¿Qué salvó a la vicuña de la extinción?",
-     "respuesta": "Volver al chaccu inca (capturar, esquilar y soltar) con comercio regulado que beneficia a las comunidades."
-    },
-    "titulo": "La lana más fina del mundo estuvo a punto de desaparecer",
-    "wiki": "Vicugna vicugna"
    }
   ],
   "Productos digitales escalables": [
@@ -3223,6 +3222,40 @@
   ],
   "Relaciones y vida social": [
    {
+    "materia": "Relaciones y vida social",
+    "pilar": "caracter",
+    "epoca": "1976",
+    "titulo": "Un profesor mandó tarjetas de Navidad a 578 desconocidos; en 2015 el truco ya no funcionó",
+    "dato": "En 1976 Phillip Kunz envió tarjetas a 578 extraños y le contestaron 117, uno de cada cinco. En 2015 Brian Meier repitió la idea con 755 personas: respondió 2%.",
+    "explicacion": "El experimento original mostró la fuerza de la [[reciprocidad|norma social de devolver lo que alguien nos da, aunque no lo hayamos pedido]]: mucha gente devolvía una tarjeta a alguien que no conocía. Respondían más cuando la tarjeta era elegante y cuando firmaba «el Dr. y la Sra. Kunz».\n\nMeier cree que la caída no significa que seamos menos recíprocos. Algunos le escribieron que la tarjeta les pareció sospechosa: un extraño tenía su dirección. En la era del correo basura, un regalo inesperado puede leerse como trampa. Para un negocio: la reciprocidad funciona cuando el gesto se siente genuino y viene de alguien identificable.",
+    "fuente": {
+     "nombre": "Discover Magazine: Only 2% of people will return a Christmas card from a stranger",
+     "url": "https://www.discovermagazine.com/only-2-of-people-will-return-a-christmas-card-from-a-stranger-9184"
+    },
+    "wiki": "Tarjeta de Navidad",
+    "claves": [
+     {
+      "nombre": "Robert Cialdini",
+      "quien": "Psicólogo que popularizó el experimento de Kunz como ejemplo de reciprocidad en *Influencia*.",
+      "wiki": "Robert Cialdini"
+     },
+     {
+      "nombre": "Correo basura",
+      "quien": "La razón que Meier da para que hoy desconfiemos de lo inesperado.",
+      "wiki": "Correo basura"
+     }
+    ],
+    "profundizar": {
+     "titulo": "Scientific American: I'll show you my holiday card if you show me yours (en inglés)",
+     "url": "https://www.scientificamerican.com/blog/psysociety/i-8217-ll-show-you-my-holiday-card-if-you-show-me-yours/"
+    },
+    "repaso": {
+     "pregunta": "¿Qué pasó cuando se repitió en 2015 el experimento de las tarjetas a desconocidos?",
+     "respuesta": "Solo respondió 2% (frente a 20% en 1976); varios lo vieron como algo sospechoso."
+    },
+    "fecha": "2026-12-24"
+   },
+   {
     "claves": [
      {
       "nombre": "Teoría del apego",
@@ -3311,43 +3344,50 @@
     },
     "titulo": "Solo 2% de las conversaciones terminan cuando ambos quieren",
     "wiki": "Conversación"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Mark Granovetter",
-      "quien": "Sociólogo de Stanford que publicó «The Strength of Weak Ties» en 1973.",
-      "wiki": "Mark Granovetter"
-     },
-     {
-      "nombre": "Red social",
-      "quien": "El campo que estudia cómo las conexiones mueven información.",
-      "wiki": "Red social"
-     }
-    ],
-    "dato": "En 1973, Mark Granovetter preguntó a personas que habían conseguido empleo por un contacto cuánto veían a esa persona. Solo 16.7% lo veía seguido; 55.6%, de vez en cuando, y 27.8%, casi nunca.",
-    "epoca": "1973",
-    "explicacion": "Granovetter lo llamó «la fuerza de los [[lazos débiles|Relaciones con conocidos que vemos poco; conectan con círculos distintos al nuestro.]]». Tus amigos cercanos se mueven en tus mismos círculos y saben lo mismo que tú. El conocido lejano tiene información que no te llega por ningún otro lado.\n\nEn 2022, un experimento en LinkedIn con más de 20 millones de personas durante cinco años lo confirmó (Science). Los lazos moderadamente débiles generaron más cambios de empleo que los fuertes. Cuidar a los conocidos no es superficial: es una red de información.",
-    "fecha": "2026-12-12",
-    "fuente": {
-     "nombre": "PubMed: Rajkumar et al. (2022), Science, experimento de LinkedIn",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/36107999/"
-    },
-    "materia": "Relaciones y vida social",
-    "pilar": "caracter",
-    "profundizar": {
-     "titulo": "Granovetter (1973), The Strength of Weak Ties (copia del MIT)",
-     "url": "https://smg.media.mit.edu/classes/library/granovetter.weak.ties/granovetter.html"
-    },
-    "repaso": {
-     "pregunta": "¿Qué tipo de contacto ayuda más a conseguir empleo, según Granovetter?",
-     "respuesta": "Los lazos débiles: conocidos que vemos poco, porque traen información nueva."
-    },
-    "titulo": "El trabajo te lo consigue el conocido, no el amigo",
-    "wiki": "LinkedIn"
    }
   ],
   "Religiones y grandes textos": [
+   {
+    "materia": "Religiones y grandes textos",
+    "pilar": "cultura",
+    "epoca": "1223",
+    "titulo": "El primer nacimiento lo armó Francisco de Asís en una cueva, con un buey y un asno",
+    "dato": "En la Navidad de 1223, en Greccio, cerca de Rieti, Francisco de Asís pidió un pesebre con paja, un buey y un asno. Sobre ese pesebre se celebró la misa.",
+    "explicacion": "Lo cuenta Tomás de Celano en su *Vida primera* de san Francisco, escrita entre 1228 y 1230. Francisco quería que la gente *viera* con sus ojos la pobreza del nacimiento en Belén. Según las fuentes, pidió permiso al papa para hacerlo. No era una obra de teatro con actores: era una escena quieta para contemplar.\n\nHacia 1295–1299, el fresco atribuido a Giotto en la Basílica Superior de Asís pintó aquella noche. De ahí viene la costumbre de poner nacimientos en casas e iglesias, que en México se volvió arte popular con figuras de barro de Tlaquepaque y Tonalá.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Giotto_-_Legend_of_St_Francis_-_-13-_-_Institution_of_the_Crib_at_Greccio.jpg?width=900",
+     "alt": "Fresco de Giotto con san Francisco junto a un pesebre, rodeado de frailes",
+     "pie": "El nacimiento de Greccio pintado en Asís a fines del siglo XIII.",
+     "credito": "Wikimedia Commons"
+    },
+    "fuente": {
+     "nombre": "Finestre sull'Arte: El belén de San Francisco de Greccio según Giotto",
+     "url": "https://www.finestresullarte.info/es/obras-y-artistas/el-belen-de-san-francisco-de-greccio-segun-giotto"
+    },
+    "wiki": "Greccio",
+    "claves": [
+     {
+      "nombre": "Francisco de Asís",
+      "quien": "Fundador de los franciscanos; ideó la escena de Greccio.",
+      "wiki": "Francisco de Asís"
+     },
+     {
+      "nombre": "Tomás de Celano",
+      "quien": "Fraile y primer biógrafo de Francisco; es la fuente principal del episodio.",
+      "wiki": "Tomás de Celano"
+     },
+     {
+      "nombre": "Giotto",
+      "quien": "Pintor florentino al que se atribuye el ciclo de frescos de Asís.",
+      "wiki": "Giotto di Bondone"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Quién armó el primer nacimiento y dónde?",
+     "respuesta": "Francisco de Asís, en Greccio (Italia), en la Navidad de 1223."
+    },
+    "fecha": "2026-12-24"
+   },
    {
     "claves": [
      {
@@ -3441,42 +3481,6 @@
     },
     "titulo": "Un monje contó los años desde Jesús y probablemente se equivocó por unos años",
     "wiki": "Dionisio el Exiguo"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Basílica de San Nicolás (Bari)",
-      "quien": "Iglesia construida para guardar las reliquias.",
-      "wiki": "Basílica de San Nicolás (Bari)"
-     },
-     {
-      "nombre": "Papá Noel",
-      "quien": "El personaje navideño inspirado en San Nicolás.",
-      "wiki": "Papá Noel"
-     }
-    ],
-    "dato": "San Nicolás fue obispo de Mira, en la actual Turquía. En 1087, marineros de Bari, en Italia, se llevaron sus restos y llegaron con ellos a su ciudad el 9 de mayo. Por eso hoy se le llama Nicolás de Bari.",
-    "epoca": "1087",
-    "explicacion": "Tras la llegada de los turcos selyúcidas a Anatolia, Bari quiso asegurar las reliquias de un santo muy venerado. Las reliquias atraían peregrinos, y los peregrinos dinero y prestigio. En 1089, el papa Urbano II las colocó en la cripta de la nueva basílica.\n\nCada 9 de mayo se recoge de la tumba un líquido que los fieles llaman «maná». Un análisis de 1925 concluyó que es agua, probablemente por condensación. La fama de generosidad de Nicolás dio origen al Sinterklaas holandés y, después, a [[Santa Claus|Personaje navideño que reparte regalos, nacido de la figura de San Nicolás.]].",
-    "fecha": "2026-12-01",
-    "fuente": {
-     "nombre": "Britannica: Do the relics of Saint Nicholas really emit a holy substance?",
-     "url": "https://www.britannica.com/story/do-the-relics-of-saint-nicholas-really-emit-a-holy-substance"
-    },
-    "imagen": {
-     "alt": "Fachada románica de piedra clara de una basílica",
-     "credito": "Wikimedia Commons",
-     "pie": "Basílica de San Nicolás, en Bari, donde reposan sus restos desde 1087.",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Basilica_di_San_Nicola_-_Facciata.jpg?width=900"
-    },
-    "materia": "Religiones y grandes textos",
-    "pilar": "cultura",
-    "repaso": {
-     "pregunta": "¿Por qué a San Nicolás de Mira se le llama «de Bari»?",
-     "respuesta": "Porque marineros de Bari se llevaron sus restos de Mira en 1087."
-    },
-    "titulo": "Los huesos de San Nicolás, el santo detrás de Santa Claus, fueron robados",
-    "wiki": "Nicolás de Bari"
    }
   ],
   "Retórica y oratoria": [
@@ -3628,6 +3632,40 @@
   ],
   "Salud y longevidad": [
    {
+    "materia": "Salud y longevidad",
+    "pilar": "cuerpo",
+    "epoca": "2018",
+    "titulo": "El día con más infartos en Suecia es Nochebuena, hacia las 10 de la noche",
+    "dato": "Un estudio de 283,014 infartos en Suecia (1998–2013) encontró 37% más riesgo en Nochebuena que en las semanas de control. El pico fue alrededor de las 22:00.",
+    "explicacion": "Normalmente los infartos se concentran hacia las 8 de la mañana. En Nochebuena el patrón cambió. El riesgo subió más en mayores de 75 años, en personas con diabetes y en quienes ya tenían enfermedad coronaria. En cambio, ver partidos importantes no se asoció con más infartos, y Año Nuevo en la noche tampoco.\n\nLos autores sospechan de las emociones intensas: estrés, enojo, tristeza o ansiedad, que ya se han ligado a infartos. Pero es un estudio [[observacional|que mide lo que ocurre sin intervenir, por lo que muestra asociaciones y no prueba causas]]: no permite concluir causa y efecto. No es un consejo médico; es una razón para no ignorar un dolor de pecho en plena cena.",
+    "fuente": {
+     "nombre": "BMJ (2018): Christmas, national holidays, sport events, and time factors as triggers of acute myocardial infarction",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6289164"
+    },
+    "wiki": "Infarto agudo de miocardio",
+    "claves": [
+     {
+      "nombre": "Ritmo circadiano",
+      "quien": "El reloj interno que explica por qué los infartos suelen concentrarse en la mañana.",
+      "wiki": "Ritmo circadiano"
+     },
+     {
+      "nombre": "Estrés",
+      "quien": "Uno de los desencadenantes emocionales que proponen los autores.",
+      "wiki": "Estrés"
+     }
+    ],
+    "profundizar": {
+     "titulo": "EurekAlert: Risk of heart attack peaks around 10 pm on Christmas Eve (en inglés)",
+     "url": "https://www.eurekalert.org/news-releases/768791"
+    },
+    "repaso": {
+     "pregunta": "¿Qué encontró el estudio sueco sobre Nochebuena?",
+     "respuesta": "37% más riesgo de infarto que en las semanas de control, con un pico alrededor de las 10 de la noche."
+    },
+    "fecha": "2026-12-24"
+   },
+   {
     "claves": [
      {
       "nombre": "Cólera",
@@ -3722,41 +3760,6 @@
     },
     "titulo": "El primer trasplante exitoso de riñón funcionó porque donante y receptor eran gemelos",
     "wiki": "Joseph Edward Murray"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Karl Deisseroth",
-      "quien": "Psiquiatra de Stanford que llevó la canalrodopsina a las neuronas.",
-      "wiki": "Karl Deisseroth"
-     },
-     {
-      "nombre": "Chlamydomonas",
-      "quien": "Alga unicelular que nada hacia la luz; ahí estaba la proteína clave.",
-      "wiki": "Chlamydomonas"
-     },
-     {
-      "nombre": "Canalrodopsina",
-      "quien": "Proteína que se abre con luz azul y deja pasar iones.",
-      "wiki": "Canalrodopsina"
-     }
-    ],
-    "dato": "El Nobel de Medicina 2026 premió a Peter Hegemann, Georg Nagel y Karl Deisseroth. Todo empezó con una pregunta rara: ¿cómo sabe un alga diminuta hacia dónde está la luz?",
-    "epoca": "2026",
-    "explicacion": "El alga *Chlamydomonas* tiene una proteína, la canalrodopsina, que abre un canal cuando le llega luz azul. Hegemann y Nagel la descubrieron a inicios de los años 2000. En 2005, Deisseroth la metió en neuronas de rata y logró disparar una señal nerviosa con luz; en 2007 lo hizo en ratones vivos.\n\nAsí nació la [[optogenética|técnica que usa genes y luz para encender o apagar neuronas específicas]]. Permite ver qué circuitos gobiernan recuerdos, emociones y conductas, y ya se ensaya para devolver algo de vista a personas con ceguera.",
-    "fecha": "2026-12-16",
-    "fuente": {
-     "nombre": "Nobel Prize: comunicado de prensa, Medicina 2026 (PDF)",
-     "url": "https://www.nobelprize.org/uploads/2026/10/press-medicineprize2026.pdf"
-    },
-    "materia": "Salud y longevidad",
-    "pilar": "cuerpo",
-    "repaso": {
-     "pregunta": "¿De qué organismo salió la proteína que hizo posible la optogenética?",
-     "respuesta": "Del alga unicelular Chlamydomonas, que usa la canalrodopsina para orientarse hacia la luz."
-    },
-    "titulo": "Un alga que busca la luz dio un interruptor para las neuronas",
-    "wiki": "Optogenética"
    }
   ]
  }

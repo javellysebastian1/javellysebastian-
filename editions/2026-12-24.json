@@ -1,0 +1,921 @@
+{
+ "schemaVersion": 6,
+ "id": "auxo-2026-12-24",
+ "numero": 63,
+ "fecha": "2026-12-24",
+ "disponibleDesde": "2026-12-24T08:00:00-06:00",
+ "titulo": "1971: Nike y el logo de 35 dólares",
+ "temporada": {
+  "id": "t11",
+  "numero": 11,
+  "titulo": "Cómo se construye una marca que dura",
+  "episodio": 4,
+  "totalEpisodios": 6
+ },
+ "portada": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_NIKE.svg?width=900",
+  "alt": "El logotipo de Nike, una palomita curva negra",
+  "pie": "El Swoosh: dibujado en 1971 por una estudiante, cobrado en 35 dólares.",
+  "credito": "Wikimedia Commons"
+ },
+ "calentamiento": [
+  {
+   "pregunta": "¿Qué hizo Leo Burnett para que el filtro de Marlboro dejara de verse como «cosa de mujeres»?",
+   "respuesta": "Asoció la marca con hombres rudos, sobre todo el vaquero, y le dio una caja rígida nueva en 1955.",
+   "origen": "Edición #62"
+  },
+  {
+   "pregunta": "¿Qué recurso hace que la frase de Reagan en Berlín pegue tan fuerte?",
+   "respuesta": "Tres condiciones en escalera y luego dos órdenes directas a una persona con nombre: «Señor Gorbachov, derribe este muro».",
+   "origen": "Edición #62"
+  },
+  {
+   "pregunta": "¿Por qué el azafrán cuesta tanto?",
+   "respuesta": "Porque se cosechan a mano los estigmas de unas 150,000 flores para juntar un kilo.",
+   "origen": "Edición #62"
+  }
+ ],
+ "noticias": [
+  {
+   "id": "mx-inflacion-1q-dic-2026",
+   "ambito": "mexico",
+   "ambitoTexto": "México",
+   "fecha": "2026-12-23",
+   "historiaEnCurso": {
+    "id": "mx-inflacion-banxico",
+    "titulo": "Inflación y Banxico",
+    "capitulo": 3,
+    "dondeIbamos": "En noviembre la inflación fue de 3.88% anual. El 17 de diciembre Banxico dejó su tasa en 6.25% (votación 4–1) y dijo que la mantendría «por un tiempo prolongado», con un pronóstico de 4.0% para el cierre del año."
+   },
+   "titular": "La inflación salta a 4.68% en la primera quincena de diciembre, empujada por el jitomate y los vuelos",
+   "quePaso": "El INEGI informó el 23 de diciembre que los precios subieron 1.02% en la primera mitad de diciembre frente a la quincena anterior. La inflación anual pasó de 3.80% a 4.68%. Es la más alta desde la segunda quincena de octubre de 2024 (4.83%). Según La Jornada, fue un dato «fuera de toda estimación» de los analistas.\n\nEl jitomate subió 58.20% en la quincena y 167.81% en un año: fue lo que más pesó. También subieron la calabacita (24.33% quincenal), los nopales (22.67%), el transporte aéreo (24.49%) y los paquetes turísticos (11.09%).",
+   "aMiQue": "Hecho: lo que se disparó es lo volátil. La inflación subyacente, que quita alimentos frescos y energía, quedó en 3.77%. La no subyacente llegó a 7.76%.\n\nInterpretación: para una marca de consumo, enero llega con clientes que sienten la cartera más apretada. Gabriela Siller (Banco Base) lo dijo así: «con esta inflación va a estar fuerte la cuesta de enero». Si tus costos dependen de insumos agrícolas o de fletes, este es el momento de revisar precios y contratos, no en febrero.",
+   "contexto": "La meta de Banxico es 3% con un margen de un punto. La inflación llevaba 13 quincenas dentro de ese rango. Marco Oviedo (XP) calcula que sin el jitomate estaría «cerca del 4 por ciento». El mismo día, el INEGI reportó que la actividad económica creció 2.6% anual en octubre y 2.1% en enero–octubre, impulsada por la construcción (+11.2%).",
+   "queVigilar": "Si las encuestas suben el pronóstico de inflación para 2027, si Banxico cambia el tono en su minuta de enero y si el precio del jitomate baja tras las fiestas, como suele pasar con los alimentos frescos.",
+   "fuentes": [
+    {
+     "nombre": "La Jornada: La inflación en México se disparó a 4.68% en la primera mitad de diciembre",
+     "url": "https://www.jornada.com.mx/noticia/2026/12/23/economia/la-inflacion-en-mexico-se-disparo-a-468-por-ciento-en-la-primera-mitad-de-diciembre"
+    },
+    {
+     "nombre": "Infobae (EFE): Economía mexicana crece 2.1% hasta octubre",
+     "url": "https://www.infobae.com/america/agencias/2026/12/23/economia-mexicana-crece-un-21-hasta-octubre-y-recupera-crecimiento-en-ultimo-trimestre/"
+    }
+   ]
+  },
+  {
+   "id": "tregua-navidad-ucrania-2026",
+   "ambito": "mundo",
+   "ambitoTexto": "Mundo",
+   "fecha": "2026-12-24",
+   "historiaEnCurso": {
+    "id": "rusia-ucrania-treguas",
+    "titulo": "Rusia y Ucrania: treguas y canje",
+    "capitulo": 3,
+    "dondeIbamos": "El 11 de diciembre Trump anunció, tras hablar con Putin y Zelenski, tres treguas temporales y un canje de prisioneros. El 15 de diciembre empezó la primera fase del canje en Bielorrusia."
+   },
+   "titular": "Empieza la tregua de Navidad entre Rusia y Ucrania, horas después de ataques mortales",
+   "quePaso": "La primera de tres treguas negociadas por Estados Unidos entró en vigor el miércoles 23 a las 21:01 GMT y debe durar hasta el final del viernes 25. Horas antes, ataques rusos mataron al menos a 5 personas en Kiev y a 11 en Zaporiyia, según AFP.\n\nEl jueves, Zelenski propuso extender la calma «al menos desde Navidad y durante estas dos semanas», hasta el 7 de enero. El vocero del Kremlin, Dmitri Peskov, respondió que no se ha hablado de una extensión.",
+   "aMiQue": "Hecho: la tregua es corta y frágil. Rusia ya acusó a Ucrania de violaciones (337 lanzamientos de drones, según su Ministerio de Defensa); Ucrania no comentó de inmediato.\n\nInterpretación: una guerra que se enfría, aunque sea unos días, baja un poco la incertidumbre en energía y granos, dos precios que terminan en el costo de transporte y empaque en México. No es un cambio de tendencia: es una señal para vigilar.",
+   "contexto": "Trump escribió que espera que «ambas partes cumplan plenamente sus compromisos» y que quiere construir sobre las treguas de Año Nuevo y de la Navidad ortodoxa (5 al 7 de enero). Kaja Kallas, jefa de la diplomacia europea, dijo que el mundo estará mirando si Rusia la respeta. Según AFP, las pláticas encabezadas por Estados Unidos han avanzado poco hacia una paz definitiva.",
+   "queVigilar": "Si la tregua aguanta hasta el viernes 25, si se acepta la propuesta de Zelenski de unir las tres treguas hasta el 7 de enero y si avanza el canje de prisioneros pendiente.",
+   "fuentes": [
+    {
+     "nombre": "Al Jazeera (AFP): Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
+     "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
+    }
+   ]
+  }
+ ],
+ "historia": {
+  "tarjetas": [
+   {
+    "tipo": "adivina",
+    "gancho": "En 1971 una estudiante cobró 35 dólares por un logo que su propio cliente dijo no amar.",
+    "contexto": "Portland, Oregón, 1971. Una pequeña empresa que revende tenis japoneses va a lanzar su primer zapato propio: unos tacos de futbol hechos en una fábrica de México. Las cajas están por imprimirse y no hay logo. Una estudiante de diseño gráfico presenta cinco o seis bocetos. Al dueño no le convence ninguno, pero tiene que elegir ya.",
+    "pregunta": "¿Qué dijo Phil Knight cuando eligió la palomita curva que hoy vale miles de millones?",
+    "opciones": [
+     "«Es perfecto, no le cambies nada»",
+     "«No me encanta, pero ya me irá gustando»",
+     "«Pon el nombre más grande que el dibujo»"
+    ]
+   },
+   {
+    "tipo": "historia",
+    "titulo": "Una distribuidora sin marca propia",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Logotipo_Nike.jpg?width=900",
+     "alt": "Logotipo de Nike",
+     "pie": "Hoy basta el símbolo. En 1971 nadie sabía qué significaba.",
+     "credito": "Wikimedia Commons"
+    },
+    "texto": "A finales de los sesenta, Phil Knight dirigía Blue Ribbon Sports, una distribuidora de tenis para correr de la marca japonesa Onitsuka Tiger. Era un buen negocio con un problema de fondo: la marca no era suya. Y en 1971 los contratos con su proveedor japonés se estaban terminando.\n\nKnight decidió fabricar su propio zapato. En febrero contrató una fábrica en México para hacer unos tacos de futbol negros con suela blanca. Necesitaba una señal en el costado que los distinguiera de los modelos de Onitsuka. Tenía prisa: la producción no podía empezar sin ella.\n\nAquí entra Carolyn Davidson. Estudiaba diseño gráfico en la [[Universidad Estatal de Portland|universidad pública de Portland, Oregón, donde Knight daba clases de contabilidad para ganar dinero extra]]. Un día, en un pasillo, Knight la oyó decir que no le alcanzaba para pagar una clase de pintura al óleo. Le ofreció trabajo: hacer gráficas para una presentación con ejecutivos japoneses. Según Nike, le pagaba 2 dólares la hora.\n\nCuando llegó lo del logo, Knight le dio una sola instrucción. Davidson lo recordaba así: «Solo quería que se viera como velocidad». Ella dibujó varias opciones sobre papel de calca. Una era una curva que sugería movimiento, como un ala o un trazo rápido.\n\nPresentó cinco o seis diseños. Al equipo no le entusiasmó ninguno. Jeff Johnson, el primer empleado de tiempo completo, lo resumió después: «Se redujo a cuál era el menos horrible». Las cajas estaban por imprimirse. Había que decidir."
+   },
+   {
+    "tipo": "giro",
+    "titulo": "«No me encanta, pero ya me irá gustando»",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nike_swoosh_logo71.png?width=900",
+     "alt": "El primer logotipo de Nike de 1971, con la palabra nike en cursiva sobre la curva",
+     "pie": "La versión de 1971: la curva y el nombre escrito encima.",
+     "credito": "Wikimedia Commons"
+    },
+    "texto": "Knight eligió la curva y dijo, según Nike y la propia Davidson: «Bueno, no me encanta, pero ya me irá gustando». La respuesta correcta es la segunda. El símbolo más famoso del deporte no nació de un flechazo. Nació de una fecha límite.\n\nDavidson no sabía cuánto cobrar. «Le cobré 35 dólares», contó en 2016. El 18 de junio de 1971 el Swoosh se usó comercialmente por primera vez. El primer zapato que lo llevó fue un taco de futbol llamado, precisamente, «the Nike», que se vendía en 16.95 dólares. En enero de 1972 Blue Ribbon Sports presentó la solicitud de registro de la marca.\n\nLo que sorprende es lo que vino después. El dibujo no cambió casi nada; lo que cambió fue todo lo que se le fue pegando. Carreras ganadas, atletas, anuncios, décadas de repetición. En 1972 dos de los mejores estadounidenses del Maratón de Boston ya corrieron con él. En 1995 Nike quitó la palabra «Nike» del logo: la curva ya hablaba sola.\n\nDavidson siguió trabajando para la empresa hasta 2000. En septiembre de 1983, casi tres años después de que Nike saliera a bolsa, el presidente Bob Woodell la invitó a comer. Le regaló un anillo de oro con la forma del Swoosh y un diamante, y un sobre con acciones: 500, según Wikipedia, que con los años se multiplicaron por las divisiones de acciones. Ella contó que nunca vendió las originales.\n\nLa lección no es «paga poco por tu logo». Es otra: un símbolo vale lo que la marca deposita en él durante años. El día uno, ningún logo significa nada."
+   },
+   {
+    "tipo": "herramienta",
+    "nombre": "El logo como recipiente",
+    "texto": "Un logo no trae su significado: lo recibe. Es un [[recipiente|en marca, la idea de que un signo empieza vacío y se llena con experiencias, productos y mensajes repetidos]] que se llena con lo que haces. Esta herramienta sirve para decidir rápido sin paralizarte.\n\n**1. Pide simple y distinguible, no perfecto.** Knight solo pidió «velocidad». Un buen símbolo se reconoce de lejos, en una caja y en un costado de zapato. Pruébalo en tamaño de estampilla.\n\n**2. Decide a tiempo.** La fecha límite de la fábrica obligó a elegir. Un logo «suficientemente bueno» hoy vale más que uno perfecto en seis meses, porque el tiempo de uso es lo que lo carga de sentido.\n\n**3. Llénalo con constancia.** Mismo trazo, mismo color, mismos lugares, durante años. Cada cambio de logo vacía parte del recipiente.\n\n**4. Asócialo con momentos, no con descripciones.** Nike no explicaba la curva: la ponía en los pies de quien ganaba. El significado viene de dónde aparece.\n\n**5. Suelta el nombre cuando el símbolo hable solo.** Es la última etapa, no la primera. Nike tardó 24 años en quitar la palabra."
+   },
+   {
+    "tipo": "dondeMas",
+    "titulo": "Recipientes que se llenaron",
+    "texto": "**En la Ciudad de México.** En 1968 el diseñador estadounidense Lance Wyman creó la identidad de los Juegos Olímpicos de México y, después, los íconos de las estaciones del Metro: un pato, una campana, un chapulín. Eran dibujos sencillos para que cualquiera, supiera leer o no, ubicara su estación. Hoy son parte de la memoria visual de la ciudad.\n\n**En una marca pequeña.** Si estás eligiendo el símbolo de una bebida o de un suplemento, la pregunta útil no es «¿me encanta?». Es «¿lo voy a poder usar igual durante diez años, en una lata, una etiqueta y un ícono de app?». El amor, como le pasó a Knight, puede llegar después."
+   },
+   {
+    "tipo": "llevaloATuVida",
+    "pregunta": "¿Hay alguna decisión de imagen que llevas meses posponiendo porque ninguna opción te enamora?",
+    "texto": "Elige la menos mala entre las que ya tienes y fija una fecha para usarla sin cambios durante un año."
+   },
+   {
+    "tipo": "paraRecordar",
+    "frase": "Ningún logo nace famoso: se vuelve famoso por lo que la marca hace con él."
+   }
+  ],
+  "paraProfundizar": {
+   "titulo": "Nike: la historia del Swoosh (en inglés)",
+   "url": "https://about.nike.com/en/stories/nike-swoosh-logo-history",
+   "minutos": 8
+  },
+  "repaso": [
+   {
+    "pregunta": "¿Por qué Blue Ribbon Sports necesitaba un logo propio en 1971?",
+    "respuesta": "Porque sus contratos con Onitsuka Tiger se acababan y su primer zapato propio, hecho en México, necesitaba una señal que lo distinguiera."
+   },
+   {
+    "pregunta": "¿Cuánto cobró Carolyn Davidson por el Swoosh y qué recibió en 1983?",
+    "respuesta": "35 dólares; en 1983 Nike le regaló un anillo de oro con el Swoosh y un diamante, y acciones de la empresa."
+   }
+  ],
+  "fuentes": [
+   {
+    "nombre": "Nike: Nike Swoosh logo history",
+    "url": "https://about.nike.com/en/stories/nike-swoosh-logo-history"
+   },
+   {
+    "nombre": "ESPN: How college student Carolyn Davidson created Nike Swoosh",
+    "url": "https://www.espn.com/espn/story/_/id/16286876/how-college-student-carolyn-davidson-created-nike-swoosh"
+   },
+   {
+    "nombre": "Portland State University: Legendary by Design",
+    "url": "https://www.pdx.edu/alumni/legendary-design"
+   },
+   {
+    "nombre": "Wikipedia: Carolyn Davidson (graphic designer)",
+    "url": "https://en.wikipedia.org/wiki/Carolyn_Davidson_(graphic_designer)"
+   }
+  ]
+ },
+ "materias": [
+  {
+   "materia": "Arquitectura y diseño",
+   "pilar": "cultura",
+   "formato": "comoFunciona",
+   "titulo": "Santa Sofía, 537: cómo se pone una cúpula redonda sobre un cuadrado y se hace que parezca flotar",
+   "contexto": "Constantinopla, 532. Una revuelta, la de Nika, quema la iglesia principal de la ciudad. Solo 39 días después, el emperador Justiniano ya tiene obreros levantando otra. La encarga a dos hombres que no son albañiles sino sabios: Antemio de Tralles, matemático, e Isidoro de Mileto, profesor de física. En menos de seis años, en 537, la nueva Santa Sofía está consagrada. Su cúpula mide unos 31 metros de ancho y su cima queda a más de 55 metros del suelo.",
+   "pregunta": "El edificio es cuadrado y la cúpula es redonda. ¿Qué pieza permitió unirlos?",
+   "opciones": [
+    "Columnas muy delgadas de mármol bajo todo el borde de la cúpula",
+    "Pechinas: cuatro triángulos curvos que pasan del cuadrado al círculo",
+    "Una estructura de hierro escondida dentro de los muros"
+   ],
+   "correcta": 1,
+   "revelacion": "La clave son las [[pechinas|triángulos curvos de mampostería entre dos arcos que convierten una planta cuadrada en una base circular para la cúpula]]. Sobre cuatro enormes pilares se levantan cuatro arcos. El hueco entre cada par de arcos se rellena con un triángulo curvo. Los cuatro juntos forman un anillo, y sobre ese anillo descansa la cúpula. El peso baja por las pechinas a los pilares y de ahí al suelo.\n\nEl efecto de flotar viene de otra decisión. En la base de la cúpula hay 40 ventanas en fila. La luz entra entre las nervaduras y borra el apoyo: desde abajo parece que la cúpula no toca nada. El historiador Procopio, que la vio terminada, escribió que parecía «suspendida del cielo por una cadena de oro».\n\nLa audacia tuvo precio. Un terremoto en diciembre de 557 debilitó la estructura y el 7 de mayo de 558 se vino abajo buena parte de la cúpula. Isidoro el Joven, sobrino de uno de los arquitectos, la rehízo más alta y más estable, con 40 nervaduras. Se volvió a consagrar el 24 de diciembre de 562, una Nochebuena. Fue mezquita desde 1453, museo desde 1935 y de nuevo mezquita desde 2020.",
+   "idea": "Un gran diseño resuelve un problema técnico y, con la misma pieza, produce una emoción.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hagia_Sophia_Interior_Dome.jpg?width=900",
+    "alt": "Vista desde abajo de la cúpula de Santa Sofía con su anillo de ventanas",
+    "pie": "La cúpula de Santa Sofía: el anillo de 40 ventanas la hace parecer suelta.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "ASCE Civil Engineering: Tent of the heavens (2022)",
+    "url": "https://www.asce.org/publications-and-news/civil-engineering-source/civil-engineering-magazine/issues/magazine-issue/article/2022/01/tent-of-the-heavens"
+   },
+   "wiki": "Santa Sofía",
+   "claves": [
+    {
+     "nombre": "Antemio de Tralles",
+     "quien": "Matemático griego que diseñó la cúpula junto con Isidoro de Mileto.",
+     "wiki": "Antemio de Tralles"
+    },
+    {
+     "nombre": "Isidoro de Mileto",
+     "quien": "Profesor de física y coarquitecto de Santa Sofía; su sobrino rehízo la cúpula.",
+     "wiki": "Isidoro de Mileto"
+    },
+    {
+     "nombre": "Justiniano I",
+     "quien": "Emperador bizantino que mandó construir el templo tras la revuelta de Nika.",
+     "wiki": "Justiniano I"
+    },
+    {
+     "nombre": "Cúpula",
+     "quien": "La forma arquitectónica que Santa Sofía llevó a una escala nunca vista en su tiempo.",
+     "wiki": "Cúpula (arquitectura)"
+    }
+   ],
+   "profundizar": {
+    "titulo": "PBS Building Big: Hagia Sophia (en inglés)",
+    "url": "https://www.pbs.org/wgbh/buildingbig/wonder/structure/hagia_sophia.html"
+   },
+   "repaso": {
+    "pregunta": "¿Qué son las pechinas y para qué sirvieron en Santa Sofía?",
+    "respuesta": "Triángulos curvos entre los arcos que convierten la planta cuadrada en una base circular para apoyar la cúpula."
+   }
+  },
+  {
+   "materia": "Inversión y finanzas personales",
+   "pilar": "patrimonio",
+   "formato": "elCaso",
+   "titulo": "Boston, 1920: Charles Ponzi prometió 50% en 45 días y la auditoría encontró 61 dólares en cupones",
+   "contexto": "Agosto de 1919. A Charles Ponzi, un inmigrante italiano en Boston, le llega una carta de España con un [[cupón de respuesta internacional|vale postal creado en 1906 que se compraba en un país y se cambiaba por estampillas en otro]]. Costó 30 centavos españoles y vale una estampilla de 5 centavos en Estados Unidos. Ponzi ve un negocio: comprar cupones baratos en Europa y cambiarlos caros en Estados Unidos. Funda la Securities Exchange Company y promete 50% de interés en 90 días. Luego lo mejora: 50% en 45 días.",
+   "pregunta": "Cuando todo se derrumbó en agosto de 1920, ¿cuántos cupones encontró la auditoría final?",
+   "opciones": [
+    "Unos 61 dólares en cupones",
+    "Cupones por 1 millón de dólares, sin cambiar",
+    "Cupones por 8.5 millones, guardados en bancos"
+   ],
+   "correcta": 0,
+   "revelacion": "Según la revista Smithsonian, la auditoría final encontró 61 dólares en cupones. El negocio nunca existió de verdad: Ponzi pagaba los intereses de los primeros con el dinero de los nuevos. Unas 40,000 personas le entregaron cerca de 15 millones de dólares en ocho meses.\n\nLa caída empezó con la prensa. El 24 de julio de 1920 el Boston Post publicó en portada «Duplica el dinero en tres meses». El mismo diario investigó después: el 2 de agosto publicó que Ponzi estaba «irremediablemente insolvente», y el 11 de agosto reveló que ya había estado en prisión. Ponzi fue detenido al día siguiente. Media docena de bancos quebraron, entre ellos el Hanover Trust. Fue condenado por fraude postal y, años después, deportado a Italia.\n\nEl caso dejó tres señales que siguen sirviendo para leer cualquier oferta: un rendimiento alto y fijo sin riesgo aparente, una explicación que nadie puede comprobar y pagos que dependen de que entre gente nueva. No es una recomendación de inversión: es una forma de hacer preguntas antes de firmar.",
+   "idea": "Si nadie puede explicarte de dónde sale el rendimiento, probablemente sale de otro inversionista.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles_Ponzi.jpg?width=900",
+    "alt": "Retrato de Charles Ponzi con sombrero",
+    "pie": "Charles Ponzi, cuyo apellido se volvió el nombre de un fraude.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Smithsonian Magazine: In Ponzi We Trust",
+    "url": "https://www.smithsonianmag.com/history/in-ponzi-we-trust-64016168/"
+   },
+   "wiki": "Carlo Ponzi",
+   "claves": [
+    {
+     "nombre": "Cupón de respuesta internacional",
+     "quien": "El vale postal cuya diferencia de precio entre países fue la excusa del negocio.",
+     "wiki": "Sello de respuesta internacional"
+    },
+    {
+     "nombre": "Esquema de pirámide",
+     "quien": "Fraude pariente: los ingresos dependen de reclutar a más participantes.",
+     "wiki": "Esquema de pirámide"
+    },
+    {
+     "nombre": "Bernard Madoff",
+     "quien": "Autor del mayor esquema tipo Ponzi conocido, descubierto en 2008.",
+     "wiki": "Bernard Madoff"
+    }
+   ],
+   "profundizar": {
+    "titulo": "Museo Postal Smithsonian: el esquema Ponzi (en inglés)",
+    "url": "https://postalmuseum.si.edu/exhibition/behind-the-badge-case-histories-scams-and-schemes/ponzi-scheme"
+   },
+   "repaso": {
+    "pregunta": "¿Cómo pagaba Ponzi los intereses que prometía?",
+    "respuesta": "Con el dinero de los inversionistas nuevos; el negocio de los cupones casi no existía (la auditoría halló 61 dólares en cupones)."
+   }
+  },
+  {
+   "materia": "Derecho y poder",
+   "pilar": "mundo",
+   "formato": "elCaso",
+   "titulo": "Louboutin contra Yves Saint Laurent: ¿se puede ser dueño de un color?",
+   "contexto": "Desde 1992, el zapatero francés Christian Louboutin pinta con laca roja brillante las suelas de sus tacones. En enero de 2008 registró esa suela roja como marca en Estados Unidos. En 2011 Yves Saint Laurent sacó zapatos rojos de pies a cabeza, suela incluida. Louboutin demandó y pidió frenar su venta.",
+   "pregunta": "¿Qué decidió en 2012 la Corte de Apelaciones del Segundo Circuito, en Nueva York?",
+   "opciones": [
+    "Que un color nunca puede ser marca en la moda",
+    "Que la suela roja es marca válida, pero solo cuando contrasta con el resto del zapato",
+    "Que Yves Saint Laurent debía retirar todos sus zapatos rojos"
+   ],
+   "correcta": 1,
+   "revelacion": "El 5 de septiembre de 2012 la corte dio una victoria partida. Reconoció que la suela roja había adquirido [[significado secundario|cuando el público ya asocia un signo, como un color, con una sola empresa]]: la gente la asocia con Louboutin. Pero limitó la marca a los zapatos donde la suela roja contrasta con la parte de arriba. El zapato todo rojo de YSL podía seguir vendiéndose.\n\nEn Europa la pelea siguió con otra empresa, la holandesa Van Haren. El 12 de junio de 2018 el Tribunal de Justicia de la Unión Europea resolvió que la suela roja no es una «marca de forma», porque lo protegido es un color en un lugar del zapato, no su contorno. Eso evitó que se anulara por esa vía.\n\nLa lección para quien construye marcas: un color puede ser tuyo, pero rara vez desde el primer día. Se gana con años de uso constante en el mismo lugar, hasta que el público ve el color y piensa en ti. Y aun así, la ley protege el contraste, no el color en abstracto.",
+   "idea": "Un color se vuelve propiedad cuando el público ya no puede separarlo de tu nombre.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Semelle_Louboutin.jpg?width=900",
+    "alt": "Suela roja de un zapato Louboutin",
+    "pie": "La suela roja: protegida cuando contrasta con el resto del zapato.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Justia: Christian Louboutin S.A. v. Yves Saint Laurent America (2d Cir. 2012)",
+    "url": "https://law.justia.com/cases/federal/appellate-courts/ca2/11-3303/11-3303-2012-09-05.html"
+   },
+   "wiki": "Christian Louboutin",
+   "claves": [
+    {
+     "nombre": "Yves Saint Laurent",
+     "quien": "Casa de moda francesa demandada por su zapato rojo monocromo.",
+     "wiki": "Yves Saint Laurent"
+    },
+    {
+     "nombre": "Tribunal de Justicia de la Unión Europea",
+     "quien": "Resolvió en 2018 que la suela roja no es una marca de forma.",
+     "wiki": "Tribunal de Justicia de la Unión Europea"
+    },
+    {
+     "nombre": "Marca",
+     "quien": "El signo que distingue los productos de una empresa; puede ser un nombre, un dibujo o, a veces, un color.",
+     "wiki": "Marca registrada"
+    }
+   ],
+   "profundizar": {
+    "titulo": "CMS: el TJUE y la suela roja de Louboutin (en inglés)",
+    "url": "https://cms.law/en/bel/legal-updates/cjeu-rules-that-louboutin-s-red-sole-trade-mark-is-not-a-shape-trade-mark"
+   },
+   "repaso": {
+    "pregunta": "¿Por qué pudo YSL seguir vendiendo su zapato todo rojo?",
+    "respuesta": "Porque la corte limitó la marca de Louboutin a suelas rojas que contrastan con el resto del zapato."
+   }
+  },
+  {
+   "materia": "Productos digitales escalables",
+   "pilar": "patrimonio",
+   "formato": "sigueDinero",
+   "titulo": "Font Awesome, 2017: regalar íconos a medio internet y pedir 30,000 dólares para la versión de pago",
+   "contexto": "En 2012 el diseñador Dave Gandy publicó Font Awesome, un paquete de íconos para páginas web: la lupa, el carrito, el sobre. Era gratis y abierto, y se volvió parte del paisaje: según Wappalyzer, en 2024 lo usaba 25.4% de los sitios con fuentes externas, solo detrás de Google Fonts. El problema: regalar algo a millones no paga la renta. En 2017 el equipo lanzó un Kickstarter para financiar una versión de pago, Font Awesome Pro.",
+   "pregunta": "¿Cuánto pidieron en Kickstarter y cuánto juntaron?",
+   "opciones": [
+    "Pidieron 30,000 dólares y juntaron 1.08 millones",
+    "Pidieron 1 millón y juntaron 1.08 millones",
+    "Pidieron 100,000 y juntaron 300,000"
+   ],
+   "correcta": 0,
+   "revelacion": "La meta era 30,000 dólares. Juntaron 1,076,940 de 35,550 personas. La empresa dice que fue el proyecto de software más financiado y con más patrocinadores en la historia de Kickstarter hasta entonces.\n\nSigue el dinero. El producto gratuito era el anuncio: millones de desarrolladores ya lo conocían y confiaban en él. La campaña no vendía algo nuevo, sino más de lo que ya amaban: cada 25,000 dólares desbloqueaba un paquete de 40 íconos extra. Y vendía por adelantado una licencia Pro, que años después costaba 99 dólares al año y desde 2025 cuesta 120. Producir una licencia más cuesta casi cero; dibujar cada ícono se paga una vez.\n\nOjo con lo que no se sabe: la empresa no publica sus ingresos. Lo que sí contó es que la versión gratuita creció 250% después de la campaña. Regalaron más para que la versión de pago se viera como un mejor trato, no como un muro.",
+   "idea": "Lo gratis construye la confianza; lo de pago cobra la profundidad.",
+   "fuente": {
+    "nombre": "Font Awesome: Make Something People Want… 2017 Kickstarter",
+    "url": "https://blog.fontawesome.com/font-awesome-kickstarter/"
+   },
+   "wiki": "Kickstarter",
+   "claves": [
+    {
+     "nombre": "Micromecenazgo",
+     "quien": "Financiar un proyecto con muchas aportaciones pequeñas, a menudo como preventa.",
+     "wiki": "Micromecenazgo"
+    },
+    {
+     "nombre": "Freemium",
+     "quien": "Modelo que regala la versión básica y cobra por la avanzada.",
+     "wiki": "Freemium"
+    },
+    {
+     "nombre": "Bootstrap",
+     "quien": "Herramienta de diseño web para la que Gandy creó originalmente los íconos.",
+     "wiki": "Bootstrap (framework)"
+    }
+   ],
+   "profundizar": {
+    "titulo": "Medium: How Font Awesome 5 became Kickstarter's most funded software project (en inglés)",
+    "url": "https://medium.com/font-awesomeness/how-font-awesome-5-became-kickstarters-most-funded-software-project-4a63c035e84"
+   },
+   "repaso": {
+    "pregunta": "¿Qué papel jugó la versión gratuita de Font Awesome en su Kickstarter?",
+    "respuesta": "Fue el anuncio y la base de confianza: millones ya la usaban, así que pagar por la versión Pro se sintió como un buen trato."
+   }
+  }
+ ],
+ "hechos": [
+  {
+   "materia": "Filosofía para vivir",
+   "pilar": "mente",
+   "epoca": "Siglo XVIII",
+   "titulo": "Kant dio un curso de geografía durante 40 años",
+   "dato": "El filósofo de la *Crítica de la razón pura* enseñó geografía física desde 1756 hasta 1796. Lo daba con sus propios apuntes, sin libro de texto.",
+   "explicacion": "Kant pasó casi toda su vida en Königsberg, en Prusia, y aun así describía a sus alumnos mares, montañas y pueblos lejanos. Lo hacía leyendo relatos de viajeros y comparándolos. Para él, conocer el mundo era parte de pensar bien: la teoría sin datos de la realidad se queda en el aire.\n\nSus notas circularon copiadas a mano por los estudiantes. En 1802 un antiguo alumno, Friedrich Theodor Rink, las editó como libro. La lección: hasta el pensador más abstracto se alimentaba de [[empirismo|la idea de que el conocimiento parte de la experiencia y la observación]] ajeno.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Immanuel_Kant_-_Gemaelde_1.jpg?width=900",
+    "alt": "Retrato al óleo de Immanuel Kant",
+    "pie": "Immanuel Kant, profesor en Königsberg durante más de cuatro décadas.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Steve Naragon (Manchester University): Kant's Lectures on Physical Geography",
+    "url": "https://users.manchester.edu/FacStaff/SSNaragon/Kant/Notes/notesGeography.htm"
+   },
+   "wiki": "Immanuel Kant",
+   "claves": [
+    {
+     "nombre": "Königsberg",
+     "quien": "Ciudad prusiana donde Kant nació, enseñó y murió; hoy es Kaliningrado, en Rusia.",
+     "wiki": "Königsberg"
+    },
+    {
+     "nombre": "Geografía física",
+     "quien": "La materia que Kant enseñó durante cuatro décadas.",
+     "wiki": "Geografía física"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué materia, además de filosofía, enseñó Kant durante unos 40 años?",
+    "respuesta": "Geografía física, con sus propios apuntes y sin libro de texto."
+   }
+  },
+  {
+   "materia": "Relaciones y vida social",
+   "pilar": "caracter",
+   "epoca": "1976",
+   "titulo": "Un profesor mandó tarjetas de Navidad a 578 desconocidos; en 2015 el truco ya no funcionó",
+   "dato": "En 1976 Phillip Kunz envió tarjetas a 578 extraños y le contestaron 117, uno de cada cinco. En 2015 Brian Meier repitió la idea con 755 personas: respondió 2%.",
+   "explicacion": "El experimento original mostró la fuerza de la [[reciprocidad|norma social de devolver lo que alguien nos da, aunque no lo hayamos pedido]]: mucha gente devolvía una tarjeta a alguien que no conocía. Respondían más cuando la tarjeta era elegante y cuando firmaba «el Dr. y la Sra. Kunz».\n\nMeier cree que la caída no significa que seamos menos recíprocos. Algunos le escribieron que la tarjeta les pareció sospechosa: un extraño tenía su dirección. En la era del correo basura, un regalo inesperado puede leerse como trampa. Para un negocio: la reciprocidad funciona cuando el gesto se siente genuino y viene de alguien identificable.",
+   "fuente": {
+    "nombre": "Discover Magazine: Only 2% of people will return a Christmas card from a stranger",
+    "url": "https://www.discovermagazine.com/only-2-of-people-will-return-a-christmas-card-from-a-stranger-9184"
+   },
+   "wiki": "Tarjeta de Navidad",
+   "claves": [
+    {
+     "nombre": "Robert Cialdini",
+     "quien": "Psicólogo que popularizó el experimento de Kunz como ejemplo de reciprocidad en *Influencia*.",
+     "wiki": "Robert Cialdini"
+    },
+    {
+     "nombre": "Correo basura",
+     "quien": "La razón que Meier da para que hoy desconfiemos de lo inesperado.",
+     "wiki": "Correo basura"
+    }
+   ],
+   "profundizar": {
+    "titulo": "Scientific American: I'll show you my holiday card if you show me yours (en inglés)",
+    "url": "https://www.scientificamerican.com/blog/psysociety/i-8217-ll-show-you-my-holiday-card-if-you-show-me-yours/"
+   },
+   "repaso": {
+    "pregunta": "¿Qué pasó cuando se repitió en 2015 el experimento de las tarjetas a desconocidos?",
+    "respuesta": "Solo respondió 2% (frente a 20% en 1976); varios lo vieron como algo sospechoso."
+   }
+  },
+  {
+   "materia": "Salud y longevidad",
+   "pilar": "cuerpo",
+   "epoca": "2018",
+   "titulo": "El día con más infartos en Suecia es Nochebuena, hacia las 10 de la noche",
+   "dato": "Un estudio de 283,014 infartos en Suecia (1998–2013) encontró 37% más riesgo en Nochebuena que en las semanas de control. El pico fue alrededor de las 22:00.",
+   "explicacion": "Normalmente los infartos se concentran hacia las 8 de la mañana. En Nochebuena el patrón cambió. El riesgo subió más en mayores de 75 años, en personas con diabetes y en quienes ya tenían enfermedad coronaria. En cambio, ver partidos importantes no se asoció con más infartos, y Año Nuevo en la noche tampoco.\n\nLos autores sospechan de las emociones intensas: estrés, enojo, tristeza o ansiedad, que ya se han ligado a infartos. Pero es un estudio [[observacional|que mide lo que ocurre sin intervenir, por lo que muestra asociaciones y no prueba causas]]: no permite concluir causa y efecto. No es un consejo médico; es una razón para no ignorar un dolor de pecho en plena cena.",
+   "fuente": {
+    "nombre": "BMJ (2018): Christmas, national holidays, sport events, and time factors as triggers of acute myocardial infarction",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6289164"
+   },
+   "wiki": "Infarto agudo de miocardio",
+   "claves": [
+    {
+     "nombre": "Ritmo circadiano",
+     "quien": "El reloj interno que explica por qué los infartos suelen concentrarse en la mañana.",
+     "wiki": "Ritmo circadiano"
+    },
+    {
+     "nombre": "Estrés",
+     "quien": "Uno de los desencadenantes emocionales que proponen los autores.",
+     "wiki": "Estrés"
+    }
+   ],
+   "profundizar": {
+    "titulo": "EurekAlert: Risk of heart attack peaks around 10 pm on Christmas Eve (en inglés)",
+    "url": "https://www.eurekalert.org/news-releases/768791"
+   },
+   "repaso": {
+    "pregunta": "¿Qué encontró el estudio sueco sobre Nochebuena?",
+    "respuesta": "37% más riesgo de infarto que en las semanas de control, con un pico alrededor de las 10 de la noche."
+   }
+  },
+  {
+   "materia": "Religiones y grandes textos",
+   "pilar": "cultura",
+   "epoca": "1223",
+   "titulo": "El primer nacimiento lo armó Francisco de Asís en una cueva, con un buey y un asno",
+   "dato": "En la Navidad de 1223, en Greccio, cerca de Rieti, Francisco de Asís pidió un pesebre con paja, un buey y un asno. Sobre ese pesebre se celebró la misa.",
+   "explicacion": "Lo cuenta Tomás de Celano en su *Vida primera* de san Francisco, escrita entre 1228 y 1230. Francisco quería que la gente *viera* con sus ojos la pobreza del nacimiento en Belén. Según las fuentes, pidió permiso al papa para hacerlo. No era una obra de teatro con actores: era una escena quieta para contemplar.\n\nHacia 1295–1299, el fresco atribuido a Giotto en la Basílica Superior de Asís pintó aquella noche. De ahí viene la costumbre de poner nacimientos en casas e iglesias, que en México se volvió arte popular con figuras de barro de Tlaquepaque y Tonalá.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Giotto_-_Legend_of_St_Francis_-_-13-_-_Institution_of_the_Crib_at_Greccio.jpg?width=900",
+    "alt": "Fresco de Giotto con san Francisco junto a un pesebre, rodeado de frailes",
+    "pie": "El nacimiento de Greccio pintado en Asís a fines del siglo XIII.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Finestre sull'Arte: El belén de San Francisco de Greccio según Giotto",
+    "url": "https://www.finestresullarte.info/es/obras-y-artistas/el-belen-de-san-francisco-de-greccio-segun-giotto"
+   },
+   "wiki": "Greccio",
+   "claves": [
+    {
+     "nombre": "Francisco de Asís",
+     "quien": "Fundador de los franciscanos; ideó la escena de Greccio.",
+     "wiki": "Francisco de Asís"
+    },
+    {
+     "nombre": "Tomás de Celano",
+     "quien": "Fraile y primer biógrafo de Francisco; es la fuente principal del episodio.",
+     "wiki": "Tomás de Celano"
+    },
+    {
+     "nombre": "Giotto",
+     "quien": "Pintor florentino al que se atribuye el ciclo de frescos de Asís.",
+     "wiki": "Giotto di Bondone"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Quién armó el primer nacimiento y dónde?",
+    "respuesta": "Francisco de Asís, en Greccio (Italia), en la Navidad de 1223."
+   }
+  },
+  {
+   "materia": "Historia y geopolítica",
+   "pilar": "mundo",
+   "epoca": "1814",
+   "titulo": "La batalla más famosa de la guerra de 1812 se peleó cuando ya se había firmado la paz",
+   "dato": "El Tratado de Gante se firmó el 24 de diciembre de 1814. La Batalla de Nueva Orleans, que hizo célebre a Andrew Jackson, fue el 8 de enero de 1815.",
+   "explicacion": "La noticia del tratado tardó unas seis semanas en cruzar el Atlántico en barco. Por eso los estadounidenses recibieron casi al mismo tiempo la noticia de la victoria y la de la paz. El Senado aprobó el tratado por unanimidad el 16 de febrero de 1815, y la guerra terminó oficialmente al día siguiente.\n\nEl tratado no le dio territorio a nadie: devolvió las fronteras de antes de la guerra, lo que los diplomáticos llaman [[statu quo ante bellum|«el estado en que estaban las cosas antes de la guerra»]]. Pero la coincidencia de fechas hizo que muchos estadounidenses recordaran la guerra como un triunfo, y Jackson llegó a la presidencia en 1829.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Amédée_Forestier_-_Signing_of_Treaty_of_Ghent_(1814).jpg?width=900",
+    "alt": "Pintura de diplomáticos británicos y estadounidenses dándose la mano en la firma del tratado",
+    "pie": "La firma del Tratado de Gante en Nochebuena de 1814, según Amédée Forestier.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Senado de EE. UU.: Senate Approves Treaty of Ghent",
+    "url": "https://www.senate.gov/about/powers-procedures/treaties/senate-approves-treaty-of-ghent.htm"
+   },
+   "wiki": "Tratado de Gante",
+   "claves": [
+    {
+     "nombre": "Batalla de Nueva Orleans",
+     "quien": "Victoria estadounidense del 8 de enero de 1815, posterior al tratado.",
+     "wiki": "Batalla de Nueva Orleans"
+    },
+    {
+     "nombre": "Andrew Jackson",
+     "quien": "General que ganó en Nueva Orleans y luego fue presidente.",
+     "wiki": "Andrew Jackson"
+    },
+    {
+     "nombre": "Guerra de 1812",
+     "quien": "Conflicto entre Estados Unidos y el Reino Unido de 1812 a 1815.",
+     "wiki": "Guerra anglo-estadounidense de 1812"
+    }
+   ],
+   "profundizar": {
+    "titulo": "National Park Service: The Treaty of Ghent (en inglés)",
+    "url": "https://www.nps.gov/jela/learn/historyculture/the-treaty-of-ghent.htm"
+   },
+   "repaso": {
+    "pregunta": "¿Por qué se peleó la Batalla de Nueva Orleans después de firmada la paz?",
+    "respuesta": "Porque la noticia del Tratado de Gante (24 dic 1814) tardó unas seis semanas en llegar por mar."
+   }
+  },
+  {
+   "materia": "Negocios y estrategia",
+   "pilar": "patrimonio",
+   "epoca": "1974",
+   "titulo": "En Japón, la cena de Navidad es pollo de KFC por una campaña de 1974",
+   "dato": "En 1974 KFC lanzó en Japón el lema «Kurisumasu ni wa Kentakkii» («¡Kentucky para Navidad!»). Hoy Nochebuena es su día de mayores ventas del año en ese país.",
+   "explicacion": "Japón no tenía una tradición navideña propia, porque es un país de mayoría no cristiana. Según la revista Smithsonian, KFC vio una oportunidad cuando un grupo de extranjeros, sin pavo disponible, eligió pollo frito. La empresa lanzó un menú de Navidad con pollo y vino por 2,920 yenes.\n\nLa jugada fue llenar un hueco: una fiesta nueva sin costumbres fijas. Hoy muchas familias hacen su pedido con semanas de anticipación. Es un caso de [[categoría de consumo|el momento o la necesidad en que el cliente piensa al comprar, más allá del producto]] creada por una marca: no compitió contra el pavo, inventó el ritual.",
+   "fuente": {
+    "nombre": "Smithsonian Magazine: Why Japan Is Obsessed With Kentucky Fried Chicken on Christmas",
+    "url": "https://www.smithsonianmag.com/arts-culture/why-japan-is-obsessed-with-kentucky-fried-chicken-on-christmas-1-161666960"
+   },
+   "wiki": "KFC",
+   "claves": [
+    {
+     "nombre": "Navidad",
+     "quien": "Fiesta que en Japón se vive sobre todo como celebración comercial y de pareja.",
+     "wiki": "Navidad"
+    },
+    {
+     "nombre": "Mercadotecnia",
+     "quien": "La disciplina que estudia cómo una marca crea demanda, como aquí.",
+     "wiki": "Mercadotecnia"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Cómo se volvió KFC la cena de Navidad en Japón?",
+    "respuesta": "Con una campaña de 1974, «Kentucky para Navidad», que llenó el hueco de una fiesta sin tradición culinaria propia."
+   }
+  },
+  {
+   "materia": "IA y el futuro",
+   "pilar": "futuro",
+   "epoca": "2026",
+   "titulo": "Las tareas que una IA logra terminar se duplican cada 3.6 meses",
+   "dato": "En marzo de 2025 los mejores modelos resolvían tareas de alrededor de 1 hora de trabajo humano. En noviembre de 2026, METR estima hasta 27 horas en un subconjunto de sus pruebas.",
+   "explicacion": "METR mide el «horizonte temporal»: qué tan larga puede ser una tarea, medida en lo que tardaría una persona experta, para que el modelo la complete con éxito la mitad de las veces. Su estimación combinada es que ese horizonte se duplica cada 3.6 meses.\n\nEl propio METR advierte que hay mucha incertidumbre: los tiempos humanos son estimaciones y quedan pocas tareas largas para medir. Por eso no conviene extrapolar a ciegas. Aun así, la [[tendencia exponencial|crecimiento en el que la cantidad se multiplica por el mismo factor en cada periodo]] explica por qué el trabajo de oficina cambia tan rápido.",
+   "fuente": {
+    "nombre": "METR: AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure (20 nov 2026)",
+    "url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/"
+   },
+   "wiki": "Inteligencia artificial",
+   "claves": [
+    {
+     "nombre": "Ley de Moore",
+     "quien": "Otra regla de duplicación periódica, la de los transistores en un chip.",
+     "wiki": "Ley de Moore"
+    },
+    {
+     "nombre": "Agente inteligente",
+     "quien": "Sistema que actúa por su cuenta en varios pasos; es lo que estas pruebas miden.",
+     "wiki": "Agente inteligente (inteligencia artificial)"
+    }
+   ],
+   "profundizar": {
+    "titulo": "MIT Technology Review: The most misunderstood graph in AI just got a major update (en inglés)",
+    "url": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-AI-just-got-a-major-update/"
+   },
+   "repaso": {
+    "pregunta": "¿Qué mide el «horizonte temporal» de METR?",
+    "respuesta": "La duración (en tiempo humano) de las tareas que un modelo completa con éxito la mitad de las veces."
+   }
+  },
+  {
+   "materia": "Oficios del lujo y estilo",
+   "pilar": "gusto",
+   "epoca": "2026",
+   "titulo": "El lujo perdió 85 millones de compradores desde 2022, y aun así no se encogió",
+   "dato": "Según Bain y Altagamma (noviembre de 2026), quienes compran bienes personales de lujo bajaron de unos 400 millones en 2022 a 315 millones en 2026.",
+   "explicacion": "El mercado total se mantuvo en unos 1.5 billones de euros. ¿Cómo, con menos clientes? Porque los mejores clientes gastan más (unos 780,000 millones, más de la mitad del total) y porque subieron los precios: en América, cerca de tres cuartas partes del crecimiento del primer semestre vino de precios, no de volumen.\n\nTambién cambió qué se compra. La joyería creció 8–10% y los zapatos cayeron 3–5%. Las experiencias, como hoteles, cenas y viajes, ya suman 533,000 millones de euros. La conclusión de Bain: el lujo «está redefiniendo sus fronteras». Para una marca premium, subir precios tiene un límite: el [[cliente aspiracional|quien compra lujo de vez en cuando y es el primero en irse cuando suben los precios]] se va.",
+   "fuente": {
+    "nombre": "Bain & Company (PR Newswire vía Yahoo Finance): Global luxury holds steady at €1.5 trillion",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/global-luxury-holds-steady-1-111500424.html"
+   },
+   "wiki": "Lujo",
+   "claves": [
+    {
+     "nombre": "Bain & Company",
+     "quien": "Consultora que publica cada año, con Altagamma, el estudio de referencia del lujo.",
+     "wiki": "Bain & Company"
+    },
+    {
+     "nombre": "Joyería",
+     "quien": "La categoría que más creció en 2026 según el estudio.",
+     "wiki": "Joyería"
+    }
+   ],
+   "profundizar": {
+    "titulo": "La Revue du Luxe: Altagamma-Bain, mercado del lujo 2026 (en inglés)",
+    "url": "https://larevueduluxe.com/en/luxury-news/altagamma-bain-global-luxury-market-2026/"
+   },
+   "repaso": {
+    "pregunta": "¿Cómo se sostuvo el mercado del lujo en 2026 con menos compradores?",
+    "respuesta": "Porque los mejores clientes gastan más y subieron los precios; los compradores bajaron de unos 400 millones (2022) a 315 millones."
+   }
+  }
+ ],
+ "lectura": {
+  "libro": "Oráculo manual y arte de prudencia",
+  "autor": "Baltasar Gracián",
+  "capitulo": {
+   "numero": 3,
+   "total": 6,
+   "titulo": "Saber venderse sin presumir (aforismos 101 a 150)"
+  },
+  "minutos": 9,
+  "imagen": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Oráculo_manual_y_arte_de_prudencia.jpg?width=900",
+   "alt": "Portada antigua del Oráculo manual y arte de prudencia",
+   "pie": "Portada del *Oráculo manual y arte de prudencia* (Huesca, 1647).",
+   "credito": "Wikimedia Commons"
+  },
+  "secciones": [
+   {
+    "tipo": "texto",
+    "texto": "¿Basta con que algo sea bueno para que el mundo lo note? Gracián responde que no, y lo dice sin rodeos casi al final de este capítulo. Pero antes de llegar ahí recorre cincuenta aforismos sobre cómo tratar con la gente sin desgastarse: ser breve, tener amigos, no competir de frente, no hablar de uno mismo. Si el capítulo anterior era sobre elegir y parecer, este es sobre cómo moverse entre los demás sin perder el crédito.\n\nRecordemos el contexto. Baltasar Gracián era un jesuita aragonés que publicó este libro en Huesca en 1647, firmado con el nombre de su hermano, Lorenzo, para esquivar a sus superiores. Escribía para la corte española del siglo XVII, un lugar donde una palabra de más podía costar una carrera. Sus consejos son breves porque su lector no tenía tiempo, y porque él creía que lo breve se recuerda."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Medio mundo se ríe del otro medio"
+   },
+   {
+    "tipo": "texto",
+    "texto": "El capítulo arranca con el aforismo 101, uno de los más irónicos del libro. Gracián observa que la mitad del mundo se burla de la otra mitad, y que en esa burla todos son un poco necios. Lo que a uno le parece genial, a otro le parece ridículo. Lo que una época aplaude, la siguiente lo olvida.\n\nDe ahí saca una conclusión útil: no hay que tomarse demasiado en serio ni el aplauso ni la crítica de un solo grupo. Cada quien opina según su gusto, y los gustos cambian. El sabio escucha a muchos, pero no se deja gobernar por ninguno. Para alguien que lanza productos, es una vacuna contra dos males: enamorarse del primer elogio y hundirse con la primera mala reseña."
+   },
+   {
+    "tipo": "texto",
+    "texto": "El aforismo siguiente, el 102, pide «estómago para grandes bocados de la fortuna». Gracián habla de quienes reciben un golpe de suerte, un cargo o una fortuna, y no saben digerirlo: se marean, presumen y lo pierden. El que tiene buen estómago recibe lo grande sin que se le note demasiado. Es una lección que vale igual para un ascenso que para una venta millonaria."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Lo bueno, si breve"
+   },
+   {
+    "tipo": "texto",
+    "texto": "El aforismo 105 se titula «No cansar». Gracián describe al hombre pesado: el que tiene un solo tema y una sola frase, y la repite. Frente a él propone la [[brevedad|virtud de decir lo necesario en pocas palabras]], que para él no es solo cortesía. Es eficacia: lo breve se entiende, se recuerda y deja ganas de más."
+   },
+   {
+    "tipo": "cita",
+    "texto": "Lo bueno, si breve, dos veces bueno; y aun lo malo, si poco, no tan malo.",
+    "fuente": "Oráculo manual, aforismo 105"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Es probablemente la frase más citada del libro, y casi nadie sabe que viene de aquí. Funciona en una junta, en un correo y en un empaque. Un emprendedor que presenta su marca en tres minutos gana más atención que el que la explica en veinte. Y si la idea es mala, al menos no hizo perder la tarde a nadie."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Los amigos, un segundo ser"
+   },
+   {
+    "tipo": "texto",
+    "texto": "En el aforismo 111 Gracián cambia de tono. Se titula «Tener amigos», y empieza con una definición que parece de poeta más que de estratega."
+   },
+   {
+    "tipo": "cita",
+    "texto": "Tener amigos. Es el segundo ser.",
+    "fuente": "Oráculo manual, aforismo 111"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Para Gracián, un amigo es otra vida que se suma a la tuya: otros ojos para ver, otra memoria, otra voz que habla de ti cuando no estás. Por eso aconseja ganarse a la gente cada día, poco a poco, con favores pequeños y constantes. No lo dice con cinismo. Lo dice como quien sabe que nadie llega lejos solo y que la buena voluntad se construye antes de necesitarla.\n\nEs una idea que la psicología moderna confirma desde otro lado: las redes de confianza abren puertas que el talento solo no abre. Gracián no tenía estudios, pero tenía la corte, que era un laboratorio de relaciones humanas."
+   },
+   {
+    "tipo": "pregunta",
+    "pregunta": "¿Qué defiende Gracián en el aforismo 105, «No cansar»?",
+    "opciones": [
+     "Que hay que explicar todo con detalle para no dejar dudas",
+     "Que la brevedad hace mejor lo bueno y menos dañino lo malo",
+     "Que conviene hablar poco para que nadie conozca tus ideas"
+    ],
+    "correcta": 1,
+    "explicacion": "«Lo bueno, si breve, dos veces bueno»: lo breve se entiende y se recuerda mejor, y si la idea es mala, al menos cansa poco."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "No competir de frente"
+   },
+   {
+    "tipo": "texto",
+    "texto": "El aforismo 114 se titula «Nunca competir». La razón que da es práctica: en toda competencia abierta, el rival busca tus defectos para desacreditarte, y tú los suyos. Los dos salen manchados."
+   },
+   {
+    "tipo": "cita",
+    "texto": "Toda pretensión con competencia daña el crédito.",
+    "fuente": "Oráculo manual, aforismo 114"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Gracián no pide renunciar a ganar. Pide no convertir cada meta en un duelo público. Es la versión barroca de una idea de estrategia de negocios: buscar un terreno propio donde no haya que pelear precio contra precio. Quien compite de frente obliga al otro a sacar sus armas; quien se diferencia lo deja sin blanco."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "No hablar de uno mismo"
+   },
+   {
+    "tipo": "texto",
+    "texto": "El aforismo 117, «Nunca hablar de sí», es una regla de oro de la conversación. Si te alabas, pareces vanidoso. Si te criticas, pareces poco seguro. En ambos casos, dice Gracián, cansas a quien escucha. Mejor que hablen tus obras. Unas páginas después, el 121, «No hacer negocio del no negocio», advierte contra convertir pequeñeces en asuntos graves: quien hace drama de todo pierde autoridad para cuando de verdad importa."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Vivir a lo práctico y saber dejar estar"
+   },
+   {
+    "tipo": "texto",
+    "texto": "El aforismo 120, «Vivir a lo práctico», sorprende en un autor tan exigente. Gracián reconoce que hasta el saber tiene que adaptarse a su tiempo. Hay que pensar como los pocos, dice en otro lugar, pero vivir de modo que los muchos te entiendan. Quien se aferra a modas viejas o a modales de otra época queda fuera de juego, por más razón que tenga.\n\nPoco después, el 138, «Arte de dejar estar», da uno de los consejos más difíciles de seguir: no todo se arregla moviéndolo. Cuando el agua está revuelta, explica, se aclara sola si no la tocas. Hay problemas que empeoran con cada intento de resolverlos, sobre todo los que nacen de emociones. A veces lo prudente es esperar a que baje la marea.\n\nY el 144, «Entrar con la ajena para salir con la suya», describe una táctica de negociación que hoy se enseña en las escuelas de negocios: empezar por lo que le interesa al otro para llegar, al final, a lo que te interesa a ti. No es manipulación si lo que propones también le conviene. Es saber por dónde abrir la puerta."
+   },
+   {
+    "tipo": "imagen",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Prólogo_y_f1r_del_Oráculo_manual.jpg?width=900",
+    "alt": "Páginas antiguas impresas del Oráculo manual",
+    "pie": "Prólogo y primera hoja del *Oráculo manual*, en la edición de 1647.",
+    "credito": "Wikimedia Commons"
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Hacer y hacer parecer"
+   },
+   {
+    "tipo": "texto",
+    "texto": "El aforismo 130 vuelve a una idea que ya vimos en el capítulo anterior. Se titula «Hacer y hacer parecer», y empieza con la misma sentencia del aforismo 99: las cosas no pasan por lo que son, sino por lo que parecen. Gracián insiste porque sabe que su lector tiende a creer que el mérito se ve solo. No es así: un gran trabajo que nadie ve vale, para los demás, como si no existiera.\n\nEl 147, «No ser inaccesible», completa la idea: el que se encierra en su torre, por brillante que sea, termina solo. Nadie es tan perfecto que no necesite a veces un consejo."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Saber vender sus cosas"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Y llegamos al último aforismo del capítulo, el 150, que parece escrito para la historia de hoy sobre el logo de Nike. Se titula «Saber vender sus cosas»."
+   },
+   {
+    "tipo": "cita",
+    "texto": "No basta la intrínseca bondad dellas, que no todos muerden la sustancia ni miran por dentro.",
+    "fuente": "Oráculo manual, aforismo 150"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Es decir: no basta con que tu producto sea bueno por dentro, porque la mayoría no prueba el fondo ni mira el interior. La gente va adonde va la gente, y valora lo que ve valorado. Gracián recomienda darle a lo propio estimación: presentarlo con aprecio, con un poco de misterio, como algo que no se regala a cualquiera.\n\nEl Swoosh de 1971 era un dibujo de 35 dólares que a su dueño no le encantaba. Lo que lo volvió valioso fue la manera en que Nike lo vendió durante décadas: siempre en los pies de quien ganaba. Gracián lo habría entendido a la primera."
+   },
+   {
+    "tipo": "pregunta",
+    "pregunta": "Según el aforismo 150, ¿por qué no basta con que algo sea bueno?",
+    "opciones": [
+     "Porque la calidad siempre se descubre tarde",
+     "Porque la mayoría no examina el fondo y juzga por cómo se presenta",
+     "Porque lo bueno suele ser demasiado caro"
+    ],
+    "correcta": 1,
+    "explicacion": "«No todos muerden la sustancia ni miran por dentro»: la mayoría juzga por la presentación, así que hay que saber dar estimación a lo propio."
+   },
+   {
+    "tipo": "nota",
+    "titulo": "Una advertencia",
+    "texto": "Gracián describe cómo funciona el trato humano, no da permiso para engañar. Vender bien algo bueno es prudencia; vender bien algo malo es fraude, y él mismo pide, una y otra vez, sustancia antes que apariencia."
+   },
+   {
+    "tipo": "texto",
+    "texto": "En el próximo capítulo, los aforismos 151 a 200: prever, saber esperar el momento y conocer los defectos propios antes de que los descubran los demás."
+   }
+  ],
+  "paraLlevar": [
+   "Lo bueno, si breve, dos veces bueno: respeta el tiempo de quien te escucha.",
+   "No conviertas cada meta en un duelo: busca un terreno propio donde no haya que pelear.",
+   "No basta con que algo sea bueno: hay que saber presentarlo, porque pocos miran por dentro."
+  ],
+  "repaso": [
+   {
+    "pregunta": "¿Qué dice el aforismo 111 sobre los amigos?",
+    "respuesta": "Que tener amigos «es el segundo ser»: otra vida que se suma a la tuya."
+   },
+   {
+    "pregunta": "¿Por qué recomienda Gracián «nunca competir» en el aforismo 114?",
+    "respuesta": "Porque toda competencia abierta daña el crédito: cada rival busca los defectos del otro."
+   }
+  ],
+  "proximo": "Capítulo 4: aforismos 151 a 200. Prever, esperar el momento y conocerse antes de que te conozcan.",
+  "fuentes": [
+   {
+    "nombre": "Biblioteca Virtual Miguel de Cervantes: Oráculo manual y arte de prudencia (Huesca, 1647)",
+    "url": "https://www.cervantesvirtual.com/obra-visor/oraculo-manual-y-arte-de-prudencia--0/html/fedb3724-82b1-11df-acc7-002185ce6064_2.html"
+   },
+   {
+    "nombre": "Edición bilingüe del Oráculo manual (texto en español de dominio público)",
+    "url": "https://jasonperry.github.io/ox-hugo/oraculo-parallel.pdf"
+   }
+  ],
+  "nota": "Citas tomadas por AUXO del original en español de dominio público (Huesca, Juan Nogués, 1647), con ortografía modernizada."
+ },
+ "palabra": {
+  "palabra": "Epónimo",
+  "categoria": "adjetivo y sustantivo masculino",
+  "pronunciacion": "e-PÓ-ni-mo",
+  "definicion": "Persona, lugar o personaje cuyo nombre se usa para nombrar otra cosa: una ciudad, una enfermedad, una marca o un fenómeno.",
+  "origen": "Del griego *epṓnymos*, «que da su nombre», de *epí*, «sobre», y *ónoma*, «nombre».",
+  "ejemplo": "Charles Ponzi es el epónimo de un fraude, y Nike, la diosa griega de la victoria, es el epónimo de una marca de tenis.",
+  "repaso": {
+   "pregunta": "¿Qué es un epónimo?",
+   "respuesta": "Una persona, lugar o personaje cuyo nombre se usa para nombrar otra cosa."
+  }
+ },
+ "frances": {
+  "frase": "Le mieux est l'ennemi du bien.",
+  "traduccion": "Lo perfecto es enemigo de lo bueno.",
+  "pronunciacion": "lö MIÖ e le-NE-mi dü BIÉN",
+  "uso": "Se dice cuando buscar la perfección retrasa algo que ya está bien. En negocios: «On lance la semaine prochaine. Le mieux est l'ennemi du bien» (lanzamos la próxima semana; lo perfecto es enemigo de lo bueno). La frase se atribuye a Voltaire, que la popularizó en el siglo XVIII.",
+  "variante": "Más coloquial: «C'est déjà pas mal» (ya está bastante bien).",
+  "repaso": {
+   "pregunta": "¿Cómo dirías en francés «lo perfecto es enemigo de lo bueno»?",
+   "respuesta": "Le mieux est l'ennemi du bien."
+  }
+ },
+ "microexamen": [
+  {
+   "origen": "Historia",
+   "pregunta": "¿Por qué Phil Knight eligió el Swoosh en 1971?",
+   "opciones": [
+    "Porque le encantó desde el primer momento",
+    "Porque lo diseñó una agencia famosa de Nueva York",
+    "Porque la fábrica necesitaba un logo ya y era el que menos le disgustaba"
+   ],
+   "correcta": 2,
+   "explicacion": "Las cajas estaban por imprimirse. Knight dijo: «No me encanta, pero ya me irá gustando». El valor llegó después, con años de uso."
+  },
+  {
+   "origen": "Noticias",
+   "pregunta": "¿Qué fue lo que más empujó la inflación de la primera quincena de diciembre en México?",
+   "opciones": [
+    "El jitomate, que subió 58% en la quincena",
+    "La gasolina, por el fin de un subsidio",
+    "Las colegiaturas"
+   ],
+   "correcta": 0,
+   "explicacion": "El jitomate subió 58.20% quincenal y 167.81% anual. También subieron los vuelos y los paquetes turísticos. La subyacente quedó en 3.77%."
+  },
+  {
+   "origen": "Materias",
+   "pregunta": "¿Cómo logró Font Awesome financiar su versión de pago?",
+   "opciones": [
+    "Con un préstamo bancario",
+    "Con un Kickstarter que pidió 30,000 dólares y juntó más de un millón",
+    "Vendiéndose a Google"
+   ],
+   "correcta": 1,
+   "explicacion": "En 2017 pidió 30,000 dólares y juntó 1,076,940 de 35,550 personas que ya conocían la versión gratuita."
+  }
+ ],
+ "libro": null,
+ "proximo": "1984: Apple y el comercial que se transmitió una sola vez en horario nacional"
+}
