@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24",
+ "actualizado": "2026-12-25",
  "materias": {
   "Arquitectura y diseño": [
    {
@@ -301,6 +301,35 @@
   ],
   "Ciencia y tecnología": [
    {
+    "materia": "Ciencia y tecnología",
+    "pilar": "futuro",
+    "epoca": "1992",
+    "titulo": "El primer mensaje de texto decía «Feliz Navidad» y en 2021 se vendió en 120,600 dólares",
+    "dato": "El 3 de diciembre de 1992, el programador Neil Papworth mandó «Merry Christmas» a un teléfono de Richard Jarvis, en la red de Vodafone. Casi 30 años después, ese mensaje se subastó en París.",
+    "explicacion": "Papworth lo escribió desde una computadora, porque los teléfonos aún no tenían teclado para eso. El sistema de mensajes cortos se pensó para avisos técnicos, con un límite de 160 caracteres; nadie imaginó que se volvería la forma de hablar de miles de millones de personas.\n\nEn diciembre de 2021, Vodafone vendió una versión digital de aquel mensaje como [[NFT|token no fungible: un certificado digital único registrado en una cadena de bloques]]. La casa Aguttes lo subastó el 21 de diciembre en 120,600 dólares para la agencia de la ONU para los refugiados. Se vendió algo que no se puede tocar ni copiar con valor: su historia.",
+    "fuente": {
+     "nombre": "UPI: World's first SMS message, Merry Christmas, sold for $120,600",
+     "url": "https://www.upi.com/Top_News/US/2021/12/21/Worlds-first-SMS-message-Merry-Christmas-sold-for-120600-at-Paris-auction/1181640110530/"
+    },
+    "profundizar": {
+     "titulo": "Vodafone UK: NFT of world's first text message auction for charity",
+     "url": "https://www.vodafone.co.uk/newscentre/press-release/nft-of-worlds-first-text-message-auction-for-charity/"
+    },
+    "wiki": "Servicio de mensajes cortos",
+    "claves": [
+     {
+      "nombre": "NFT",
+      "quien": "El formato con que se vendió el mensaje en 2021.",
+      "wiki": "Token no fungible"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Qué decía el primer SMS y en cuánto se vendió como NFT?",
+     "respuesta": "«Merry Christmas» (3 de diciembre de 1992); se vendió en 120,600 dólares en 2021 a beneficio de ACNUR."
+    },
+    "fecha": "2026-12-25"
+   },
+   {
     "claves": [
      {
       "nombre": "CERN",
@@ -400,51 +429,6 @@
     },
     "titulo": "El Nobel de Física premió un telescopio hecho de hielo",
     "wiki": "Neutrino"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Cúbit",
-      "quien": "El «bit» cuántico; frágil ante el ruido.",
-      "wiki": "Cúbit"
-     },
-     {
-      "nombre": "Corrección de errores cuántica",
-      "quien": "La técnica que junta muchos qubits físicos para formar uno lógico.",
-      "wiki": "Corrección de errores cuántica"
-     },
-     {
-      "nombre": "IBM",
-      "quien": "La empresa que publica su hoja de ruta cuántica año por año.",
-      "wiki": "IBM"
-     }
-    ],
-    "dato": "IBM planea entregar Starling en 2029 en Poughkeepsie, Nueva York. Será capaz de 100 millones de operaciones cuánticas, unas 20,000 veces más que las máquinas actuales.",
-    "epoca": "2029",
-    "explicacion": "El problema de la computación cuántica no es la cantidad de [[cúbits|Unidad de información cuántica; puede estar en una superposición de 0 y 1.]], sino los errores: se alteran con cualquier ruido. Por eso IBM cuenta qubits **lógicos**: cada uno se arma con muchos qubits físicos que se vigilan entre sí. Su esquema actual guarda 12 qubits lógicos en 288 físicos (IBM, 2025).\n\nStarling tendría 200 qubits lógicos. En noviembre de 2026, IBM mantuvo la fecha de 2029. Su siguiente meta, Blue Jay, con 2,000 qubits lógicos, es para 2033 o después. Cuando leas «récord de qubits», pregunta: ¿físicos o lógicos?",
-    "fecha": "2026-12-13",
-    "fuente": {
-     "nombre": "IBM Newsroom: Starling, la primera computadora cuántica tolerante a fallos (2025)",
-     "url": "https://newsroom.ibm.com/2025-06-10-IBM-Sets-the-Course-to-Build-Worlds-First-Large-Scale,-Fault-Tolerant-Quantum-Computer-at-New-IBM-Quantum-Data-Center"
-    },
-    "imagen": {
-     "alt": "Sistema de computación cuántica IBM Q",
-     "credito": "Wikimedia Commons",
-     "pie": "Un sistema IBM Q: el chip vive dentro de un refrigerador a temperaturas cercanas al cero absoluto.",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/IBM_Q_system_(27274387309).jpg?width=900"
-    },
-    "materia": "Ciencia y tecnología",
-    "pilar": "futuro",
-    "profundizar": {
-     "titulo": "IBM Quantum blog: el camino a la computación tolerante a fallos",
-     "url": "https://www.ibm.com/quantum/blog/large-scale-ftqc"
-    },
-    "repaso": {
-     "pregunta": "¿Qué es un qubit lógico?",
-     "respuesta": "Un qubit formado por muchos qubits físicos que se vigilan entre sí para corregir errores."
-    },
-    "titulo": "IBM promete para 2029 una computadora cuántica con 200 qubits «lógicos»",
-    "wiki": "Computación cuántica"
    }
   ],
   "Cine y fotografía": [
@@ -594,6 +578,42 @@
   ],
   "Ciudades del mundo": [
    {
+    "materia": "Ciudades del mundo",
+    "pilar": "mundo",
+    "epoca": "1897",
+    "titulo": "Oaxaca celebra cada 23 de diciembre un concurso de esculturas hechas con rábanos",
+    "dato": "La Noche de Rábanos se volvió oficial el 23 de diciembre de 1897. Hay rábanos tallados de hasta 77 centímetros y cinco kilos.",
+    "explicacion": "El origen está en el mercado. Los hortelanos de Oaxaca tallaban rábanos para llamar la atención de quienes compraban la cena de Nochebuena. En 1897, el presidente municipal Francisco Vasconcelos convocó el primer certamen en la Plaza de Armas para impulsar las ventas tras una cosecha abundante, según Excelsior.\n\nHoy se tallan nacimientos, danzantes y escenas de la ciudad, y la bolsa de premios ha superado el millón de pesos. Es un caso de [[patrimonio inmaterial|tradiciones y saberes vivos que una comunidad hereda y transmite]] que nació de una necesidad comercial: vender más rábanos se convirtió en la identidad navideña de una ciudad.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rabanos2014_068.JPG?width=900",
+     "alt": "Figuras talladas en rábanos rojos expuestas en Oaxaca",
+     "pie": "Rábanos tallados en la Noche de Rábanos de Oaxaca.",
+     "credito": "Wikimedia Commons"
+    },
+    "fuente": {
+     "nombre": "Excelsior: Noche de Rábanos, 129 años de arte, tradición y resistencia",
+     "url": "https://www.excelsior.com.mx/cultura/noche-rabanos-129-anos-arte-tradicion-y-resistencia"
+    },
+    "wiki": "Noche de Rábanos",
+    "claves": [
+     {
+      "nombre": "Oaxaca de Juárez",
+      "quien": "La capital del estado, donde se celebra el concurso en el zócalo.",
+      "wiki": "Oaxaca de Juárez"
+     },
+     {
+      "nombre": "Rábano",
+      "quien": "La raíz que se cultiva grande y deforme a propósito para tallarla.",
+      "wiki": "Raphanus sativus"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Cuándo y por qué nació oficialmente la Noche de Rábanos en Oaxaca?",
+     "respuesta": "El 23 de diciembre de 1897, como certamen convocado por el municipio para impulsar las ventas del mercado de Nochebuena."
+    },
+    "fecha": "2026-12-25"
+   },
+   {
     "claves": [
      {
       "nombre": "Ciudad del Cabo",
@@ -705,49 +725,34 @@
     },
     "titulo": "Bajo Estambul hay un palacio de 336 columnas hecho para guardar agua",
     "wiki": "Cisterna Basílica"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Bogotá",
-      "quien": "La capital de Colombia, donde nació la ciclovía dominical.",
-      "wiki": "Bogotá"
-     },
-     {
-      "nombre": "Instituto Distrital de Recreación y Deporte",
-      "quien": "El organismo que hoy opera la Ciclovía.",
-      "wiki": "Instituto Distrital de Recreación y Deporte"
-     }
-    ],
-    "dato": "El 15 de diciembre de 1974, unos estudiantes cerraron calles de Bogotá en bicicleta. Hoy, cada domingo, la ciudad cierra más de 141 km de avenidas a los coches.",
-    "epoca": "1974",
-    "explicacion": "La primera fue una protesta: la «Gran Manifestación del Pedal», organizada por el colectivo Procicla de Jaime Ortiz Mariño. En 1976, dos decretos la volvieron oficial. Hoy funciona domingos y festivos de 7 a 14 horas, y en abril de 2026 llegó a 141.46 km (Alcaldía de Bogotá).\n\nEl 25 de enero de 2026 registró su récord: 2,426,363 participaciones en un día. La idea se copió en cientos de ciudades, Guadalajara incluida con su Vía RecreActiva. Lo notable es lo barato: no construye nada, solo cambia quién usa la calle unas horas.",
-    "fecha": "2026-12-13",
-    "fuente": {
-     "nombre": "Alcaldía de Bogotá: la Ciclovía alcanzó 141 kilómetros",
-     "url": "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/ciclovia-de-bogota-alcanzo-141-kilometros-nuevo-tramo-localidad-suba"
-    },
-    "imagen": {
-     "alt": "Ciclovía de Bogotá en la Avenida Chile",
-     "credito": "Wikimedia Commons",
-     "pie": "Un domingo de Ciclovía en la Avenida Chile, en Bogotá.",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ciclovia_Bogotana_en_Avenida_Chile.JPG?width=900"
-    },
-    "materia": "Ciudades del mundo",
-    "pilar": "mundo",
-    "profundizar": {
-     "titulo": "El Tiempo: hace 50 años dos decretos bautizaron la Ciclovía",
-     "url": "https://www.eltiempo.com/bogota/hace-50-anos-gracias-a-dos-decretos-bogota-bautizo-a-la-ciclovia-que-hoy-suma-141-46-kilometros-para-el-disfrute-de-la-ciudadania-3565549"
-    },
-    "repaso": {
-     "pregunta": "¿Cómo empezó la Ciclovía de Bogotá en 1974?",
-     "respuesta": "Como una manifestación estudiantil en bicicleta, la «Gran Manifestación del Pedal», el 15 de diciembre."
-    },
-    "titulo": "La Ciclovía de Bogotá cumple 52 años el martes y ya mide 141 km",
-    "wiki": "Ciclovía"
    }
   ],
   "Deporte y aire libre": [
+   {
+    "materia": "Deporte y aire libre",
+    "pilar": "cuerpo",
+    "epoca": "2026",
+    "titulo": "El Mundial 2026 fue el primero con pausas para beber en todos los partidos",
+    "dato": "En cada tiempo de los 104 partidos, el árbitro detuvo el juego tres minutos en el minuto 22. Daba igual si el estadio tenía techo o hacía fresco.",
+    "explicacion": "La FIFA lo anunció el 7 de diciembre de 2025: pausas de hidratación de tres minutos en cada mitad, sin depender de la temperatura. Lo justificó por la salud de los jugadores y por lo aprendido en el Mundial de Clubes de 2025, jugado con mucho calor en Estados Unidos.\n\nEl efecto fue más allá del agua. Tres minutos bastan para que el entrenador dé instrucciones, algo que el futbol casi no permitía a mitad de un tiempo. Y para la televisión, son dos cortes [[previsibles|que se pueden anticipar con exactitud]] por partido. Una medida de salud cambió también la táctica y el negocio.",
+    "fuente": {
+     "nombre": "FIFA: Hydration breaks at FIFA World Cup 2026",
+     "url": "https://inside.fifa.com/en/news/hydration-breaks-world-cup-2026-player-welfare"
+    },
+    "wiki": "Pausa de hidratación",
+    "claves": [
+     {
+      "nombre": "Copa Mundial de 2026",
+      "quien": "El primer Mundial con 48 selecciones, en México, Estados Unidos y Canadá.",
+      "wiki": "Copa Mundial de Fútbol de 2026"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿En qué minuto y por cuánto tiempo se detenía el juego en el Mundial 2026 para hidratarse?",
+     "respuesta": "En el minuto 22 de cada tiempo, tres minutos, en todos los partidos."
+    },
+    "fecha": "2026-12-25"
+   },
    {
     "claves": [
      {
@@ -843,36 +848,6 @@
     },
     "titulo": "El «gol olímpico» se llama así por un gol contra los campeones olímpicos",
     "wiki": "Gol olímpico"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Phil Knight",
-      "quien": "Exalumno de Bowerman y cofundador de Nike.",
-      "wiki": "Phil Knight"
-     },
-     {
-      "nombre": "Nike",
-      "quien": "La empresa que nació como Blue Ribbon Sports en 1964.",
-      "wiki": "Nike, Inc."
-     }
-    ],
-    "dato": "En 1971, Bill Bowerman, entrenador de atletismo en la Universidad de Oregon, vertió hule en la wafflera de su casa para hacer una suela que agarrara mejor en pista. Arruinó la wafflera, pero de ahí salió el Waffle Trainer.",
-    "epoca": "1971",
-    "explicacion": "Bowerman buscaba tracción sin peso: los tacos de los cuadritos agarraban en pasto y tierra sin los clavos de metal. El modelo Waffle Trainer salió a la venta a mediados de los setenta y se volvió uno de los éxitos tempranos de Nike.\n\nBowerman había fundado en 1964, con su exalumno Phil Knight, Blue Ribbon Sports, la empresa que luego se llamó Nike. Su caso enseña algo útil: muchas innovaciones nacen de un usuario experto que modifica lo que tiene a mano.",
-    "fecha": "2026-12-17",
-    "fuente": {
-     "nombre": "Wikipedia: Bill Bowerman",
-     "url": "https://en.wikipedia.org/wiki/Bill_Bowerman"
-    },
-    "materia": "Deporte y aire libre",
-    "pilar": "cuerpo",
-    "repaso": {
-     "pregunta": "¿Con qué hizo Bill Bowerman la primera suela tipo waffle?",
-     "respuesta": "Con la wafflera de su casa, vertiendo hule en ella en 1971."
-    },
-    "titulo": "La suela de Nike salió de la wafflera de la esposa del entrenador",
-    "wiki": "Bill Bowerman"
    }
   ],
   "Derecho y poder": [
@@ -1415,6 +1390,40 @@
   ],
   "Etiqueta y protocolo": [
    {
+    "materia": "Etiqueta y protocolo",
+    "pilar": "gusto",
+    "epoca": "1668",
+    "titulo": "El Boxing Day no tiene nada que ver con el boxeo: es el día de las cajas",
+    "dato": "El 26 de diciembre británico viene de la «caja de Navidad», la propina o el regalo que se daba a sirvientes, aprendices y repartidores.",
+    "explicacion": "El diarista Samuel Pepys se quejaba el 28 de diciembre de 1668 de que «estas cosas y las cajas» ya le habían costado mucho dinero esa Navidad. La expresión «Boxing Day» aparece impresa al menos desde 1822, y el día es feriado bancario en Inglaterra desde 1871. Hay otras teorías: las alcancías de las iglesias o el día libre de los sirvientes victorianos.\n\nLa lógica de fondo es una [[reciprocidad|obligación social de devolver un favor o un servicio recibido]]: agradecer a quienes te sirvieron todo el año. Su heredero moderno es el aguinaldo o la propina navideña al cartero y al portero. Hoy, en Reino Unido, Boxing Day es sobre todo día de rebajas y de futbol.",
+    "fuente": {
+     "nombre": "National Geographic: Why historians disagree about the origins of Boxing Day",
+     "url": "https://www.nationalgeographic.com/history/article/boxing-day-history-traditions"
+    },
+    "profundizar": {
+     "titulo": "Word Histories: origin of Boxing Day (en inglés)",
+     "url": "https://wordhistories.net/2017/06/25/boxing-day-origin/"
+    },
+    "wiki": "Día de San Esteban",
+    "claves": [
+     {
+      "nombre": "Navidad",
+      "quien": "La fiesta que abre la temporada de regalos y propinas.",
+      "wiki": "Navidad"
+     },
+     {
+      "nombre": "Regalo",
+      "quien": "La caja de Navidad era un regalo de agradecimiento, no de afecto.",
+      "wiki": "Regalo"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿De dónde viene el nombre de Boxing Day?",
+     "respuesta": "De las «cajas de Navidad»: propinas o regalos para sirvientes y trabajadores; no tiene que ver con el boxeo."
+    },
+    "fecha": "2026-12-25"
+   },
+   {
     "claves": [
      {
       "nombre": "Peladilla",
@@ -1509,67 +1518,10 @@
     },
     "titulo": "El primer manual para doblar servilletas se publicó en Padua",
     "wiki": "Servilleta"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Kansas City (Misuri)",
-      "quien": "La ciudad donde los hermanos Hall vendieron las primeras hojas.",
-      "wiki": "Kansas City (Misuri)"
-     },
-     {
-      "nombre": "Tarjeta de felicitación",
-      "quien": "El negocio principal de Hallmark, que nació junto con el papel de regalo.",
-      "wiki": "Tarjeta de felicitación"
-     }
-    ],
-    "dato": "En la Navidad de 1917, una papelería de Kansas City se quedó sin papel de seda para envolver. Vendió unos forros de sobre franceses decorados. Así nació el papel de regalo comercial.",
-    "epoca": "1917",
-    "explicacion": "Los regalos se envolvían en papel de seda blanco, rojo o verde. En 1917, en la tienda de los hermanos Hall (la futura Hallmark), se agotó. Rollie Hall trajo de la bodega unos forros de sobre importados de Francia y los vendieron a 10 centavos la hoja. Se agotaron. En 1918 los ofrecieron a 3 por 25 centavos y volvieron a agotarse (Hallmark).\n\nLa costumbre de envolver es más antigua, pero un regalo envuelto en papel estampado es un invento comercial del siglo XX. El papel no es solo protección: anuncia que el objeto fue elegido para alguien, y alarga el momento de dar.",
-    "fecha": "2026-12-13",
-    "fuente": {
-     "nombre": "Hallmark: historia del papel de regalo",
-     "url": "https://corporate.hallmark.com/Product/Gift-Wrap-Overview"
-    },
-    "imagen": {
-     "alt": "Crown Center en Kansas City",
-     "credito": "Wikimedia Commons",
-     "pie": "Crown Center, en Kansas City, junto a la sede de Hallmark.",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Crown_Center_5_Kansas_City_MO.jpg?width=900"
-    },
-    "materia": "Etiqueta y protocolo",
-    "pilar": "gusto",
-    "profundizar": {
-     "titulo": "KCUR: hace 100 años los regalos no siempre se veían bien",
-     "url": "https://www.kcur.org/arts-life/2017-12-15/100-years-ago-holiday-presents-didnt-always-look-great-but-kansas-citys-hallmark-fixed-that"
-    },
-    "repaso": {
-     "pregunta": "¿Qué vendieron los hermanos Hall en 1917 cuando se les acabó el papel de seda?",
-     "respuesta": "Forros de sobre decorados importados de Francia, a 10 centavos la hoja."
-    },
-    "titulo": "El papel de regalo moderno nació porque se acabó el papel de seda",
-    "wiki": "Regalo"
    }
   ],
   "Filosofía para vivir": [
    {
-    "materia": "Filosofía para vivir",
-    "pilar": "mente",
-    "epoca": "Siglo XVIII",
-    "titulo": "Kant dio un curso de geografía durante 40 años",
-    "dato": "El filósofo de la *Crítica de la razón pura* enseñó geografía física desde 1756 hasta 1796. Lo daba con sus propios apuntes, sin libro de texto.",
-    "explicacion": "Kant pasó casi toda su vida en Königsberg, en Prusia, y aun así describía a sus alumnos mares, montañas y pueblos lejanos. Lo hacía leyendo relatos de viajeros y comparándolos. Para él, conocer el mundo era parte de pensar bien: la teoría sin datos de la realidad se queda en el aire.\n\nSus notas circularon copiadas a mano por los estudiantes. En 1802 un antiguo alumno, Friedrich Theodor Rink, las editó como libro. La lección: hasta el pensador más abstracto se alimentaba de [[empirismo|la idea de que el conocimiento parte de la experiencia y la observación]] ajeno.",
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Immanuel_Kant_-_Gemaelde_1.jpg?width=900",
-     "alt": "Retrato al óleo de Immanuel Kant",
-     "pie": "Immanuel Kant, profesor en Königsberg durante más de cuatro décadas.",
-     "credito": "Wikimedia Commons"
-    },
-    "fuente": {
-     "nombre": "Steve Naragon (Manchester University): Kant's Lectures on Physical Geography",
-     "url": "https://users.manchester.edu/FacStaff/SSNaragon/Kant/Notes/notesGeography.htm"
-    },
-    "wiki": "Immanuel Kant",
     "claves": [
      {
       "nombre": "Königsberg",
@@ -1582,11 +1534,28 @@
       "wiki": "Geografía física"
      }
     ],
+    "dato": "El filósofo de la *Crítica de la razón pura* enseñó geografía física desde 1756 hasta 1796. Lo daba con sus propios apuntes, sin libro de texto.",
+    "epoca": "Siglo XVIII",
+    "explicacion": "Kant pasó casi toda su vida en Königsberg, en Prusia, y aun así describía a sus alumnos mares, montañas y pueblos lejanos. Lo hacía leyendo relatos de viajeros y comparándolos. Para él, conocer el mundo era parte de pensar bien: la teoría sin datos de la realidad se queda en el aire.\n\nSus notas circularon copiadas a mano por los estudiantes. En 1802 un antiguo alumno, Friedrich Theodor Rink, las editó como libro. La lección: hasta el pensador más abstracto se alimentaba de [[empirismo|la idea de que el conocimiento parte de la experiencia y la observación]] ajeno.",
+    "fecha": "2026-12-24",
+    "fuente": {
+     "nombre": "Steve Naragon (Manchester University): Kant's Lectures on Physical Geography",
+     "url": "https://users.manchester.edu/FacStaff/SSNaragon/Kant/Notes/notesGeography.htm"
+    },
+    "imagen": {
+     "alt": "Retrato al óleo de Immanuel Kant",
+     "credito": "Wikimedia Commons",
+     "pie": "Immanuel Kant, profesor en Königsberg durante más de cuatro décadas.",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Immanuel_Kant_-_Gemaelde_1.jpg?width=900"
+    },
+    "materia": "Filosofía para vivir",
+    "pilar": "mente",
     "repaso": {
      "pregunta": "¿Qué materia, además de filosofía, enseñó Kant durante unos 40 años?",
      "respuesta": "Geografía física, con sus propios apuntes y sin libro de texto."
     },
-    "fecha": "2026-12-24"
+    "titulo": "Kant dio un curso de geografía durante 40 años",
+    "wiki": "Immanuel Kant"
    },
    {
     "claves": [
@@ -1840,23 +1809,6 @@
   ],
   "Historia y geopolítica": [
    {
-    "materia": "Historia y geopolítica",
-    "pilar": "mundo",
-    "epoca": "1814",
-    "titulo": "La batalla más famosa de la guerra de 1812 se peleó cuando ya se había firmado la paz",
-    "dato": "El Tratado de Gante se firmó el 24 de diciembre de 1814. La Batalla de Nueva Orleans, que hizo célebre a Andrew Jackson, fue el 8 de enero de 1815.",
-    "explicacion": "La noticia del tratado tardó unas seis semanas en cruzar el Atlántico en barco. Por eso los estadounidenses recibieron casi al mismo tiempo la noticia de la victoria y la de la paz. El Senado aprobó el tratado por unanimidad el 16 de febrero de 1815, y la guerra terminó oficialmente al día siguiente.\n\nEl tratado no le dio territorio a nadie: devolvió las fronteras de antes de la guerra, lo que los diplomáticos llaman [[statu quo ante bellum|«el estado en que estaban las cosas antes de la guerra»]]. Pero la coincidencia de fechas hizo que muchos estadounidenses recordaran la guerra como un triunfo, y Jackson llegó a la presidencia en 1829.",
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Amédée_Forestier_-_Signing_of_Treaty_of_Ghent_(1814).jpg?width=900",
-     "alt": "Pintura de diplomáticos británicos y estadounidenses dándose la mano en la firma del tratado",
-     "pie": "La firma del Tratado de Gante en Nochebuena de 1814, según Amédée Forestier.",
-     "credito": "Wikimedia Commons"
-    },
-    "fuente": {
-     "nombre": "Senado de EE. UU.: Senate Approves Treaty of Ghent",
-     "url": "https://www.senate.gov/about/powers-procedures/treaties/senate-approves-treaty-of-ghent.htm"
-    },
-    "wiki": "Tratado de Gante",
     "claves": [
      {
       "nombre": "Batalla de Nueva Orleans",
@@ -1874,6 +1826,22 @@
       "wiki": "Guerra anglo-estadounidense de 1812"
      }
     ],
+    "dato": "El Tratado de Gante se firmó el 24 de diciembre de 1814. La Batalla de Nueva Orleans, que hizo célebre a Andrew Jackson, fue el 8 de enero de 1815.",
+    "epoca": "1814",
+    "explicacion": "La noticia del tratado tardó unas seis semanas en cruzar el Atlántico en barco. Por eso los estadounidenses recibieron casi al mismo tiempo la noticia de la victoria y la de la paz. El Senado aprobó el tratado por unanimidad el 16 de febrero de 1815, y la guerra terminó oficialmente al día siguiente.\n\nEl tratado no le dio territorio a nadie: devolvió las fronteras de antes de la guerra, lo que los diplomáticos llaman [[statu quo ante bellum|«el estado en que estaban las cosas antes de la guerra»]]. Pero la coincidencia de fechas hizo que muchos estadounidenses recordaran la guerra como un triunfo, y Jackson llegó a la presidencia en 1829.",
+    "fecha": "2026-12-24",
+    "fuente": {
+     "nombre": "Senado de EE. UU.: Senate Approves Treaty of Ghent",
+     "url": "https://www.senate.gov/about/powers-procedures/treaties/senate-approves-treaty-of-ghent.htm"
+    },
+    "imagen": {
+     "alt": "Pintura de diplomáticos británicos y estadounidenses dándose la mano en la firma del tratado",
+     "credito": "Wikimedia Commons",
+     "pie": "La firma del Tratado de Gante en Nochebuena de 1814, según Amédée Forestier.",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Amédée_Forestier_-_Signing_of_Treaty_of_Ghent_(1814).jpg?width=900"
+    },
+    "materia": "Historia y geopolítica",
+    "pilar": "mundo",
     "profundizar": {
      "titulo": "National Park Service: The Treaty of Ghent (en inglés)",
      "url": "https://www.nps.gov/jela/learn/historyculture/the-treaty-of-ghent.htm"
@@ -1882,7 +1850,8 @@
      "pregunta": "¿Por qué se peleó la Batalla de Nueva Orleans después de firmada la paz?",
      "respuesta": "Porque la noticia del Tratado de Gante (24 dic 1814) tardó unas seis semanas en llegar por mar."
     },
-    "fecha": "2026-12-24"
+    "titulo": "La batalla más famosa de la guerra de 1812 se peleó cuando ya se había firmado la paz",
+    "wiki": "Tratado de Gante"
    },
    {
     "claves": [
@@ -1993,17 +1962,6 @@
   ],
   "IA y el futuro": [
    {
-    "materia": "IA y el futuro",
-    "pilar": "futuro",
-    "epoca": "2026",
-    "titulo": "Las tareas que una IA logra terminar se duplican cada 3.6 meses",
-    "dato": "En marzo de 2025 los mejores modelos resolvían tareas de alrededor de 1 hora de trabajo humano. En noviembre de 2026, METR estima hasta 27 horas en un subconjunto de sus pruebas.",
-    "explicacion": "METR mide el «horizonte temporal»: qué tan larga puede ser una tarea, medida en lo que tardaría una persona experta, para que el modelo la complete con éxito la mitad de las veces. Su estimación combinada es que ese horizonte se duplica cada 3.6 meses.\n\nEl propio METR advierte que hay mucha incertidumbre: los tiempos humanos son estimaciones y quedan pocas tareas largas para medir. Por eso no conviene extrapolar a ciegas. Aun así, la [[tendencia exponencial|crecimiento en el que la cantidad se multiplica por el mismo factor en cada periodo]] explica por qué el trabajo de oficina cambia tan rápido.",
-    "fuente": {
-     "nombre": "METR: AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure (20 nov 2026)",
-     "url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/"
-    },
-    "wiki": "Inteligencia artificial",
     "claves": [
      {
       "nombre": "Ley de Moore",
@@ -2016,6 +1974,16 @@
       "wiki": "Agente inteligente (inteligencia artificial)"
      }
     ],
+    "dato": "En marzo de 2025 los mejores modelos resolvían tareas de alrededor de 1 hora de trabajo humano. En noviembre de 2026, METR estima hasta 27 horas en un subconjunto de sus pruebas.",
+    "epoca": "2026",
+    "explicacion": "METR mide el «horizonte temporal»: qué tan larga puede ser una tarea, medida en lo que tardaría una persona experta, para que el modelo la complete con éxito la mitad de las veces. Su estimación combinada es que ese horizonte se duplica cada 3.6 meses.\n\nEl propio METR advierte que hay mucha incertidumbre: los tiempos humanos son estimaciones y quedan pocas tareas largas para medir. Por eso no conviene extrapolar a ciegas. Aun así, la [[tendencia exponencial|crecimiento en el que la cantidad se multiplica por el mismo factor en cada periodo]] explica por qué el trabajo de oficina cambia tan rápido.",
+    "fecha": "2026-12-24",
+    "fuente": {
+     "nombre": "METR: AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure (20 nov 2026)",
+     "url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/"
+    },
+    "materia": "IA y el futuro",
+    "pilar": "futuro",
     "profundizar": {
      "titulo": "MIT Technology Review: The most misunderstood graph in AI just got a major update (en inglés)",
      "url": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-AI-just-got-a-major-update/"
@@ -2024,7 +1992,8 @@
      "pregunta": "¿Qué mide el «horizonte temporal» de METR?",
      "respuesta": "La duración (en tiempo humano) de las tareas que un modelo completa con éxito la mitad de las veces."
     },
-    "fecha": "2026-12-24"
+    "titulo": "Las tareas que una IA logra terminar se duplican cada 3.6 meses",
+    "wiki": "Inteligencia artificial"
    },
    {
     "claves": [
@@ -2129,6 +2098,31 @@
   ],
   "Inversión y finanzas personales": [
    {
+    "materia": "Inversión y finanzas personales",
+    "pilar": "patrimonio",
+    "epoca": "1972",
+    "titulo": "El «rally de Santa Claus» dura siete días y tiene nombre desde 1972",
+    "dato": "Así llaman en Wall Street a la tendencia de las acciones a subir en los últimos cinco días hábiles de diciembre y los dos primeros de enero.",
+    "explicacion": "Lo registró Yale Hirsch en 1972 en su *Stock Trader's Almanac*. Según ese almanaque, desde 1950 el índice S&P 500 ha subido en promedio 1.3% en esos siete días y lo ha hecho en 76% de los años. Se proponen explicaciones como el optimismo de fin de año, el bajo volumen de operaciones y los ajustes fiscales, pero ninguna está probada.\n\nLo útil es entender qué es y qué no. Es una [[anomalía estacional|patrón de precios que se repite en ciertas fechas sin una causa demostrada]]: describe el pasado, no garantiza el futuro, y uno de cada cuatro años no se cumple. Sirve como lección para leer titulares: un patrón con nombre simpático no es una ley del mercado.",
+    "fuente": {
+     "nombre": "Wikipedia: Santa Claus rally",
+     "url": "https://en.wikipedia.org/wiki/Santa_Claus_rally"
+    },
+    "wiki": "Mercado de valores",
+    "claves": [
+     {
+      "nombre": "Bolsa de valores",
+      "quien": "El lugar donde se compran y venden acciones; donde se mide el «rally».",
+      "wiki": "Bolsa de valores"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Qué periodo abarca el «rally de Santa Claus»?",
+     "respuesta": "Los últimos cinco días hábiles de diciembre y los dos primeros de enero; es un patrón histórico, no una garantía."
+    },
+    "fecha": "2026-12-25"
+   },
+   {
     "claves": [
      {
       "nombre": "Consar",
@@ -2217,45 +2211,45 @@
     },
     "titulo": "David Bowie vendió sus canciones futuras como un bono",
     "wiki": "Titulización"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Bolsa de Toronto",
-      "quien": "El mercado donde empezó TIPs.",
-      "wiki": "Bolsa de Toronto"
-     },
-     {
-      "nombre": "Fondo de inversión",
-      "quien": "El antecesor: una canasta que no cotizaba en bolsa.",
-      "wiki": "Fondo de inversión"
-     }
-    ],
-    "dato": "El primer fondo cotizado del mundo fue TIPs (Toronto 35 Index Participation Units), que empezó a cotizar en la Bolsa de Toronto el 9 de marzo de 1990. El famoso SPY, sobre el S&P 500, llegó casi tres años después, en enero de 1993.",
-    "epoca": "1990",
-    "explicacion": "Un [[ETF|Fondo cotizado: canasta de valores que se compra y vende en bolsa como si fuera una sola acción.]] junta dos ideas: la canasta diversificada de un fondo y la facilidad de comprar y vender en bolsa a cualquier hora del mercado. TIPs replicaba las 35 empresas más grandes de Toronto con costos muy bajos.\n\nCanadá probó el modelo y Estados Unidos lo escaló. Es un patrón común en finanzas: un mercado pequeño sirve de laboratorio y uno grande se queda con el nombre. Esto es historia de un producto, no una recomendación de compra.",
-    "fecha": "2026-12-10",
-    "fuente": {
-     "nombre": "etf.com: TIPs de Canadá, el primer ETF del mundo, cumple 35 años",
-     "url": "https://www.etf.com/sections/news/canadas-tips-worlds-first-etf-celebrates-35th-year"
-    },
-    "imagen": {
-     "alt": "Bolsa de Toronto",
-     "credito": "Wikimedia Commons",
-     "pie": "La Bolsa de Toronto, donde nació el primer ETF.",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Toronto_Stock_Exchange.jpg?width=900"
-    },
-    "materia": "Inversión y finanzas personales",
-    "pilar": "patrimonio",
-    "repaso": {
-     "pregunta": "¿Dónde y cuándo nació el primer ETF?",
-     "respuesta": "En la Bolsa de Toronto, el 9 de marzo de 1990 (TIPs)."
-    },
-    "titulo": "El primer ETF no nació en Wall Street, sino en Toronto",
-    "wiki": "Fondo cotizado"
    }
   ],
   "Liderazgo e influencia": [
+   {
+    "materia": "Liderazgo e influencia",
+    "pilar": "caracter",
+    "epoca": "1776",
+    "titulo": "Nadie ha probado que a las tropas de Washington les leyeran «La crisis» antes de Trenton",
+    "dato": "Se repite que, antes de cruzar el Delaware en diciembre de 1776, Washington mandó leer a sus soldados el panfleto de Thomas Paine. En sus papeles no hay ninguna orden.",
+    "explicacion": "El texto es real y empieza con una frase célebre: «Estos son los tiempos que ponen a prueba el alma de los hombres». Paine recordó haberlo impreso en Filadelfia el 19 de diciembre de 1776. Una semana después, el 26, Washington sorprendió a los hessianos en Trenton. Lo dudoso es la escena de la lectura: un libro de 2007 la fecha «al anochecer del 23 de diciembre» sin citar fuente, y otros la ponen en Nochebuena.\n\nLa historia sobrevive porque es perfecta: un líder que, a punto de perderlo todo, levanta la moral con palabras. Quizá ocurrió. Pero un buen líder distingue entre lo que se cuenta y lo que consta, sobre todo cuando la [[leyenda|relato que se transmite como verdadero sin pruebas suficientes]] le favorece.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Thomas_Paine_by_Laurent_Dabos.jpg?width=900",
+     "alt": "Retrato al óleo de Thomas Paine",
+     "pie": "Thomas Paine, pintado por Laurent Dabos hacia 1792.",
+     "credito": "Wikimedia Commons"
+    },
+    "fuente": {
+     "nombre": "Mental Floss: Did George Washington have The American Crisis read to his troops?",
+     "url": "https://www.mentalfloss.com/history/presidents/george-washington-the-american-crisis-read-to-troops"
+    },
+    "wiki": "Batalla de Trenton",
+    "claves": [
+     {
+      "nombre": "Cruce del Delaware",
+      "quien": "La travesía nocturna del 25 al 26 de diciembre de 1776 que precedió al ataque.",
+      "wiki": "Cruce de Washington del río Delaware"
+     },
+     {
+      "nombre": "El sentido común",
+      "quien": "El panfleto anterior de Paine (enero de 1776), que empujó a la independencia.",
+      "wiki": "El sentido común"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Qué se sabe con certeza sobre «La crisis» de Paine y la batalla de Trenton?",
+     "respuesta": "Que Paine imprimió el texto hacia el 19 de diciembre de 1776 y que Trenton fue el 26; que se leyera a las tropas antes no está documentado."
+    },
+    "fecha": "2026-12-25"
+   },
    {
     "claves": [
      {
@@ -2345,40 +2339,6 @@
     },
     "titulo": "El jefe de 21 años que dejó a sus empleados fijar su sueldo",
     "wiki": "Ricardo Semler"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "Compromiso organizacional",
-      "quien": "El vínculo de una persona con su trabajo y su empresa; lo que mide Gallup.",
-      "wiki": "Compromiso organizacional"
-     },
-     {
-      "nombre": "Gerente",
-      "quien": "El jefe directo: según Gallup, explica al menos 70% de la variación del compromiso entre equipos.",
-      "wiki": "Gerente"
-     }
-    ],
-    "dato": "El informe de Gallup de abril de 2026 encontró que el compromiso laboral bajó a 20% en 2025. El de los gerentes se desplomó de 27% a 22%.",
-    "epoca": "2026",
-    "explicacion": "Gallup encuesta cada año a trabajadores de más de 100 países. En 2025, el compromiso global bajó por segundo año seguido, algo que nunca había registrado. Ninguna región mejoró. Y los gerentes ya no están más comprometidos que la gente sin personal a cargo (Gallup, 2026).\n\nImporta porque el jefe es la palanca. Un estudio de Gallup de 2015 encontró que los gerentes explican al menos 70% de la variación del compromiso entre unidades de negocio. Si el jefe se apaga, se apaga el equipo. Gallup calcula el costo del bajo compromiso en unos 10 billones de dólares de productividad perdida, cerca de 9% del PIB mundial.",
-    "fecha": "2026-12-13",
-    "fuente": {
-     "nombre": "Gallup: State of the Global Workplace 2026 (comunicado)",
-     "url": "https://www.gallup.com/file/workplace/712607/SOGW_Global-Press-Release-2026-04.pdf"
-    },
-    "materia": "Liderazgo e influencia",
-    "pilar": "caracter",
-    "profundizar": {
-     "titulo": "Gallup: los gerentes explican el 70% de la variación del compromiso (2015)",
-     "url": "https://news.gallup.com/businessjournal/182792/managers-account-variance-employee-engagement.aspx"
-    },
-    "repaso": {
-     "pregunta": "¿Qué grupo cayó más en el compromiso laboral de 2025, según Gallup?",
-     "respuesta": "Los gerentes: de 27% a 22%. El promedio global bajó a 20%."
-    },
-    "titulo": "Solo 20% de los empleados del mundo está comprometido, y los jefes cayeron más",
-    "wiki": "Gallup (empresa)"
    }
   ],
   "Literatura y mitología": [
@@ -2671,6 +2631,40 @@
   ],
   "Música": [
    {
+    "materia": "Música",
+    "pilar": "cultura",
+    "epoca": "2026",
+    "titulo": "Una canción de 1994 es la que más semanas ha pasado en el número 1 de Estados Unidos",
+    "dato": "«All I Want for Christmas Is You», de Mariah Carey, llegó en diciembre de 2026 a su semana 24 en el primer lugar del Billboard Hot 100. Ninguna canción ha estado tanto tiempo ahí.",
+    "explicacion": "La canción salió en 1994, pero no llegó al número 1 hasta 2019, 25 años después. Desde entonces vuelve a la cima cada diciembre. En 2025 rompió el récord absoluto con 20 semanas; en 2026 sumó más y también batió la marca de semanas al frente de la lista de streaming, con 29.\n\n¿Cómo es posible? El [[streaming|reproducción de música por internet, que hoy define las listas de popularidad]] cambió las reglas: antes, una canción bajaba cuando la gente ya había comprado el disco. Ahora cuenta cada reproducción, y la música navideña se escucha en masa unas pocas semanas al año. Una canción estacional se volvió una renta anual.",
+    "fuente": {
+     "nombre": "ABC Noticias: «All I Want for Christmas Is You» rompe récord en Billboard (18 dic 2026)",
+     "url": "https://abcnoticias.mx/show/2026/12/18/all-i-want-for-christmas-is-you-rompe-record-en-billboard-298940.html"
+    },
+    "profundizar": {
+     "titulo": "NPR: Mariah Carey's All I Want for Christmas breaks an all-time chart record (2025)",
+     "url": "https://www.npr.org/2025/12/18/nx-s1-5647472/mariah-carey-all-i-want-for-christmas-is-you-all-time-record"
+    },
+    "wiki": "Anexo:Sencillos de Mariah Carey",
+    "claves": [
+     {
+      "nombre": "Merry Christmas",
+      "quien": "El álbum navideño de 1994 que incluyó la canción.",
+      "wiki": "Merry Christmas (álbum)"
+     },
+     {
+      "nombre": "Número uno de 2026",
+      "quien": "La lista de las canciones que encabezaron el Hot 100 este año.",
+      "wiki": "Anexo:Sencillos número uno del Billboard Hot 100 de 2026"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Cuántos años tardó «All I Want for Christmas Is You» en llegar al número 1 del Hot 100?",
+     "respuesta": "25: salió en 1994 y llegó al número 1 en 2019; desde entonces vuelve cada diciembre."
+    },
+    "fecha": "2026-12-25"
+   },
+   {
     "claves": [
      {
       "nombre": "Felix Mendelssohn",
@@ -2777,57 +2771,10 @@
     },
     "titulo": "El Canon de Pachelbel estuvo olvidado casi 250 años",
     "wiki": "Canon en re mayor de Pachelbel"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "4′33″",
-      "quien": "La obra «silenciosa» de Cage (1952), otra provocación sobre qué es la música.",
-      "wiki": "4′33″"
-     },
-     {
-      "nombre": "Sajonia-Anhalt",
-      "quien": "El estado alemán donde está Halberstadt.",
-      "wiki": "Sajonia-Anhalt"
-     }
-    ],
-    "dato": "En una iglesia de Halberstadt, un órgano toca *ORGAN²/ASLSP* de John Cage desde el 5 de septiembre de 2001. Durará 639 años. El próximo cambio de nota será el 5 de octubre de 2027.",
-    "epoca": "2001–2640",
-    "explicacion": "La partitura de Cage dice «tan lento como sea posible», sin fijar cuánto. En Halberstadt decidieron tomarlo en serio: unos pesos mantienen presionadas las teclas y cada acorde puede sonar años. Los primeros 17 meses fueron de silencio; el primer sonido llegó el 5 de febrero de 2003. El cambio más reciente, el 5 de agosto de 2026, agregó un la.\n\nEl lugar no es casual: en la catedral de esa ciudad se construyó en 1361 un órgano célebre en la historia del instrumento. La obra convierte un concierto en una pregunta sobre el tiempo: ¿qué significa terminar algo que ninguno de los presentes escuchará completo?",
-    "fecha": "2026-12-02",
-    "fuente": {
-     "nombre": "Classic FM: ASLSP chord change",
-     "url": "https://www.classicfm.com/composers/cage/as-slow-a-possible-aslsp-germany-organ-chord-change/"
-    },
-    "imagen": {
-     "alt": "Pequeño órgano de madera dentro de una iglesia de piedra desnuda",
-     "credito": "Wikimedia Commons",
-     "pie": "El órgano de Cage en la iglesia de San Burchardi, Halberstadt.",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/John_Cage_Orgel_Kloster_St._Burchardi_Halberstadt.jpg?width=900"
-    },
-    "materia": "Música",
-    "pilar": "cultura",
-    "repaso": {
-     "pregunta": "¿En qué año terminará la interpretación de ORGAN²/ASLSP en Halberstadt?",
-     "respuesta": "En 2640, tras 639 años."
-    },
-    "titulo": "En Alemania suena una obra que terminará en el año 2640",
-    "wiki": "ORGAN²/ASLSP"
    }
   ],
   "Negocios y estrategia": [
    {
-    "materia": "Negocios y estrategia",
-    "pilar": "patrimonio",
-    "epoca": "1974",
-    "titulo": "En Japón, la cena de Navidad es pollo de KFC por una campaña de 1974",
-    "dato": "En 1974 KFC lanzó en Japón el lema «Kurisumasu ni wa Kentakkii» («¡Kentucky para Navidad!»). Hoy Nochebuena es su día de mayores ventas del año en ese país.",
-    "explicacion": "Japón no tenía una tradición navideña propia, porque es un país de mayoría no cristiana. Según la revista Smithsonian, KFC vio una oportunidad cuando un grupo de extranjeros, sin pavo disponible, eligió pollo frito. La empresa lanzó un menú de Navidad con pollo y vino por 2,920 yenes.\n\nLa jugada fue llenar un hueco: una fiesta nueva sin costumbres fijas. Hoy muchas familias hacen su pedido con semanas de anticipación. Es un caso de [[categoría de consumo|el momento o la necesidad en que el cliente piensa al comprar, más allá del producto]] creada por una marca: no compitió contra el pavo, inventó el ritual.",
-    "fuente": {
-     "nombre": "Smithsonian Magazine: Why Japan Is Obsessed With Kentucky Fried Chicken on Christmas",
-     "url": "https://www.smithsonianmag.com/arts-culture/why-japan-is-obsessed-with-kentucky-fried-chicken-on-christmas-1-161666960"
-    },
-    "wiki": "KFC",
     "claves": [
      {
       "nombre": "Navidad",
@@ -2840,11 +2787,22 @@
       "wiki": "Mercadotecnia"
      }
     ],
+    "dato": "En 1974 KFC lanzó en Japón el lema «Kurisumasu ni wa Kentakkii» («¡Kentucky para Navidad!»). Hoy Nochebuena es su día de mayores ventas del año en ese país.",
+    "epoca": "1974",
+    "explicacion": "Japón no tenía una tradición navideña propia, porque es un país de mayoría no cristiana. Según la revista Smithsonian, KFC vio una oportunidad cuando un grupo de extranjeros, sin pavo disponible, eligió pollo frito. La empresa lanzó un menú de Navidad con pollo y vino por 2,920 yenes.\n\nLa jugada fue llenar un hueco: una fiesta nueva sin costumbres fijas. Hoy muchas familias hacen su pedido con semanas de anticipación. Es un caso de [[categoría de consumo|el momento o la necesidad en que el cliente piensa al comprar, más allá del producto]] creada por una marca: no compitió contra el pavo, inventó el ritual.",
+    "fecha": "2026-12-24",
+    "fuente": {
+     "nombre": "Smithsonian Magazine: Why Japan Is Obsessed With Kentucky Fried Chicken on Christmas",
+     "url": "https://www.smithsonianmag.com/arts-culture/why-japan-is-obsessed-with-kentucky-fried-chicken-on-christmas-1-161666960"
+    },
+    "materia": "Negocios y estrategia",
+    "pilar": "patrimonio",
     "repaso": {
      "pregunta": "¿Cómo se volvió KFC la cena de Navidad en Japón?",
      "respuesta": "Con una campaña de 1974, «Kentucky para Navidad», que llenó el hueco de una fiesta sin tradición culinaria propia."
     },
-    "fecha": "2026-12-24"
+    "titulo": "En Japón, la cena de Navidad es pollo de KFC por una campaña de 1974",
+    "wiki": "KFC"
    },
    {
     "claves": [
@@ -2958,17 +2916,6 @@
   ],
   "Oficios del lujo y estilo": [
    {
-    "materia": "Oficios del lujo y estilo",
-    "pilar": "gusto",
-    "epoca": "2026",
-    "titulo": "El lujo perdió 85 millones de compradores desde 2022, y aun así no se encogió",
-    "dato": "Según Bain y Altagamma (noviembre de 2026), quienes compran bienes personales de lujo bajaron de unos 400 millones en 2022 a 315 millones en 2026.",
-    "explicacion": "El mercado total se mantuvo en unos 1.5 billones de euros. ¿Cómo, con menos clientes? Porque los mejores clientes gastan más (unos 780,000 millones, más de la mitad del total) y porque subieron los precios: en América, cerca de tres cuartas partes del crecimiento del primer semestre vino de precios, no de volumen.\n\nTambién cambió qué se compra. La joyería creció 8–10% y los zapatos cayeron 3–5%. Las experiencias, como hoteles, cenas y viajes, ya suman 533,000 millones de euros. La conclusión de Bain: el lujo «está redefiniendo sus fronteras». Para una marca premium, subir precios tiene un límite: el [[cliente aspiracional|quien compra lujo de vez en cuando y es el primero en irse cuando suben los precios]] se va.",
-    "fuente": {
-     "nombre": "Bain & Company (PR Newswire vía Yahoo Finance): Global luxury holds steady at €1.5 trillion",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/global-luxury-holds-steady-1-111500424.html"
-    },
-    "wiki": "Lujo",
     "claves": [
      {
       "nombre": "Bain & Company",
@@ -2981,6 +2928,16 @@
       "wiki": "Joyería"
      }
     ],
+    "dato": "Según Bain y Altagamma (noviembre de 2026), quienes compran bienes personales de lujo bajaron de unos 400 millones en 2022 a 315 millones en 2026.",
+    "epoca": "2026",
+    "explicacion": "El mercado total se mantuvo en unos 1.5 billones de euros. ¿Cómo, con menos clientes? Porque los mejores clientes gastan más (unos 780,000 millones, más de la mitad del total) y porque subieron los precios: en América, cerca de tres cuartas partes del crecimiento del primer semestre vino de precios, no de volumen.\n\nTambién cambió qué se compra. La joyería creció 8–10% y los zapatos cayeron 3–5%. Las experiencias, como hoteles, cenas y viajes, ya suman 533,000 millones de euros. La conclusión de Bain: el lujo «está redefiniendo sus fronteras». Para una marca premium, subir precios tiene un límite: el [[cliente aspiracional|quien compra lujo de vez en cuando y es el primero en irse cuando suben los precios]] se va.",
+    "fecha": "2026-12-24",
+    "fuente": {
+     "nombre": "Bain & Company (PR Newswire vía Yahoo Finance): Global luxury holds steady at €1.5 trillion",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/global-luxury-holds-steady-1-111500424.html"
+    },
+    "materia": "Oficios del lujo y estilo",
+    "pilar": "gusto",
     "profundizar": {
      "titulo": "La Revue du Luxe: Altagamma-Bain, mercado del lujo 2026 (en inglés)",
      "url": "https://larevueduluxe.com/en/luxury-news/altagamma-bain-global-luxury-market-2026/"
@@ -2989,7 +2946,8 @@
      "pregunta": "¿Cómo se sostuvo el mercado del lujo en 2026 con menos compradores?",
      "respuesta": "Porque los mejores clientes gastan más y subieron los precios; los compradores bajaron de unos 400 millones (2022) a 315 millones."
     },
-    "fecha": "2026-12-24"
+    "titulo": "El lujo perdió 85 millones de compradores desde 2022, y aun así no se encogió",
+    "wiki": "Lujo"
    },
    {
     "claves": [
@@ -3222,17 +3180,6 @@
   ],
   "Relaciones y vida social": [
    {
-    "materia": "Relaciones y vida social",
-    "pilar": "caracter",
-    "epoca": "1976",
-    "titulo": "Un profesor mandó tarjetas de Navidad a 578 desconocidos; en 2015 el truco ya no funcionó",
-    "dato": "En 1976 Phillip Kunz envió tarjetas a 578 extraños y le contestaron 117, uno de cada cinco. En 2015 Brian Meier repitió la idea con 755 personas: respondió 2%.",
-    "explicacion": "El experimento original mostró la fuerza de la [[reciprocidad|norma social de devolver lo que alguien nos da, aunque no lo hayamos pedido]]: mucha gente devolvía una tarjeta a alguien que no conocía. Respondían más cuando la tarjeta era elegante y cuando firmaba «el Dr. y la Sra. Kunz».\n\nMeier cree que la caída no significa que seamos menos recíprocos. Algunos le escribieron que la tarjeta les pareció sospechosa: un extraño tenía su dirección. En la era del correo basura, un regalo inesperado puede leerse como trampa. Para un negocio: la reciprocidad funciona cuando el gesto se siente genuino y viene de alguien identificable.",
-    "fuente": {
-     "nombre": "Discover Magazine: Only 2% of people will return a Christmas card from a stranger",
-     "url": "https://www.discovermagazine.com/only-2-of-people-will-return-a-christmas-card-from-a-stranger-9184"
-    },
-    "wiki": "Tarjeta de Navidad",
     "claves": [
      {
       "nombre": "Robert Cialdini",
@@ -3245,6 +3192,16 @@
       "wiki": "Correo basura"
      }
     ],
+    "dato": "En 1976 Phillip Kunz envió tarjetas a 578 extraños y le contestaron 117, uno de cada cinco. En 2015 Brian Meier repitió la idea con 755 personas: respondió 2%.",
+    "epoca": "1976",
+    "explicacion": "El experimento original mostró la fuerza de la [[reciprocidad|norma social de devolver lo que alguien nos da, aunque no lo hayamos pedido]]: mucha gente devolvía una tarjeta a alguien que no conocía. Respondían más cuando la tarjeta era elegante y cuando firmaba «el Dr. y la Sra. Kunz».\n\nMeier cree que la caída no significa que seamos menos recíprocos. Algunos le escribieron que la tarjeta les pareció sospechosa: un extraño tenía su dirección. En la era del correo basura, un regalo inesperado puede leerse como trampa. Para un negocio: la reciprocidad funciona cuando el gesto se siente genuino y viene de alguien identificable.",
+    "fecha": "2026-12-24",
+    "fuente": {
+     "nombre": "Discover Magazine: Only 2% of people will return a Christmas card from a stranger",
+     "url": "https://www.discovermagazine.com/only-2-of-people-will-return-a-christmas-card-from-a-stranger-9184"
+    },
+    "materia": "Relaciones y vida social",
+    "pilar": "caracter",
     "profundizar": {
      "titulo": "Scientific American: I'll show you my holiday card if you show me yours (en inglés)",
      "url": "https://www.scientificamerican.com/blog/psysociety/i-8217-ll-show-you-my-holiday-card-if-you-show-me-yours/"
@@ -3253,7 +3210,8 @@
      "pregunta": "¿Qué pasó cuando se repitió en 2015 el experimento de las tarjetas a desconocidos?",
      "respuesta": "Solo respondió 2% (frente a 20% en 1976); varios lo vieron como algo sospechoso."
     },
-    "fecha": "2026-12-24"
+    "titulo": "Un profesor mandó tarjetas de Navidad a 578 desconocidos; en 2015 el truco ya no funcionó",
+    "wiki": "Tarjeta de Navidad"
    },
    {
     "claves": [
@@ -3348,23 +3306,6 @@
   ],
   "Religiones y grandes textos": [
    {
-    "materia": "Religiones y grandes textos",
-    "pilar": "cultura",
-    "epoca": "1223",
-    "titulo": "El primer nacimiento lo armó Francisco de Asís en una cueva, con un buey y un asno",
-    "dato": "En la Navidad de 1223, en Greccio, cerca de Rieti, Francisco de Asís pidió un pesebre con paja, un buey y un asno. Sobre ese pesebre se celebró la misa.",
-    "explicacion": "Lo cuenta Tomás de Celano en su *Vida primera* de san Francisco, escrita entre 1228 y 1230. Francisco quería que la gente *viera* con sus ojos la pobreza del nacimiento en Belén. Según las fuentes, pidió permiso al papa para hacerlo. No era una obra de teatro con actores: era una escena quieta para contemplar.\n\nHacia 1295–1299, el fresco atribuido a Giotto en la Basílica Superior de Asís pintó aquella noche. De ahí viene la costumbre de poner nacimientos en casas e iglesias, que en México se volvió arte popular con figuras de barro de Tlaquepaque y Tonalá.",
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Giotto_-_Legend_of_St_Francis_-_-13-_-_Institution_of_the_Crib_at_Greccio.jpg?width=900",
-     "alt": "Fresco de Giotto con san Francisco junto a un pesebre, rodeado de frailes",
-     "pie": "El nacimiento de Greccio pintado en Asís a fines del siglo XIII.",
-     "credito": "Wikimedia Commons"
-    },
-    "fuente": {
-     "nombre": "Finestre sull'Arte: El belén de San Francisco de Greccio según Giotto",
-     "url": "https://www.finestresullarte.info/es/obras-y-artistas/el-belen-de-san-francisco-de-greccio-segun-giotto"
-    },
-    "wiki": "Greccio",
     "claves": [
      {
       "nombre": "Francisco de Asís",
@@ -3382,11 +3323,28 @@
       "wiki": "Giotto di Bondone"
      }
     ],
+    "dato": "En la Navidad de 1223, en Greccio, cerca de Rieti, Francisco de Asís pidió un pesebre con paja, un buey y un asno. Sobre ese pesebre se celebró la misa.",
+    "epoca": "1223",
+    "explicacion": "Lo cuenta Tomás de Celano en su *Vida primera* de san Francisco, escrita entre 1228 y 1230. Francisco quería que la gente *viera* con sus ojos la pobreza del nacimiento en Belén. Según las fuentes, pidió permiso al papa para hacerlo. No era una obra de teatro con actores: era una escena quieta para contemplar.\n\nHacia 1295–1299, el fresco atribuido a Giotto en la Basílica Superior de Asís pintó aquella noche. De ahí viene la costumbre de poner nacimientos en casas e iglesias, que en México se volvió arte popular con figuras de barro de Tlaquepaque y Tonalá.",
+    "fecha": "2026-12-24",
+    "fuente": {
+     "nombre": "Finestre sull'Arte: El belén de San Francisco de Greccio según Giotto",
+     "url": "https://www.finestresullarte.info/es/obras-y-artistas/el-belen-de-san-francisco-de-greccio-segun-giotto"
+    },
+    "imagen": {
+     "alt": "Fresco de Giotto con san Francisco junto a un pesebre, rodeado de frailes",
+     "credito": "Wikimedia Commons",
+     "pie": "El nacimiento de Greccio pintado en Asís a fines del siglo XIII.",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Giotto_-_Legend_of_St_Francis_-_-13-_-_Institution_of_the_Crib_at_Greccio.jpg?width=900"
+    },
+    "materia": "Religiones y grandes textos",
+    "pilar": "cultura",
     "repaso": {
      "pregunta": "¿Quién armó el primer nacimiento y dónde?",
      "respuesta": "Francisco de Asís, en Greccio (Italia), en la Navidad de 1223."
     },
-    "fecha": "2026-12-24"
+    "titulo": "El primer nacimiento lo armó Francisco de Asís en una cueva, con un buey y un asno",
+    "wiki": "Greccio"
    },
    {
     "claves": [
@@ -3484,6 +3442,46 @@
    }
   ],
   "Retórica y oratoria": [
+   {
+    "materia": "Retórica y oratoria",
+    "pilar": "mente",
+    "epoca": "1932",
+    "titulo": "El primer mensaje de Navidad de un rey lo escribió Rudyard Kipling",
+    "dato": "El 25 de diciembre de 1932, Jorge V habló por radio a su imperio durante dos minutos y medio. El texto lo escribió el autor de *El libro de la selva*.",
+    "explicacion": "Según la casa real británica, el discurso se transmitió a las 3 de la tarde desde una pequeña oficina en Sandringham y lo oyeron unos 20 millones de personas. Abría así: «Hablo ahora desde mi casa y desde mi corazón a todos ustedes». El primer ministro Ramsay MacDonald había sugerido a Kipling como autor.\n\nEra un [[escritor fantasma|persona que redacta textos que firma o pronuncia otra]] de lujo. La lección retórica: un rey poco dado a los discursos sonó cercano porque un novelista le dio frases sencillas, en primera persona. La tradición sigue cada 25 de diciembre.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rudyard_Kipling_-_Portrait.jpg?width=900",
+     "alt": "Retrato de Rudyard Kipling con bigote y anteojos",
+     "pie": "Rudyard Kipling, autor del primer mensaje navideño de un rey británico.",
+     "credito": "Wikimedia Commons"
+    },
+    "fuente": {
+     "nombre": "The Royal Family: The Christmas Broadcast",
+     "url": "https://www.royal.uk/the-christmas-broadcast"
+    },
+    "profundizar": {
+     "titulo": "UK Government History blog: The first Christmas speech (en inglés)",
+     "url": "https://history.blog.gov.uk/2013/04/24/the-first-christmas-speech"
+    },
+    "wiki": "Mensaje de Navidad de Su Majestad (Reino Unido)",
+    "claves": [
+     {
+      "nombre": "Jorge V",
+      "quien": "Rey del Reino Unido de 1910 a 1936; inauguró el mensaje navideño por radio.",
+      "wiki": "Jorge V del Reino Unido"
+     },
+     {
+      "nombre": "Rudyard Kipling",
+      "quien": "Escritor británico, Nobel de Literatura en 1907; redactó el texto.",
+      "wiki": "Rudyard Kipling"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Quién escribió el primer mensaje de Navidad de un rey británico, en 1932?",
+     "respuesta": "Rudyard Kipling, para Jorge V; duró dos minutos y medio y lo oyeron unos 20 millones."
+    },
+    "fecha": "2026-12-25"
+   },
    {
     "claves": [
      {
@@ -3588,61 +3586,10 @@
     },
     "titulo": "Un perro salvó la carrera de Nixon en televisión",
     "wiki": "Richard Nixon"
-   },
-   {
-    "claves": [
-     {
-      "nombre": "John Schrank",
-      "quien": "El tabernero que disparó; fue declarado demente y recluido.",
-      "wiki": "John Schrank"
-     },
-     {
-      "nombre": "Partido Progresista (1912)",
-      "quien": "El partido del «alce macho» con el que Roosevelt quiso volver a la presidencia.",
-      "wiki": "Partido Progresista (Estados Unidos, 1912)"
-     }
-    ],
-    "dato": "En 1912, a Theodore Roosevelt le dispararon antes de un mitin en Milwaukee. El discurso doblado en su bolsillo frenó la bala, y él subió a pronunciarlo.",
-    "epoca": "1912",
-    "explicacion": "El 14 de octubre de 1912, John Schrank le disparó a [[Theodore Roosevelt|Presidente de EE. UU. de 1901 a 1909; en 1912 buscaba volver como candidato del Partido Progresista.]] frente a su hotel. La bala atravesó un discurso de 50 páginas doblado en dos y un estuche de acero para anteojos. Quedó alojada junto a su pulmón derecho por el resto de su vida (History.com, Smithsonian).\n\nRoosevelt tosió, vio que no escupía sangre y decidió hablar. «Hace falta más que eso para matar a un alce macho», dijo, por el apodo de su partido. Habló más de una hora; las fuentes no coinciden en la duración exacta. El discurso que lo salvó también fue su mejor argumento.",
-    "fecha": "2026-12-13",
-    "fuente": {
-     "nombre": "Smithsonian: un discurso en el bolsillo frenó la bala",
-     "url": "https://www.smithsonianmag.com/history/theodore-roosevelt-survived-an-assassination-attempt-because-a-speech-tucked-inside-his-pocket-slowed-the-bullet-he-insisted-on-delivering-his-remarks-anyway-180988911/"
-    },
-    "imagen": {
-     "alt": "El discurso perforado por la bala",
-     "credito": "Wikimedia Commons",
-     "pie": "El discurso y el estuche de anteojos que frenaron la bala en Milwaukee.",
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/TR_Assassination_Bullet_Damage.jpg?width=900"
-    },
-    "materia": "Retórica y oratoria",
-    "pilar": "mente",
-    "profundizar": {
-     "titulo": "History.com: le dispararon en el pecho y siguió hablando",
-     "url": "https://www.history.com/news/shot-in-the-chest-100-years-ago-teddy-roosevelt-kept-on-talking"
-    },
-    "repaso": {
-     "pregunta": "¿Qué frenó la bala que le dispararon a Theodore Roosevelt en 1912?",
-     "respuesta": "Su discurso de 50 páginas doblado y un estuche de acero para anteojos."
-    },
-    "titulo": "Roosevelt dio su discurso con una bala en el pecho",
-    "wiki": "Intento de asesinato de Theodore Roosevelt"
    }
   ],
   "Salud y longevidad": [
    {
-    "materia": "Salud y longevidad",
-    "pilar": "cuerpo",
-    "epoca": "2018",
-    "titulo": "El día con más infartos en Suecia es Nochebuena, hacia las 10 de la noche",
-    "dato": "Un estudio de 283,014 infartos en Suecia (1998–2013) encontró 37% más riesgo en Nochebuena que en las semanas de control. El pico fue alrededor de las 22:00.",
-    "explicacion": "Normalmente los infartos se concentran hacia las 8 de la mañana. En Nochebuena el patrón cambió. El riesgo subió más en mayores de 75 años, en personas con diabetes y en quienes ya tenían enfermedad coronaria. En cambio, ver partidos importantes no se asoció con más infartos, y Año Nuevo en la noche tampoco.\n\nLos autores sospechan de las emociones intensas: estrés, enojo, tristeza o ansiedad, que ya se han ligado a infartos. Pero es un estudio [[observacional|que mide lo que ocurre sin intervenir, por lo que muestra asociaciones y no prueba causas]]: no permite concluir causa y efecto. No es un consejo médico; es una razón para no ignorar un dolor de pecho en plena cena.",
-    "fuente": {
-     "nombre": "BMJ (2018): Christmas, national holidays, sport events, and time factors as triggers of acute myocardial infarction",
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6289164"
-    },
-    "wiki": "Infarto agudo de miocardio",
     "claves": [
      {
       "nombre": "Ritmo circadiano",
@@ -3655,6 +3602,16 @@
       "wiki": "Estrés"
      }
     ],
+    "dato": "Un estudio de 283,014 infartos en Suecia (1998–2013) encontró 37% más riesgo en Nochebuena que en las semanas de control. El pico fue alrededor de las 22:00.",
+    "epoca": "2018",
+    "explicacion": "Normalmente los infartos se concentran hacia las 8 de la mañana. En Nochebuena el patrón cambió. El riesgo subió más en mayores de 75 años, en personas con diabetes y en quienes ya tenían enfermedad coronaria. En cambio, ver partidos importantes no se asoció con más infartos, y Año Nuevo en la noche tampoco.\n\nLos autores sospechan de las emociones intensas: estrés, enojo, tristeza o ansiedad, que ya se han ligado a infartos. Pero es un estudio [[observacional|que mide lo que ocurre sin intervenir, por lo que muestra asociaciones y no prueba causas]]: no permite concluir causa y efecto. No es un consejo médico; es una razón para no ignorar un dolor de pecho en plena cena.",
+    "fecha": "2026-12-24",
+    "fuente": {
+     "nombre": "BMJ (2018): Christmas, national holidays, sport events, and time factors as triggers of acute myocardial infarction",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6289164"
+    },
+    "materia": "Salud y longevidad",
+    "pilar": "cuerpo",
     "profundizar": {
      "titulo": "EurekAlert: Risk of heart attack peaks around 10 pm on Christmas Eve (en inglés)",
      "url": "https://www.eurekalert.org/news-releases/768791"
@@ -3663,7 +3620,8 @@
      "pregunta": "¿Qué encontró el estudio sueco sobre Nochebuena?",
      "respuesta": "37% más riesgo de infarto que en las semanas de control, con un pico alrededor de las 10 de la noche."
     },
-    "fecha": "2026-12-24"
+    "titulo": "El día con más infartos en Suecia es Nochebuena, hacia las 10 de la noche",
+    "wiki": "Infarto agudo de miocardio"
    },
    {
     "claves": [
