@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25",
+ "actualizado": "2026-12-26",
  "lista": [
   {
    "episodios": [
@@ -349,14 +349,15 @@
      "titulo": "1971: Nike y el logo de 35 dólares"
     },
     {
-     "titulo": "1984: Apple y el comercial que se transmitió una sola vez en horario nacional",
-     "fecha": "2026-12-25"
+     "fecha": "2026-12-25",
+     "titulo": "1984: Apple y el comercial que se transmitió una sola vez en horario nacional"
     },
     {
-     "titulo": "Síntesis: qué hace que una marca sobreviva a su fundador"
+     "titulo": "Síntesis: qué hace que una marca sobreviva a su fundador",
+     "fecha": "2026-12-26"
     }
    ],
-   "estado": "en_curso",
+   "estado": "terminada",
    "id": "t11",
    "nota": "Empieza el 2026-12-21, después de t10 (derecho/mundo). Se evitaron Hermès, Chanel N.º 5, Louis Vuitton, Tiffany, Rolex, Cartier y New Coke, ya contados como facts o materias.",
    "numero": 11,
@@ -364,12 +365,32 @@
    "titulo": "Cómo se construye una marca que dura"
   },
   {
-   "episodios": [],
-   "estado": "pendiente",
+   "episodios": [
+    {
+     "titulo": "1607: Monteverdi estrena L'Orfeo, la ópera que inventó el drama con música"
+    },
+    {
+     "titulo": "1830: Berlioz y la Sinfonía fantástica, una orquesta que cuenta una obsesión"
+    },
+    {
+     "titulo": "1874: Músorgski y Cuadros de una exposición, caminar por un museo con los oídos"
+    },
+    {
+     "titulo": "1924: Gershwin y la Rhapsody in Blue, el clarinete que unió el jazz y la sala de conciertos"
+    },
+    {
+     "titulo": "1959: Kind of Blue, el disco que se grabó casi sin ensayar"
+    },
+    {
+     "titulo": "Síntesis: cómo escuchar música con oídos de experto"
+    }
+   ],
+   "estado": "en_curso",
    "id": "t12",
    "numero": 12,
    "para": "Obras y compositores que conviene saber escuchar.",
-   "titulo": "La música que hay que conocer"
+   "titulo": "La música que hay que conocer",
+   "nota": "Empieza el 2026-12-27, después de t11 (marcas/patrimonio). Se evitaron el Mesías de Händel (materia 8 dic), Mozart (fact 6 nov) y la Novena de Beethoven."
   },
   {
    "episodios": [],
