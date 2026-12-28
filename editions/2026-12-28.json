@@ -1,0 +1,991 @@
+{
+ "schemaVersion": 6,
+ "id": "auxo-2026-12-28",
+ "numero": 67,
+ "fecha": "2026-12-28",
+ "disponibleDesde": "2026-12-28T08:00:00-06:00",
+ "titulo": "1830: Berlioz y la Sinfonía fantástica, una orquesta que cuenta una obsesión",
+ "temporada": {
+  "id": "t12",
+  "numero": 12,
+  "titulo": "La música que hay que conocer",
+  "episodio": 2,
+  "totalEpisodios": 6
+ },
+ "portada": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Berlioz_young.jpg?width=900",
+  "alt": "Retrato juvenil de Hector Berlioz",
+  "pie": "Hector Berlioz en 1832, retratado por Émile Signol.",
+  "credito": "Wikimedia Commons"
+ },
+ "calentamiento": [
+  {
+   "origen": "Edición #66",
+   "pregunta": "¿Dónde y cuándo se estrenó L'Orfeo de Monteverdi?",
+   "respuesta": "En el Palacio Ducal de Mantua, el 24 de febrero de 1607."
+  },
+  {
+   "origen": "Edición #66",
+   "pregunta": "En una contrarreloj de 40 km, ¿cuánto ahorró en promedio un ciclista con las piernas depiladas?",
+   "respuesta": "Unos 70 segundos, según el túnel de viento de Specialized."
+  },
+  {
+   "origen": "Edición #66",
+   "pregunta": "¿Quién escribió las Analectas de Confucio?",
+   "respuesta": "Sus discípulos y los discípulos de estos, durante generaciones después de su muerte."
+  }
+ ],
+ "noticias": [
+  {
+   "id": "n1",
+   "ambito": "mexico",
+   "ambitoTexto": "México",
+   "fecha": "2026-12-27",
+   "historiaEnCurso": {
+    "id": "aranceles-eeuu-mexico",
+    "titulo": "Aranceles de EE. UU. a México y revisión del T-MEC",
+    "dondeIbamos": "La revisión del T-MEC sigue sin cerrarse y es el principal riesgo para el auge exportador mexicano."
+   },
+   "titular": "México sube a séptimo exportador del mundo; Jalisco ya aporta 12.1% de lo exportado",
+   "quePaso": "Según Hacienda, México pasó del décimo al séptimo lugar entre los mayores exportadores de bienes. De enero a octubre de 2026 exportó 713,203 millones de dólares, 30.3% más que un año antes. El ranking es preliminar: compara 2025 completo con enero-octubre de 2026, y con Taiwán incluido México quedaría octavo.\n\nEl INEGI reportó exportaciones de 81,321 millones de dólares en noviembre, 44.3% más que un año antes. El equipo de cómputo es cerca de 27% de lo exportado. En el segundo trimestre, Jalisco concentró 12.1% del total, con un alza anual de 130.8%.",
+   "aMiQue": "Hecho: Jalisco es el segundo estado exportador, detrás de Chihuahua, y el que más rápido crece.\n\nInterpretación: más empleo tecnológico y mejor pagado en la zona metropolitana amplía la base de clientes para marcas premium en Guadalajara y Zapopan.\n\nInterpretación: el auge depende de un solo sector y del T-MEC. Conviene no proyectar las ventas de 2027 suponiendo que el ritmo sigue igual.",
+   "contexto": "El salto viene sobre todo de los centros de datos, la demanda de infraestructura para inteligencia artificial y la relocalización de fábricas por la tensión entre Estados Unidos y China. La manufactura no automotriz creció 47.4%; la automotriz, solo 1.7%. El Comce proyecta unos 870,000 millones de dólares en 2026. Los riesgos: la revisión del T-MEC, posibles aranceles nuevos y el bajo contenido nacional de lo exportado.",
+   "queVigilar": "Cualquier anuncio de aranceles de Estados Unidos o avance en la revisión del T-MEC. El INEGI publicará la balanza comercial de diciembre a finales de enero de 2027.",
+   "fuentes": [
+    {
+     "nombre": "Infobae México (27 dic 2026)",
+     "url": "https://infobae.com/mexico/2026/12/27/mexico-septimo-exportador-mundial-la-tecnologia-impulsa-su-salto-en-2026"
+    }
+   ]
+  },
+  {
+   "id": "n2",
+   "ambito": "mexico",
+   "ambitoTexto": "México",
+   "fecha": "2026-12-28",
+   "historiaEnCurso": {
+    "id": "tasas-banxico",
+    "titulo": "Tasas de Banxico y el peso",
+    "dondeIbamos": "Banxico cierra 2026 con la tasa en 6.25% y la inflación lejos de su meta de 3%."
+   },
+   "titular": "Los bancos ven 2027 con crecimiento cercano a 2%, inflación en 4% y Banxico en pausa",
+   "quePaso": "Expansión reunió los pronósticos de varios bancos para 2027. Banorte espera crecimiento de 2% e inflación de 3.9%. Banamex y Finamex esperan 1.8% de crecimiento; Finamex ve inflación de 3.8%. La meta de Banxico es 3%.\n\nLos analistas esperan que la tasa de Banxico se quede en 6.25% durante todo 2027. Finamex estima que la diferencia de tasas con Estados Unidos podría bajar a entre 175 y 200 puntos base. Hacienda plantea reducir el déficit público a 3.9% del PIB.",
+   "aMiQue": "Hecho: si la tasa se queda en 6.25%, el crédito para empresas no se abarataría en 2027.\n\nInterpretación: con inflación cerca de 4% y costos laborales al alza desde enero, conviene decidir ya los ajustes de precio de suplementos y bebidas.\n\nInterpretación: si se achica la diferencia de tasas con Estados Unidos, el peso podría debilitarse y encarecer insumos importados.",
+   "contexto": "La inflación cerró la primera quincena de diciembre en 4.68% anual, empujada por frutas y verduras. El 1 de enero de 2027 entran el alza del salario mínimo, nuevas cuotas de IEPS y la reducción gradual de la jornada laboral. Ojo: son pronósticos de analistas, no datos oficiales.",
+   "queVigilar": "La inflación de la segunda quincena de diciembre, que el INEGI publica a principios de enero, y la primera decisión de Banxico de 2027.",
+   "fuentes": [
+    {
+     "nombre": "Expansión (28 dic 2026)",
+     "url": "https://expansion.mx/economia/2026/12/28/mexico-2027-inflacion-presiones-fiscales-tmec"
+    },
+    {
+     "nombre": "Factor Energético (26 dic 2026)",
+     "url": "https://factorenergetico.mx/9-noticias-semana-26-diciembre-2026/"
+    }
+   ]
+  },
+  {
+   "id": "n3",
+   "ambito": "mundo",
+   "ambitoTexto": "Mundo",
+   "fecha": "2026-12-27",
+   "historiaEnCurso": {
+    "id": "eeuu-china-tregua",
+    "titulo": "Tregua comercial Estados Unidos–China",
+    "dondeIbamos": "El 23 de diciembre, Estados Unidos y China extendieron seis meses su tregua comercial, sin incluir los controles a la exportación de chips."
+   },
+   "titular": "Trump dejará que se vuelva ley, sin su firma, el freno a la venta de chips a China",
+   "quePaso": "El domingo 27 de diciembre, Trump escribió que no firmará la Ley de Modernización de Controles de Exportación de 2026 porque «no es necesaria». Aun así, dijo que dejará avanzar esa «legislación equivocada». Según Global News, será ley el 1 de enero sin su firma. El 24 de diciembre había dicho que sí la firmaría.\n\nEl Congreso la aprobó por unanimidad; en la Cámara de Representantes, 331 a 0. La ley prohíbe vender a China los chips Blackwell más avanzados de Nvidia y obliga a avisar al Congreso 15 días antes de autorizar otros. Las multas suben de 300,000 a 1.2 millones de dólares por infracción.",
+   "aMiQue": "Hecho: es un nuevo choque entre Estados Unidos y China cuatro días después de extender la tregua.\n\nInterpretación: si Pekín responde con restricciones a tierras raras o a compras agrícolas, puede haber volatilidad en el peso y en insumos importados.\n\nInterpretación: más relocalización tecnológica hacia México favorecería a Jalisco, ya segundo estado exportador.",
+   "contexto": "Según Reuters, citada por Tech Times, la extensión de la tregua no cubre los controles de exportación. El Ministerio de Comercio chino prometió «contramedidas resueltas», y Pekín evalúa nuevas restricciones a las tierras raras. Global News atribuye a Trump la frase de que China está terminando sus compras agrícolas; ABC News no la recoge, así que no está confirmada.",
+   "queVigilar": "La entrada en vigor el 1 de enero y la respuesta concreta de Pekín. El Departamento de Comercio tendrá 60 días para reglas de acceso remoto y 90 para revisar equipos clave.",
+   "fuentes": [
+    {
+     "nombre": "ABC News (27 dic 2026)",
+     "url": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507"
+    },
+    {
+     "nombre": "Global News",
+     "url": "https://globalnews.ca/news/12207730/us-chips-export-control-law-trump/"
+    },
+    {
+     "nombre": "Tech Times (25 dic 2026)",
+     "url": "https://www.techtimes.com/articles/332988/20261225/trump-will-sign-ai-chip-export-law-china-truce-extension-leaves-curbs-outside-deal.htm"
+    }
+   ]
+  }
+ ],
+ "historia": {
+  "tarjetas": [
+   {
+    "tipo": "adivina",
+    "gancho": "Un músico de 27 años cuenta una obsesión amorosa con 90 músicos y sin una sola palabra cantada. ¿Cómo lo entendió el público?",
+    "contexto": "París, 5 de diciembre de 1830. En la sala del Conservatorio, François-Antoine Habeneck levanta la batuta. La obra dura casi una hora y no tiene cantantes ni texto. Su autor, Hector Berlioz, tiene 27 años y está enamorado de una actriz que nunca le ha dirigido la palabra.",
+    "pregunta": "¿Cómo logró Berlioz que el público siguiera una historia sin palabras?",
+    "opciones": [
+     "Con actores que representaban la escena mientras tocaba la orquesta",
+     "Con un programa impreso y una melodía que regresa transformada en cada movimiento",
+     "Con un narrador que leía la historia entre un movimiento y otro"
+    ],
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Berlioz_young.jpg?width=900",
+     "alt": "Retrato juvenil de Hector Berlioz",
+     "pie": "Hector Berlioz retratado por Émile Signol en 1832, dos años después del estreno.",
+     "credito": "Wikimedia Commons"
+    }
+   },
+   {
+    "tipo": "historia",
+    "titulo": "Una actriz, una obsesión y una orquesta",
+    "texto": "El 11 de septiembre de 1827, una compañía inglesa presentó *Hamlet* en París. Berlioz, estudiante de 23 años, no hablaba inglés. Aun así salió del teatro trastornado. La actriz que hacía de Ofelia, la irlandesa Harriet Smithson, se le volvió una idea fija.\n\nLe escribió cartas que ella no contestó. Intentó verla y no lo logró. Durante tres años, Berlioz convirtió esa pasión sin respuesta en un plan musical: una [[sinfonía|obra larga para orquesta, dividida en varios movimientos]] que contara la vida de «un artista» enamorado. Todos sabían quién era el artista.\n\nLa historia es extrema. El joven músico, desesperado, se envenena con opio. No muere: sueña. En el sueño mata a su amada, lo llevan al cadalso y, ya muerto, asiste a un aquelarre de brujas donde ella aparece convertida en una figura grotesca.\n\nBerlioz necesitaba que el público entendiera todo eso sin palabras. Y en 1830 tenía mucho en juego: ese mismo año competía por el [[Premio de Roma|beca del Estado francés que llevaba a los mejores jóvenes artistas a estudiar en Roma]], su cuarto intento. Si la sinfonía fracasaba, quedaba como un exaltado más.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_of_Harriet_Smithson_by_Dubufe,_Claude-Marie.jpg?width=900",
+     "alt": "Retrato de la actriz Harriet Smithson",
+     "pie": "Harriet Smithson, retratada por Claude-Marie Dubufe hacia 1828.",
+     "credito": "Wikimedia Commons"
+    }
+   },
+   {
+    "tipo": "giro",
+    "titulo": "Una melodía con cara de persona",
+    "texto": "La respuesta es la segunda. Berlioz hizo repartir entre el público un programa escrito que contaba la historia movimiento por movimiento. Antes casi nadie lo había hecho así. Es el origen de la [[música programática|música instrumental que sigue una historia o una imagen descrita fuera de la partitura]] tal como la conocemos.\n\nPero el truco más fino estaba dentro de la música. La amada tiene su propia melodía, la *idée fixe* o «idea fija». Aparece en los cinco movimientos y cambia según la escena: ardiente en las *Ensoñaciones*, elegante en el *Baile*, lejana en la *Escena en el campo*. En la *Marcha al cadalso* suena un instante y la corta de golpe la guillotina.\n\nEn el final, el *Sueño de una noche de aquelarre*, la melodía se vuelve una caricatura chillona del clarinete. Suenan campanas graves y la vieja melodía fúnebre del [[Dies irae|canto gregoriano medieval sobre el Juicio Final, usado en las misas de difuntos]]. Los violines golpean las cuerdas con la madera del arco, *col legno*, como huesos que chocan.\n\nEl público pidió repetir la *Marcha*. Y hay un epílogo: Smithson no fue al estreno. La oyó dos años después, el 9 de diciembre de 1832. Al día siguiente se conocieron. Se casaron el 3 de octubre de 1833 en la embajada británica de París. El matrimonio fue infeliz y se separaron hacia 1844, sin divorciarse.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Salle_du_Conservatoire_de_Musique_-_Gourdon_de_Genouillac_1881_p76.jpg?width=900",
+     "alt": "Grabado de la sala de conciertos del Conservatorio de París",
+     "pie": "La sala del Conservatorio de París en un grabado de 1881.",
+     "credito": "Wikimedia Commons"
+    }
+   },
+   {
+    "tipo": "herramienta",
+    "nombre": "Sigue la idea fija",
+    "texto": "Cuando una obra larga te abruma, busca lo que regresa. Es la técnica de Berlioz, y sirve para escuchar y para pensar.\n\n1) **Encuentra el tema.** ¿Qué melodía, imagen o frase aparece al principio y vuelve más tarde?\n\n2) **Nota cómo cambia.** El tema no regresa igual. Su nueva forma te dice qué le pasó al personaje: si se enamoró, si se alejó o si se volvió caricatura.\n\n3) **Pregunta qué lo interrumpe.** En la *Marcha al cadalso*, la guillotina corta la melodía. Lo que interrumpe al tema suele ser el giro de la historia.\n\nCon estas tres preguntas puedes seguir una sinfonía de una hora, una serie de televisión o la presentación de un inversionista."
+   },
+   {
+    "tipo": "dondeMas",
+    "titulo": "Del aquelarre a la Estrella de la Muerte",
+    "texto": "**En el cine.** John Williams usa el mismo recurso, ya refinado por Wagner con el nombre de [[leitmotiv|tema musical asociado a un personaje, un lugar o una idea, que vuelve a lo largo de la obra]]. La *Marcha Imperial* acompaña a Darth Vader en *El Imperio contraataca* y se apaga cuando él muere. Sin que lo pienses, la música te dice quién manda en la escena.\n\n**En los negocios.** Una marca premium funciona como una idea fija. El mismo gesto debe reconocerse en la etiqueta, en el punto de venta, en una botella servida en un bar de Providencia o en un anuncio. Cambia la escena; el tema sigue siendo reconocible. Si cada campaña inventa un tema nuevo, el público nunca aprende a recordarlo."
+   },
+   {
+    "tipo": "llevaloATuVida",
+    "pregunta": "Esta semana, ¿cuál es la idea fija de tu marca o de tu año: la que debería reconocerse en todo lo que hagas?",
+    "texto": "Elige una sola. Luego revisa tres cosas que harás en enero y comprueba si esa idea aparece, aunque sea transformada."
+   },
+   {
+    "tipo": "paraRecordar",
+    "frase": "Una historia larga se entiende cuando algo regresa, y su cambio cuenta lo que pasó."
+   }
+  ],
+  "paraProfundizar": {
+   "titulo": "Royal Holloway, Universidad de Londres: Berlioz, la Sinfonía fantástica y la música programática (en inglés)",
+   "url": "https://www.royalholloway.ac.uk/research-and-education/subjects/music/about-us/teacherhubmusic/hector-berlioz-symphonie-fantastique-romanticism-and-programmatic-music",
+   "minutos": 6
+  },
+  "repaso": [
+   {
+    "pregunta": "¿Qué es la *idée fixe* de la Sinfonía fantástica?",
+    "respuesta": "La melodía que representa a la amada y regresa transformada en los cinco movimientos."
+   },
+   {
+    "pregunta": "¿Cuándo y dónde se estrenó la Sinfonía fantástica?",
+    "respuesta": "El 5 de diciembre de 1830 en el Conservatorio de París, dirigida por Habeneck."
+   }
+  ],
+  "fuentes": [
+   {
+    "nombre": "Filarmónica de Berlín: notas al programa de la Sinfonía fantástica",
+    "url": "https://www.berliner-philharmoniker.de/en/programme-notes/hector-berlioz-symphonie-fantastique-op-14"
+   },
+   {
+    "nombre": "Orquesta Sinfónica de Boston: Symphonie fantastique",
+    "url": "https://www.bso.org/works/symphonie-fantastique"
+   },
+   {
+    "nombre": "Royal Holloway: Symphonie fantastique y música programática",
+    "url": "https://www.royalholloway.ac.uk/research-and-education/subjects/music/about-us/teacherhubmusic/hector-berlioz-symphonie-fantastique-romanticism-and-programmatic-music"
+   },
+   {
+    "nombre": "Colorado Music Festival: notas sobre la obra",
+    "url": "https://coloradomusicfestival.org/?p=15335"
+   },
+   {
+    "nombre": "LibreTexts: el leitmotiv en Star Wars",
+    "url": "https://human.libretexts.org/Courses/Prince_Georges_Community_College/Music_Appreciation%3A_A_Topical_Approach_to_Music_Genre_and_Style/13%3A_Music_in_Film/13.03%3A_Modern_Leitmotivic_Scoring_for_Film-_John_Williams'_Star_Wars"
+   }
+  ]
+ },
+ "materias": [
+  {
+   "materia": "Mente y decisiones",
+   "pilar": "mente",
+   "formato": "queHarias",
+   "titulo": "Concorde, 1976: seguir invirtiendo porque ya invertiste demasiado",
+   "contexto": "En 1962, Francia y el Reino Unido firmaron un tratado para construir juntos un avión supersónico. El costo estimado era de unos 70 millones de libras. Para 1976, cuando el Concorde empezó a volar con pasajeros, el programa había costado entre 1,500 y 2,100 millones, según la estimación. Las aerolíneas cancelaron casi todos sus pedidos. Solo se construyeron 20 aviones y apenas 14 entraron en servicio, todos con British Airways y Air France.",
+   "pregunta": "Imagina que diriges el proyecto a mitad del camino. Ya gastaste diez veces lo previsto y casi nadie quiere comprar el avión. ¿Qué harías?",
+   "opciones": [
+    "Seguir: abandonar ahora sería tirar a la basura todo lo invertido",
+    "Decidir solo con lo que falta por gastar y lo que se espera ganar, como si lo invertido no existiera",
+    "Pausar un año y esperar a que cambie el mercado"
+   ],
+   "revelacion": "La segunda opción es la que recomienda la economía, y casi nadie la sigue. Lo ya gastado es un [[costo hundido|gasto que ya ocurrió y que no se recupera, decidas lo que decidas]]: no debería pesar en la decisión. En el Concorde pesó, junto con el prestigio y los compromisos entre gobiernos. Documentos británicos muestran que el gobierno lo veía en privado como un desastre comercial que nunca debió empezar, pero política y legalmente no podía salir.\n\nEn 1976, el biólogo Richard Dawkins y Tamzin Carlisle usaron el avión en la revista *Nature* para describir un error de razonamiento sobre la inversión de los padres en sus crías. El nombre «falacia del Concorde» se popularizó después.\n\nLa prueba en personas llegó en 1985. Hal Arkes y Catherine Blumer vendieron abonos del teatro de la Universidad de Ohio a precio normal (15 dólares) o con descuento. En las primeras cinco obras, quienes pagaron completo asistieron más: 4.11 funciones contra unas 3.3. Pagar más los hacía ir más, solo para «no desperdiciar» lo gastado.",
+   "idea": "Para decidir si sigues, pregunta qué te costará lo que falta, no cuánto llevas gastado.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/British_Airways_Concorde_G-BOAC_03.jpg?width=900",
+    "alt": "Avión Concorde de British Airways en vuelo",
+    "pie": "Un Concorde de British Airways: solo 14 de estos aviones dieron servicio comercial.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Arkes y Blumer (1985), The psychology of sunk cost",
+    "url": "https://cognition.aau.at/bg/BA/Arkes%20%26%20Blumer%201985.pdf"
+   },
+   "wiki": "Costo hundido",
+   "claves": [
+    {
+     "nombre": "Concorde",
+     "quien": "Avión supersónico franco-británico que voló con pasajeros de 1976 a 2003.",
+     "wiki": "Aérospatiale-BAC Concorde"
+    },
+    {
+     "nombre": "Falacia del costo irrecuperable",
+     "quien": "El nombre del error de seguir por lo ya invertido; también se le llama «falacia del Concorde».",
+     "wiki": "Falacia del costo irrecuperable"
+    },
+    {
+     "nombre": "Aumento del compromiso",
+     "quien": "La tendencia a invertir más en una decisión que ya está fallando.",
+     "wiki": "Aumento del compromiso"
+    }
+   ],
+   "profundizar": {
+    "titulo": "Dawkins y Carlisle (1976), Nature: Parental investment, mate desertion and a fallacy (en inglés)",
+    "url": "https://www.nature.com/articles/262131a0.pdf"
+   },
+   "repaso": {
+    "pregunta": "¿Qué encontraron Arkes y Blumer con los abonos de teatro?",
+    "respuesta": "Quienes pagaron precio completo fueron a más funciones (4.11 contra unas 3.3) que quienes tuvieron descuento: el costo hundido los empujaba."
+   }
+  },
+  {
+   "materia": "Disciplina y hábitos",
+   "pilar": "caracter",
+   "formato": "elCaso",
+   "titulo": "Estocolmo, 2020: el estudio que siguió 1,066 propósitos de Año Nuevo durante un año",
+   "contexto": "Hacer promesas al empezar el año es muy viejo. Se cuenta que los babilonios prometían a sus dioses, en la fiesta de Akitu, pagar deudas y devolver lo prestado. Los romanos ofrecían sacrificios a Jano, el dios de dos caras que mira al pasado y al futuro. Pero ¿funcionan los propósitos? En 2020, investigadores de la Universidad de Estocolmo publicaron en *PLOS ONE* un estudio con 1,066 personas que siguieron durante un año.",
+   "pregunta": "¿Qué tipo de propósito tuvo más éxito al cabo de un año?",
+   "opciones": [
+    "Los de evitar algo: «dejar de comer pan», «no fumar»",
+    "Los de acercarse a algo: «empezar a caminar», «comer más verduras»",
+    "Dio igual cómo se formulara"
+   ],
+   "correcta": 1,
+   "revelacion": "Los propósitos de acercamiento ganaron: 58.9% de éxito contra 47.1% de los de evitación. Es una diferencia grande para algo tan simple como la forma de escribir la meta. La explicación probable: «no hacer» deja un hueco, y «hacer» te da una conducta nueva que repetir.\n\nOtro dato rompe el mito de que casi nadie cumple. Al año, 55% de quienes respondieron dijeron haber tenido éxito. Y el apoyo tuvo una sorpresa: al grupo que recibió un poco de ayuda le fue mejor que al que recibió mucha. Más información no siempre es más éxito.\n\nUn detalle histórico: Roma ya empezaba su año el 1 de enero desde el 153 a. C. La reforma de Julio César del 46 a. C. lo conservó, y su calendario rigió desde el 45 a. C.",
+   "idea": "Escribe tus propósitos como algo que vas a hacer, no como algo que vas a dejar.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Janus-Vatican.JPG?width=900",
+    "alt": "Escultura romana de Jano con dos rostros",
+    "pie": "Jano, el dios romano de las puertas y los comienzos, en los Museos Vaticanos.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Oscarsson y otros (2020), PLOS ONE: A large-scale experiment on New Year's resolutions",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7725288"
+   },
+   "wiki": "Día de Año Nuevo",
+   "claves": [
+    {
+     "nombre": "Jano",
+     "quien": "Dios romano de los comienzos; de su nombre viene «enero».",
+     "wiki": "Jano"
+    },
+    {
+     "nombre": "Calendario juliano",
+     "quien": "La reforma de Julio César que fijó el año de 365 días y un bisiesto.",
+     "wiki": "Calendario juliano"
+    },
+    {
+     "nombre": "Akitu",
+     "quien": "Fiesta babilónica de Año Nuevo, en primavera, con promesas a los dioses.",
+     "wiki": "Akitu"
+    }
+   ],
+   "profundizar": {
+    "titulo": "History.com: la historia de los propósitos de Año Nuevo (en inglés)",
+    "url": "https://www.history.com/articles/the-history-of-new-years-resolutions"
+   },
+   "repaso": {
+    "pregunta": "Según el estudio de Estocolmo (2020), ¿qué propósitos tuvieron más éxito?",
+    "respuesta": "Los de acercamiento («empezar a…»): 58.9%, contra 47.1% de los de evitación («dejar de…»)."
+   }
+  },
+  {
+   "materia": "Negocios y estrategia",
+   "pilar": "patrimonio",
+   "formato": "sigueDinero",
+   "titulo": "Nespresso, 1986: el fracaso en oficinas que se volvió un club de lujo",
+   "contexto": "Eric Favre, un ingeniero suizo de Nestlé, se obsesionó con el espresso del Caffè Sant'Eustachio de Roma. Nestlé patentó el sistema de cápsulas en 1976 y lo lanzó en 1986, pensado para oficinas. Las primeras máquinas parecían aparatos comerciales y casi nadie las quiso. Para 2024, Nespresso vendía 6,400 millones de francos suizos al año.",
+   "pregunta": "¿Dónde estaba el dinero cuando Nespresso por fin despegó?",
+   "opciones": [
+    "En vender máquinas caras con mucho margen",
+    "En máquinas más baratas y cápsulas que el cliente compra una y otra vez, solo al club",
+    "En abrir cafeterías propias en las grandes ciudades"
+   ],
+   "correcta": 1,
+   "revelacion": "En 1988 la marca giró hacia el hogar de alto nivel. Jean-Paul Gaillard, su nuevo director, bajó el precio de las máquinas, subió el de las cápsulas y creó el Club Nespresso. Las cápsulas solo se compraban por correo, por teléfono o en boutiques. Así Nestlé controlaba el precio, conocía a cada cliente y lo atendía como a un socio. Para 1997 el club tenía 200,000 miembros y las ventas de cápsulas crecían de 30 a 40% al año.\n\nEs el modelo de [[ingresos recurrentes|ventas que se repiten de forma predecible con el mismo cliente]]: la máquina es la puerta; la cápsula, el negocio. Lo protegían unas 1,700 patentes. Cuando empezaron a vencer, hacia 2012, llegaron cápsulas compatibles más baratas: el supermercado suizo Denner ganó un juicio en 2011 para venderlas.\n\nLa lección es doble. Un producto puede fracasar en un mercado y triunfar en otro, con la misma tecnología. Y una ventaja basada solo en patentes tiene fecha de caducidad; la marca y el club fueron lo que sostuvo el precio después.",
+   "idea": "El producto que se compra una vez abre la puerta; el que se compra cada semana paga la casa.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nespresso-capsules_AB-01.jpg?width=900",
+    "alt": "Cápsulas de café Nespresso de colores",
+    "pie": "Cápsulas de Nespresso: el producto que se compra una y otra vez.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "OMPI: la historia detrás de la cápsula de café",
+    "url": "https://www.wipo.int/web/wipo-magazine/articles/anyone-for-coffee-the-story-behind-the-coffee-capsule-37455"
+   },
+   "wiki": "Cápsula de café",
+   "claves": [
+    {
+     "nombre": "Nestlé",
+     "quien": "La empresa suiza de alimentos dueña de Nespresso.",
+     "wiki": "Nestlé"
+    },
+    {
+     "nombre": "Espresso",
+     "quien": "Café preparado con agua a presión; el sabor que Favre quería meter en una cápsula.",
+     "wiki": "Café espresso"
+    },
+    {
+     "nombre": "Nescafé Dolce Gusto",
+     "quien": "El otro sistema de cápsulas de Nestlé, más barato, para otro público.",
+     "wiki": "Nescafé Dolce Gusto"
+    }
+   ],
+   "profundizar": {
+    "titulo": "House of Switzerland: Eric Favre, el inventor de las cápsulas (en inglés)",
+    "url": "https://houseofswitzerland.org/swissstories/economics/eric-favre-swiss-inventor-who-put-coffee-capsules"
+   },
+   "repaso": {
+    "pregunta": "¿Qué cambió Jean-Paul Gaillard para que Nespresso despegara?",
+    "respuesta": "Llevó la marca al hogar de lujo, bajó el precio de las máquinas, subió el de las cápsulas y creó el Club Nespresso."
+   }
+  },
+  {
+   "materia": "Productos digitales escalables",
+   "pilar": "patrimonio",
+   "formato": "sigueDinero",
+   "titulo": "iStockphoto, 2000: fotos a un dólar que Getty compró por 50 millones",
+   "contexto": "En mayo de 2000, el diseñador Bruce Livingstone abrió en Calgary, Canadá, un sitio para compartir fotos gratis entre diseñadores. En 2001 empezó a cobrar, muy poco: en 2004 una imagen costaba entre 50 centavos y 1.50 dólares. Las agencias tradicionales cobraban cientos de dólares por foto. El 9 de febrero de 2006, Getty Images, la agencia más grande del mundo, compró iStockphoto.",
+   "pregunta": "¿Cuánto pagó Getty por el sitio que vendía fotos a un dólar?",
+   "opciones": [
+    "5 millones de dólares",
+    "50 millones de dólares",
+    "500 millones de dólares"
+   ],
+   "correcta": 1,
+   "revelacion": "Getty pagó 50 millones de dólares. En el año de la compra, iStock facturaba unos 23 millones; en 2007, 72 millones, y en 2008 cerca de 150 millones, según TechCrunch. Pagaba a sus fotógrafos 1.2 millones de dólares a la semana.\n\nAsí nació la [[fotografía de microstock|venta de imágenes por licencias muy baratas a muchísimos compradores]]. Una foto digital se vende mil veces sin costo extra: el archivo no se gasta. El negocio no está en el precio de cada licencia, sino en el volumen y en tener millones de imágenes de miles de autores.\n\nHay otro lado. Los fotógrafos reciben una parte pequeña: hoy, 15% por foto y hasta 45% si son exclusivos. Muchos profesionales dicen que el microstock abarató su oficio. Getty compró a su competidor más barato antes de que lo hundiera, y en 2013 Livingstone fundó Stocksy, una cooperativa que paga más a los artistas.",
+   "idea": "Un producto digital barato funciona cuando el volumen hace el trabajo que antes hacía el precio.",
+   "fuente": {
+    "nombre": "Getty Images, comunicado de la compra (9 feb 2006, SEC)",
+    "url": "https://sec.gov/Archives/edgar/data/1047202/000119312506025049/dex991.htm"
+   },
+   "wiki": "Fotografía de stock",
+   "claves": [
+    {
+     "nombre": "Getty Images",
+     "quien": "La agencia de imágenes más grande del mundo, compradora de iStock.",
+     "wiki": "Getty Images"
+    },
+    {
+     "nombre": "Fotolia",
+     "quien": "Otra agencia de microstock de la misma época; Adobe la compró en 2014.",
+     "wiki": "Fotolia"
+    },
+    {
+     "nombre": "Costo marginal",
+     "quien": "Lo que cuesta producir una unidad más; en una foto digital es casi cero.",
+     "wiki": "Coste marginal"
+    }
+   ],
+   "profundizar": {
+    "titulo": "TechCrunch (2013): el fundador de iStock vuelve con Stocksy (en inglés)",
+    "url": "https://techcrunch.com/2013/03/26/istockphoto-founder-returns-to-stock-photography-with-stocksy-a-co-op-that-puts-artists-and-quality-before-profits"
+   },
+   "repaso": {
+    "pregunta": "¿Por cuánto compró Getty Images a iStockphoto y cuándo?",
+    "respuesta": "Por 50 millones de dólares, el 9 de febrero de 2006."
+   }
+  }
+ ],
+ "hechos": [
+  {
+   "materia": "Retórica y oratoria",
+   "pilar": "mente",
+   "epoca": "1952",
+   "titulo": "El primer político que usó un teleprónter lo odió",
+   "dato": "En la convención republicana de 1952, el expresidente Herbert Hoover leyó su discurso en un teleprónter, un invento de apenas dos años. No le fue bien. Se le atribuye esta frase: «Este maldito aparato; lo haría mejor sin él».",
+   "explicacion": "El [[teleprónter|pantalla que muestra el texto a quien habla, para leerlo mirando al público o a la cámara]] lo crearon Fred Barton, actor de Broadway, Irving Kahn, de la 20th Century Fox, y el ingeniero Hubert Schlafly. Se estrenó en una telenovela de la CBS el 4 de diciembre de 1950, para que los actores no olvidaran sus líneas.\n\nKahn convenció a los oradores de la convención de 1952 de probarlo. Eisenhower lo usó en su campaña, y en 1954 fue el primer presidente que leyó un informe al Congreso en uno. El aparato cambió la oratoria: el discurso leído empezó a parecer improvisado.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Teleprompter_schematic.svg?width=900",
+    "alt": "Esquema de un teleprónter con espejo",
+    "pie": "Esquema de un teleprónter: el texto se refleja en un vidrio frente a la cámara.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Biblioteca Presidencial Herbert Hoover: Hoover and the TelePrompTer",
+    "url": "https://hoover.blogs.archives.gov/2016/06/08/hoover-and-the-teleprompter"
+   },
+   "wiki": "Teleprónter",
+   "claves": [
+    {
+     "nombre": "Herbert Hoover",
+     "quien": "Presidente de EE. UU. de 1929 a 1933; en 1952 fue orador principal de su partido.",
+     "wiki": "Herbert Hoover"
+    },
+    {
+     "nombre": "Dwight D. Eisenhower",
+     "quien": "Presidente de 1953 a 1961; el primero en leer un informe al Congreso en teleprónter.",
+     "wiki": "Dwight D. Eisenhower"
+    }
+   ],
+   "profundizar": {
+    "titulo": "Smithsonian: breve historia del teleprónter (en inglés)",
+    "url": "https://www.smithsonianmag.com/history/a-brief-history-of-the-teleprompter-88039053/"
+   },
+   "repaso": {
+    "pregunta": "¿Quién fue el primer político en usar un teleprónter en público y dónde?",
+    "respuesta": "Herbert Hoover, en la convención republicana de 1952 en Chicago; no le gustó."
+   }
+  },
+  {
+   "materia": "Liderazgo e influencia",
+   "pilar": "caracter",
+   "epoca": "Década de 1720",
+   "titulo": "Los piratas votaban, y el capitán podía perder el puesto",
+   "dato": "En la época dorada de la piratería, muchas tripulaciones tenían constituciones escritas. Las de Bartholomew Roberts empezaban así: «Todo hombre tiene voto». El capitán y el intendente recibían dos partes del botín; los demás, una.",
+   "explicacion": "El economista Peter Leeson lo estudió en 2007 en el *Journal of Political Economy*. Su tesis: los piratas no tenían gobierno ni jueces que los protegieran, y un capitán con todo el poder podía robarles a ellos. Por eso inventaron [[contrapesos|reglas que limitan el poder de quien manda para que no abuse]]: el capitán mandaba en combate y el [[intendente|oficial elegido por la tripulación que repartía el botín y la comida]] en lo demás.\n\nLos códigos regulaban también el juego, las armas, los duelos y la deserción. Leeson concluye que esa organización hizo de los piratas uno de los grupos criminales más sofisticados de la historia. La lección de liderazgo es incómoda: incluso entre ladrones, nadie sigue mucho tiempo a un jefe que puede abusar sin límite.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/General_History_of_the_Pyrates_-_Captain_Bartholomew_Roberts_with_two_Ships.jpg?width=900",
+    "alt": "Grabado del pirata Bartholomew Roberts con dos barcos",
+    "pie": "Bartholomew Roberts en un grabado de *A General History of the Pyrates* (1724).",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Leeson (2007), An-arrgh-chy: The Law and Economics of Pirate Organization, Journal of Political Economy",
+    "url": "https://econpapers.repec.org/RePEc:ucp:jpolec:v:115:y:2007:i:6:p:1049-1094"
+   },
+   "wiki": "Código de conducta pirata",
+   "claves": [
+    {
+     "nombre": "Bartholomew Roberts",
+     "quien": "Pirata galés (1682–1722), uno de los más exitosos; dejó uno de los códigos más conocidos.",
+     "wiki": "Bartholomew Roberts"
+    },
+    {
+     "nombre": "Edad de oro de la piratería",
+     "quien": "El periodo, hacia 1650–1730, de mayor auge pirata en el Caribe y el Atlántico.",
+     "wiki": "Edad de oro de la piratería"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Por qué los piratas limitaban el poder de su capitán, según Peter Leeson?",
+    "respuesta": "Porque no tenían gobierno que los protegiera, y un capitán sin límites podía abusar de su propia tripulación."
+   }
+  },
+  {
+   "materia": "Salud y longevidad",
+   "pilar": "cuerpo",
+   "epoca": "2050",
+   "titulo": "Para 2050 viviremos 4.5 años más, pero no todos sanos",
+   "dato": "Según la proyección del Estudio de la Carga Mundial de Enfermedades, publicada en *The Lancet* en mayo de 2024, la esperanza de vida mundial pasará de 73.6 años en 2022 a 78.1 en 2050. Los hombres ganarían 4.9 años y las mujeres 4.2.",
+   "explicacion": "El dato escondido está en la [[esperanza de vida saludable|años que se espera vivir con buena salud, sin enfermedad ni discapacidad importante]]: subiría solo de 64.8 a 67.4 años, 2.6 años. Es decir, buena parte de los años nuevos se vivirían con alguna enfermedad.\n\nLa razón es un cambio de enemigo. Cada vez mueren menos personas por infecciones y más por [[enfermedades no transmisibles|las que no se contagian, como las del corazón, el cáncer, la diabetes o la EPOC]]. Y sus causas principales son la obesidad, la presión alta, la mala alimentación y el tabaco. Son proyecciones: dependen de lo que hagamos con esos factores.",
+   "fuente": {
+    "nombre": "IHME vía EurekAlert (16 may 2024): pronóstico GBD 2021 en The Lancet",
+    "url": "https://www.eurekalert.org/news-releases/1044685"
+   },
+   "wiki": "Esperanza de vida",
+   "claves": [
+    {
+     "nombre": "Estudio sobre la carga mundial de enfermedades",
+     "quien": "El gran estudio internacional que mide de qué enferma y muere el mundo.",
+     "wiki": "Estudio sobre la carga mundial de enfermedades"
+    },
+    {
+     "nombre": "Enfermedad no transmisible",
+     "quien": "Las enfermedades crónicas que hoy causan la mayoría de las muertes.",
+     "wiki": "Enfermedad no transmisible"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Por qué crecerá menos la esperanza de vida saludable que la total hacia 2050?",
+    "respuesta": "Porque muchos años nuevos se vivirán con enfermedades crónicas: la saludable sube 2.6 años y la total, 4.5."
+   }
+  },
+  {
+   "materia": "Cine y fotografía",
+   "pilar": "cultura",
+   "epoca": "1942",
+   "titulo": "En Casablanca nadie dice «Tócala otra vez, Sam»",
+   "dato": "Es una de las frases más citadas del cine, y no está en la película. Ilsa dice: «Tócala, Sam. Toca *As Time Goes By*». Rick, más tarde: «Se la tocaste a ella, puedes tocarla para mí... ¡Tócala!».",
+   "explicacion": "La versión falsa corrió de boca en boca y la fijó Woody Allen con su obra de teatro *Play It Again, Sam* (1969) y la película de 1972, que dirigió Herbert Ross y en España se tituló *Sueños de un seductor*. La propia Wikipedia en español la llama una «cita errónea».\n\nPasa mucho: la memoria colectiva pule las frases hasta dejarlas más redondas que el original. «Tócala otra vez» suena mejor que dos frases sueltas. Por eso conviene volver a la fuente antes de citar.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Humphrey_Bogart_in_Casablanca_trailer.jpg?width=900",
+    "alt": "Humphrey Bogart como Rick en Casablanca",
+    "pie": "Humphrey Bogart como Rick Blaine en el tráiler de *Casablanca* (1942).",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "No Film School: el origen de «Play it again, Sam»",
+    "url": "https://nofilmschool.com/play-it-again-sam"
+   },
+   "wiki": "Casablanca (película)",
+   "claves": [
+    {
+     "nombre": "Humphrey Bogart",
+     "quien": "Actor que hizo de Rick, el dueño del café.",
+     "wiki": "Humphrey Bogart"
+    },
+    {
+     "nombre": "Ingrid Bergman",
+     "quien": "Actriz sueca que hizo de Ilsa, la que en verdad pide la canción.",
+     "wiki": "Ingrid Bergman"
+    },
+    {
+     "nombre": "Sueños de un seductor",
+     "quien": "La película de 1972 que popularizó la frase falsa.",
+     "wiki": "Sueños de un seductor"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué dice en realidad Ilsa en Casablanca?",
+    "respuesta": "«Tócala, Sam. Toca As Time Goes By». Nadie dice «Tócala otra vez, Sam»."
+   }
+  },
+  {
+   "materia": "Ciudades del mundo",
+   "pilar": "mundo",
+   "epoca": "2025 · 2050",
+   "titulo": "La ciudad más poblada del mundo ya no es Tokio",
+   "dato": "En noviembre de 2025, la ONU publicó que Yakarta, en Indonesia, es la ciudad más poblada del planeta, con casi 42 millones de personas. Daca, en Bangladés, es segunda con casi 40 millones y Tokio bajó al tercer lugar, con 33.",
+   "explicacion": "Una parte del cambio es real: Yakarta y Daca crecen rápido y Tokio envejece. Otra parte es de método. Por primera vez, la ONU midió las ciudades con un criterio geográfico común, el [[grado de urbanización|método que cuenta como ciudad toda zona continua de alta densidad, sin importar los límites municipales]].\n\nLa ONU proyecta que Daca será la más grande del mundo hacia mediados de siglo, con unos 52 millones, y que habrá 37 megaciudades en 2050. El Cairo es la única ciudad fuera de Asia entre las diez mayores. Cuando cambias cómo mides, cambia quién gana.",
+   "fuente": {
+    "nombre": "ONU DESA (dic 2025): los datos de urbanización revelan las ciudades más pobladas",
+    "url": "https://desapublications.un.org/un-desa-voice/feature/december-2025/latest-urbanization-data-reveal-worlds-most-populous-cities"
+   },
+   "wiki": "Megaciudad",
+   "claves": [
+    {
+     "nombre": "Yakarta",
+     "quien": "Capital de Indonesia; según la ONU, la ciudad más poblada del mundo.",
+     "wiki": "Yakarta"
+    },
+    {
+     "nombre": "Daca",
+     "quien": "Capital de Bangladés; la ONU la proyecta como la mayor ciudad hacia 2050.",
+     "wiki": "Daca"
+    },
+    {
+     "nombre": "Tokio",
+     "quien": "Fue la ciudad más poblada en el informe de 2018.",
+     "wiki": "Tokio"
+    }
+   ],
+   "profundizar": {
+    "titulo": "NBC News: Yakarta supera a Tokio (en inglés)",
+    "url": "https://www.nbcnews.com/world/rcna245798"
+   },
+   "repaso": {
+    "pregunta": "Según la ONU (2025), ¿cuál es la ciudad más poblada del mundo?",
+    "respuesta": "Yakarta, con casi 42 millones; Daca es segunda y Tokio tercera."
+   }
+  },
+  {
+   "materia": "Negocios y estrategia",
+   "pilar": "patrimonio",
+   "epoca": "1956",
+   "titulo": "McDonald's gana tanto con terrenos como con hamburguesas",
+   "dato": "En 1956, Harry Sonneborn creó para Ray Kroc una empresa aparte, Franchise Realty, que compraba o rentaba los terrenos y los subarrendaba a los franquiciatarios. Empezó cobrando 20% más de lo que pagaba, y luego 40%.",
+   "explicacion": "Las regalías por ventas eran pequeñas y llegaban tarde; la renta era segura cada mes y le daba a McDonald's control sobre cada local. Si un franquiciatario no cumplía, perdía el lugar. Sonneborn fue el primer presidente de la empresa, de 1959 a 1967. La película *Hambre de poder* (2016) le pone en la boca la idea: «No estás en el negocio de las hamburguesas, sino en el de bienes raíces».\n\nHoy cerca de 95% de sus 43,477 restaurantes son franquicias. En 2024, de 25,920 millones de dólares de ingresos, 15,715 millones, unos 61%, vinieron de franquicias: renta, regalías y cuotas. Lo que el cliente ve es comida; el balance, en gran parte, es [[inmobiliario|negocio de comprar, rentar y administrar terrenos y edificios]].",
+   "fuente": {
+    "nombre": "McDonald's, informe anual 10-K 2024 (SEC)",
+    "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390825000012/mcd-20241231.htm"
+   },
+   "wiki": "McDonald's",
+   "claves": [
+    {
+     "nombre": "Ray Kroc",
+     "quien": "Vendedor que convirtió McDonald's en cadena mundial a partir de 1955.",
+     "wiki": "Ray Kroc"
+    },
+    {
+     "nombre": "Franquicia",
+     "quien": "Modelo en que un tercero opera un negocio con la marca y el sistema de otro.",
+     "wiki": "Franquicia (comercio)"
+    },
+    {
+     "nombre": "Hambre de poder",
+     "quien": "Película de 2016 sobre Kroc, Sonneborn y los hermanos McDonald.",
+     "wiki": "The Founder"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué idea de Harry Sonneborn cambió el negocio de McDonald's?",
+    "respuesta": "Que la empresa fuera dueña o arrendataria de los terrenos y se los subarrendara a los franquiciatarios con un margen."
+   }
+  },
+  {
+   "materia": "Ciencia y tecnología",
+   "pilar": "futuro",
+   "epoca": "2019",
+   "titulo": "Hasta 2019, el kilogramo era un cilindro guardado en París",
+   "dato": "Durante 130 años, un kilo fue exactamente lo que pesaba un cilindro de platino e iridio guardado bajo tres campanas en Sèvres, junto a París. Lo apodaban «Le Grand K». Desde el 20 de mayo de 2019, el kilo se define con una constante de la naturaleza.",
+   "explicacion": "El problema era que el cilindro, de 1889, no se mantenía idéntico a sus copias oficiales: en un siglo se separaron unos 50 microgramos, el peso de un grano de arena fino. Nadie sabe si las copias ganaron masa o el original la perdió. Una unidad que depende de un objeto puede cambiar sin que nadie lo note.\n\nEl 16 de noviembre de 2018, en Versalles, la [[Conferencia General de Pesas y Medidas|reunión internacional que decide las unidades oficiales del mundo]] votó fijar el valor de la [[constante de Planck|número fundamental de la física cuántica: 6.62607015 × 10⁻³⁴ J·s]]. Con la balanza de Kibble, que equilibra un peso con una fuerza electromagnética, cualquier laboratorio puede reconstruir el kilo sin viajar a Francia.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/CGKilogram.jpg?width=900",
+    "alt": "Imagen del prototipo del kilogramo bajo campanas de vidrio",
+    "pie": "Representación del prototipo internacional del kilogramo, «Le Grand K».",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "NIST (16 nov 2018): votación histórica liga el kilogramo a constantes naturales",
+    "url": "https://www.nist.gov/news-events/news/2018/11/historic-vote-ties-kilogram-and-other-units-natural-constants"
+   },
+   "wiki": "Redefinición de las unidades del SI",
+   "claves": [
+    {
+     "nombre": "Kilogramo",
+     "quien": "La unidad de masa del Sistema Internacional.",
+     "wiki": "Kilogramo"
+    },
+    {
+     "nombre": "Balanza de Kibble",
+     "quien": "Instrumento que mide la masa a partir de la constante de Planck.",
+     "wiki": "Balanza de Kibble"
+    },
+    {
+     "nombre": "Constante de Planck",
+     "quien": "La constante que hoy define el kilo.",
+     "wiki": "Constante de Planck"
+    }
+   ],
+   "profundizar": {
+    "titulo": "BIPM: historia del kilogramo (en inglés)",
+    "url": "https://bipm.org/en/history-si/kilogram"
+   },
+   "repaso": {
+    "pregunta": "¿Qué define al kilogramo desde el 20 de mayo de 2019?",
+    "respuesta": "Un valor fijo de la constante de Planck, ya no el cilindro «Le Grand K» de Sèvres."
+   }
+  },
+  {
+   "materia": "Etiqueta y protocolo",
+   "pilar": "gusto",
+   "epoca": "Década de 1840",
+   "titulo": "El «high tea» era la cena de los obreros, no un té elegante",
+   "dato": "Muchos hoteles venden el «high tea» como el té más refinado. Era lo contrario: la comida fuerte de la clase trabajadora al volver del trabajo, con carne o pescado, pan y té, servida en la mesa alta del comedor.",
+   "explicacion": "El té elegante, con sándwiches pequeños y pastelitos, es el *afternoon tea*, que se tomaba hacia las cinco en sillones bajos. Se atribuye su invención a Anna Russell, duquesa de Bedford, hacia 1840: la cena se había movido a las ocho o nueve de la noche y el hambre llegaba antes. La historiadora Jane Pettigrew matiza que ella lo puso de moda, no lo inventó: hay tés de la tarde documentados desde el siglo XVIII.\n\nLa diferencia dice mucho de cómo se usa la etiqueta: una palabra que suena «alta» se vende como lujo aunque su origen fuera humilde. Si te ofrecen un *high tea* con porcelana y sándwiches de pepino, lo que te están sirviendo es un *afternoon tea*.",
+   "fuente": {
+    "nombre": "The Irish Times: ¿quién inventó el té de la tarde?",
+    "url": "https://www.irishtimes.com/life-and-style/food-and-drink/who-invented-afternoon-tea-1.3809973"
+   },
+   "wiki": "Hora del té",
+   "claves": [
+    {
+     "nombre": "Ducado de Bedford",
+     "quien": "El título de Anna Russell, a quien se atribuye poner de moda el té de la tarde.",
+     "wiki": "Ducado de Bedford"
+    },
+    {
+     "nombre": "Scone",
+     "quien": "El pan dulce británico que no falta en un té de la tarde.",
+     "wiki": "Scone (pan)"
+    }
+   ],
+   "profundizar": {
+    "titulo": "TIME: breve historia de la hora del té (en inglés)",
+    "url": "https://time.com/4640082/teatime-history/"
+   },
+   "repaso": {
+    "pregunta": "¿Qué era originalmente el «high tea»?",
+    "respuesta": "La cena fuerte de la clase trabajadora, servida en la mesa alta; el té elegante es el «afternoon tea»."
+   }
+  }
+ ],
+ "lectura": {
+  "libro": "Vidas paralelas, selección",
+  "autor": "Plutarco",
+  "capitulo": {
+   "numero": 1,
+   "total": 6,
+   "titulo": "Alejandro y César: lo que revela una broma"
+  },
+  "minutos": 9,
+  "imagen": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alexander_Mosaic_(6000_x_3730).jpg?width=900",
+   "alt": "Mosaico de Issos con Alejandro Magno en batalla",
+   "pie": "El Mosaico de Issos (Pompeya, c. 100 a. C.), hoy en el Museo Arqueológico de Nápoles.",
+   "credito": "Wikimedia Commons"
+  },
+  "secciones": [
+   {
+    "tipo": "texto",
+    "texto": "¿Qué revela más de una persona: ganar una batalla o una broma dicha en la cena? Para la mayoría de los historiadores antiguos, la respuesta era obvia: la batalla. Para Plutarco, no."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Plutarco nació hacia el año 46 en Queronea, un pueblo de Grecia, cuando Grecia ya era provincia de Roma. Fue sacerdote en el santuario de Delfos y escribió mucho. Su obra más famosa son las *Vidas paralelas*: biografías por parejas, un griego y un romano, para compararlos. Durante siglos fue lectura obligada de reyes, revolucionarios y escritores. Shakespeare sacó de ahí su *Julio César*."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Empezamos con la pareja más ambiciosa: Alejandro Magno, que conquistó desde Grecia hasta la India antes de morir a los 32 años, y Julio César, que convirtió la república romana en algo que ya era casi un imperio. En este capítulo veremos solo su juventud: lo que ya se veía en ellos antes de ser lo que fueron."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "«No escribo historias, sino vidas»"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Plutarco abre la vida de Alejandro con una advertencia al lector. Las hazañas de estos dos hombres son tantas que no puede contarlas todas. Entonces explica su método, y es una de las páginas más citadas de la [[biografía|relato escrito de la vida de una persona]] antigua:"
+   },
+   {
+    "tipo": "cita",
+    "texto": "Mi propósito no es escribir historias, sino vidas. Las hazañas más gloriosas no siempre muestran con más claridad la virtud o el vicio de los hombres. A veces una cosa menor, una frase o una broma, revela mejor su carácter que los asedios más famosos o las batallas más sangrientas.",
+    "fuente": "Plutarco, Vida de Alejandro, 1"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Y añade una comparación: así como los retratistas se fijan sobre todo en el rostro, donde se ve el carácter, él se fijará en «las señales del alma». Las grandes batallas, dice, que las cuenten otros."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Es una idea muy moderna. Cuando un inversionista quiere conocer a un fundador, no le basta su currículum: lo invita a comer y observa cómo trata al mesero. Plutarco hace lo mismo con los grandes del mundo antiguo."
+   },
+   {
+    "tipo": "imagen",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alexander_Mosaic_(6000_x_3730).jpg?width=900",
+    "alt": "Mosaico romano de Alejandro Magno a caballo en batalla",
+    "pie": "Alejandro y su caballo Bucéfalo en el Mosaico de Issos, hallado en Pompeya.",
+    "credito": "Wikimedia Commons"
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "El caballo que nadie podía montar"
+   },
+   {
+    "tipo": "texto",
+    "texto": "La primera escena que elige es justamente una de esas «cosas menores». Un tesalio llevó a la corte de Filipo II de Macedonia, padre de Alejandro, un caballo magnífico llamado [[Bucéfalo|«cabeza de buey»: el caballo de Alejandro, que lo acompañó en sus campañas hasta la India]]. Pedía por él trece talentos, una fortuna. Pero el animal era salvaje: no dejaba que nadie lo montara. Filipo ordenó que se lo llevaran."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Alejandro, todavía un muchacho, protestó en voz alta: estaban perdiendo un gran caballo por no saber manejarlo. Su padre lo retó. Alejandro se acercó, tomó las riendas y giró al animal hacia el sol. Había notado algo que los demás no: el caballo se asustaba de su propia sombra. Lo calmó, lo montó y lo hizo galopar. Los cortesanos temblaban; cuando volvió, todos aplaudieron."
+   },
+   {
+    "tipo": "cita",
+    "texto": "Hijo mío, búscate un reino igual a ti y digno de ti, porque Macedonia es demasiado pequeña para ti.",
+    "fuente": "Plutarco, Vida de Alejandro, 6 (palabras de Filipo)"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Fíjate en lo que Plutarco quiere que veas. No es solo valor. Es observación: Alejandro ganó porque miró mejor el problema. Y es orgullo: no aceptó que un caballo se perdiera por la torpeza de otros."
+   },
+   {
+    "tipo": "pregunta",
+    "pregunta": "¿Por qué pudo Alejandro domar a Bucéfalo cuando nadie más lo lograba?",
+    "opciones": [
+     "Porque era más fuerte que los jinetes de su padre",
+     "Porque notó que el caballo se asustaba de su sombra y lo giró hacia el sol",
+     "Porque Aristóteles le había enseñado a hablar con los animales"
+    ],
+    "correcta": 1,
+    "explicacion": "Plutarco lo cuenta como una lección de observación: Alejandro vio la causa del miedo y la quitó."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Un maestro filósofo y un filósofo en un barril"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Filipo entendió que su hijo necesitaba algo más que maestros de armas. Mandó llamar a [[Aristóteles|filósofo griego (384–322 a. C.), alumno de Platón y uno de los pensadores más influyentes de la historia]], el sabio más célebre de la época. Le dio como escuela el templo de las Ninfas, cerca de Mieza. Plutarco dice que en su tiempo todavía se mostraban los asientos de piedra donde enseñaba Aristóteles. Alejandro estudió ahí ética, política, medicina y la *Ilíada*, que llevó consigo toda la vida."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Años después, ya rey, Alejandro fue a Corinto, donde los griegos lo nombraron jefe de la guerra contra Persia. Todos fueron a felicitarlo, excepto uno: [[Diógenes de Sinope|filósofo cínico que vivía en la pobreza extrema y despreciaba las convenciones sociales]], que vivía en la calle y no le hacía caso a nadie. Alejandro fue a buscarlo. Lo encontró tomando el sol. Le preguntó si quería algo de él."
+   },
+   {
+    "tipo": "cita",
+    "texto": "Sí: que te quites de entre el sol y yo.",
+    "fuente": "Plutarco, Vida de Alejandro, 14 (respuesta de Diógenes)"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Los acompañantes de Alejandro se burlaron del filósofo. Pero el rey dijo, según Plutarco, que si no fuera Alejandro, querría ser Diógenes. Es un momento extraño: el hombre que quería todo el mundo admiró al único que no quería nada. Quizá entendió que la libertad de Diógenes era otra forma de poder, una que ningún ejército podía quitarle."
+   },
+   {
+    "tipo": "imagen",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Caspar_de_Crayer_Alexander_and_Diogenes.jpg?width=900",
+    "alt": "Pintura barroca de Alejandro Magno visitando a Diógenes",
+    "pie": "Alejandro visita a Diógenes, en un cuadro de Gaspar de Crayer (siglo XVII).",
+    "credito": "Wikimedia Commons"
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "César y los piratas"
+   },
+   {
+    "tipo": "texto",
+    "texto": "La vida de César, en la versión que nos llegó, empieza ya con él joven, perseguido por el dictador Sila. Y Plutarco vuelve a elegir una escena pequeña que lo dice todo."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Hacia los 25 años, César viajaba por el mar Egeo cuando lo capturaron unos piratas cerca de la isla de Farmacusa. Le pidieron veinte [[talento|unidad de peso y de dinero de la Antigüedad; un talento de plata equivalía a unos 26 kilos]] de rescate. César se rio: no sabían a quién habían atrapado. Él mismo se ofreció a pagar cincuenta."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Mandó a sus acompañantes a reunir el dinero y se quedó casi cuarenta días con los piratas, con apenas un amigo y dos sirvientes. No actuaba como prisionero. Cuando quería dormir, les mandaba callar. Jugaba y hacía ejercicio con ellos. Les leía sus poemas y discursos, y si no los admiraban, los llamaba bárbaros ignorantes. Entre risas, les amenazaba con ahorcarlos a todos. Ellos lo tomaban como una broma de un joven descarado."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Pagado el rescate, César reunió unos barcos en Mileto, volvió, capturó a casi todos los piratas, recuperó el dinero y los hizo crucificar, como les había dicho en broma. La anécdota muestra lo que Plutarco ve en él: una confianza sin límites y una palabra que se cumple, para bien o para mal."
+   },
+   {
+    "tipo": "nota",
+    "titulo": "Dos versiones de la amenaza",
+    "texto": "Plutarco dice que César amenazaba en broma con «ahorcar» a los piratas y que después los hizo crucificar. Otros autores antiguos, como Suetonio, añaden que mandó degollarlos antes de clavarlos en la cruz, como gesto de clemencia. Los detalles varían; el núcleo de la historia coincide."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Las lágrimas de César"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Plutarco une a los dos hombres con una escena. Años después, en Hispania, César leía en su tiempo libre algo sobre Alejandro. Se quedó un largo rato pensativo y luego rompió a llorar. Sus amigos le preguntaron qué le pasaba."
+   },
+   {
+    "tipo": "cita",
+    "texto": "¿No les parece que tengo motivo para llorar, cuando pienso que a mi edad Alejandro ya había conquistado tantos pueblos, y yo hasta ahora no he hecho nada memorable?",
+    "fuente": "Plutarco, Vida de César, 11"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Otra escena, al cruzar los Alpes, dice lo mismo de otra manera. Pasaban por una aldea pobre de bárbaros, y sus compañeros bromeaban: ¿habría ahí también luchas por el poder? César respondió en serio: «Yo preferiría ser el primero entre estos que el segundo en Roma»."
+   },
+   {
+    "tipo": "imagen",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Head_of_Julius_Caesar_from_Tusculum_MAntTorino_2089_n01.jpg?width=900",
+    "alt": "Busto antiguo de Julio César",
+    "pie": "El retrato de Tusculum, uno de los pocos bustos de César que podrían ser de su época.",
+    "credito": "Wikimedia Commons"
+   },
+   {
+    "tipo": "pregunta",
+    "pregunta": "¿Qué hizo llorar a César en Hispania, según Plutarco?",
+    "opciones": [
+     "La muerte de su hija Julia",
+     "Pensar que a su edad Alejandro ya había conquistado tantos pueblos y él nada memorable",
+     "Haber perdido una batalla contra los lusitanos"
+    ],
+    "correcta": 1,
+    "explicacion": "Plutarco usa la escena para unir sus dos vidas: la ambición de César se medía contra Alejandro."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Lo que Plutarco quiere que aprendas"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Plutarco no escribe para que admires a sus personajes. Escribe para que te mires en ellos como en un espejo. En estas primeras escenas ya aparece la virtud y la amenaza de ambos: la ambición. La misma fuerza que hace a Alejandro domar un caballo y a César reírse de los piratas los llevará a conquistar el mundo y, al final, a morir jóvenes: uno de fiebre en Babilonia, el otro apuñalado en el Senado."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Por eso las anécdotas importan. Una broma, un llanto o una respuesta en la calle muestran el carácter mejor que una batalla, porque en la batalla todos se esfuerzan por parecer grandes. En la vida diaria se ve quién eres."
+   }
+  ],
+  "paraLlevar": [
+   "El carácter se ve más en una frase o una broma que en una gran victoria.",
+   "Alejandro domó a Bucéfalo porque miró mejor el problema, no porque fuera más fuerte.",
+   "La ambición que hace grande a alguien suele ser la misma que lo pone en riesgo."
+  ],
+  "repaso": [
+   {
+    "pregunta": "¿Cuál es el método que Plutarco explica al inicio de la Vida de Alejandro?",
+    "respuesta": "No escribe historias, sino vidas: busca las señales del carácter en detalles pequeños, como una frase o una broma."
+   },
+   {
+    "pregunta": "¿Cuánto rescate pidieron los piratas por César y cuánto ofreció él?",
+    "respuesta": "Pidieron veinte talentos; César, ofendido, se ofreció a pagar cincuenta."
+   }
+  ],
+  "proximo": "Capítulo 2: Demóstenes y Cicerón, dos oradores contra el poder.",
+  "fuentes": [
+   {
+    "nombre": "Proyecto Gutenberg: Plutarch's Lives (trad. Dryden, rev. A. H. Clough)",
+    "url": "https://www.gutenberg.org/ebooks/674"
+   },
+   {
+    "nombre": "Wikipedia: Vidas paralelas",
+    "url": "https://es.wikipedia.org/wiki/Vidas_paralelas"
+   }
+  ],
+  "nota": "Citas traducidas por AUXO a partir de la edición de dominio público de las Vidas de Plutarco traducidas por John Dryden y revisadas por A. H. Clough (Proyecto Gutenberg)."
+ },
+ "palabra": {
+  "palabra": "Monomanía",
+  "categoria": "sustantivo femenino",
+  "pronunciacion": "mo-no-ma-NÍ-a",
+  "definicion": "Preocupación o afición exagerada por una sola idea o un solo tema, que ocupa casi todo el pensamiento.",
+  "origen": "Del griego *mónos*, «uno solo», y *manía*, «locura, pasión». Los médicos franceses del siglo XIX la usaron como diagnóstico, justo en la época de Berlioz.",
+  "ejemplo": "La Sinfonía fantástica es la monomanía de Berlioz convertida en una melodía que no deja de regresar.",
+  "repaso": {
+   "pregunta": "¿Qué significa «monomanía»?",
+   "respuesta": "Una obsesión por una sola idea; del griego mónos, «uno solo», y manía, «pasión»."
+  }
+ },
+ "frances": {
+  "frase": "Cette année, je prends de bonnes résolutions.",
+  "traduccion": "Este año hago buenos propósitos.",
+  "pronunciacion": "set a-NÉ, zhe pran de bon re-zo-lü-SIÓN",
+  "uso": "Es la forma natural de hablar de propósitos de Año Nuevo. En francés los propósitos «se toman»: *prendre de bonnes résolutions*.",
+  "variante": "«Quelles sont tes résolutions pour 2027 ?» (¿Cuáles son tus propósitos para 2027?). En una reunión de trabajo: «Fixons nos objectifs pour l'année», fijemos los objetivos del año.",
+  "repaso": {
+   "pregunta": "¿Cómo dices en francés «este año hago buenos propósitos»?",
+   "respuesta": "Cette année, je prends de bonnes résolutions."
+  }
+ },
+ "microexamen": [
+  {
+   "origen": "Historia",
+   "pregunta": "¿Qué hacía la *idée fixe* en la Sinfonía fantástica?",
+   "opciones": [
+    "Sonaba solo al principio, como una presentación",
+    "La cantaba una soprano en el último movimiento",
+    "Representaba a la amada y regresaba transformada en cada movimiento"
+   ],
+   "correcta": 2,
+   "explicacion": "Berlioz dio a la amada su propia melodía y la transformó según la escena, hasta volverla caricatura en el aquelarre."
+  },
+  {
+   "origen": "Noticias",
+   "pregunta": "Según Hacienda, ¿en qué lugar quedó México entre los exportadores de bienes del mundo en 2026?",
+   "opciones": [
+    "Séptimo, con Jalisco como segundo estado exportador",
+    "Tercero, detrás de China y Estados Unidos",
+    "Décimo, igual que el año anterior"
+   ],
+   "correcta": 0,
+   "explicacion": "Pasó del décimo al séptimo lugar (cifra preliminar), impulsado por equipo de cómputo y centros de datos."
+  },
+  {
+   "origen": "Materias",
+   "pregunta": "¿Qué es un costo hundido?",
+   "opciones": [
+    "Un gasto futuro que todavía puedes evitar",
+    "Un gasto que ya ocurrió y no se recupera, que no debería pesar al decidir",
+    "Una inversión que da pérdidas cada año"
+   ],
+   "correcta": 1,
+   "explicacion": "Lo ya gastado no cambia decidas lo que decidas. El error del Concorde fue seguir por lo invertido."
+  }
+ ],
+ "libro": null,
+ "proximo": "1874: Músorgski y Cuadros de una exposición, caminar por un museo con los oídos"
+}
