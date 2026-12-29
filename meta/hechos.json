@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28",
+ "actualizado": "2026-12-29",
  "materias": {
   "Arquitectura y diseño": [
    {
@@ -163,6 +163,42 @@
   ],
   "Arte y pintura": [
    {
+    "materia": "Arte y pintura",
+    "pilar": "cultura",
+    "epoca": "1963",
+    "titulo": "Las pinturas de Lascaux sobrevivieron 17,000 años y casi no aguantan 20 de turistas",
+    "dato": "Cuatro jóvenes descubrieron la cueva de Lascaux, en Francia, el 12 de septiembre de 1940. Hacia 1955, el dióxido de carbono que exhalaban unos 1,200 visitantes al día ya dañaba las pinturas. En 1963 se cerró al público.",
+    "explicacion": "Las pinturas del [[Paleolítico superior|última etapa de la Edad de Piedra antigua, con los primeros grandes ejemplos de arte humano]] se conservaron porque la cueva estaba sellada, con aire y humedad estables. Al abrirla, el aliento, el calor de los cuerpos y la luz cambiaron ese equilibrio en pocos años.\n\nLa solución fue una copia. En 1983 abrió Lascaux II, una réplica cercana que hoy recorre el público. Es una paradoja del patrimonio: a veces la única forma de que todos vean algo es que nadie vea el original. Las pinturas suelen fecharse hace unos 17,000 años.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lascaux_01.jpg?width=900",
+     "alt": "Pinturas de animales en la pared de la cueva de Lascaux",
+     "pie": "Caballos y uros pintados en Lascaux, en el valle del Vézère, Francia.",
+     "credito": "Wikimedia Commons"
+    },
+    "fuente": {
+     "nombre": "Wikipedia: Cueva de Lascaux",
+     "url": "https://es.wikipedia.org/wiki/Cueva_de_Lascaux"
+    },
+    "wiki": "Cueva de Lascaux",
+    "claves": [
+     {
+      "nombre": "Henri Breuil",
+      "quien": "Prehistoriador francés que entró a la cueva días después del hallazgo y estudió sus pinturas.",
+      "wiki": "Henri Breuil"
+     },
+     {
+      "nombre": "Paleolítico superior",
+      "quien": "La época en que se pintó Lascaux.",
+      "wiki": "Paleolítico superior"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Por qué se cerró la cueva de Lascaux en 1963?",
+     "respuesta": "Porque el dióxido de carbono de unos 1,200 visitantes al día dañaba las pinturas; el público visita una réplica desde 1983."
+    },
+    "fecha": "2026-12-29"
+   },
+   {
     "claves": [
      {
       "nombre": "Frida Kahlo",
@@ -306,23 +342,6 @@
   ],
   "Ciencia y tecnología": [
    {
-    "materia": "Ciencia y tecnología",
-    "pilar": "futuro",
-    "epoca": "2019",
-    "titulo": "Hasta 2019, el kilogramo era un cilindro guardado en París",
-    "dato": "Durante 130 años, un kilo fue exactamente lo que pesaba un cilindro de platino e iridio guardado bajo tres campanas en Sèvres, junto a París. Lo apodaban «Le Grand K». Desde el 20 de mayo de 2019, el kilo se define con una constante de la naturaleza.",
-    "explicacion": "El problema era que el cilindro, de 1889, no se mantenía idéntico a sus copias oficiales: en un siglo se separaron unos 50 microgramos, el peso de un grano de arena fino. Nadie sabe si las copias ganaron masa o el original la perdió. Una unidad que depende de un objeto puede cambiar sin que nadie lo note.\n\nEl 16 de noviembre de 2018, en Versalles, la [[Conferencia General de Pesas y Medidas|reunión internacional que decide las unidades oficiales del mundo]] votó fijar el valor de la [[constante de Planck|número fundamental de la física cuántica: 6.62607015 × 10⁻³⁴ J·s]]. Con la balanza de Kibble, que equilibra un peso con una fuerza electromagnética, cualquier laboratorio puede reconstruir el kilo sin viajar a Francia.",
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/CGKilogram.jpg?width=900",
-     "alt": "Imagen del prototipo del kilogramo bajo campanas de vidrio",
-     "pie": "Representación del prototipo internacional del kilogramo, «Le Grand K».",
-     "credito": "Wikimedia Commons"
-    },
-    "fuente": {
-     "nombre": "NIST (16 nov 2018): votación histórica liga el kilogramo a constantes naturales",
-     "url": "https://www.nist.gov/news-events/news/2018/11/historic-vote-ties-kilogram-and-other-units-natural-constants"
-    },
-    "wiki": "Redefinición de las unidades del SI",
     "claves": [
      {
       "nombre": "Kilogramo",
@@ -340,6 +359,22 @@
       "wiki": "Constante de Planck"
      }
     ],
+    "dato": "Durante 130 años, un kilo fue exactamente lo que pesaba un cilindro de platino e iridio guardado bajo tres campanas en Sèvres, junto a París. Lo apodaban «Le Grand K». Desde el 20 de mayo de 2019, el kilo se define con una constante de la naturaleza.",
+    "epoca": "2019",
+    "explicacion": "El problema era que el cilindro, de 1889, no se mantenía idéntico a sus copias oficiales: en un siglo se separaron unos 50 microgramos, el peso de un grano de arena fino. Nadie sabe si las copias ganaron masa o el original la perdió. Una unidad que depende de un objeto puede cambiar sin que nadie lo note.\n\nEl 16 de noviembre de 2018, en Versalles, la [[Conferencia General de Pesas y Medidas|reunión internacional que decide las unidades oficiales del mundo]] votó fijar el valor de la [[constante de Planck|número fundamental de la física cuántica: 6.62607015 × 10⁻³⁴ J·s]]. Con la balanza de Kibble, que equilibra un peso con una fuerza electromagnética, cualquier laboratorio puede reconstruir el kilo sin viajar a Francia.",
+    "fecha": "2026-12-28",
+    "fuente": {
+     "nombre": "NIST (16 nov 2018): votación histórica liga el kilogramo a constantes naturales",
+     "url": "https://www.nist.gov/news-events/news/2018/11/historic-vote-ties-kilogram-and-other-units-natural-constants"
+    },
+    "imagen": {
+     "alt": "Imagen del prototipo del kilogramo bajo campanas de vidrio",
+     "credito": "Wikimedia Commons",
+     "pie": "Representación del prototipo internacional del kilogramo, «Le Grand K».",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/CGKilogram.jpg?width=900"
+    },
+    "materia": "Ciencia y tecnología",
+    "pilar": "futuro",
     "profundizar": {
      "titulo": "BIPM: historia del kilogramo (en inglés)",
      "url": "https://bipm.org/en/history-si/kilogram"
@@ -348,7 +383,8 @@
      "pregunta": "¿Qué define al kilogramo desde el 20 de mayo de 2019?",
      "respuesta": "Un valor fijo de la constante de Planck, ya no el cilindro «Le Grand K» de Sèvres."
     },
-    "fecha": "2026-12-28"
+    "titulo": "Hasta 2019, el kilogramo era un cilindro guardado en París",
+    "wiki": "Redefinición de las unidades del SI"
    },
    {
     "claves": [
@@ -453,23 +489,6 @@
   ],
   "Cine y fotografía": [
    {
-    "materia": "Cine y fotografía",
-    "pilar": "cultura",
-    "epoca": "1942",
-    "titulo": "En Casablanca nadie dice «Tócala otra vez, Sam»",
-    "dato": "Es una de las frases más citadas del cine, y no está en la película. Ilsa dice: «Tócala, Sam. Toca *As Time Goes By*». Rick, más tarde: «Se la tocaste a ella, puedes tocarla para mí... ¡Tócala!».",
-    "explicacion": "La versión falsa corrió de boca en boca y la fijó Woody Allen con su obra de teatro *Play It Again, Sam* (1969) y la película de 1972, que dirigió Herbert Ross y en España se tituló *Sueños de un seductor*. La propia Wikipedia en español la llama una «cita errónea».\n\nPasa mucho: la memoria colectiva pule las frases hasta dejarlas más redondas que el original. «Tócala otra vez» suena mejor que dos frases sueltas. Por eso conviene volver a la fuente antes de citar.",
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Humphrey_Bogart_in_Casablanca_trailer.jpg?width=900",
-     "alt": "Humphrey Bogart como Rick en Casablanca",
-     "pie": "Humphrey Bogart como Rick Blaine en el tráiler de *Casablanca* (1942).",
-     "credito": "Wikimedia Commons"
-    },
-    "fuente": {
-     "nombre": "No Film School: el origen de «Play it again, Sam»",
-     "url": "https://nofilmschool.com/play-it-again-sam"
-    },
-    "wiki": "Casablanca (película)",
     "claves": [
      {
       "nombre": "Humphrey Bogart",
@@ -487,11 +506,28 @@
       "wiki": "Sueños de un seductor"
      }
     ],
+    "dato": "Es una de las frases más citadas del cine, y no está en la película. Ilsa dice: «Tócala, Sam. Toca *As Time Goes By*». Rick, más tarde: «Se la tocaste a ella, puedes tocarla para mí... ¡Tócala!».",
+    "epoca": "1942",
+    "explicacion": "La versión falsa corrió de boca en boca y la fijó Woody Allen con su obra de teatro *Play It Again, Sam* (1969) y la película de 1972, que dirigió Herbert Ross y en España se tituló *Sueños de un seductor*. La propia Wikipedia en español la llama una «cita errónea».\n\nPasa mucho: la memoria colectiva pule las frases hasta dejarlas más redondas que el original. «Tócala otra vez» suena mejor que dos frases sueltas. Por eso conviene volver a la fuente antes de citar.",
+    "fecha": "2026-12-28",
+    "fuente": {
+     "nombre": "No Film School: el origen de «Play it again, Sam»",
+     "url": "https://nofilmschool.com/play-it-again-sam"
+    },
+    "imagen": {
+     "alt": "Humphrey Bogart como Rick en Casablanca",
+     "credito": "Wikimedia Commons",
+     "pie": "Humphrey Bogart como Rick Blaine en el tráiler de *Casablanca* (1942).",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Humphrey_Bogart_in_Casablanca_trailer.jpg?width=900"
+    },
+    "materia": "Cine y fotografía",
+    "pilar": "cultura",
     "repaso": {
      "pregunta": "¿Qué dice en realidad Ilsa en Casablanca?",
      "respuesta": "«Tócala, Sam. Toca As Time Goes By». Nadie dice «Tócala otra vez, Sam»."
     },
-    "fecha": "2026-12-28"
+    "titulo": "En Casablanca nadie dice «Tócala otra vez, Sam»",
+    "wiki": "Casablanca (película)"
    },
    {
     "claves": [
@@ -609,17 +645,6 @@
   ],
   "Ciudades del mundo": [
    {
-    "materia": "Ciudades del mundo",
-    "pilar": "mundo",
-    "epoca": "2025 · 2050",
-    "titulo": "La ciudad más poblada del mundo ya no es Tokio",
-    "dato": "En noviembre de 2025, la ONU publicó que Yakarta, en Indonesia, es la ciudad más poblada del planeta, con casi 42 millones de personas. Daca, en Bangladés, es segunda con casi 40 millones y Tokio bajó al tercer lugar, con 33.",
-    "explicacion": "Una parte del cambio es real: Yakarta y Daca crecen rápido y Tokio envejece. Otra parte es de método. Por primera vez, la ONU midió las ciudades con un criterio geográfico común, el [[grado de urbanización|método que cuenta como ciudad toda zona continua de alta densidad, sin importar los límites municipales]].\n\nLa ONU proyecta que Daca será la más grande del mundo hacia mediados de siglo, con unos 52 millones, y que habrá 37 megaciudades en 2050. El Cairo es la única ciudad fuera de Asia entre las diez mayores. Cuando cambias cómo mides, cambia quién gana.",
-    "fuente": {
-     "nombre": "ONU DESA (dic 2025): los datos de urbanización revelan las ciudades más pobladas",
-     "url": "https://desapublications.un.org/un-desa-voice/feature/december-2025/latest-urbanization-data-reveal-worlds-most-populous-cities"
-    },
-    "wiki": "Megaciudad",
     "claves": [
      {
       "nombre": "Yakarta",
@@ -637,6 +662,16 @@
       "wiki": "Tokio"
      }
     ],
+    "dato": "En noviembre de 2025, la ONU publicó que Yakarta, en Indonesia, es la ciudad más poblada del planeta, con casi 42 millones de personas. Daca, en Bangladés, es segunda con casi 40 millones y Tokio bajó al tercer lugar, con 33.",
+    "epoca": "2025 · 2050",
+    "explicacion": "Una parte del cambio es real: Yakarta y Daca crecen rápido y Tokio envejece. Otra parte es de método. Por primera vez, la ONU midió las ciudades con un criterio geográfico común, el [[grado de urbanización|método que cuenta como ciudad toda zona continua de alta densidad, sin importar los límites municipales]].\n\nLa ONU proyecta que Daca será la más grande del mundo hacia mediados de siglo, con unos 52 millones, y que habrá 37 megaciudades en 2050. El Cairo es la única ciudad fuera de Asia entre las diez mayores. Cuando cambias cómo mides, cambia quién gana.",
+    "fecha": "2026-12-28",
+    "fuente": {
+     "nombre": "ONU DESA (dic 2025): los datos de urbanización revelan las ciudades más pobladas",
+     "url": "https://desapublications.un.org/un-desa-voice/feature/december-2025/latest-urbanization-data-reveal-worlds-most-populous-cities"
+    },
+    "materia": "Ciudades del mundo",
+    "pilar": "mundo",
     "profundizar": {
      "titulo": "NBC News: Yakarta supera a Tokio (en inglés)",
      "url": "https://www.nbcnews.com/world/rcna245798"
@@ -645,7 +680,8 @@
      "pregunta": "Según la ONU (2025), ¿cuál es la ciudad más poblada del mundo?",
      "respuesta": "Yakarta, con casi 42 millones; Daca es segunda y Tokio tercera."
     },
-    "fecha": "2026-12-28"
+    "titulo": "La ciudad más poblada del mundo ya no es Tokio",
+    "wiki": "Megaciudad"
    },
    {
     "claves": [
@@ -757,6 +793,36 @@
    }
   ],
   "Deporte y aire libre": [
+   {
+    "materia": "Deporte y aire libre",
+    "pilar": "cuerpo",
+    "epoca": "2028",
+    "titulo": "El pentatlón olímpico cambiará los caballos por una carrera de obstáculos",
+    "dato": "Desde Los Ángeles 2028, el pentatlón moderno ya no tendrá equitación. En su lugar habrá una carrera de obstáculos al estilo del programa de televisión *American Ninja Warrior*.",
+    "explicacion": "El cambio nació en Tokio 2020. La alemana Annika Schleu iba por el oro cuando el caballo que le tocó por sorteo, Saint Boy, se negó a saltar. Su entrenadora, Kim Raisner, golpeó al animal, y el video se volvió viral. Bajo presión del Comité Olímpico Internacional, la federación (UIPM) decidió quitar la prueba.\n\nEl pentatlón lo impulsó Pierre de Coubertin y debutó en Estocolmo 1912. Simulaba las habilidades de un oficial de caballería: tirar, esgrimir, nadar, montar y correr. Sustituir el caballo es admitir que un deporte debe cambiar para sobrevivir.",
+    "fuente": {
+     "nombre": "ESPN / AP: el pentatlón deja los caballos por obstáculos (2024)",
+     "url": "https://africa.espn.com/olympics/story/_/id/40775081/pentathlon-add-obstacle-course-lose-horses-28-olympics"
+    },
+    "wiki": "Pentatlón moderno",
+    "claves": [
+     {
+      "nombre": "Pierre de Coubertin",
+      "quien": "Fundador de los Juegos Olímpicos modernos y promotor del pentatlón.",
+      "wiki": "Pierre de Coubertin"
+     },
+     {
+      "nombre": "Juegos Olímpicos de Los Ángeles 2028",
+      "quien": "Los primeros Juegos con la prueba de obstáculos en el pentatlón.",
+      "wiki": "Juegos Olímpicos de Los Ángeles 2028"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Qué prueba sustituye a la equitación en el pentatlón de Los Ángeles 2028?",
+     "respuesta": "Una carrera de obstáculos al estilo *American Ninja Warrior*."
+    },
+    "fecha": "2026-12-29"
+   },
    {
     "claves": [
      {
@@ -901,6 +967,41 @@
   ],
   "Derecho y poder": [
    {
+    "materia": "Derecho y poder",
+    "pilar": "mundo",
+    "epoca": "2027",
+    "titulo": "En tres días, el Drácula de Bela Lugosi será de todos en Estados Unidos",
+    "dato": "El 1 de enero de 2027 entran al dominio público en Estados Unidos las obras de 1931: el *Drácula* de Bela Lugosi, *Luces de la ciudad* de Chaplin, *La buena tierra* de Pearl S. Buck y canciones como «Mood Indigo».",
+    "explicacion": "En Estados Unidos, las obras de esa época tienen 95 años de derechos de autor. Al vencer, cualquiera puede copiarlas, adaptarlas o venderlas sin pedir permiso. Jennifer Jenkins, de la Universidad Duke, explica que la imagen clásica del vampiro, con capa y acento, es la de Lugosi en la película de Universal; la novela de Bram Stoker ya era libre desde hace décadas.\n\nEn México el plazo es mucho más largo: la Ley Federal del Derecho de Autor protege las obras durante la vida del autor y 100 años más, uno de los plazos más largos del mundo. Por eso una obra puede ser libre en un país y protegida en otro.",
+    "fuente": {
+     "nombre": "AP vía ABC7: Drácula y otras obras de 1931 entran al dominio público en 2027",
+     "url": "https://abc7.com/story/dracula-frankenstein-movies-will-enter-public-domain-2027/20157986/"
+    },
+    "wiki": "Dominio público",
+    "claves": [
+     {
+      "nombre": "Bela Lugosi",
+      "quien": "Actor húngaro (1882–1956) que fijó la imagen moderna de Drácula en 1931.",
+      "wiki": "Bela Lugosi"
+     },
+     {
+      "nombre": "Luces de la ciudad",
+      "quien": "Película muda de Charles Chaplin de 1931.",
+      "wiki": "Luces de la ciudad"
+     },
+     {
+      "nombre": "Derecho de autor",
+      "quien": "Los derechos que protegen una obra durante un plazo fijado por cada país.",
+      "wiki": "Derecho de autor"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Cuánto dura la protección de una obra en México?",
+     "respuesta": "La vida del autor y 100 años más, según la Ley Federal del Derecho de Autor."
+    },
+    "fecha": "2026-12-29"
+   },
+   {
     "claves": [
      {
       "nombre": "Resolución 217 de la Asamblea General",
@@ -1038,6 +1139,36 @@
    }
   ],
   "Disciplina y hábitos": [
+   {
+    "materia": "Disciplina y hábitos",
+    "pilar": "caracter",
+    "epoca": "Principios del siglo XX",
+    "titulo": "Satie caminaba unos 10 kilómetros cada mañana para llegar a trabajar",
+    "dato": "El compositor Erik Satie salía a pie cada mañana de su casa en un suburbio de París hasta Montmartre, unos 10 kilómetros. Si perdía el último tren, regresaba caminando y llegaba poco antes del amanecer.",
+    "explicacion": "Satie trabajaba en los cafés, y la caminata era parte del método. No era raro: según el escritor Mason Currey, que estudió las rutinas de cientos de creadores, Gustav Mahler caminaba tres o cuatro horas después de comer y anotaba ideas en una libreta. Benjamin Britten decía que en sus paseos planeaba lo que escribiría después.\n\nLa caminata funciona como un hábito ancla: una hora fija, un recorrido fijo y la mente libre. No exige fuerza de voluntad cada día, porque ya forma parte del camino.",
+    "fuente": {
+     "nombre": "Slate: Mason Currey sobre las caminatas de los compositores (2013)",
+     "url": "https://www.slate.com/articles/arts/culturebox/features/2013/daily_rituals/tchaikovsky_beethoven_mahler_they_all_loved_taking_long_daily_walks.html"
+    },
+    "wiki": "Erik Satie",
+    "claves": [
+     {
+      "nombre": "Montmartre",
+      "quien": "Barrio de artistas en una colina de París, centro de cafés y cabarets a inicios del siglo XX.",
+      "wiki": "Montmartre"
+     },
+     {
+      "nombre": "Gustav Mahler",
+      "quien": "Compositor y director austriaco (1860–1911); caminaba horas cada tarde con su libreta.",
+      "wiki": "Gustav Mahler"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Cuánto caminaba Erik Satie cada mañana?",
+     "respuesta": "Unos 10 kilómetros, de su casa en un suburbio de París a Montmartre."
+    },
+    "fecha": "2026-12-29"
+   },
    {
     "claves": [
      {
@@ -1300,6 +1431,42 @@
   ],
   "El cosmos": [
    {
+    "materia": "El cosmos",
+    "pilar": "futuro",
+    "epoca": "2025",
+    "titulo": "En marzo de 2025, Saturno «perdió» sus anillos durante unas horas",
+    "dato": "El 23 de marzo de 2025, la Tierra cruzó el plano de los anillos de Saturno. Vistos de canto, casi desaparecieron: miden unos 273,600 km de lado a lado, pero solo unos 10 metros de grosor.",
+    "explicacion": "El eje de Saturno está inclinado unos 27 grados. Mientras el planeta da su vuelta al Sol, vemos los anillos desde arriba, desde abajo o, cada 13 a 15 años, exactamente de canto. Es como mirar una hoja de papel por su borde. Fue la primera vez desde 2009.\n\nLos anillos no se fueron: en unos meses volvieron a abrirse y alcanzarán su máxima inclinación vista desde la Tierra en 2032. Lo sorprendente es la proporción: si los anillos fueran tan anchos como una cancha de futbol, serían más delgados que una hoja de papel.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Saturn_with_Rings_Edge-On.jpg?width=900",
+     "alt": "Saturno con los anillos vistos casi de canto",
+     "pie": "Saturno con sus anillos de canto, en una imagen del telescopio Hubble.",
+     "credito": "Wikimedia Commons"
+    },
+    "fuente": {
+     "nombre": "Space.com: por qué desaparecen los anillos de Saturno (marzo 2025)",
+     "url": "https://www.space.com/stargazing/saturns-iconic-rings-will-disappear-this-weekend-heres-why"
+    },
+    "wiki": "Anillos de Saturno",
+    "claves": [
+     {
+      "nombre": "Saturno",
+      "quien": "Sexto planeta del sistema solar, famoso por sus anillos de hielo y roca.",
+      "wiki": "Saturno (planeta)"
+     },
+     {
+      "nombre": "Telescopio espacial Hubble",
+      "quien": "Telescopio en órbita que ha fotografiado los cruces de los anillos.",
+      "wiki": "Telescopio espacial Hubble"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Por qué parecieron desaparecer los anillos de Saturno en marzo de 2025?",
+     "respuesta": "Porque la Tierra cruzó su plano y los vimos de canto; miden unos 10 metros de grosor."
+    },
+    "fecha": "2026-12-29"
+   },
+   {
     "claves": [
      {
       "nombre": "Dídimo",
@@ -1447,17 +1614,6 @@
   ],
   "Etiqueta y protocolo": [
    {
-    "materia": "Etiqueta y protocolo",
-    "pilar": "gusto",
-    "epoca": "Década de 1840",
-    "titulo": "El «high tea» era la cena de los obreros, no un té elegante",
-    "dato": "Muchos hoteles venden el «high tea» como el té más refinado. Era lo contrario: la comida fuerte de la clase trabajadora al volver del trabajo, con carne o pescado, pan y té, servida en la mesa alta del comedor.",
-    "explicacion": "El té elegante, con sándwiches pequeños y pastelitos, es el *afternoon tea*, que se tomaba hacia las cinco en sillones bajos. Se atribuye su invención a Anna Russell, duquesa de Bedford, hacia 1840: la cena se había movido a las ocho o nueve de la noche y el hambre llegaba antes. La historiadora Jane Pettigrew matiza que ella lo puso de moda, no lo inventó: hay tés de la tarde documentados desde el siglo XVIII.\n\nLa diferencia dice mucho de cómo se usa la etiqueta: una palabra que suena «alta» se vende como lujo aunque su origen fuera humilde. Si te ofrecen un *high tea* con porcelana y sándwiches de pepino, lo que te están sirviendo es un *afternoon tea*.",
-    "fuente": {
-     "nombre": "The Irish Times: ¿quién inventó el té de la tarde?",
-     "url": "https://www.irishtimes.com/life-and-style/food-and-drink/who-invented-afternoon-tea-1.3809973"
-    },
-    "wiki": "Hora del té",
     "claves": [
      {
       "nombre": "Ducado de Bedford",
@@ -1470,6 +1626,16 @@
       "wiki": "Scone (pan)"
      }
     ],
+    "dato": "Muchos hoteles venden el «high tea» como el té más refinado. Era lo contrario: la comida fuerte de la clase trabajadora al volver del trabajo, con carne o pescado, pan y té, servida en la mesa alta del comedor.",
+    "epoca": "Década de 1840",
+    "explicacion": "El té elegante, con sándwiches pequeños y pastelitos, es el *afternoon tea*, que se tomaba hacia las cinco en sillones bajos. Se atribuye su invención a Anna Russell, duquesa de Bedford, hacia 1840: la cena se había movido a las ocho o nueve de la noche y el hambre llegaba antes. La historiadora Jane Pettigrew matiza que ella lo puso de moda, no lo inventó: hay tés de la tarde documentados desde el siglo XVIII.\n\nLa diferencia dice mucho de cómo se usa la etiqueta: una palabra que suena «alta» se vende como lujo aunque su origen fuera humilde. Si te ofrecen un *high tea* con porcelana y sándwiches de pepino, lo que te están sirviendo es un *afternoon tea*.",
+    "fecha": "2026-12-28",
+    "fuente": {
+     "nombre": "The Irish Times: ¿quién inventó el té de la tarde?",
+     "url": "https://www.irishtimes.com/life-and-style/food-and-drink/who-invented-afternoon-tea-1.3809973"
+    },
+    "materia": "Etiqueta y protocolo",
+    "pilar": "gusto",
     "profundizar": {
      "titulo": "TIME: breve historia de la hora del té (en inglés)",
      "url": "https://time.com/4640082/teatime-history/"
@@ -1478,7 +1644,8 @@
      "pregunta": "¿Qué era originalmente el «high tea»?",
      "respuesta": "La cena fuerte de la clase trabajadora, servida en la mesa alta; el té elegante es el «afternoon tea»."
     },
-    "fecha": "2026-12-28"
+    "titulo": "El «high tea» era la cena de los obreros, no un té elegante",
+    "wiki": "Hora del té"
    },
    {
     "claves": [
@@ -1727,6 +1894,36 @@
    }
   ],
   "Gastronomía, vino y destilados": [
+   {
+    "materia": "Gastronomía, vino y destilados",
+    "pilar": "gusto",
+    "epoca": "Siglo I",
+    "titulo": "El vino líquido más antiguo del mundo estaba en una urna funeraria en Sevilla",
+    "dato": "En 2019 apareció en Carmona, Sevilla, una tumba romana con una urna de vidrio. Dentro, los restos de un hombre estaban sumergidos en un líquido: un vino blanco de más de 2,000 años.",
+    "explicacion": "Un equipo de la Universidad de Córdoba, dirigido por el químico José Rafael Ruiz Arrebola, analizó el líquido y lo publicó en junio de 2024. Concluyó que era vino blanco de origen andaluz, probablemente de la zona de [[Montilla-Moriles|denominación de origen de vinos del sur de Córdoba, España, famosa por sus finos]]. Se conservó desde el siglo I porque la tumba quedó sellada.\n\nEl hallazgo desbancó a la botella de Espira, encontrada en Alemania en 1867 y fechada en el siglo IV. Muestra que el vino no solo se bebía en Roma: también acompañaba a los muertos.",
+    "fuente": {
+     "nombre": "Universidad de Córdoba vía EurekAlert: el vino más antiguo del mundo (junio 2024)",
+     "url": "https://www.eurekalert.org/news-releases/1048600"
+    },
+    "wiki": "Montilla-Moriles",
+    "claves": [
+     {
+      "nombre": "Carmona",
+      "quien": "Ciudad de Sevilla con una gran necrópolis romana.",
+      "wiki": "Carmona"
+     },
+     {
+      "nombre": "Montilla-Moriles",
+      "quien": "Zona vinícola de la que probablemente salió el vino.",
+      "wiki": "Montilla-Moriles"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Dónde se encontró el vino líquido más antiguo del mundo?",
+     "respuesta": "En una urna de vidrio de una tumba romana en Carmona, Sevilla; es vino blanco del siglo I."
+    },
+    "fecha": "2026-12-29"
+   },
    {
     "claves": [
      {
@@ -2167,6 +2364,46 @@
   ],
   "Inversión y finanzas personales": [
    {
+    "materia": "Inversión y finanzas personales",
+    "pilar": "patrimonio",
+    "epoca": "1661",
+    "titulo": "Los primeros billetes de Europa quebraron a su banco en tres años",
+    "dato": "En 1661, el Stockholms Banco de Suecia emitió los primeros billetes de Europa. Imprimió tantos que, para octubre de 1663, ya no podía cambiarlos por monedas. En 1664 dejó de operar.",
+    "explicacion": "Suecia usaba monedas de cobre enormes y pesadas, del tamaño de un plato. Johan Palmstruch, fundador del banco, ofreció papeles que valían lo mismo y se llevaban en el bolsillo. Funcionó, hasta que el banco prestó y emitió sin límite. Cuando la gente desconfió y pidió su cobre, no había suficiente. Palmstruch terminó en prisión, culpado de las pérdidas.\n\nDe la ruina salió una institución nueva. En 1668, el Parlamento sueco tomó el privilegio del banco; esa institución es hoy el Sveriges Riksbank, considerado el banco central más antiguo que sigue activo. La lección es la de toda [[corrida bancaria|retiro masivo de depósitos cuando la gente teme que el banco no pueda pagar]]: el papel vale lo que vale la confianza.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kreditivsedel_1661.png?width=900",
+     "alt": "Billete sueco de crédito de 1661 con firmas y sellos",
+     "pie": "Un «kreditivsedel» de 1661, de los primeros billetes de Europa.",
+     "credito": "Wikimedia Commons"
+    },
+    "fuente": {
+     "nombre": "Riksbank: 1661, los primeros billetes de Europa",
+     "url": "https://www.riksbank.se/en-gb/about-the-riksbank/history/historical-timeline/1600-1699/first-banknotes-in-europe/"
+    },
+    "profundizar": {
+     "titulo": "Wikipedia: Stockholms Banco (en inglés)",
+     "url": "https://en.wikipedia.org/wiki/Stockholms_Banco"
+    },
+    "wiki": "Sveriges Riksbank",
+    "claves": [
+     {
+      "nombre": "Sveriges Riksbank",
+      "quien": "El banco central de Suecia, heredero del privilegio de 1668.",
+      "wiki": "Sveriges Riksbank"
+     },
+     {
+      "nombre": "Papel moneda",
+      "quien": "Dinero en billetes, cuyo valor depende de la confianza en quien lo emite.",
+      "wiki": "Papel moneda"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Qué pasó con el banco que emitió los primeros billetes de Europa?",
+     "respuesta": "El Stockholms Banco emitió de más, no pudo cambiar sus billetes desde 1663 y cerró en 1664; de ahí salió el Riksbank en 1668."
+    },
+    "fecha": "2026-12-29"
+   },
+   {
     "claves": [
      {
       "nombre": "Bolsa de valores",
@@ -2289,23 +2526,6 @@
   ],
   "Liderazgo e influencia": [
    {
-    "materia": "Liderazgo e influencia",
-    "pilar": "caracter",
-    "epoca": "Década de 1720",
-    "titulo": "Los piratas votaban, y el capitán podía perder el puesto",
-    "dato": "En la época dorada de la piratería, muchas tripulaciones tenían constituciones escritas. Las de Bartholomew Roberts empezaban así: «Todo hombre tiene voto». El capitán y el intendente recibían dos partes del botín; los demás, una.",
-    "explicacion": "El economista Peter Leeson lo estudió en 2007 en el *Journal of Political Economy*. Su tesis: los piratas no tenían gobierno ni jueces que los protegieran, y un capitán con todo el poder podía robarles a ellos. Por eso inventaron [[contrapesos|reglas que limitan el poder de quien manda para que no abuse]]: el capitán mandaba en combate y el [[intendente|oficial elegido por la tripulación que repartía el botín y la comida]] en lo demás.\n\nLos códigos regulaban también el juego, las armas, los duelos y la deserción. Leeson concluye que esa organización hizo de los piratas uno de los grupos criminales más sofisticados de la historia. La lección de liderazgo es incómoda: incluso entre ladrones, nadie sigue mucho tiempo a un jefe que puede abusar sin límite.",
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/General_History_of_the_Pyrates_-_Captain_Bartholomew_Roberts_with_two_Ships.jpg?width=900",
-     "alt": "Grabado del pirata Bartholomew Roberts con dos barcos",
-     "pie": "Bartholomew Roberts en un grabado de *A General History of the Pyrates* (1724).",
-     "credito": "Wikimedia Commons"
-    },
-    "fuente": {
-     "nombre": "Leeson (2007), An-arrgh-chy: The Law and Economics of Pirate Organization, Journal of Political Economy",
-     "url": "https://econpapers.repec.org/RePEc:ucp:jpolec:v:115:y:2007:i:6:p:1049-1094"
-    },
-    "wiki": "Código de conducta pirata",
     "claves": [
      {
       "nombre": "Bartholomew Roberts",
@@ -2318,11 +2538,28 @@
       "wiki": "Edad de oro de la piratería"
      }
     ],
+    "dato": "En la época dorada de la piratería, muchas tripulaciones tenían constituciones escritas. Las de Bartholomew Roberts empezaban así: «Todo hombre tiene voto». El capitán y el intendente recibían dos partes del botín; los demás, una.",
+    "epoca": "Década de 1720",
+    "explicacion": "El economista Peter Leeson lo estudió en 2007 en el *Journal of Political Economy*. Su tesis: los piratas no tenían gobierno ni jueces que los protegieran, y un capitán con todo el poder podía robarles a ellos. Por eso inventaron [[contrapesos|reglas que limitan el poder de quien manda para que no abuse]]: el capitán mandaba en combate y el [[intendente|oficial elegido por la tripulación que repartía el botín y la comida]] en lo demás.\n\nLos códigos regulaban también el juego, las armas, los duelos y la deserción. Leeson concluye que esa organización hizo de los piratas uno de los grupos criminales más sofisticados de la historia. La lección de liderazgo es incómoda: incluso entre ladrones, nadie sigue mucho tiempo a un jefe que puede abusar sin límite.",
+    "fecha": "2026-12-28",
+    "fuente": {
+     "nombre": "Leeson (2007), An-arrgh-chy: The Law and Economics of Pirate Organization, Journal of Political Economy",
+     "url": "https://econpapers.repec.org/RePEc:ucp:jpolec:v:115:y:2007:i:6:p:1049-1094"
+    },
+    "imagen": {
+     "alt": "Grabado del pirata Bartholomew Roberts con dos barcos",
+     "credito": "Wikimedia Commons",
+     "pie": "Bartholomew Roberts en un grabado de *A General History of the Pyrates* (1724).",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/General_History_of_the_Pyrates_-_Captain_Bartholomew_Roberts_with_two_Ships.jpg?width=900"
+    },
+    "materia": "Liderazgo e influencia",
+    "pilar": "caracter",
     "repaso": {
      "pregunta": "¿Por qué los piratas limitaban el poder de su capitán, según Peter Leeson?",
      "respuesta": "Porque no tenían gobierno que los protegiera, y un capitán sin límites podía abusar de su propia tripulación."
     },
-    "fecha": "2026-12-28"
+    "titulo": "Los piratas votaban, y el capitán podía perder el puesto",
+    "wiki": "Código de conducta pirata"
    },
    {
     "claves": [
@@ -2578,6 +2815,36 @@
    }
   ],
   "Mente y decisiones": [
+   {
+    "materia": "Mente y decisiones",
+    "pilar": "mente",
+    "epoca": "1948",
+    "titulo": "Un profesor dio el mismo horóscopo a 39 alumnos, y casi todos se reconocieron",
+    "dato": "En 1948, el psicólogo Bertram Forer entregó a 39 estudiantes un «diagnóstico» personal. Le dieron, en promedio, 4.3 de 5 puntos de exactitud. Todos habían recibido el mismo texto, copiado de un libro de astrología.",
+    "explicacion": "Las frases eran tan generales que valían para cualquiera: «tienes una gran necesidad de gustar a los demás», «tienes tendencia a la autocrítica». Cada alumno sintió que hablaban de él. Hoy se llama [[efecto Forer|tendencia a aceptar como propia una descripción vaga que serviría para casi cualquier persona]]; en 1956 el psicólogo Paul Meehl lo bautizó también «efecto Barnum».\n\nEl efecto explica por qué funcionan horóscopos, lecturas de personalidad y algunos «perfiles» de consultoría. La defensa es sencilla: antes de creer que algo te describe, pregúntate si describiría igual a tu vecino.",
+    "fuente": {
+     "nombre": "Wikipedia: Efecto Forer",
+     "url": "https://es.wikipedia.org/wiki/Efecto_Forer"
+    },
+    "wiki": "Efecto Forer",
+    "claves": [
+     {
+      "nombre": "Lectura en frío",
+      "quien": "La técnica de adivinos y mentalistas que usa frases generales para parecer que saben de ti.",
+      "wiki": "Lectura en frío"
+     },
+     {
+      "nombre": "P. T. Barnum",
+      "quien": "Empresario del circo estadounidense; su nombre se usa para este efecto por su fama de dar «algo para todos».",
+      "wiki": "P. T. Barnum"
+     }
+    ],
+    "repaso": {
+     "pregunta": "¿Qué demostró Bertram Forer en 1948?",
+     "respuesta": "Que 39 alumnos calificaron con 4.3 de 5 un perfil «personal» que era idéntico para todos y venía de un libro de astrología."
+    },
+    "fecha": "2026-12-29"
+   },
    {
     "claves": [
      {
@@ -2855,17 +3122,6 @@
   ],
   "Negocios y estrategia": [
    {
-    "materia": "Negocios y estrategia",
-    "pilar": "patrimonio",
-    "epoca": "1956",
-    "titulo": "McDonald's gana tanto con terrenos como con hamburguesas",
-    "dato": "En 1956, Harry Sonneborn creó para Ray Kroc una empresa aparte, Franchise Realty, que compraba o rentaba los terrenos y los subarrendaba a los franquiciatarios. Empezó cobrando 20% más de lo que pagaba, y luego 40%.",
-    "explicacion": "Las regalías por ventas eran pequeñas y llegaban tarde; la renta era segura cada mes y le daba a McDonald's control sobre cada local. Si un franquiciatario no cumplía, perdía el lugar. Sonneborn fue el primer presidente de la empresa, de 1959 a 1967. La película *Hambre de poder* (2016) le pone en la boca la idea: «No estás en el negocio de las hamburguesas, sino en el de bienes raíces».\n\nHoy cerca de 95% de sus 43,477 restaurantes son franquicias. En 2024, de 25,920 millones de dólares de ingresos, 15,715 millones, unos 61%, vinieron de franquicias: renta, regalías y cuotas. Lo que el cliente ve es comida; el balance, en gran parte, es [[inmobiliario|negocio de comprar, rentar y administrar terrenos y edificios]].",
-    "fuente": {
-     "nombre": "McDonald's, informe anual 10-K 2024 (SEC)",
-     "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390825000012/mcd-20241231.htm"
-    },
-    "wiki": "McDonald's",
     "claves": [
      {
       "nombre": "Ray Kroc",
@@ -2883,11 +3139,22 @@
       "wiki": "The Founder"
      }
     ],
+    "dato": "En 1956, Harry Sonneborn creó para Ray Kroc una empresa aparte, Franchise Realty, que compraba o rentaba los terrenos y los subarrendaba a los franquiciatarios. Empezó cobrando 20% más de lo que pagaba, y luego 40%.",
+    "epoca": "1956",
+    "explicacion": "Las regalías por ventas eran pequeñas y llegaban tarde; la renta era segura cada mes y le daba a McDonald's control sobre cada local. Si un franquiciatario no cumplía, perdía el lugar. Sonneborn fue el primer presidente de la empresa, de 1959 a 1967. La película *Hambre de poder* (2016) le pone en la boca la idea: «No estás en el negocio de las hamburguesas, sino en el de bienes raíces».\n\nHoy cerca de 95% de sus 43,477 restaurantes son franquicias. En 2024, de 25,920 millones de dólares de ingresos, 15,715 millones, unos 61%, vinieron de franquicias: renta, regalías y cuotas. Lo que el cliente ve es comida; el balance, en gran parte, es [[inmobiliario|negocio de comprar, rentar y administrar terrenos y edificios]].",
+    "fecha": "2026-12-28",
+    "fuente": {
+     "nombre": "McDonald's, informe anual 10-K 2024 (SEC)",
+     "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390825000012/mcd-20241231.htm"
+    },
+    "materia": "Negocios y estrategia",
+    "pilar": "patrimonio",
     "repaso": {
      "pregunta": "¿Qué idea de Harry Sonneborn cambió el negocio de McDonald's?",
      "respuesta": "Que la empresa fuera dueña o arrendataria de los terrenos y se los subarrendara a los franquiciatarios con un margen."
     },
-    "fecha": "2026-12-28"
+    "titulo": "McDonald's gana tanto con terrenos como con hamburguesas",
+    "wiki": "McDonald's"
    },
    {
     "claves": [
@@ -3542,23 +3809,6 @@
   ],
   "Retórica y oratoria": [
    {
-    "materia": "Retórica y oratoria",
-    "pilar": "mente",
-    "epoca": "1952",
-    "titulo": "El primer político que usó un teleprónter lo odió",
-    "dato": "En la convención republicana de 1952, el expresidente Herbert Hoover leyó su discurso en un teleprónter, un invento de apenas dos años. No le fue bien. Se le atribuye esta frase: «Este maldito aparato; lo haría mejor sin él».",
-    "explicacion": "El [[teleprónter|pantalla que muestra el texto a quien habla, para leerlo mirando al público o a la cámara]] lo crearon Fred Barton, actor de Broadway, Irving Kahn, de la 20th Century Fox, y el ingeniero Hubert Schlafly. Se estrenó en una telenovela de la CBS el 4 de diciembre de 1950, para que los actores no olvidaran sus líneas.\n\nKahn convenció a los oradores de la convención de 1952 de probarlo. Eisenhower lo usó en su campaña, y en 1954 fue el primer presidente que leyó un informe al Congreso en uno. El aparato cambió la oratoria: el discurso leído empezó a parecer improvisado.",
-    "imagen": {
-     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Teleprompter_schematic.svg?width=900",
-     "alt": "Esquema de un teleprónter con espejo",
-     "pie": "Esquema de un teleprónter: el texto se refleja en un vidrio frente a la cámara.",
-     "credito": "Wikimedia Commons"
-    },
-    "fuente": {
-     "nombre": "Biblioteca Presidencial Herbert Hoover: Hoover and the TelePrompTer",
-     "url": "https://hoover.blogs.archives.gov/2016/06/08/hoover-and-the-teleprompter"
-    },
-    "wiki": "Teleprónter",
     "claves": [
      {
       "nombre": "Herbert Hoover",
@@ -3571,6 +3821,22 @@
       "wiki": "Dwight D. Eisenhower"
      }
     ],
+    "dato": "En la convención republicana de 1952, el expresidente Herbert Hoover leyó su discurso en un teleprónter, un invento de apenas dos años. No le fue bien. Se le atribuye esta frase: «Este maldito aparato; lo haría mejor sin él».",
+    "epoca": "1952",
+    "explicacion": "El [[teleprónter|pantalla que muestra el texto a quien habla, para leerlo mirando al público o a la cámara]] lo crearon Fred Barton, actor de Broadway, Irving Kahn, de la 20th Century Fox, y el ingeniero Hubert Schlafly. Se estrenó en una telenovela de la CBS el 4 de diciembre de 1950, para que los actores no olvidaran sus líneas.\n\nKahn convenció a los oradores de la convención de 1952 de probarlo. Eisenhower lo usó en su campaña, y en 1954 fue el primer presidente que leyó un informe al Congreso en uno. El aparato cambió la oratoria: el discurso leído empezó a parecer improvisado.",
+    "fecha": "2026-12-28",
+    "fuente": {
+     "nombre": "Biblioteca Presidencial Herbert Hoover: Hoover and the TelePrompTer",
+     "url": "https://hoover.blogs.archives.gov/2016/06/08/hoover-and-the-teleprompter"
+    },
+    "imagen": {
+     "alt": "Esquema de un teleprónter con espejo",
+     "credito": "Wikimedia Commons",
+     "pie": "Esquema de un teleprónter: el texto se refleja en un vidrio frente a la cámara.",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Teleprompter_schematic.svg?width=900"
+    },
+    "materia": "Retórica y oratoria",
+    "pilar": "mente",
     "profundizar": {
      "titulo": "Smithsonian: breve historia del teleprónter (en inglés)",
      "url": "https://www.smithsonianmag.com/history/a-brief-history-of-the-teleprompter-88039053/"
@@ -3579,7 +3845,8 @@
      "pregunta": "¿Quién fue el primer político en usar un teleprónter en público y dónde?",
      "respuesta": "Herbert Hoover, en la convención republicana de 1952 en Chicago; no le gustó."
     },
-    "fecha": "2026-12-28"
+    "titulo": "El primer político que usó un teleprónter lo odió",
+    "wiki": "Teleprónter"
    },
    {
     "claves": [
@@ -3699,17 +3966,6 @@
   ],
   "Salud y longevidad": [
    {
-    "materia": "Salud y longevidad",
-    "pilar": "cuerpo",
-    "epoca": "2050",
-    "titulo": "Para 2050 viviremos 4.5 años más, pero no todos sanos",
-    "dato": "Según la proyección del Estudio de la Carga Mundial de Enfermedades, publicada en *The Lancet* en mayo de 2024, la esperanza de vida mundial pasará de 73.6 años en 2022 a 78.1 en 2050. Los hombres ganarían 4.9 años y las mujeres 4.2.",
-    "explicacion": "El dato escondido está en la [[esperanza de vida saludable|años que se espera vivir con buena salud, sin enfermedad ni discapacidad importante]]: subiría solo de 64.8 a 67.4 años, 2.6 años. Es decir, buena parte de los años nuevos se vivirían con alguna enfermedad.\n\nLa razón es un cambio de enemigo. Cada vez mueren menos personas por infecciones y más por [[enfermedades no transmisibles|las que no se contagian, como las del corazón, el cáncer, la diabetes o la EPOC]]. Y sus causas principales son la obesidad, la presión alta, la mala alimentación y el tabaco. Son proyecciones: dependen de lo que hagamos con esos factores.",
-    "fuente": {
-     "nombre": "IHME vía EurekAlert (16 may 2024): pronóstico GBD 2021 en The Lancet",
-     "url": "https://www.eurekalert.org/news-releases/1044685"
-    },
-    "wiki": "Esperanza de vida",
     "claves": [
      {
       "nombre": "Estudio sobre la carga mundial de enfermedades",
@@ -3722,11 +3978,22 @@
       "wiki": "Enfermedad no transmisible"
      }
     ],
+    "dato": "Según la proyección del Estudio de la Carga Mundial de Enfermedades, publicada en *The Lancet* en mayo de 2024, la esperanza de vida mundial pasará de 73.6 años en 2022 a 78.1 en 2050. Los hombres ganarían 4.9 años y las mujeres 4.2.",
+    "epoca": "2050",
+    "explicacion": "El dato escondido está en la [[esperanza de vida saludable|años que se espera vivir con buena salud, sin enfermedad ni discapacidad importante]]: subiría solo de 64.8 a 67.4 años, 2.6 años. Es decir, buena parte de los años nuevos se vivirían con alguna enfermedad.\n\nLa razón es un cambio de enemigo. Cada vez mueren menos personas por infecciones y más por [[enfermedades no transmisibles|las que no se contagian, como las del corazón, el cáncer, la diabetes o la EPOC]]. Y sus causas principales son la obesidad, la presión alta, la mala alimentación y el tabaco. Son proyecciones: dependen de lo que hagamos con esos factores.",
+    "fecha": "2026-12-28",
+    "fuente": {
+     "nombre": "IHME vía EurekAlert (16 may 2024): pronóstico GBD 2021 en The Lancet",
+     "url": "https://www.eurekalert.org/news-releases/1044685"
+    },
+    "materia": "Salud y longevidad",
+    "pilar": "cuerpo",
     "repaso": {
      "pregunta": "¿Por qué crecerá menos la esperanza de vida saludable que la total hacia 2050?",
      "respuesta": "Porque muchos años nuevos se vivirán con enfermedades crónicas: la saludable sube 2.6 años y la total, 4.5."
     },
-    "fecha": "2026-12-28"
+    "titulo": "Para 2050 viviremos 4.5 años más, pero no todos sanos",
+    "wiki": "Esperanza de vida"
    },
    {
     "claves": [

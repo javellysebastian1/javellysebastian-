@@ -1,0 +1,934 @@
+{
+ "schemaVersion": 6,
+ "id": "auxo-2026-12-29",
+ "numero": 68,
+ "fecha": "2026-12-29",
+ "disponibleDesde": "2026-12-29T08:00:00-06:00",
+ "titulo": "1874: Músorgski y Cuadros de una exposición, caminar por un museo con los oídos",
+ "temporada": {
+  "id": "t12",
+  "numero": 12,
+  "titulo": "La música que hay que conocer",
+  "episodio": 3,
+  "totalEpisodios": 6
+ },
+ "portada": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Modest_M%C3%BAsorgski,_por_Ili%C3%A1_Repin.jpg?width=900",
+  "alt": "Retrato de Modest Músorgski con bata y el cabello revuelto",
+  "pie": "Modest Músorgski pintado por Iliá Repin en 1881, días antes de morir.",
+  "credito": "Wikimedia Commons"
+ },
+ "calentamiento": [
+  {
+   "pregunta": "¿Qué hacía la *idée fixe* en la Sinfonía fantástica de Berlioz?",
+   "respuesta": "Representaba a la amada y regresaba transformada en cada movimiento.",
+   "origen": "Edición #67"
+  },
+  {
+   "pregunta": "¿Qué es un costo hundido?",
+   "respuesta": "Un gasto que ya ocurrió y no se recupera; no debería pesar al decidir, como mostró el Concorde.",
+   "origen": "Edición #67"
+  },
+  {
+   "pregunta": "¿Dónde se estrenó L'Orfeo de Monteverdi en 1607?",
+   "respuesta": "En el Palacio Ducal de Mantua.",
+   "origen": "Edición #66"
+  }
+ ],
+ "noticias": [
+  {
+   "id": "n1",
+   "ambito": "mundo",
+   "ambitoTexto": "Mundo",
+   "fecha": "2026-12-28",
+   "historiaEnCurso": {
+    "id": "cuba-eeuu-2026",
+    "titulo": "Estados Unidos contra Cuba",
+    "capitulo": 1,
+    "dondeIbamos": "Desde hace semanas, Estados Unidos reunía fuerzas en el Caribe y apretaba el bloqueo de combustible a la isla. Trump había dicho que decidiría «en las próximas semanas» si buscaba derribar al gobierno de La Habana."
+   },
+   "titular": "Estados Unidos bombardea instalaciones militares en el puerto de La Habana",
+   "quePaso": "En la madrugada del lunes 28 de diciembre, Donald Trump anunció lo que llamó «un ataque de precisión contra Cuba para eliminar su programa ofensivo de drones y misiles». Según la Casa Blanca, el objetivo fue una instalación militar y un astillero naval del puerto de La Habana, donde Cuba armaba y probaba drones de ataque.\n\nEl general Dan Caine dijo que cuatro aviones F-35A lanzaron bombas de pequeño diámetro poco antes de las 3 de la mañana, hora de La Habana. Un funcionario estadounidense habló de «cuatro bodegas» con drones aéreos y submarinos, y de un ataque «limitado». Trump lo calificó de «completamente exitoso» y advirtió: si Cuba hace «cualquier movimiento ofensivo», habrá «un ataque mucho más poderoso».\n\nSegún ABC News, el canciller cubano anunció ese mismo lunes que Cuba rompe sus relaciones diplomáticas con Estados Unidos. El presidente Miguel Díaz-Canel negó que la isla tuviera armas que amenazaran a Estados Unidos. Rusia y China condenaron el ataque. El Consejo de Seguridad de la ONU tiene previsto reunirse hoy martes a las 10 de la mañana, hora de Nueva York.",
+   "aMiQue": "Hecho: el peso cerró el lunes en 19.90 por dólar, una pérdida de 0.29%, y cortó dos días de ganancias (datos de Banxico citados por El CEO). Monex atribuyó el golpe a la mayor aversión al riesgo.\n\nHecho: aerolíneas mexicanas cancelaron vuelos a Cuba en plena temporada vacacional (ver la siguiente noticia).\n\nInterpretación: si el conflicto escala, lo que más puede moverse para un emprendedor en Guadalajara es el tipo de cambio. Cotizar importaciones de enero con margen para un dólar cerca de 20 es prudente.",
+   "contexto": "Es la primera acción militar directa de Estados Unidos contra territorio cubano en décadas. La Casa Blanca presenta el ataque como defensa: dice que los drones cubanos amenazaban refinerías y rutas comerciales del golfo de México. Esa es la versión del gobierno estadounidense, no un hecho comprobado. ABC News reportó, con fuentes anónimas, que funcionarios de Trump dijeron a legisladores que no había pruebas de un ataque cubano inminente.\n\nLas cifras de víctimas no están claras en las fuentes consultadas.",
+   "queVigilar": "La sesión del Consejo de Seguridad de este martes, si Cuba responde y si Washington lanza más ataques. Trump dijo que, idealmente, quiere ver «una Cuba libre». También la postura de México, que envía ayuda humanitaria a la isla.",
+   "fuentes": [
+    {
+     "nombre": "Casa Blanca: hoja informativa sobre el ataque (28 dic 2026)",
+     "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/"
+    },
+    {
+     "nombre": "NBC 6 South Florida: cómo ocurrió el ataque (28 dic 2026)",
+     "url": "https://www.nbcmiami.com/news/local/cuba/what-we-know-about-how-the-strike-against-cuba-happened-target-weapons-used/3904718/"
+    },
+    {
+     "nombre": "ABC News: cobertura en vivo (29 dic 2026)",
+     "url": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514"
+    },
+    {
+     "nombre": "El CEO: el peso y el ataque a Cuba (28 dic 2026)",
+     "url": "https://elceo.com/mercados/tipo-de-cambio-peso-dolar-hoy-28-de-diciembre-de-2026/"
+    }
+   ]
+  },
+  {
+   "id": "n2",
+   "ambito": "mexico",
+   "ambitoTexto": "México",
+   "fecha": "2026-12-28",
+   "titular": "Viva y Aeroméxico cancelan vuelos a La Habana; Sheinbaum rechaza que un país defina el futuro de otro",
+   "quePaso": "Viva canceló sus vuelos a Cuba del 28 al 30 de diciembre: 16 vuelos entre Cancún, Monterrey, Mérida, el AIFA, La Habana y Camagüey, según Bloomberg Línea. Aeroméxico canceló todos sus vuelos a La Habana del lunes 28 y no ha dicho cuándo volverá.\n\nLa autoridad de aviación de Estados Unidos (FAA) cerró el espacio aéreo de La Habana a sus aerolíneas hasta las 8:00 del martes 29. La agencia europea (EASA) recomendó no volar ahí al menos hasta el 4 de enero.\n\nLa presidenta Claudia Sheinbaum dijo: «Nunca México ha estado de acuerdo en que un país defina el futuro de otro país», y ratificó la ayuda humanitaria a Cuba. Según un mensaje citado por López-Dóriga, Trump respondió: «Que se ocupe de sus asuntos».",
+   "aMiQue": "Hecho: Viva ofrece reembolso, y Aeroméxico permite cambiar la fecha sin penalización hasta el 1 de enero para boletos emitidos hasta el 28 de diciembre. Aeroméxico no cubre hotel, comidas ni transporte.\n\nHecho: la indemnización mínima de 25% de la Ley de Aviación Civil aplica cuando la cancelación es culpa de la aerolínea. Bloomberg Línea interpreta que un cierre del espacio aéreo por una operación militar no entra en ese caso.\n\nInterpretación: si tienes viajes de trabajo o clientes con rutas por el Caribe, revisa hoy las políticas de cambio. Y la relación México–Estados Unidos suma un punto de fricción justo cuando sigue abierta la revisión del T-MEC.",
+   "contexto": "México ha sido el principal apoyo diplomático y humanitario de Cuba en la región. A inicios de 2026 detuvo los envíos de petróleo a la isla, y Sheinbaum lo llamó «una decisión soberana». El 21 de diciembre ya había advertido que las intervenciones militares no llevan «a nada bueno».",
+   "queVigilar": "Si Viva y Aeroméxico extienden las cancelaciones después del 30 de diciembre, la postura de México en la ONU y cualquier respuesta comercial de Washington.",
+   "fuentes": [
+    {
+     "nombre": "Bloomberg Línea: vuelos de México a Cuba tras el ataque (28 dic 2026)",
+     "url": "https://www.bloomberglinea.com/latinoamerica/mexico/vuelos-de-mexico-a-cuba-tras-el-ataque-de-eeuu-que-rutas-se-cancelan-y-que-puede-reclamar-el-pasajero/"
+    },
+    {
+     "nombre": "El CEO: Viva y Aeroméxico cancelan vuelos a Cuba (28 dic 2026)",
+     "url": "https://elceo.com/actualidad/viva-y-aeromexico-suspenden-vuelos-a-cuba-tras-ataque-de-estados-unidos/"
+    },
+    {
+     "nombre": "López-Dóriga Digital: vuelos y reacción de Sheinbaum (28 dic 2026)",
+     "url": "https://lopezdoriga.com/nacional/ataque-de-estados-unidos-a-cuba-afecta-vuelos-de-aerolineas-mexicanas-hacia-la-habana/"
+    }
+   ]
+  }
+ ],
+ "historia": {
+  "tarjetas": [
+   {
+    "tipo": "adivina",
+    "gancho": "Un compositor convirtió los dibujos de un amigo muerto en música para piano. Hoy casi todos la escuchan con orquesta. ¿Por qué?",
+    "contexto": "San Petersburgo, febrero de 1874. En la [[Academia Imperial de las Artes|la principal escuela de arte de Rusia, fundada en el siglo XVIII]] cuelgan más de 400 obras de Víktor Hartmann, arquitecto y pintor. Murió el 4 de agosto de 1873, de un aneurisma, a los 39 años.\n\nEntre los visitantes está su amigo Modest Músorgski. Ese mismo año escribe una suite para piano: diez piezas, una por cuadro, unidas por un paseo. La llama *Cuadros de una exposición*.",
+    "pregunta": "¿Por qué la versión más famosa de la obra no es la que escribió Músorgski?",
+    "opciones": [
+     "Porque él mismo la reescribió para orquesta antes de morir",
+     "Porque Maurice Ravel la orquestó en 1922, por encargo del director Serguéi Kusevitski",
+     "Porque quedó inconclusa y otro compositor la terminó"
+    ],
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Viktor_Hartmann.jpg?width=900",
+     "alt": "Retrato fotográfico de Víktor Hartmann",
+     "pie": "Víktor Hartmann (1834–1873), el amigo cuya muerte inspiró la obra.",
+     "credito": "Wikimedia Commons"
+    }
+   },
+   {
+    "tipo": "historia",
+    "titulo": "Un paseo por el museo de un amigo",
+    "texto": "Músorgski era miembro de [[Los Cinco|grupo de compositores rusos del siglo XIX que buscaba una música nacional, sin copiar a los alemanes]]. No vivía de la música. Trabajaba como funcionario público, y la última década de su vida la pasó en oficinas del gobierno.\n\nHartmann era su amigo y compartía su idea: un arte ruso con raíces propias. Cuando murió de golpe, el crítico Vladímir Stásov organizó una exposición póstuma con sus obras. Músorgski la recorrió y decidió contarla con el piano.\n\nNo escribió solo diez retratos. Escribió también el camino entre ellos. La pieza que abre la obra se llama *Promenade*, «paseo». Es el propio Músorgski caminando por la sala, a veces tranquilo, a veces conmovido. Vuelve completa una segunda vez y luego en fragmentos, cada vez con otro ánimo, como quien se detiene a pensar entre un cuadro y otro.\n\nLos cuadros son de todo tipo. Un gnomo deforme que se arrastra. Un castillo medieval con un trovador. Niños que juegan en las Tullerías de París. *Bydlo*, una carreta polaca tirada por bueyes. Un ballet de pollitos dentro de sus cascarones. Las catacumbas de París. La cabaña de [[Baba Yaga|bruja del folclor eslavo que vive en una choza sobre patas de gallina]]. Y al final, *La gran puerta de Kiev*, con el sonido de las campanas rusas.\n\nMúsorgski nunca oyó su obra con orquesta. En febrero de 1881 entró al hospital militar de San Petersburgo tras varios ataques epilépticos, y murió el 28 de marzo, a los 42 años. Su amigo Iliá Repin lo pintó ahí pocos días antes: despeinado, con bata y la nariz roja.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hartmann_-_Hut_of_Baba_Yaga.jpg?width=900",
+     "alt": "Dibujo de Hartmann de un reloj en forma de cabaña sobre patas de gallina",
+     "pie": "La cabaña de Baba Yaga según Hartmann: en realidad, el diseño de un reloj.",
+     "credito": "Wikimedia Commons"
+    }
+   },
+   {
+    "tipo": "giro",
+    "titulo": "La obra famosa la terminó otro oído",
+    "texto": "La respuesta es la segunda. En 1922, el director ruso [[Serguéi Kusevitski|director de orquesta (1874–1951) que luego dirigió la Sinfónica de Boston]] encargó a Maurice Ravel una versión para orquesta. Kusevitski dirigía entonces los Concerts Symphoniques de París y se quedó con los derechos de esa versión hasta 1929.\n\nRavel no copió las notas: las tradujo. Dio el gnomo a los instrumentos graves, la carreta a una tuba que sube y baja con esfuerzo, y las campanas de Kiev a toda la orquesta. Desde entonces, la mayoría conoce la obra por esa traducción.\n\nHay un segundo giro. Muchos de los cuadros de Hartmann se perdieron, y algunos «cuadros» eran diseños, no pinturas. La cabaña de Baba Yaga era el dibujo de un reloj. *La gran puerta de Kiev* era el proyecto de un monumento en honor del zar Alejandro II, en estilo ruso antiguo, que nunca se construyó. La música hizo famosos edificios que no existen.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hartmann_--_Plan_for_a_City_Gate.jpg?width=900",
+     "alt": "Dibujo arquitectónico de Hartmann de una gran puerta con cúpula",
+     "pie": "El proyecto de Hartmann para la puerta de Kiev: un monumento que nunca se levantó.",
+     "credito": "Wikimedia Commons"
+    }
+   },
+   {
+    "tipo": "herramienta",
+    "nombre": "Traduce el efecto, no la forma",
+    "texto": "Músorgski pasó dibujos a sonidos. Ravel pasó un piano a cien músicos. Ninguno copió: los dos tradujeron. Sirve cada vez que llevas una idea de un formato a otro.\n\n1) **Pregunta qué debe sentir el público.** No qué tenía el original, sino qué provocaba: pesadez, risa, asombro.\n\n2) **Busca el recurso propio del nuevo medio.** El piano no tiene tuba; la orquesta sí. Una etiqueta no tiene música; una barra sí.\n\n3) **Conserva el hilo.** El *Promenade* une todo. Al traducir, mantén un elemento que el público reconozca en cada formato.\n\nCon estas tres preguntas, una idea sobrevive al cambio de formato sin volverse una copia pobre."
+   },
+   {
+    "tipo": "dondeMas",
+    "titulo": "De la sala de conciertos al anaquel",
+    "texto": "**En la música.** La obra siguió traduciéndose. En 1971, el grupo de rock progresivo Emerson, Lake & Palmer publicó su propia versión. En 1975, el japonés Isao Tomita la grabó solo con [[sintetizador|instrumento electrónico que genera y transforma sonidos]]. Cada versión cambió el medio y conservó el paseo.\n\n**En los negocios.** Una marca premium vive el mismo reto. La botella en el anaquel, la mesa de un bar en Providencia y un video de quince segundos son medios distintos. Copiar el mismo diseño en todos casi nunca funciona. Funciona traducir: preguntar qué debe sentir el cliente en cada lugar y usar lo que ese lugar ofrece."
+   },
+   {
+    "tipo": "llevaloATuVida",
+    "pregunta": "¿Qué idea tuya vive solo en un formato y merece traducirse a otro?",
+    "texto": "Piensa en una presentación, un empaque o un texto. Imagina cómo lo haría Ravel: mismo efecto, otros instrumentos."
+   },
+   {
+    "tipo": "paraRecordar",
+    "frase": "Traducir no es copiar: es lograr el mismo efecto con otros instrumentos."
+   }
+  ],
+  "paraProfundizar": {
+   "titulo": "Wikipedia: Cuadros de una exposición, con la lista de piezas y versiones",
+   "url": "https://es.wikipedia.org/wiki/Cuadros_de_una_exposici%C3%B3n",
+   "minutos": 8
+  },
+  "repaso": [
+   {
+    "pregunta": "¿Qué representa el *Promenade* en Cuadros de una exposición?",
+    "respuesta": "El paseo del propio Músorgski entre un cuadro y otro; vuelve con distinto ánimo a lo largo de la obra."
+   },
+   {
+    "pregunta": "¿Quién hizo la versión orquestal más famosa y para quién?",
+    "respuesta": "Maurice Ravel, en 1922, por encargo del director Serguéi Kusevitski."
+   }
+  ],
+  "fuentes": [
+   {
+    "nombre": "Wikipedia: Cuadros de una exposición",
+    "url": "https://es.wikipedia.org/wiki/Cuadros_de_una_exposici%C3%B3n"
+   },
+   {
+    "nombre": "Wikipedia: Víktor Hartmann",
+    "url": "https://es.wikipedia.org/wiki/V%C3%ADktor_Hartmann"
+   },
+   {
+    "nombre": "Wikipedia: Modest Músorgski",
+    "url": "https://es.wikipedia.org/wiki/Modest_M%C3%BAsorgski"
+   }
+  ]
+ },
+ "materias": [
+  {
+   "materia": "Historia y geopolítica",
+   "pilar": "mundo",
+   "formato": "diaQueCambio",
+   "titulo": "1 de enero de 1994: México entra al TLCAN y despierta con el EZLN",
+   "contexto": "El 1 de enero de 1994, a las 00:00, entró en vigor el [[Tratado de Libre Comercio de América del Norte|acuerdo que eliminó gran parte de los aranceles entre México, Estados Unidos y Canadá]]. El gobierno de Carlos Salinas lo presentaba como la entrada de México al primer mundo.\n\nEsa misma madrugada, cientos de indígenas armados del Ejército Zapatista de Liberación Nacional tomaron San Cristóbal de las Casas, Altamirano, Las Margaritas, Ocosingo y Chanal, en Chiapas.",
+   "pregunta": "¿Cuánto duraron los combates antes de que el gobierno anunciara un alto el fuego?",
+   "opciones": [
+    "Doce días",
+    "Seis meses",
+    "Dos años"
+   ],
+   "correcta": 0,
+   "revelacion": "Fue una rebelión de doce días. El 10 de enero, Salinas nombró a Manuel Camacho Solís comisionado para la paz, y el 12 de enero el gobierno anunció un alto el fuego unilateral. Empezó un diálogo que duró años y terminó con los Acuerdos de San Andrés.\n\nLa coincidencia de fechas no fue casual. Los zapatistas eligieron el día del tratado para decir que el país moderno dejaba fuera a millones de indígenas. Su vocero, el subcomandante Marcos, se volvió una figura mundial; en 1995 el gobierno lo identificó como Rafael Sebastián Guillén.\n\nEse día explica dos Méxicos que todavía conviven: el que exporta a Estados Unidos y el que no recibe los beneficios. Hoy el TLCAN se llama T-MEC, y su revisión sigue abierta.",
+   "idea": "Un mismo día puede abrir una puerta y mostrar quién se quedó afuera.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cobertura_levantamiento_zapatista_1994.jpg?width=900",
+    "alt": "Cobertura periodística del levantamiento zapatista de 1994",
+    "pie": "Cobertura del levantamiento zapatista en Chiapas, enero de 1994.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Wikipedia: Levantamiento zapatista",
+    "url": "https://es.wikipedia.org/wiki/Levantamiento_zapatista"
+   },
+   "wiki": "Levantamiento zapatista",
+   "claves": [
+    {
+     "nombre": "EZLN",
+     "quien": "Ejército Zapatista de Liberación Nacional, grupo armado indígena de Chiapas.",
+     "wiki": "Ejército Zapatista de Liberación Nacional"
+    },
+    {
+     "nombre": "TLCAN",
+     "quien": "El tratado comercial que entró en vigor ese día; desde 2020 es el T-MEC.",
+     "wiki": "Tratado de Libre Comercio de América del Norte"
+    },
+    {
+     "nombre": "Carlos Salinas de Gortari",
+     "quien": "Presidente de México de 1988 a 1994, impulsor del tratado.",
+     "wiki": "Carlos Salinas de Gortari"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué dos cosas ocurrieron en México el 1 de enero de 1994?",
+    "respuesta": "Entró en vigor el TLCAN y se levantó en armas el EZLN en Chiapas."
+   }
+  },
+  {
+   "materia": "El cosmos",
+   "pilar": "futuro",
+   "formato": "mitoRealidad",
+   "titulo": "¿Hace frío en enero porque la Tierra está más lejos del Sol?",
+   "contexto": "Este sábado 2 de enero, a las 9 de la noche en Guadalajara, la Tierra llegará al [[perihelio|punto de su órbita más cercano al Sol]]. Estará a 147,104,592 km. Y, sin embargo, aquí estamos en pleno invierno, con heladas en Jalisco.",
+   "pregunta": "¿El invierno se debe a que la Tierra se aleja del Sol?",
+   "opciones": [
+    "Realidad: en invierno la Tierra está más lejos del Sol",
+    "Mito: en enero estamos más cerca del Sol; el frío lo causa la inclinación del eje"
+   ],
+   "correcta": 1,
+   "revelacion": "Es un mito. A inicios de enero la Tierra está cerca de 3% más cerca del Sol que a inicios de julio: unos 2.5 millones de kilómetros menos. Si la distancia mandara, el norte tendría verano en enero.\n\nLo que manda es la inclinación del eje de la Tierra. En diciembre y enero, el hemisferio norte apunta lejos del Sol: los rayos llegan más inclinados y los días son más cortos. Por eso Australia está en verano ahora mismo, a la misma distancia del Sol que nosotros.\n\nLa distancia sí tiene un efecto curioso. Cerca del perihelio la Tierra viaja más rápido, a unos 30.5 km por segundo. Por eso el invierno del norte dura casi cinco días menos que el verano.",
+   "idea": "La causa evidente no siempre es la causa: el frío de enero viene del ángulo, no de la distancia.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Seasons1.svg?width=900",
+    "alt": "Diagrama de la órbita de la Tierra con el eje inclinado en cada estación",
+    "pie": "El eje inclinado de la Tierra, y no la distancia al Sol, explica las estaciones.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "EarthSky: la Tierra está más cerca del Sol cada enero",
+    "url": "https://earthsky.org/astronomy-essentials/earth-comes-closest-to-sun-every-year-in-early-january/"
+   },
+   "wiki": "Perihelio",
+   "claves": [
+    {
+     "nombre": "Afelio",
+     "quien": "El punto de la órbita más lejano al Sol; la Tierra llega a él a inicios de julio.",
+     "wiki": "Afelio"
+    },
+    {
+     "nombre": "Leyes de Kepler",
+     "quien": "Explican por qué un planeta viaja más rápido cuando está más cerca del Sol.",
+     "wiki": "Leyes de Kepler"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué causa el invierno en el hemisferio norte?",
+    "respuesta": "La inclinación del eje de la Tierra, no la distancia: en enero estamos más cerca del Sol."
+   }
+  },
+  {
+   "materia": "Literatura y mitología",
+   "pilar": "cultura",
+   "formato": "diaQueCambio",
+   "titulo": "1955: Pedro Páramo, la novela de un jalisciense donde hablan los muertos",
+   "contexto": "En 1955, el Fondo de Cultura Económica publicó una novela corta de Juan Rulfo, un escritor nacido en el sur de Jalisco en 1917. Antes se había llamado «Una estrella junto a la luna» y «Los murmullos».\n\nEmpieza así de simple: Juan Preciado llega a Comala a buscar a su padre, un tal Pedro Páramo, porque se lo prometió a su madre antes de morir.",
+   "pregunta": "¿Qué descubre el lector a mitad de la novela?",
+   "opciones": [
+    "Que el propio Juan Preciado está muerto y narra desde la tumba",
+    "Que Pedro Páramo sigue vivo y gobierna Comala",
+    "Que todo fue un sueño de la madre"
+   ],
+   "correcta": 0,
+   "revelacion": "Comala es un pueblo de murmullos: casi todos sus habitantes están muertos, y Juan Preciado también termina muerto, contando su historia desde la tumba. La novela salta entre voces y tiempos sin avisar. Al principio desconcierta; después, ese desorden es la forma misma del recuerdo.\n\nPedro Páramo es un [[cacique|jefe local que domina un pueblo con su poder económico y político]] de la época de la Guerra Cristera. Su historia explica el abandono de un pueblo entero.\n\nEl libro cambió la literatura en español. Borges la llamó «una de las mejores novelas de las literaturas de lengua hispánica». García Márquez dijo que ninguna lectura lo había sacudido tanto desde *La metamorfosis* de Kafka. Se ha traducido a más de treinta idiomas y en 2024 Netflix estrenó una nueva versión en cine.",
+   "idea": "Una historia también puede contarse como se recuerda: a saltos, con voces que se mezclan.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Comala,_Colima,_M%C3%A9xico.jpg?width=900",
+    "alt": "Vista del pueblo de Comala, Colima",
+    "pie": "Comala, Colima. El nombre real inspiró el pueblo imaginario de Rulfo.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Wikipedia: Pedro Páramo",
+    "url": "https://es.wikipedia.org/wiki/Pedro_Paramo"
+   },
+   "wiki": "Pedro Páramo",
+   "claves": [
+    {
+     "nombre": "Juan Rulfo",
+     "quien": "Escritor y fotógrafo jalisciense (1917–1986), autor de *El llano en llamas* y *Pedro Páramo*.",
+     "wiki": "Juan Rulfo"
+    },
+    {
+     "nombre": "Fondo de Cultura Económica",
+     "quien": "La editorial mexicana que publicó la novela en 1955.",
+     "wiki": "Fondo de Cultura Económica"
+    },
+    {
+     "nombre": "Guerra Cristera",
+     "quien": "Conflicto armado entre el gobierno y católicos (1926–1929), muy intenso en Jalisco.",
+     "wiki": "Guerra Cristera"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Quién narra buena parte de Pedro Páramo y desde dónde?",
+    "respuesta": "Juan Preciado, que también está muerto y cuenta su historia desde la tumba en Comala."
+   }
+  },
+  {
+   "materia": "Productos digitales escalables",
+   "pilar": "patrimonio",
+   "formato": "sigueDinero",
+   "titulo": "Cards Against Humanity, 2011: regalar el juego en PDF y vender la caja",
+   "contexto": "Ocho amigos de la preparatoria de Highland Park, en Illinois, inventaron un juego de cartas de humor negro. Para imprimirlo lanzaron una campaña en [[Kickstarter|plataforma donde el público financia un proyecto antes de que exista]], del 1 de diciembre de 2010 al 30 de enero de 2011, con una meta de 4,000 dólares.\n\nAdemás, hicieron algo raro: subieron el juego completo en PDF, gratis, bajo una licencia Creative Commons.",
+   "pregunta": "¿Qué crees que pasó al regalar el archivo?",
+   "opciones": [
+    "Casi nadie compró la caja: todos imprimieron el PDF",
+    "El PDF se volvió su publicidad y el juego llegó al primer lugar de Amazon",
+    "Tuvieron que retirar el PDF por presión de las tiendas"
+   ],
+   "correcta": 1,
+   "revelacion": "La campaña juntó más de 15,000 dólares, casi cuatro veces la meta. Un mes después del lanzamiento, en mayo de 2011, fue el juego número uno de Amazon. La empresa dijo que el PDF se descargó 1.5 millones de veces en un año, y el *Chicago Sun-Times* estimó al menos 12 millones de dólares de ganancia.\n\nEl archivo gratis funcionaba como muestra: cada grupo que lo imprimía y se reía quería la caja bonita y las expansiones. Max Temkin, uno de los fundadores, contó que nunca gastaron «un centavo en marketing». La licencia [[Creative Commons|licencias que permiten compartir una obra bajo ciertas condiciones, como no usarla con fines comerciales]] permitía copiar, pero no vender el juego.\n\nCopiar el PDF costaba cero; lo que se pagaba era la comodidad, el diseño y la novedad. La lección: a veces el producto digital es el anzuelo y el negocio está en lo que viene después.",
+   "idea": "Cuando copiar cuesta cero, regalar la copia puede ser tu mejor canal de venta.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cards_Against_Humanity_Box_-_UK_Edition.jpg?width=900",
+    "alt": "Caja negra del juego Cards Against Humanity",
+    "pie": "La caja del juego: lo que la gente pagaba aunque el PDF fuera gratis.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Wikipedia: Cards Against Humanity (en inglés)",
+    "url": "https://en.wikipedia.org/wiki/Cards_Against_Humanity"
+   },
+   "profundizar": {
+    "titulo": "Made with Creative Commons: el caso Cards Against Humanity (en inglés)",
+    "url": "https://medium.com/made-with-creative-commons/card-against-humanity-8c0cc2c6c299"
+   },
+   "wiki": "Creative Commons",
+   "claves": [
+    {
+     "nombre": "Kickstarter",
+     "quien": "Plataforma de financiamiento colectivo donde arrancó el juego.",
+     "wiki": "Kickstarter"
+    },
+    {
+     "nombre": "Creative Commons",
+     "quien": "La licencia del PDF gratuito.",
+     "wiki": "Creative Commons"
+    },
+    {
+     "nombre": "Freemium",
+     "quien": "Modelo que regala una parte y cobra por otra.",
+     "wiki": "Freemium"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Cómo ayudó el PDF gratis a Cards Against Humanity?",
+    "respuesta": "Se descargó millones de veces y funcionó como publicidad; la gente compraba la caja y las expansiones."
+   }
+  }
+ ],
+ "hechos": [
+  {
+   "materia": "Mente y decisiones",
+   "pilar": "mente",
+   "epoca": "1948",
+   "titulo": "Un profesor dio el mismo horóscopo a 39 alumnos, y casi todos se reconocieron",
+   "dato": "En 1948, el psicólogo Bertram Forer entregó a 39 estudiantes un «diagnóstico» personal. Le dieron, en promedio, 4.3 de 5 puntos de exactitud. Todos habían recibido el mismo texto, copiado de un libro de astrología.",
+   "explicacion": "Las frases eran tan generales que valían para cualquiera: «tienes una gran necesidad de gustar a los demás», «tienes tendencia a la autocrítica». Cada alumno sintió que hablaban de él. Hoy se llama [[efecto Forer|tendencia a aceptar como propia una descripción vaga que serviría para casi cualquier persona]]; en 1956 el psicólogo Paul Meehl lo bautizó también «efecto Barnum».\n\nEl efecto explica por qué funcionan horóscopos, lecturas de personalidad y algunos «perfiles» de consultoría. La defensa es sencilla: antes de creer que algo te describe, pregúntate si describiría igual a tu vecino.",
+   "fuente": {
+    "nombre": "Wikipedia: Efecto Forer",
+    "url": "https://es.wikipedia.org/wiki/Efecto_Forer"
+   },
+   "wiki": "Efecto Forer",
+   "claves": [
+    {
+     "nombre": "Lectura en frío",
+     "quien": "La técnica de adivinos y mentalistas que usa frases generales para parecer que saben de ti.",
+     "wiki": "Lectura en frío"
+    },
+    {
+     "nombre": "P. T. Barnum",
+     "quien": "Empresario del circo estadounidense; su nombre se usa para este efecto por su fama de dar «algo para todos».",
+     "wiki": "P. T. Barnum"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué demostró Bertram Forer en 1948?",
+    "respuesta": "Que 39 alumnos calificaron con 4.3 de 5 un perfil «personal» que era idéntico para todos y venía de un libro de astrología."
+   }
+  },
+  {
+   "materia": "Disciplina y hábitos",
+   "pilar": "caracter",
+   "epoca": "Principios del siglo XX",
+   "titulo": "Satie caminaba unos 10 kilómetros cada mañana para llegar a trabajar",
+   "dato": "El compositor Erik Satie salía a pie cada mañana de su casa en un suburbio de París hasta Montmartre, unos 10 kilómetros. Si perdía el último tren, regresaba caminando y llegaba poco antes del amanecer.",
+   "explicacion": "Satie trabajaba en los cafés, y la caminata era parte del método. No era raro: según el escritor Mason Currey, que estudió las rutinas de cientos de creadores, Gustav Mahler caminaba tres o cuatro horas después de comer y anotaba ideas en una libreta. Benjamin Britten decía que en sus paseos planeaba lo que escribiría después.\n\nLa caminata funciona como un hábito ancla: una hora fija, un recorrido fijo y la mente libre. No exige fuerza de voluntad cada día, porque ya forma parte del camino.",
+   "fuente": {
+    "nombre": "Slate: Mason Currey sobre las caminatas de los compositores (2013)",
+    "url": "https://www.slate.com/articles/arts/culturebox/features/2013/daily_rituals/tchaikovsky_beethoven_mahler_they_all_loved_taking_long_daily_walks.html"
+   },
+   "wiki": "Erik Satie",
+   "claves": [
+    {
+     "nombre": "Montmartre",
+     "quien": "Barrio de artistas en una colina de París, centro de cafés y cabarets a inicios del siglo XX.",
+     "wiki": "Montmartre"
+    },
+    {
+     "nombre": "Gustav Mahler",
+     "quien": "Compositor y director austriaco (1860–1911); caminaba horas cada tarde con su libreta.",
+     "wiki": "Gustav Mahler"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Cuánto caminaba Erik Satie cada mañana?",
+    "respuesta": "Unos 10 kilómetros, de su casa en un suburbio de París a Montmartre."
+   }
+  },
+  {
+   "materia": "Deporte y aire libre",
+   "pilar": "cuerpo",
+   "epoca": "2028",
+   "titulo": "El pentatlón olímpico cambiará los caballos por una carrera de obstáculos",
+   "dato": "Desde Los Ángeles 2028, el pentatlón moderno ya no tendrá equitación. En su lugar habrá una carrera de obstáculos al estilo del programa de televisión *American Ninja Warrior*.",
+   "explicacion": "El cambio nació en Tokio 2020. La alemana Annika Schleu iba por el oro cuando el caballo que le tocó por sorteo, Saint Boy, se negó a saltar. Su entrenadora, Kim Raisner, golpeó al animal, y el video se volvió viral. Bajo presión del Comité Olímpico Internacional, la federación (UIPM) decidió quitar la prueba.\n\nEl pentatlón lo impulsó Pierre de Coubertin y debutó en Estocolmo 1912. Simulaba las habilidades de un oficial de caballería: tirar, esgrimir, nadar, montar y correr. Sustituir el caballo es admitir que un deporte debe cambiar para sobrevivir.",
+   "fuente": {
+    "nombre": "ESPN / AP: el pentatlón deja los caballos por obstáculos (2024)",
+    "url": "https://africa.espn.com/olympics/story/_/id/40775081/pentathlon-add-obstacle-course-lose-horses-28-olympics"
+   },
+   "wiki": "Pentatlón moderno",
+   "claves": [
+    {
+     "nombre": "Pierre de Coubertin",
+     "quien": "Fundador de los Juegos Olímpicos modernos y promotor del pentatlón.",
+     "wiki": "Pierre de Coubertin"
+    },
+    {
+     "nombre": "Juegos Olímpicos de Los Ángeles 2028",
+     "quien": "Los primeros Juegos con la prueba de obstáculos en el pentatlón.",
+     "wiki": "Juegos Olímpicos de Los Ángeles 2028"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué prueba sustituye a la equitación en el pentatlón de Los Ángeles 2028?",
+    "respuesta": "Una carrera de obstáculos al estilo *American Ninja Warrior*."
+   }
+  },
+  {
+   "materia": "Arte y pintura",
+   "pilar": "cultura",
+   "epoca": "1963",
+   "titulo": "Las pinturas de Lascaux sobrevivieron 17,000 años y casi no aguantan 20 de turistas",
+   "dato": "Cuatro jóvenes descubrieron la cueva de Lascaux, en Francia, el 12 de septiembre de 1940. Hacia 1955, el dióxido de carbono que exhalaban unos 1,200 visitantes al día ya dañaba las pinturas. En 1963 se cerró al público.",
+   "explicacion": "Las pinturas del [[Paleolítico superior|última etapa de la Edad de Piedra antigua, con los primeros grandes ejemplos de arte humano]] se conservaron porque la cueva estaba sellada, con aire y humedad estables. Al abrirla, el aliento, el calor de los cuerpos y la luz cambiaron ese equilibrio en pocos años.\n\nLa solución fue una copia. En 1983 abrió Lascaux II, una réplica cercana que hoy recorre el público. Es una paradoja del patrimonio: a veces la única forma de que todos vean algo es que nadie vea el original. Las pinturas suelen fecharse hace unos 17,000 años.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lascaux_01.jpg?width=900",
+    "alt": "Pinturas de animales en la pared de la cueva de Lascaux",
+    "pie": "Caballos y uros pintados en Lascaux, en el valle del Vézère, Francia.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Wikipedia: Cueva de Lascaux",
+    "url": "https://es.wikipedia.org/wiki/Cueva_de_Lascaux"
+   },
+   "wiki": "Cueva de Lascaux",
+   "claves": [
+    {
+     "nombre": "Henri Breuil",
+     "quien": "Prehistoriador francés que entró a la cueva días después del hallazgo y estudió sus pinturas.",
+     "wiki": "Henri Breuil"
+    },
+    {
+     "nombre": "Paleolítico superior",
+     "quien": "La época en que se pintó Lascaux.",
+     "wiki": "Paleolítico superior"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Por qué se cerró la cueva de Lascaux en 1963?",
+    "respuesta": "Porque el dióxido de carbono de unos 1,200 visitantes al día dañaba las pinturas; el público visita una réplica desde 1983."
+   }
+  },
+  {
+   "materia": "Derecho y poder",
+   "pilar": "mundo",
+   "epoca": "2027",
+   "titulo": "En tres días, el Drácula de Bela Lugosi será de todos en Estados Unidos",
+   "dato": "El 1 de enero de 2027 entran al dominio público en Estados Unidos las obras de 1931: el *Drácula* de Bela Lugosi, *Luces de la ciudad* de Chaplin, *La buena tierra* de Pearl S. Buck y canciones como «Mood Indigo».",
+   "explicacion": "En Estados Unidos, las obras de esa época tienen 95 años de derechos de autor. Al vencer, cualquiera puede copiarlas, adaptarlas o venderlas sin pedir permiso. Jennifer Jenkins, de la Universidad Duke, explica que la imagen clásica del vampiro, con capa y acento, es la de Lugosi en la película de Universal; la novela de Bram Stoker ya era libre desde hace décadas.\n\nEn México el plazo es mucho más largo: la Ley Federal del Derecho de Autor protege las obras durante la vida del autor y 100 años más, uno de los plazos más largos del mundo. Por eso una obra puede ser libre en un país y protegida en otro.",
+   "fuente": {
+    "nombre": "AP vía ABC7: Drácula y otras obras de 1931 entran al dominio público en 2027",
+    "url": "https://abc7.com/story/dracula-frankenstein-movies-will-enter-public-domain-2027/20157986/"
+   },
+   "wiki": "Dominio público",
+   "claves": [
+    {
+     "nombre": "Bela Lugosi",
+     "quien": "Actor húngaro (1882–1956) que fijó la imagen moderna de Drácula en 1931.",
+     "wiki": "Bela Lugosi"
+    },
+    {
+     "nombre": "Luces de la ciudad",
+     "quien": "Película muda de Charles Chaplin de 1931.",
+     "wiki": "Luces de la ciudad"
+    },
+    {
+     "nombre": "Derecho de autor",
+     "quien": "Los derechos que protegen una obra durante un plazo fijado por cada país.",
+     "wiki": "Derecho de autor"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Cuánto dura la protección de una obra en México?",
+    "respuesta": "La vida del autor y 100 años más, según la Ley Federal del Derecho de Autor."
+   }
+  },
+  {
+   "materia": "Inversión y finanzas personales",
+   "pilar": "patrimonio",
+   "epoca": "1661",
+   "titulo": "Los primeros billetes de Europa quebraron a su banco en tres años",
+   "dato": "En 1661, el Stockholms Banco de Suecia emitió los primeros billetes de Europa. Imprimió tantos que, para octubre de 1663, ya no podía cambiarlos por monedas. En 1664 dejó de operar.",
+   "explicacion": "Suecia usaba monedas de cobre enormes y pesadas, del tamaño de un plato. Johan Palmstruch, fundador del banco, ofreció papeles que valían lo mismo y se llevaban en el bolsillo. Funcionó, hasta que el banco prestó y emitió sin límite. Cuando la gente desconfió y pidió su cobre, no había suficiente. Palmstruch terminó en prisión, culpado de las pérdidas.\n\nDe la ruina salió una institución nueva. En 1668, el Parlamento sueco tomó el privilegio del banco; esa institución es hoy el Sveriges Riksbank, considerado el banco central más antiguo que sigue activo. La lección es la de toda [[corrida bancaria|retiro masivo de depósitos cuando la gente teme que el banco no pueda pagar]]: el papel vale lo que vale la confianza.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kreditivsedel_1661.png?width=900",
+    "alt": "Billete sueco de crédito de 1661 con firmas y sellos",
+    "pie": "Un «kreditivsedel» de 1661, de los primeros billetes de Europa.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Riksbank: 1661, los primeros billetes de Europa",
+    "url": "https://www.riksbank.se/en-gb/about-the-riksbank/history/historical-timeline/1600-1699/first-banknotes-in-europe/"
+   },
+   "profundizar": {
+    "titulo": "Wikipedia: Stockholms Banco (en inglés)",
+    "url": "https://en.wikipedia.org/wiki/Stockholms_Banco"
+   },
+   "wiki": "Sveriges Riksbank",
+   "claves": [
+    {
+     "nombre": "Sveriges Riksbank",
+     "quien": "El banco central de Suecia, heredero del privilegio de 1668.",
+     "wiki": "Sveriges Riksbank"
+    },
+    {
+     "nombre": "Papel moneda",
+     "quien": "Dinero en billetes, cuyo valor depende de la confianza en quien lo emite.",
+     "wiki": "Papel moneda"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué pasó con el banco que emitió los primeros billetes de Europa?",
+    "respuesta": "El Stockholms Banco emitió de más, no pudo cambiar sus billetes desde 1663 y cerró en 1664; de ahí salió el Riksbank en 1668."
+   }
+  },
+  {
+   "materia": "El cosmos",
+   "pilar": "futuro",
+   "epoca": "2025",
+   "titulo": "En marzo de 2025, Saturno «perdió» sus anillos durante unas horas",
+   "dato": "El 23 de marzo de 2025, la Tierra cruzó el plano de los anillos de Saturno. Vistos de canto, casi desaparecieron: miden unos 273,600 km de lado a lado, pero solo unos 10 metros de grosor.",
+   "explicacion": "El eje de Saturno está inclinado unos 27 grados. Mientras el planeta da su vuelta al Sol, vemos los anillos desde arriba, desde abajo o, cada 13 a 15 años, exactamente de canto. Es como mirar una hoja de papel por su borde. Fue la primera vez desde 2009.\n\nLos anillos no se fueron: en unos meses volvieron a abrirse y alcanzarán su máxima inclinación vista desde la Tierra en 2032. Lo sorprendente es la proporción: si los anillos fueran tan anchos como una cancha de futbol, serían más delgados que una hoja de papel.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Saturn_with_Rings_Edge-On.jpg?width=900",
+    "alt": "Saturno con los anillos vistos casi de canto",
+    "pie": "Saturno con sus anillos de canto, en una imagen del telescopio Hubble.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Space.com: por qué desaparecen los anillos de Saturno (marzo 2025)",
+    "url": "https://www.space.com/stargazing/saturns-iconic-rings-will-disappear-this-weekend-heres-why"
+   },
+   "wiki": "Anillos de Saturno",
+   "claves": [
+    {
+     "nombre": "Saturno",
+     "quien": "Sexto planeta del sistema solar, famoso por sus anillos de hielo y roca.",
+     "wiki": "Saturno (planeta)"
+    },
+    {
+     "nombre": "Telescopio espacial Hubble",
+     "quien": "Telescopio en órbita que ha fotografiado los cruces de los anillos.",
+     "wiki": "Telescopio espacial Hubble"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Por qué parecieron desaparecer los anillos de Saturno en marzo de 2025?",
+    "respuesta": "Porque la Tierra cruzó su plano y los vimos de canto; miden unos 10 metros de grosor."
+   }
+  },
+  {
+   "materia": "Gastronomía, vino y destilados",
+   "pilar": "gusto",
+   "epoca": "Siglo I",
+   "titulo": "El vino líquido más antiguo del mundo estaba en una urna funeraria en Sevilla",
+   "dato": "En 2019 apareció en Carmona, Sevilla, una tumba romana con una urna de vidrio. Dentro, los restos de un hombre estaban sumergidos en un líquido: un vino blanco de más de 2,000 años.",
+   "explicacion": "Un equipo de la Universidad de Córdoba, dirigido por el químico José Rafael Ruiz Arrebola, analizó el líquido y lo publicó en junio de 2024. Concluyó que era vino blanco de origen andaluz, probablemente de la zona de [[Montilla-Moriles|denominación de origen de vinos del sur de Córdoba, España, famosa por sus finos]]. Se conservó desde el siglo I porque la tumba quedó sellada.\n\nEl hallazgo desbancó a la botella de Espira, encontrada en Alemania en 1867 y fechada en el siglo IV. Muestra que el vino no solo se bebía en Roma: también acompañaba a los muertos.",
+   "fuente": {
+    "nombre": "Universidad de Córdoba vía EurekAlert: el vino más antiguo del mundo (junio 2024)",
+    "url": "https://www.eurekalert.org/news-releases/1048600"
+   },
+   "wiki": "Montilla-Moriles",
+   "claves": [
+    {
+     "nombre": "Carmona",
+     "quien": "Ciudad de Sevilla con una gran necrópolis romana.",
+     "wiki": "Carmona"
+    },
+    {
+     "nombre": "Montilla-Moriles",
+     "quien": "Zona vinícola de la que probablemente salió el vino.",
+     "wiki": "Montilla-Moriles"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Dónde se encontró el vino líquido más antiguo del mundo?",
+    "respuesta": "En una urna de vidrio de una tumba romana en Carmona, Sevilla; es vino blanco del siglo I."
+   }
+  }
+ ],
+ "lectura": {
+  "libro": "Vidas paralelas, selección",
+  "autor": "Plutarco",
+  "capitulo": {
+   "numero": 2,
+   "total": 6,
+   "titulo": "Demóstenes y Cicerón: dos voces contra el poder"
+  },
+  "minutos": 9,
+  "imagen": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Demosthenes_orator_Louvre.jpg?width=900",
+   "alt": "Busto antiguo de Demóstenes",
+   "pie": "Demóstenes, el orador que se hizo a sí mismo.",
+   "credito": "Wikimedia Commons"
+  },
+  "secciones": [
+   {
+    "tipo": "texto",
+    "texto": "¿Puede una sola voz frenar a un ejército? Demóstenes en Atenas y Cicerón en Roma lo intentaron. Los dos usaron solo palabras contra hombres con legiones. Los dos perdieron la vida por esas palabras."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Plutarco los puso juntos por una razón evidente: fueron los mayores oradores de Grecia y de Roma. Pero su interés no es la técnica del discurso. Quiere saber qué clase de hombres eran cuando bajaban de la tribuna. Esa es la pregunta de este capítulo."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Plutarco explica al inicio por qué los emparejó. La fortuna, dice, los hizo casi iguales: los dos subieron desde abajo, sin familias poderosas; los dos amaron la fama y la libertad de su ciudad; los dos sufrieron el destierro y volvieron con honores; y los dos murieron cuando la libertad de su patria se apagaba. Si un escultor quisiera hacer dos estatuas parecidas, sugiere, no lo habría logrado mejor."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "El orador que no nació orador"
+   },
+   {
+    "tipo": "texto",
+    "texto": "[[Demóstenes|orador y político ateniense (384–322 a. C.), el más famoso de la Antigüedad griega]] quedó huérfano de niño, y sus tutores le robaron la herencia. Era débil, tartamudeaba y le faltaba aire al hablar. Cuando subió por primera vez a la asamblea, se burlaron de él."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Plutarco cuenta cómo se rehízo. Se encerró en un cuarto bajo tierra para ensayar durante meses. Se rapó la mitad de la cabeza, para no tener la tentación de salir a la calle. Hablaba con piedras en la boca para corregir la pronunciación, y declamaba mientras subía cuestas para fortalecer el aliento."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "La lección de un actor"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Hay una escena que Plutarco cuenta con cariño. Tras un fracaso en la asamblea, Demóstenes caminaba a casa abatido. Lo acompañó Sátiro, un actor amigo suyo. Demóstenes se quejaba: trabajaba más que nadie y el pueblo prefería a borrachos y a ignorantes."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Sátiro le pidió que recitara unos versos de Eurípides o de Sófocles. Después los dijo él mismo, con el gesto y el tono justos. Los versos parecían otros. Demóstenes entendió que el contenido no basta: si la [[declamación|el arte de decir un texto en voz alta con la voz, el ritmo y el gesto adecuados]] falla, el mejor argumento se pierde. Desde entonces ensayó la voz tanto como las ideas."
+   },
+   {
+    "tipo": "texto",
+    "texto": "La anécdota vale hoy en cualquier junta. Dos personas pueden presentar el mismo plan de negocio. Una lo lee; la otra lo cuenta mirando a los ojos. El plan es el mismo, pero solo una consigue el sí."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Sus rivales se burlaban de que sus discursos «olían a lámpara»: se notaba que los preparaba de noche. Demóstenes no lo negaba. Prefería llegar preparado que improvisar ante el pueblo. Es la primera lección de esta vida: el talento que parece natural suele ser trabajo escondido."
+   },
+   {
+    "tipo": "imagen",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Demosthenes_orator_Louvre.jpg?width=900",
+    "alt": "Busto antiguo de Demóstenes",
+    "pie": "Busto de Demóstenes conservado en el Museo del Louvre.",
+    "credito": "Wikimedia Commons"
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Contra Filipo"
+   },
+   {
+    "tipo": "texto",
+    "texto": "La causa de su vida fue [[Filipo II de Macedonia|rey de Macedonia (382–336 a. C.), padre de Alejandro Magno]]. Mientras Filipo avanzaba sobre las ciudades griegas, Demóstenes pronunció contra él una serie de discursos tan duros que hoy se usa la palabra *filípica* para cualquier ataque verbal violento."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Logró unir a Atenas y Tebas contra Macedonia. Pero en Queronea, en el 338 a. C., los griegos perdieron. Es una ironía que Plutarco conocía bien: él nació en esa misma ciudad, siglos después. Demóstenes huyó del campo de batalla, y sus enemigos nunca dejaron de recordárselo."
+   },
+   {
+    "tipo": "pregunta",
+    "pregunta": "¿Por qué decían los rivales de Demóstenes que sus discursos «olían a lámpara»?",
+    "opciones": [
+     "Porque hablaba siempre de noche",
+     "Porque se notaba que los preparaba a fondo, de noche, en lugar de improvisar",
+     "Porque usaba lámparas para impresionar al público"
+    ],
+    "correcta": 1,
+    "explicacion": "La burla apuntaba a su preparación nocturna. Plutarco la convierte en virtud: Demóstenes prefería ensayar que improvisar."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "El garbanzo que quiso ser famoso"
+   },
+   {
+    "tipo": "texto",
+    "texto": "[[Marco Tulio Cicerón|abogado, político y escritor romano (106–43 a. C.), el gran maestro de la prosa latina]] venía de una familia sin linaje en Roma. Su apodo, *Cicero*, venía de *cicer*, «garbanzo»: quizá un antepasado tenía una marca en la nariz. Sus amigos le sugirieron cambiarlo para hacer carrera."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Plutarco dice que Cicerón respondió con orgullo: haría que el nombre de Cicerón fuera más glorioso que los de las grandes familias romanas. Lo cumplió. Como cónsul, en el 63 a. C., descubrió la conspiración de Catilina y lo denunció en el Senado. Roma lo llamó «padre de la patria»."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Antes de la política, Cicerón se formó en Grecia. Estudió en Atenas y en Rodas con el maestro Apolonio Molón. Plutarco cuenta que, al oírlo declamar en griego, Apolonio se quedó callado y triste. Le explicó por qué: a Grecia solo le quedaba la gloria de la elocuencia, y ahora también esa se iba a Roma."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Hay otra escena que lo retrata entero. Joven todavía, sirvió como cuestor en Sicilia y lo hizo con honradez. Volvió convencido de que toda Roma hablaba de él. Al llegar, un conocido le preguntó dónde había estado últimamente. Plutarco dice que eso lo curó un poco de su vanidad: entendió que Roma tenía oídos sordos y ojos atentos, y decidió hacerse ver más que oír."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Pero Plutarco no oculta su defecto. Cicerón no paraba de recordar su consulado. Lo mencionaba en discursos, cartas y libros, hasta cansar a todos. Era brillante, ingenioso y vanidoso, y esa vanidad le ganó enemigos."
+   },
+   {
+    "tipo": "imagen",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cicero_-_Musei_Capitolini.JPG?width=900",
+    "alt": "Busto antiguo de Cicerón",
+    "pie": "Busto de Cicerón en los Museos Capitolinos de Roma.",
+    "credito": "Wikimedia Commons"
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "La comparación"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Al final de las dos vidas, Plutarco hace su balance. Sobre el estilo, prefiere la sobriedad del griego."
+   },
+   {
+    "tipo": "cita",
+    "texto": "La oratoria de Demóstenes no tenía adornos ni bromas: estaba hecha para el efecto real y la seriedad.",
+    "fuente": "Plutarco, Comparación de Demóstenes y Cicerón"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Sobre el carácter, no perdona la vanidad del romano."
+   },
+   {
+    "tipo": "cita",
+    "texto": "El elogio desmedido que Cicerón hace de sí mismo en sus discursos revela un apetito incontrolable de distinción.",
+    "fuente": "Plutarco, Comparación de Demóstenes y Cicerón"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Pero tampoco absuelve al griego. A Demóstenes lo acusaban de recibir dinero, y Plutarco lo registra sin rodeos."
+   },
+   {
+    "tipo": "cita",
+    "texto": "Se dice, para reproche de Demóstenes, que su elocuencia era mercenaria.",
+    "fuente": "Plutarco, Comparación de Demóstenes y Cicerón"
+   },
+   {
+    "tipo": "nota",
+    "titulo": "¿Era culpable Demóstenes?",
+    "texto": "En el 324 a. C., Demóstenes fue condenado en Atenas por quedarse con parte del dinero de Hárpalo, un tesorero de Alejandro que había huido. Los historiadores todavía discuten si fue culpable o víctima de sus enemigos. Plutarco recoge la acusación, pero no la resuelve."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Dos muertes"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Los dos murieron perseguidos por el poder que habían combatido. Tras la muerte de Alejandro, Macedonia exigió la entrega de Demóstenes. Huyó a un templo en la isla de Calauria. Cuando llegaron los soldados, mordió una pluma donde guardaba veneno y murió antes de que lo tocaran, en el 322 a. C."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Cicerón atacó a Marco Antonio con catorce discursos a los que llamó *Filípicas*, en homenaje a Demóstenes. Cuando Antonio y Octavio se aliaron, su nombre apareció en la lista de condenados. En el 43 a. C. lo alcanzaron unos soldados. Le cortaron la cabeza y las manos, y Antonio las mandó exhibir en la tribuna del Foro, donde tantas veces había hablado."
+   },
+   {
+    "tipo": "cita",
+    "texto": "Al final, la muerte de Cicerón mueve a compasión; la de Demóstenes, que guardaba consigo el veneno preparado, merece admiración.",
+    "fuente": "Plutarco, Comparación de Demóstenes y Cicerón"
+   },
+   {
+    "tipo": "pregunta",
+    "pregunta": "¿Por qué Cicerón llamó *Filípicas* a sus discursos contra Marco Antonio?",
+    "opciones": [
+     "Porque Antonio había nacido en Filipos",
+     "En homenaje a los discursos de Demóstenes contra Filipo de Macedonia",
+     "Porque se pronunciaron en el mes de Filipo"
+    ],
+    "correcta": 1,
+    "explicacion": "Cicerón se veía como el Demóstenes de Roma: defendía la libertad contra un hombre poderoso, igual que el griego contra Filipo."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Lo que Plutarco quiere que veas"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Plutarco no escribe para que elijas a un héroe. Los pone lado a lado para que veas lo que la elocuencia no resuelve. Los dos sabían convencer a multitudes. A ninguno le alcanzó para gobernarse a sí mismo: uno con su vanidad, el otro con su dinero y su miedo en la batalla."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Por eso las vidas paralelas funcionan como un espejo doble. En Demóstenes ves lo que logra la disciplina; en Cicerón, lo que arruina la vanidad. En los dos ves que el valor en la tribuna no siempre acompaña al valor en el campo de batalla."
+   },
+   {
+    "tipo": "texto",
+    "texto": "La lección sirve fuera de la tribuna. Saber hablar abre puertas en una junta, ante un inversionista o frente a un cliente. Pero la gente acaba creyendo en lo que haces cuando nadie aplaude. Plutarco mide a sus oradores por eso: no por la fuerza de sus frases, sino por la vida que había detrás."
+   }
+  ],
+  "paraLlevar": [
+   "El talento que parece natural suele ser trabajo escondido.",
+   "La elocuencia convence a otros, pero no corrige los defectos de quien habla.",
+   "A un orador se le mide por la vida que hay detrás de sus frases."
+  ],
+  "repaso": [
+   {
+    "pregunta": "¿De dónde viene la palabra «filípica»?",
+    "respuesta": "De los discursos de Demóstenes contra Filipo II de Macedonia; Cicerón tomó el nombre para sus ataques a Marco Antonio."
+   },
+   {
+    "pregunta": "¿Qué defecto de Cicerón critica Plutarco?",
+    "respuesta": "Su vanidad: el elogio constante de sí mismo y de su consulado."
+   }
+  ],
+  "proximo": "Capítulo 3: Alcibíades y Coriolano, el talento sin lealtad.",
+  "fuentes": [
+   {
+    "nombre": "Plutarco, Comparación de Demóstenes y Cicerón (trad. Dryden, rev. Clough)",
+    "url": "https://constitution.org/1-History/rom/plutarch/demosthenes-cicero.htm"
+   },
+   {
+    "nombre": "Proyecto Gutenberg: Plutarch's Lives (trad. Dryden, rev. A. H. Clough)",
+    "url": "https://www.gutenberg.org/ebooks/674"
+   }
+  ],
+  "nota": "Citas traducidas por AUXO a partir de la edición de dominio público de las Vidas de Plutarco traducidas por John Dryden y revisadas por A. H. Clough."
+ },
+ "palabra": {
+  "palabra": "Écfrasis",
+  "categoria": "sustantivo femenino",
+  "pronunciacion": "ÉC-fra-sis",
+  "definicion": "Descripción de una obra de arte hecha con otro lenguaje, sobre todo con palabras; por extensión, traducir una imagen a otro arte.",
+  "origen": "Del griego *ékphrasis*, «explicación, descripción», de *ek*, «afuera», y *phrázein*, «decir». Los retóricos griegos la practicaban como ejercicio; el ejemplo clásico es el escudo de Aquiles en la *Ilíada*.",
+  "ejemplo": "Cuadros de una exposición es una écfrasis musical: Músorgski describe con el piano los dibujos de su amigo.",
+  "repaso": {
+   "pregunta": "¿Qué es una écfrasis?",
+   "respuesta": "La descripción de una obra de arte con otro lenguaje, como las palabras o la música."
+  }
+ },
+ "frances": {
+  "frase": "Je vous présente mes meilleurs vœux pour 2027.",
+  "traduccion": "Le presento mis mejores deseos para 2027.",
+  "pronunciacion": "zhe vu pre-ZANT me me-YÉR VÖ pur dö-mil-vint-SET",
+  "uso": "Es la fórmula formal para felicitar el año a clientes, socios o proveedores, de palabra o por correo. Se usa durante todo enero; en Francia es normal enviar los *vœux* hasta fin de mes.",
+  "variante": "Entre amigos basta con «Bonne année !» o «Meilleurs vœux !». En un correo de trabajo: «Toute l'équipe se joint à moi pour vous souhaiter une excellente année 2027» (todo el equipo se une a mí para desearle un excelente 2027).",
+  "repaso": {
+   "pregunta": "¿Cómo felicitas formalmente el año a un cliente francés?",
+   "respuesta": "Je vous présente mes meilleurs vœux pour 2027."
+  }
+ },
+ "microexamen": [
+  {
+   "origen": "Historia",
+   "pregunta": "¿Quién convirtió Cuadros de una exposición en la versión orquestal más famosa?",
+   "opciones": [
+    "Nikolái Rimski-Kórsakov, en 1886",
+    "El propio Músorgski, antes de morir",
+    "Maurice Ravel, en 1922, por encargo de Kusevitski"
+   ],
+   "correcta": 2,
+   "explicacion": "Músorgski la escribió para piano en 1874. Ravel la orquestó en 1922 y su versión se volvió la más conocida."
+  },
+  {
+   "origen": "Noticias",
+   "pregunta": "Según la Casa Blanca, ¿qué atacó Estados Unidos en La Habana el 28 de diciembre?",
+   "opciones": [
+    "Una instalación militar y un astillero naval donde Cuba armaba drones",
+    "El aeropuerto internacional José Martí",
+    "Las oficinas del gobierno cubano"
+   ],
+   "correcta": 0,
+   "explicacion": "La Casa Blanca habló de una instalación militar y un astillero del puerto; un funcionario precisó cuatro bodegas con drones."
+  },
+  {
+   "origen": "Facts",
+   "pregunta": "En el experimento de Forer de 1948, ¿qué recibieron los 39 alumnos?",
+   "opciones": [
+    "Un perfil distinto para cada uno, hecho con pruebas",
+    "El mismo texto para todos, copiado de un libro de astrología",
+    "Una lista de sus calificaciones"
+   ],
+   "correcta": 1,
+   "explicacion": "Todos recibieron el mismo perfil y le dieron 4.3 de 5 de exactitud: es el efecto Forer o efecto Barnum."
+  }
+ ],
+ "libro": null,
+ "proximo": "1924: Gershwin y la Rhapsody in Blue, el clarinete que unió el jazz y la sala de conciertos"
+}
