@@ -1,0 +1,906 @@
+{
+ "schemaVersion": 6,
+ "id": "auxo-2026-12-30",
+ "numero": 69,
+ "fecha": "2026-12-30",
+ "disponibleDesde": "2026-12-30T08:00:00-06:00",
+ "titulo": "1924: Gershwin y la Rhapsody in Blue, el clarinete que unió el jazz y la sala de conciertos",
+ "temporada": {
+  "id": "t12",
+  "numero": 12,
+  "titulo": "La música que hay que conocer",
+  "episodio": 4,
+  "totalEpisodios": 6
+ },
+ "calentamiento": [
+  {
+   "pregunta": "¿Quién hizo la versión orquestal más famosa de Cuadros de una exposición?",
+   "respuesta": "Maurice Ravel, en 1922, por encargo del director Serguéi Kusevitski.",
+   "origen": "Edición #68"
+  },
+  {
+   "pregunta": "¿Qué es una écfrasis?",
+   "respuesta": "La descripción de una obra de arte con otro lenguaje, como las palabras o la música.",
+   "origen": "Edición #68"
+  },
+  {
+   "pregunta": "¿Qué representaba la *idée fixe* en la Sinfonía fantástica de Berlioz?",
+   "respuesta": "A la amada; regresaba transformada en cada movimiento.",
+   "origen": "Edición #67"
+  }
+ ],
+ "portada": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/George_Gershwin_1937.jpg?width=900",
+  "alt": "Retrato fotográfico de George Gershwin en 1937",
+  "pie": "George Gershwin en 1937, trece años después del estreno que lo hizo famoso.",
+  "credito": "Wikimedia Commons"
+ },
+ "libro": null,
+ "proximo": "1959: Kind of Blue, el disco que se grabó casi sin ensayar",
+ "noticias": [
+  {
+   "id": "n1",
+   "ambito": "mundo",
+   "ambitoTexto": "Mundo",
+   "fecha": "2026-12-29",
+   "historiaEnCurso": {
+    "id": "cuba-eeuu-2026",
+    "titulo": "Estados Unidos contra Cuba",
+    "capitulo": 2,
+    "dondeIbamos": "En la madrugada del lunes 28, Estados Unidos bombardeó una base militar y un astillero del puerto de La Habana. Dijo que ahí se armaban drones. Viva y Aeroméxico cancelaron vuelos y Sheinbaum rechazó que un país defina el futuro de otro."
+   },
+   "titular": "La ONU discute el ataque a Cuba más de tres horas y termina sin resolución",
+   "quePaso": "El martes 29 de diciembre, el Consejo de Seguridad de la ONU celebró una sesión de emergencia sobre el ataque de Estados Unidos a La Habana. Duró más de tres horas y hablaron más de 30 países, según El Comercio. Terminó sin votación, sin resolución y sin declaración conjunta. Estados Unidos no tuvo que usar su veto.\n\nEl secretario general, António Guterres, calificó el ataque como una violación del derecho internacional. El embajador estadounidense, Mike Waltz, dijo que Trump «cumplió con su deber» y que no permitirá que Cuba se convierta en «los hutíes del Caribe». No presentó pruebas, según El Comercio. El representante cubano, Ernesto Soberón, aseguró que Cuba no ha desarrollado armas para atacar a Estados Unidos «ni lo hará en el futuro».",
+   "aMiQue": "Hecho: México tomó una posición propia. Su representante, Héctor Vasconcelos, dijo que «recurrir al veto sería contrario a los intereses colectivos de la humanidad» y propuso un acuerdo internacional para permitir el envío de combustible a la isla (elDiario.es). Interpretación: mientras no haya un acuerdo, siguen el riesgo de nuevas cancelaciones de vuelos y la volatilidad del peso. Para una marca o un viaje de negocios al Caribe, conviene no dar por hecha ninguna fecha antes del 4 de enero, cuando vence la recomendación europea de no volar sobre Cuba.",
+   "contexto": "Rusia dijo que el objetivo es «provocar un cambio de régimen». China lo calificó de violación de la ley internacional. Brasil sostuvo que Cuba no amenaza a nadie. Colombia y Argentina, en cambio, respaldaron a Washington. Panamá ofreció su territorio para una reunión entre los dos gobiernos.\n\nSegún The New York Times, citado por EFE, el secretario de Estado Marco Rubio habló el lunes con un nieto de Raúl Castro. Le advirtió que podría haber más acciones militares si no había avances.",
+   "queVigilar": "Si Washington lanza más ataques, si Cuba acepta algún canal de diálogo (como el que ofrece Panamá) y si la propuesta mexicana sobre combustible gana apoyos. Un medio chino publicó que Cuba rompió relaciones con Estados Unidos; AUXO no pudo confirmarlo en fuentes independientes.",
+   "fuentes": [
+    {
+     "nombre": "El Comercio: una tensa sesión de la ONU deja a EE. UU. casi solo (29 dic 2026)",
+     "url": "https://www.elcomercio.com/actualidad/mundo/estados-unidos-ataque-cuba-rechazo-onu/"
+    },
+    {
+     "nombre": "CiberCuba: el Consejo de Seguridad concluye sin resolución (29 dic 2026)",
+     "url": "https://en.cibercuba.com/noticias/2026-12-29-u1-e135253-s27061-nid349561-consejo-seguridad-onu-concluye-aprobar-resolucion"
+    },
+    {
+     "nombre": "elDiario.es: última hora del 29 de diciembre",
+     "url": "https://www.eldiario.es/internacional/ultima-hora-ataque-eeuu-cuba-onu-convoca-reunion-emergencia-consejo-seguridad_133_13763362.html"
+    }
+   ]
+  },
+  {
+   "id": "n2",
+   "ambito": "guadalajara",
+   "ambitoTexto": "Guadalajara",
+   "fecha": "2026-12-28",
+   "historiaEnCurso": {
+    "id": "agua-gdl",
+    "titulo": "Crisis del agua en Guadalajara",
+    "capitulo": 33,
+    "dondeIbamos": "Desde octubre rigen tandeos en 627 colonias por el cierre de un sistema de abasto. El 14 de diciembre empezó la reducción gradual, y el gobernador Pablo Lemus prometió que terminarían «los primeros días de enero»."
+   },
+   "titular": "Última semana de tandeos del año: hoy le toca a la zona 3, mañana a la zona 2",
+   "quePaso": "El SIAPA mantiene el esquema de cortes por zonas en 627 colonias del área metropolitana durante la última semana de 2026. Según el calendario publicado por El Informador el 28 de diciembre, cada sector tiene cortes solo uno o dos días por semana, y la zona 7 conserva suministro continuo. Este miércoles 30 el corte corresponde a la zona 3 y el jueves 31 a la zona 2.\n\nEl 16 de diciembre, Lemus dijo: «Los primeros días de enero terminaremos ya con los tandeos». Hasta el 28 de diciembre no había una fecha exacta publicada.",
+   "aMiQue": "Hecho: los cortes caen en días de cena y reuniones de fin de año. Si tu casa, oficina o un punto de venta está en las zonas 3 o 2, llena tinacos o cisternas antes. Hecho: el gobierno estima un subsidio al SIAPA «cercano a los 900 millones de pesos» para compensar los descuentos en esas 627 colonias (Notisistema, 10 dic). Interpretación: ese costo lo paga el presupuesto estatal, y por eso la discusión sobre tarifas de 2027 puede ser dura.",
+   "contexto": "La crisis empezó en octubre con el cierre del sistema Chapala–Guadalajara para obras. Según Excélsior (14 dic), ya se recuperaron 2,100 de los 2,500 litros por segundo perdidos, y la nueva fase de la potabilizadora número 1 está proyectada para marzo.",
+   "queVigilar": "La fecha oficial del fin de los tandeos, si se extienden los descuentos a enero y el informe del SIAPA al Congreso en la primera quincena de enero.",
+   "fuentes": [
+    {
+     "nombre": "El Informador: calendario de tandeos de la última semana de 2026 (28 dic)",
+     "url": "https://www.informador.mx/jalisco/siapa-calendario-de-tandeos-en-la-ultima-semana-de-2026-por-dia-zona-municipio-y-colonia-en-el-amg-20261226-0042.html"
+    },
+    {
+     "nombre": "Notisistema: Lemus anuncia el fin de los tandeos para los primeros días de enero (16 dic)",
+     "url": "https://www.notisistema.com/noticias/anuncia-lemus-el-fin-de-los-tandeos-para-los-primeros-dias-de-enero/"
+    },
+    {
+     "nombre": "Notisistema: subsidio al SIAPA por descuentos (10 dic)",
+     "url": "https://www.notisistema.com/noticias/confirma-lemus-subsidio-al-siapa-para-compensar-perdidas-por-descuentos/"
+    }
+   ]
+  }
+ ],
+ "historia": {
+  "tarjetas": [
+   {
+    "tipo": "adivina",
+    "gancho": "Un compositor de 25 años leyó en el periódico que estaba escribiendo un concierto. No lo estaba. Tenía cinco semanas.",
+    "contexto": "Nueva York, noche del 3 de enero de 1924. George Gershwin juega billar con el letrista Buddy DeSylva en un salón de Broadway y la calle 52. Gershwin escribe canciones para musicales; es famoso en Broadway, no en las salas de concierto.\n\nEntonces llega su hermano Ira con el *New-York Tribune* del día siguiente. Un artículo anuncia un concierto del director [[Paul Whiteman|director de orquesta estadounidense (1890–1967), llamado entonces «el rey del jazz»]] para febrero. Y dice que Gershwin ya trabaja en «un concierto de jazz».",
+    "pregunta": "¿Cómo se enteró Gershwin de que debía componer la obra que lo haría famoso?",
+    "opciones": [
+     "Whiteman le mandó una carta con el encargo y la fecha",
+     "Su hermano le leyó la noticia en el periódico mientras jugaba billar",
+     "Se lo propuso un editor de música clásica después de oírlo tocar"
+    ],
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/George_Gershwin_1937.jpg?width=900",
+     "alt": "George Gershwin sentado, con traje oscuro",
+     "pie": "George Gershwin (1898–1937): de las canciones de Broadway a la sala de conciertos.",
+     "credito": "Wikimedia Commons"
+    }
+   },
+   {
+    "tipo": "historia",
+    "titulo": "Un experimento en música moderna",
+    "texto": "Whiteman tenía un plan. En los años veinte, el [[jazz|música nacida entre comunidades afroamericanas del sur de Estados Unidos, basada en el ritmo y la improvisación]] llenaba los salones de baile, pero los críticos lo veían como ruido. Whiteman quería demostrar que podía sonar en una sala seria. Organizó un concierto con un título casi de laboratorio: «Un experimento en música moderna».\n\nGershwin había dicho que no. A la mañana siguiente, Whiteman lo llamó: un rival, el director Vincent Lopez, pensaba robarle la idea. No había tiempo que perder. Gershwin aceptó.\n\nEmpezó el 7 de enero, según la fecha del manuscrito. Lo escribió para dos pianos, porque no sabía orquestar bien. La orquestación la hizo [[Ferde Grofé|arreglista y pianista de Whiteman (1892–1972), después autor de la Suite del Gran Cañón]], que terminó el 4 de febrero, ocho días antes del estreno.\n\nLa idea le llegó en un tren rumbo a Boston. Gershwin contó que el ritmo de acero del vagón le dio la trama completa. La describió como «una especie de caleidoscopio musical de América». El título de trabajo era *American Rhapsody*. Su hermano Ira propuso otro después de ver una exposición del pintor James McNeill Whistler, que llamaba a sus cuadros «sinfonías» y «nocturnos» de colores: *Rhapsody in Blue*.\n\nEl concierto fue el martes 12 de febrero de 1924, una tarde de nieve, en el [[Edificio Aeolian|edificio de la calle 43 de Nueva York con una sala de conciertos de prestigio]]. El programa era largo: 26 movimientos. La ventilación falló y parte del público se fue antes. La *Rhapsody* era la penúltima pieza. En la sala estaban Serguéi Rajmáninov, John Philip Sousa y el violinista Jascha Heifetz.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rhapsody_in_Blue_Paul_Whiteman_55225A_1924.jpg?width=900",
+     "alt": "Etiqueta del disco de Victor de la Rhapsody in Blue con la orquesta de Paul Whiteman",
+     "pie": "La grabación de 1924 de Whiteman y Gershwin: vendió un millón de copias.",
+     "credito": "Wikimedia Commons"
+    }
+   },
+   {
+    "tipo": "giro",
+    "titulo": "La obra la empezó un periódico y la terminó un clarinete",
+    "texto": "La respuesta es la segunda. Gershwin no recibió un encargo formal: leyó su propio compromiso en el periódico. La noticia era falsa cuando se publicó, y él la volvió verdad en cinco semanas.\n\nLo más famoso de la obra tampoco estaba en la partitura. En un ensayo, el clarinetista de Whiteman, Ross Gorman, tocó la escala inicial como un [[glissando|deslizamiento continuo de una nota a otra, sin cortes entre ellas]]: un gemido que sube, casi una risa. A Gershwin le encantó y pidió conservarlo. Hoy es uno de los arranques más reconocibles de la música del siglo XX.\n\nY hay un tercer giro. En el estreno, Gershwin improvisó parte de su solo de piano. La orquesta esperaba una señal con la cabeza para volver a entrar. Escribió esa parte hasta después del concierto, así que nadie sabe con exactitud qué sonó aquella tarde.\n\nLa crítica se dividió. Olin Downes, en *The New York Times*, habló de un «nuevo talento que encuentra su voz». Lawrence Gilman, del mismo *Tribune* que había lanzado la noticia, la llamó «trillada» y «sin expresión». El público no dudó: para fines de 1927, la orquesta de Whiteman la había tocado unas 84 veces y su disco había vendido un millón de copias.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul_Whiteman_Orchestra_-_Motion_Picture,_June_1930.jpg?width=900",
+     "alt": "La orquesta de Paul Whiteman en una fotografía de 1930",
+     "pie": "La orquesta de Whiteman en 1930. Su lema: «Todo nuevo, menos la Rhapsody in Blue».",
+     "credito": "Wikimedia Commons"
+    }
+   },
+   {
+    "tipo": "herramienta",
+    "nombre": "Ponle fecha pública a la primera versión",
+    "texto": "Gershwin no esperó a sentirse listo: el periódico le puso la fecha. Y lo que salió no era perfecto: tenía un solo sin escribir y un glissando nacido en un ensayo. Funcionó porque la fecha obligó a terminar y el ensayo permitió mejorar.\n\n1) **Anuncia una fecha corta y real.** Un plazo que otros conocen pesa más que uno privado.\n\n2) **Define qué debe existir ese día, no todo lo que podría existir.** Gershwin necesitaba una obra que se pudiera tocar, no la versión definitiva.\n\n3) **Busca a tu Grofé.** Haz tú lo que haces mejor y deja a otro lo que no dominas.\n\n4) **Ensaya con otros antes del estreno.** Las mejores ideas pueden venir de quien ejecuta, como el clarinete de Gorman.\n\n5) **Corrige después.** Gershwin escribió el solo tras el estreno; Grofé revisó la orquestación en 1926 y en 1942."
+   },
+   {
+    "tipo": "dondeMas",
+    "titulo": "La fecha que obliga y el músico que mejora",
+    "texto": "**En los lanzamientos.** Una marca de bebidas que se compromete con la fecha de una feria o de una temporada vive lo mismo. La fecha fija lo que entra en la primera versión: la botella, el sabor, la etiqueta. Lo demás se ajusta con lo que digan los primeros clientes.\n\n**En los equipos.** El glissando de Gorman es el mejor argumento para escuchar a quien ejecuta. Un vendedor de piso o un bartender que prueba el producto cada noche ve cosas que el fundador no ve desde la oficina.\n\n**En la vida diaria.** Decirle a alguien «el viernes te mando la propuesta» funciona igual que el artículo del *Tribune*: convierte una intención en un compromiso."
+   },
+   {
+    "tipo": "llevaloATuVida",
+    "pregunta": "¿Qué proyecto tuyo lleva meses «casi listo» porque nadie más conoce su fecha?",
+    "texto": "Elige uno y piensa a quién podrías anunciarle una fecha esta semana."
+   },
+   {
+    "tipo": "paraRecordar",
+    "frase": "Una fecha pública convierte una idea en obra; el ensayo la convierte en una buena obra."
+   }
+  ],
+  "paraProfundizar": {
+   "titulo": "Biblioteca del Congreso de EE. UU.: Rhapsody in Blue a los 100 años",
+   "url": "https://blogs.loc.gov/music/2024/02/rhapsody-in-blue-at-100/",
+   "minutos": 8
+  },
+  "repaso": [
+   {
+    "pregunta": "¿Quién orquestó la Rhapsody in Blue para el estreno de 1924?",
+    "respuesta": "Ferde Grofé, el arreglista de Paul Whiteman; terminó el 4 de febrero, ocho días antes."
+   },
+   {
+    "pregunta": "¿De dónde salió el famoso glissando del clarinete del inicio?",
+    "respuesta": "De un ensayo: el clarinetista Ross Gorman lo tocó así y a Gershwin le gustó."
+   }
+  ],
+  "fuentes": [
+   {
+    "nombre": "Wikipedia: Rhapsody in Blue (en inglés)",
+    "url": "https://en.wikipedia.org/wiki/Rhapsody_in_Blue"
+   },
+   {
+    "nombre": "Library of Congress: Rhapsody in Blue at 100 (2024)",
+    "url": "https://blogs.loc.gov/music/2024/02/rhapsody-in-blue-at-100/"
+   },
+   {
+    "nombre": "NPR: Rhapsody in Blue cumple 100 años (2024)",
+    "url": "https://www.npr.org/2024/02/12/1230433015/rhapsody-in-blue-gershwin-centennial-jazz-classical"
+   }
+  ]
+ },
+ "materias": [
+  {
+   "materia": "Retórica y oratoria",
+   "pilar": "mente",
+   "formato": "desarmado",
+   "titulo": "Londres, 18 de junio de 1940: el discurso de De Gaulle que casi nadie oyó",
+   "contexto": "El 17 de junio de 1940, el mariscal [[Philippe Pétain|héroe francés de la Primera Guerra Mundial que en 1940 encabezó el gobierno que pidió el armisticio a Alemania]] pidió el armisticio. Al día siguiente, un general casi desconocido, Charles de Gaulle, habló por la radio de la BBC desde Londres. Lo grabaron hacia las 6 de la tarde y lo transmitieron a las 10 de la noche.\n\nHoy es el discurso fundador de la resistencia francesa. Pero hay un detalle incómodo.",
+   "pregunta": "¿Cuánta gente oyó aquel llamamiento del 18 de junio?",
+   "opciones": [
+    "Muy poca: pasó casi desapercibido en Francia",
+    "Casi todo el país, porque se transmitió en cadena nacional",
+    "Solo los soldados franceses que estaban en Londres"
+   ],
+   "correcta": 0,
+   "revelacion": "Tuvo un público escaso y pasó casi desapercibido, según la propia historia del llamamiento. Ni siquiera hay certeza de que la BBC lo conservara: la grabación que circula es del discurso del 22 de junio, en el que De Gaulle repitió las mismas ideas con otras palabras y que sí tuvo más impacto.\n\nDesarmado, el texto hace tres cosas. Primero **concede**: acepta que el enemigo es superior en tanques y aviones. Luego **reencuadra**: la derrota es de una batalla, no de la guerra, porque Francia tiene un imperio y aliados. Al final **pide una acción concreta**: que los militares e ingenieros franceses en Gran Bretaña se pongan en contacto con él. Su cierre se volvió consigna: «Ocurra lo que ocurra, la llama de la resistencia francesa no debe apagarse y no se apagará».\n\nLa frase que todos citan, «Francia ha perdido una batalla, ¡pero Francia no ha perdido la guerra!», no viene de la radio: viene de un cartel pegado en Londres en agosto. Un discurso que casi nadie oyó se volvió mito porque se repitió por escrito, en carteles y en la memoria.",
+   "idea": "Para levantar a alguien que va perdiendo: reconoce el golpe, cambia el marco y pide un primer paso concreto.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles_de_Gaulle_au_micro_de_la_BBC.jpg?width=900",
+    "alt": "Charles de Gaulle hablando ante un micrófono de la BBC",
+    "pie": "De Gaulle ante el micrófono de la BBC en Londres.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Wikipedia: Llamamiento del 18 de junio",
+    "url": "https://es.wikipedia.org/wiki/Llamamiento_del_18_de_junio"
+   },
+   "wiki": "Llamamiento del 18 de junio",
+   "claves": [
+    {
+     "nombre": "Charles de Gaulle",
+     "quien": "General y estadista francés (1890–1970); dirigió la Francia Libre y después fundó la Quinta República.",
+     "wiki": "Charles de Gaulle"
+    },
+    {
+     "nombre": "Francia Libre",
+     "quien": "El gobierno en el exilio que De Gaulle organizó desde Londres para seguir la guerra.",
+     "wiki": "Francia Libre"
+    },
+    {
+     "nombre": "Philippe Pétain",
+     "quien": "El mariscal que pidió el armisticio el 17 de junio de 1940; De Gaulle le respondió al día siguiente.",
+     "wiki": "Philippe Pétain"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿De dónde viene la frase «Francia ha perdido una batalla, pero no ha perdido la guerra»?",
+    "respuesta": "De un cartel de agosto de 1940 en Londres, no del discurso por radio del 18 de junio."
+   }
+  },
+  {
+   "materia": "Salud y longevidad",
+   "pilar": "cuerpo",
+   "formato": "mitoRealidad",
+   "titulo": "¿Una copa de vino al día protege el corazón?",
+   "contexto": "Durante décadas, titulares y médicos repitieron que beber con moderación alargaba la vida. Estos días de brindis la idea vuelve a la mesa: una copa diaria, se dice, cuida el corazón.\n\nEn enero de 2025, el [[cirujano general de Estados Unidos|el principal portavoz de salud pública del gobierno estadounidense]], Vivek Murthy, publicó un aviso oficial sobre el alcohol. Su conclusión fue en otra dirección.",
+   "pregunta": "¿Mito o realidad: beber con moderación es bueno para la salud?",
+   "opciones": [
+    "Realidad: una copa diaria reduce el riesgo de muerte",
+    "Mito: la evidencia ya no sostiene esa protección, y el alcohol sí aumenta el riesgo de cáncer"
+   ],
+   "correcta": 1,
+   "revelacion": "Es, por lo menos, un mito muy debilitado. El aviso de Murthy señaló que el alcohol es la tercera causa prevenible de cáncer en Estados Unidos, después del tabaco y la obesidad. Está ligado a al menos siete tipos, entre ellos mama, colon, esófago, hígado y boca. Calculó unos 100,000 casos de cáncer y 20,000 muertes al año en ese país. Y menos de la mitad de los estadounidenses conoce esa relación.\n\n¿De dónde salió la idea de la protección? De estudios que comparaban a bebedores moderados con quienes no bebían. El problema es que entre los abstemios había personas que dejaron de beber porque ya estaban enfermas. Eso hacía ver más sanos, por comparación, a los moderados. Varias investigaciones más recientes encuentran que el consumo moderado no se asocia con una vida más larga. La [[Agencia Internacional para la Investigación del Cáncer|organismo de la OMS que clasifica qué sustancias causan cáncer]] clasifica el alcohol como carcinógeno del grupo 1.\n\nNada de esto es una prescripción personal. Es lo que dice hoy la evidencia: si alguien bebe, lo hace por gusto, no por salud.",
+   "idea": "Un beneficio que aparece al comparar con el grupo equivocado no es un beneficio: es un espejismo estadístico.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/V%C3%ADspera_Nochevieja_Sol.jpg?width=900",
+    "alt": "La Puerta del Sol de Madrid llena de gente en la víspera de Año Nuevo",
+    "pie": "Fin de año: la temporada en que más se repite el mito de la copa saludable.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Telemundo / TODAY: el aviso del cirujano general sobre alcohol y cáncer (ene 2025)",
+    "url": "https://www.telemundo.com/noticias/noticias-telemundo/salud/alcohol-riesgo-cancer-tabaco-mama-alcoholismo-bebidas-tragos-salud-rcna186464"
+   },
+   "wiki": "Bebida alcohólica",
+   "claves": [
+    {
+     "nombre": "Agencia Internacional para la Investigación del Cáncer",
+     "quien": "Organismo de la OMS que clasifica el alcohol en su grupo de carcinógenos más alto.",
+     "wiki": "Agencia Internacional para la Investigación del Cáncer"
+    },
+    {
+     "nombre": "Sesgo de selección",
+     "quien": "Error que aparece cuando los grupos que se comparan no son equivalentes, como los abstemios enfermos.",
+     "wiki": "Sesgo de selección"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Por qué los estudios antiguos hacían ver saludable beber con moderación?",
+    "respuesta": "Porque el grupo de abstemios incluía a personas que dejaron de beber por estar enfermas."
+   }
+  },
+  {
+   "materia": "Gastronomía, vino y destilados",
+   "pilar": "gusto",
+   "formato": "mitoRealidad",
+   "titulo": "¿Las doce uvas nacieron de una cosecha que sobró en 1909?",
+   "contexto": "Mañana, millones de personas en España, México y buena parte de América Latina comerán doce uvas con las campanadas. La explicación que más circula es sencilla: en 1909, los viticultores de Alicante tuvieron una cosecha enorme y, para vender el excedente, inventaron la costumbre de la suerte.",
+   "pregunta": "¿Es cierto que las doce uvas son un invento comercial de 1909?",
+   "opciones": [
+    "Realidad: antes de 1909 nadie comía uvas en Nochevieja",
+    "Mito, o al menos media verdad: hay rastros de la costumbre en Madrid desde la década de 1890",
+    "Realidad: la inventó un rey para celebrar el siglo XX"
+   ],
+   "correcta": 1,
+   "revelacion": "La historia de Alicante es una teoría, no la única ni la más antigua. Ya el 2 de enero de 1894, un periódico de Madrid publicó una nota llamada «Las uvas bienhechoras». Decía que la costumbre venía de Francia, pero que ya «ha adquirido entre nosotros carta de naturaleza». Hay otra referencia escrita en la Nochevieja de 1895.\n\nOtra versión la liga a la burguesía madrileña de los años 1880, que imitaba la cena francesa con uvas y champán. Un grupo de madrileños habría ido a la [[Puerta del Sol|plaza central de Madrid, cuyo reloj marca las campanadas de fin de año]] a comer uvas para burlarse de esa moda. La broma se quedó.\n\nLo más probable es que la cosecha de 1909 no haya inventado la costumbre, sino que la popularizó: había uvas baratas y una tradición que ya existía. Ni siquiera está claro por qué son doce. Lo que sí sabemos es que el reloj de la Puerta del Sol volvió todo una ceremonia nacional.",
+   "idea": "Muchas tradiciones nacen de una moda o de una burla, y se vuelven eternas cuando alguien encuentra cómo venderlas.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Reloj_Madrid_new_year.pav.jpg?width=900",
+    "alt": "El reloj de la Real Casa de Correos en la Puerta del Sol de Madrid",
+    "pie": "El reloj de la Puerta del Sol: sus campanadas marcan las doce uvas.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Wikipedia: Las doce uvas de la suerte",
+    "url": "https://es.wikipedia.org/wiki/Doce_uvas"
+   },
+   "wiki": "Doce uvas",
+   "claves": [
+    {
+     "nombre": "Puerta del Sol",
+     "quien": "La plaza de Madrid donde, según una versión, empezó la costumbre.",
+     "wiki": "Puerta del Sol"
+    },
+    {
+     "nombre": "Uva aledo",
+     "quien": "Variedad de uva tardía del Vinalopó, en Alicante, típica de la Nochevieja española.",
+     "wiki": "Uva aledo"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Desde cuándo hay registro escrito de las uvas de Nochevieja en Madrid?",
+    "respuesta": "Al menos desde enero de 1894, años antes de la cosecha de Alicante de 1909."
+   }
+  },
+  {
+   "materia": "Productos digitales escalables",
+   "pilar": "patrimonio",
+   "formato": "sigueDinero",
+   "titulo": "Photopea: un Photoshop gratis, un solo programador y un millón de dólares al año",
+   "contexto": "Ivan Kutskir, egresado de la Universidad Carlos de Praga, lanzó en septiembre de 2013 un editor de imágenes que funciona en el navegador. Abre archivos de Photoshop, no pide instalar nada y es gratis.\n\nNo tiene equipo: Kutskir es la única persona que trabaja en Photopea. Y no cobra por usarlo.",
+   "pregunta": "¿De dónde sale la mayor parte del dinero de Photopea?",
+   "opciones": [
+    "De licencias que venden a empresas",
+    "De la publicidad que ven los usuarios gratuitos",
+    "De donaciones de los usuarios"
+   ],
+   "correcta": 1,
+   "revelacion": "Sigue el dinero. Según Genbeta (2021), Kutskir contó que ganó alrededor de un millón de dólares en doce meses, y que 90% venía de la publicidad. El resto, de una suscripción para quitar los anuncios, de unos 9 dólares al mes. Genbeta reportaba unos 300,000 usuarios diarios.\n\n¿Por qué casi no cuesta atender a un usuario más? Porque el programa corre en la computadora de cada persona, no en los servidores de Photopea. El servidor solo entrega el código. Genbeta citó un gasto de servidor de unos 45 dólares al año. Cada usuario nuevo trae ingresos por anuncios y casi ningún costo.\n\nLo que lo hizo funcionar: un problema claro (Photoshop es caro y pesado para quien edita poco), compatibilidad con el formato que todos usan y un modelo en el que el producto gratuito es el negocio. Su límite también es claro: depende del mercado publicitario y de un solo hombre.",
+   "idea": "Si el cliente pone la computadora, el costo de servir a uno más se acerca a cero.",
+   "fuente": {
+    "nombre": "Genbeta: Photopea generó un millón de dólares en 12 meses (2021)",
+    "url": "https://www.genbeta.com/web/photopea-clon-photoshop-gratis-online-que-ha-generado-millon-dolares-12-meses-asi-ha-conseguido"
+   },
+   "wiki": "Adobe Photoshop",
+   "claves": [
+    {
+     "nombre": "Adobe Photoshop",
+     "quien": "El editor profesional cuyo formato Photopea aprendió a abrir.",
+     "wiki": "Adobe Photoshop"
+    },
+    {
+     "nombre": "Freemium",
+     "quien": "Modelo que regala el producto y cobra por una versión mejorada, aquí sin anuncios.",
+     "wiki": "Freemium"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Por qué a Photopea casi no le cuesta tener un usuario más?",
+    "respuesta": "Porque el editor se ejecuta en la computadora del usuario; el servidor solo entrega el código."
+   }
+  }
+ ],
+ "hechos": [
+  {
+   "materia": "Filosofía para vivir",
+   "pilar": "mente",
+   "epoca": "c. 300 a. C.",
+   "titulo": "Los estoicos se llaman así por un edificio",
+   "dato": "«Estoico» no viene de una idea ni de una persona, sino de un pórtico. Zenón de Citio daba sus lecciones en público en la *stoa poikilé*, el «pórtico pintado» del ágora de Atenas.",
+   "explicacion": "Zenón, de origen fenicio y nacido en Chipre, empezó a enseñar hacia el 300 a. C. No tenía una escuela con muros, como la Academia de Platón. Hablaba en un pórtico abierto, construido hacia 475–450 a. C., donde cualquiera podía detenerse a escuchar. Sus seguidores fueron «los del pórtico»: los estoicos.\n\nEl lugar dice mucho de la doctrina. Era una filosofía para la calle, pensada para vivir entre negocios, política y desgracias, no para retirarse del mundo. Por eso la adoptaron siglos después un esclavo, Epicteto, y un emperador, Marco Aurelio.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stoa_Poikile_1.jpg?width=900",
+    "alt": "Restos de los cimientos de la Estoa Pecile en el ágora de Atenas",
+    "pie": "Lo que queda de la Estoa Pecile, el pórtico que dio nombre al estoicismo.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Wikipedia: Zenón de Citio",
+    "url": "https://es.wikipedia.org/wiki/Zen%C3%B3n_de_Citio"
+   },
+   "wiki": "Zenón de Citio",
+   "claves": [
+    {
+     "nombre": "Estoa Pecile",
+     "quien": "El «pórtico pintado» del ágora de Atenas donde enseñaba Zenón.",
+     "wiki": "Estoa Pecile"
+    },
+    {
+     "nombre": "Crates de Tebas",
+     "quien": "Filósofo cínico que fue maestro de Zenón y marcó su austeridad.",
+     "wiki": "Crates de Tebas"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿De dónde viene la palabra «estoico»?",
+    "respuesta": "De la stoa poikilé, el pórtico pintado de Atenas donde Zenón de Citio enseñaba."
+   }
+  },
+  {
+   "materia": "Relaciones y vida social",
+   "pilar": "caracter",
+   "epoca": "2014",
+   "titulo": "Los abrazos frenaron un resfriado provocado en laboratorio",
+   "dato": "Investigadores de Carnegie Mellon expusieron a 404 adultos sanos a un virus del resfriado. Quienes recibían más abrazos se enfermaron menos o con síntomas más leves.",
+   "explicacion": "Durante 14 noches seguidas, el equipo de Sheldon Cohen preguntó por teléfono a cada participante si había tenido conflictos y si había recibido abrazos. Después los expusieron al virus y los aislaron en cuarentena. El apoyo social protegía, y los abrazos explicaban un tercio de ese efecto protector.\n\nCohen fue prudente: «quienes reciben más abrazos están algo más protegidos». No es una medicina. Es una pista de que el contacto físico es una forma concreta de sentirse acompañado, y de que eso cambia cómo el cuerpo resiste el estrés.",
+   "fuente": {
+    "nombre": "Carnegie Mellon University: los abrazos protegen contra el resfriado (2014)",
+    "url": "https://www.cmu.edu/news/stories/archives/2014/december/december17_hugsprotect.html"
+   },
+   "wiki": "Abrazo",
+   "claves": [
+    {
+     "nombre": "Universidad Carnegie Mellon",
+     "quien": "La universidad de Pittsburgh donde se hizo el estudio, publicado en Psychological Science.",
+     "wiki": "Universidad Carnegie Mellon"
+    },
+    {
+     "nombre": "Resfriado común",
+     "quien": "La infección viral leve que usaron para medir la resistencia de los participantes.",
+     "wiki": "Resfriado común"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué parte del efecto protector del apoyo social explicaban los abrazos en el estudio de Cohen?",
+    "respuesta": "Un tercio."
+   }
+  },
+  {
+   "materia": "Salud y longevidad",
+   "pilar": "cuerpo",
+   "epoca": "2016",
+   "titulo": "No tienes diez bacterias por cada célula: tienes más o menos una",
+   "dato": "Durante décadas se repitió que en el cuerpo hay diez bacterias por cada célula humana. Un cálculo del Instituto Weizmann de 2016 encontró una proporción de 1.3 a 1: unos 40 billones de bacterias y 30 billones de células.",
+   "explicacion": "La cifra de diez a uno salió de un cálculo rápido de 1972, «en el reverso de un sobre», que nadie revisó en serio. Ron Milo y su equipo contaron de nuevo: casi todas las bacterias viven en el colon, y 84% de nuestras células por número son glóbulos rojos. Su estimación puede variar hasta 25%.\n\nLa proporción es tan pareja que, según los autores, cada ida al baño puede inclinar la balanza a favor de las células humanas. La microbiota sigue siendo importante; lo que se cae es el dato espectacular.",
+   "fuente": {
+    "nombre": "Science News: las bacterias no superan tanto a las células humanas (2016)",
+    "url": "https://www.sciencenews.org/article/body's-bacteria-don't-outnumber-human-cells-so-much-after-all"
+   },
+   "wiki": "Microbiota humana",
+   "claves": [
+    {
+     "nombre": "Instituto Weizmann de Ciencias",
+     "quien": "Centro de investigación de Israel donde se hizo el nuevo cálculo.",
+     "wiki": "Instituto Weizmann de Ciencias"
+    },
+    {
+     "nombre": "Eritrocito",
+     "quien": "El glóbulo rojo: la célula más numerosa del cuerpo.",
+     "wiki": "Eritrocito"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Cuántas bacterias hay por cada célula humana, según el cálculo de 2016?",
+    "respuesta": "Alrededor de 1.3; no diez, como se repetía."
+   }
+  },
+  {
+   "materia": "Religiones y grandes textos",
+   "pilar": "cultura",
+   "epoca": "1933",
+   "titulo": "Stalin vendió una de las Biblias más antiguas del mundo",
+   "dato": "En 1933, el gobierno de Stalin vendió al Museo Británico el Códice Sinaítico, un manuscrito de la Biblia del siglo IV. Hoy está en la Biblioteca Británica de Londres.",
+   "explicacion": "El códice salió del monasterio de Santa Catalina, en el Sinaí. El erudito alemán Constantin von Tischendorf lo visitó en 1844 y en 1859, y el manuscrito terminó en Rusia, en manos del zar, en circunstancias que se discuten desde entonces. En 1869, el monasterio firmó un acta de donación y recibió 9,000 rublos.\n\nLa Unión Soviética, atea y necesitada de divisas, lo vendió. Así, un libro sagrado copiado hacia la época de Constantino cruzó un monasterio, un imperio y una revolución antes de llegar a Londres. El monasterio todavía encuentra fragmentos: uno apareció en su biblioteca en 2009.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Codex_Sinaiticus_Matthew_6,4-32.JPG?width=900",
+    "alt": "Página del Códice Sinaítico con el Evangelio de Mateo en griego, a cuatro columnas",
+    "pie": "Una página del Códice Sinaítico: el Evangelio de Mateo, en griego.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Wikipedia: Monasterio de Santa Catalina del Monte Sinaí",
+    "url": "https://es.wikipedia.org/wiki/Monasterio_de_Santa_Catalina_del_Monte_Sina%C3%AD"
+   },
+   "wiki": "Monasterio de Santa Catalina del Monte Sinaí",
+   "claves": [
+    {
+     "nombre": "Biblioteca Británica",
+     "quien": "La biblioteca nacional del Reino Unido, donde se guarda hoy la mayor parte del códice.",
+     "wiki": "Biblioteca Británica"
+    },
+    {
+     "nombre": "Iósif Stalin",
+     "quien": "Líder soviético cuyo gobierno vendió el códice en 1933 a cambio de divisas.",
+     "wiki": "Iósif Stalin"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Quién vendió el Códice Sinaítico al Museo Británico y cuándo?",
+    "respuesta": "El gobierno soviético de Stalin, en 1933."
+   }
+  },
+  {
+   "materia": "Historia y geopolítica",
+   "pilar": "mundo",
+   "epoca": "2011",
+   "titulo": "Hace 15 años, un día como hoy no existió en Samoa",
+   "dato": "En Samoa, el jueves 29 de diciembre de 2011 fue seguido directamente por el sábado 31. El 30 de diciembre se borró del calendario.",
+   "explicacion": "Samoa cruzó la [[línea internacional de cambio de fecha|línea imaginaria del Pacífico donde cambia el día del calendario]] y pasó de UTC−11 a UTC+13. Lo hizo por comercio: iba casi un día detrás de Australia y Nueva Zelanda, sus socios principales. El primer ministro Tuilaepa Sailele Malielegaoi lo explicó así: «Al hacer negocios con Nueva Zelanda y Australia, perdemos dos días hábiles por semana». Tokelau hizo lo mismo.\n\nEl gobierno decretó que el día perdido se pagara a los trabajadores y que los bancos no cobraran intereses por él. Samoa ya había cambiado de lado en 1892, entonces para acercarse a la hora de Estados Unidos. La hora, como las fronteras, también sigue al dinero.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Clock_tower_Apia_Samoa.jpg?width=900",
+    "alt": "Torre del reloj en el centro de Apia, Samoa",
+    "pie": "La torre del reloj de Apia, la capital de Samoa.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Al Jazeera: islas del Pacífico pierden un día (30 dic 2011)",
+    "url": "https://www.aljazeera.com/news/2011/12/30/pacific-islands-lose-a-day-in-dateline-warp"
+   },
+   "wiki": "Samoa",
+   "claves": [
+    {
+     "nombre": "Tuila'epa Sailele Malielegaoi",
+     "quien": "Primer ministro de Samoa que impulsó el cambio de fecha.",
+     "wiki": "Tuila'epa Sailele Malielegaoi"
+    },
+    {
+     "nombre": "UTC+13:00",
+     "quien": "El huso horario al que pasó Samoa, uno de los primeros del planeta en recibir el Año Nuevo.",
+     "wiki": "UTC+13:00"
+    },
+    {
+     "nombre": "Historia de Tokelau",
+     "quien": "El territorio vecino que también se saltó el 30 de diciembre de 2011.",
+     "wiki": "Historia de Tokelau"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Por qué Samoa se saltó el 30 de diciembre de 2011?",
+    "respuesta": "Para alinear su calendario con Australia y Nueva Zelanda, sus principales socios comerciales."
+   }
+  },
+  {
+   "materia": "Economía y mercados",
+   "pilar": "patrimonio",
+   "epoca": "2027",
+   "titulo": "Desde el viernes, el impuesto al refresco sube aunque su precio no cambie",
+   "dato": "Desde el 1 de enero de 2027, el IEPS a bebidas con azúcar pasa de 3.08 a 3.20 pesos por litro, y el de bebidas con edulcorantes de 1.50 a 1.56. Es una cuota fija por litro, no un porcentaje del precio.",
+   "explicacion": "Hacienda actualizó las cuotas con la inflación de noviembre de 2025 a noviembre de 2026, como manda el Código Fiscal. El alza ronda 3.9%. Como el impuesto se cobra por litro, pesa igual en un refresco barato que en uno caro: en proporción castiga más al producto económico. Y como la cuota con edulcorantes es más baja, empuja a las marcas a reformular con menos azúcar.\n\nEs la lógica de un [[impuesto pigouviano|impuesto que encarece algo para reducir un daño que su consumo causa a otros]]: no busca solo recaudar, sino cambiar conductas. Aun así, la Ley de Ingresos espera 76,920.5 millones de pesos de estas bebidas en 2027.",
+   "fuente": {
+    "nombre": "Bloomberg Línea: cuotas del IEPS 2027 según el DOF (22 dic 2026)",
+    "url": "https://www.bloomberglinea.com/latinoamerica/mexico/ieps-2027-en-mexico-cuales-seran-las-cuotas-sobre-la-gasolina-refrescos-y-cigarros-desde-enero-segun-el-dof/"
+   },
+   "wiki": "Impuesto pigouviano",
+   "claves": [
+    {
+     "nombre": "Externalidad",
+     "quien": "El costo que un consumo impone a terceros, como el gasto en salud pública; es lo que este tipo de impuesto busca corregir.",
+     "wiki": "Externalidad"
+    },
+    {
+     "nombre": "Secretaría de Hacienda y Crédito Público",
+     "quien": "La dependencia que publicó las nuevas cuotas en el Diario Oficial.",
+     "wiki": "Secretaría de Hacienda y Crédito Público"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Por qué el IEPS al refresco pesa más, en proporción, en una bebida barata?",
+    "respuesta": "Porque es una cuota fija por litro, no un porcentaje del precio."
+   }
+  },
+  {
+   "materia": "IA y el futuro",
+   "pilar": "futuro",
+   "epoca": "2026",
+   "titulo": "La primera ley amplia de IA en entrar completa en vigor no fue europea",
+   "dato": "El 22 de enero de 2026, Corea del Sur puso en vigor su Ley Básica de IA. Medios coreanos la presentaron como la primera ley integral de IA del mundo en aplicarse completa; la de la Unión Europea entra por etapas hasta 2027.",
+   "explicacion": "La ley obliga a avisar a los usuarios cuando un servicio usa IA generativa y a etiquetar con claridad el contenido que no se distingue de la realidad, como los [[deepfake|videos, audios o imágenes falsos generados con IA que imitan a personas reales]]. Para la IA de «alto impacto» (salud, energía, contratación, préstamos, investigación criminal) exige evaluar riesgos, supervisión humana y documentación.\n\nLas multas llegan a 30 millones de wones, unos 20,400 dólares, y hay un periodo de gracia de al menos un año antes de imponerlas. El propio ministerio coreano la llamó la segunda de su tipo en aprobarse. La carrera regulatoria no la gana quien escribe primero, sino quien logra aplicar antes.",
+   "fuente": {
+    "nombre": "The Star / AFP: entra en vigor la ley de IA de Corea del Sur (23 ene 2026)",
+    "url": "https://www.thestar.com.my/tech/tech-news/2026/01/23/south-korean-law-to-regulate-ai-takes-effect"
+   },
+   "wiki": "Corea del Sur",
+   "claves": [
+    {
+     "nombre": "Deepfake",
+     "quien": "Contenido falso generado con IA; la ley coreana exige etiquetarlo.",
+     "wiki": "Deepfake"
+    },
+    {
+     "nombre": "Inteligencia artificial generativa",
+     "quien": "La IA que produce texto, imágenes o audio, centro de las obligaciones de aviso.",
+     "wiki": "Inteligencia artificial generativa"
+    }
+   ],
+   "profundizar": {
+    "titulo": "Cooley: la Ley Básica de IA de Corea del Sur, resumen (2026)",
+    "url": "https://www.cooley.com/news/insight/2026/2026-01-27-south-koreas-ai-basic-act-overview-and-key-takeaways"
+   },
+   "repaso": {
+    "pregunta": "¿Qué país puso en vigor en enero de 2026 una ley integral de IA completa, antes que la UE?",
+    "respuesta": "Corea del Sur, el 22 de enero de 2026."
+   }
+  },
+  {
+   "materia": "Oficios del lujo y estilo",
+   "pilar": "gusto",
+   "epoca": "1858",
+   "titulo": "La camiseta de rayas francesa nació de un reglamento naval",
+   "dato": "La *marinière* tiene acta de nacimiento: un reglamento de la Marina francesa del 27 de marzo de 1858 fijó 21 rayas blancas, cada una del doble de ancho que las 20 o 21 azules.",
+   "explicacion": "Era ropa de trabajo para los marineros de Bretaña, no un capricho de moda. Las rayas tenían que ser visibles y uniformes. La leyenda dice que las 21 rayas representan las victorias de Napoleón, pero nadie lo ha probado y las fuentes la tratan como rumor.\n\nCómo reconocer una auténtica: según la descripción clásica, rayas azules de 10 milímetros separadas por 20, catorce en las mangas, y un tejido de punto de algodón firme. En los años ochenta, Jean Paul Gaultier la convirtió en su emblema, y pasó del muelle a la pasarela.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marini%C3%A8re_de_la_Marine_nationale.JPG?width=900",
+    "alt": "Camiseta marinera de rayas azules y blancas de la Marina nacional francesa",
+    "pie": "Una marinière de la Marina nacional francesa.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Wikipedia: Marinière (en inglés)",
+    "url": "https://en.wikipedia.org/wiki/Marini%C3%A8re"
+   },
+   "wiki": "Jean Paul Gaultier",
+   "claves": [
+    {
+     "nombre": "Jean Paul Gaultier",
+     "quien": "Diseñador francés que hizo de la marinière su prenda insignia desde los años ochenta.",
+     "wiki": "Jean Paul Gaultier"
+    },
+    {
+     "nombre": "Bretaña",
+     "quien": "La región del noroeste de Francia de donde salían los marineros que la vestían.",
+     "wiki": "Bretaña"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Cuántas rayas blancas fijó el reglamento naval francés de 1858 para la marinière?",
+    "respuesta": "21, cada una del doble de ancho que las azules."
+   }
+  }
+ ],
+ "lectura": {
+  "libro": "Vidas paralelas, selección",
+  "autor": "Plutarco",
+  "capitulo": {
+   "numero": 3,
+   "total": 6,
+   "titulo": "Alcibíades y Coriolano: el talento sin lealtad"
+  },
+  "minutos": 9,
+  "imagen": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bust_Alcibiades_Musei_Capitolini_MC1160.jpg?width=900",
+   "alt": "Busto antiguo identificado como Alcibíades",
+   "pie": "Alcibíades, el ateniense que cambiaba de piel.",
+   "credito": "Wikimedia Commons"
+  },
+  "secciones": [
+   {
+    "tipo": "texto",
+    "texto": "¿Qué es peor: un hombre que se adapta a todo o uno que no se dobla ante nada? Plutarco puso frente a frente a dos personajes que fallaron por extremos opuestos. Uno fue Alcibíades, el ateniense más brillante de su generación. El otro, Cayo Marcio Coriolano, el guerrero romano más valiente de su tiempo."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Los dos tenían todo para triunfar. Los dos terminaron peleando contra su propia patria. Y los dos muestran algo que Plutarco repite en todas sus *Vidas*: el talento sin carácter es una fuerza sin dirección."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "El niño que mordía para ganar"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Alcibíades nació en Atenas hacia el 450 a. C., en una familia rica y noble. Quedó huérfano pronto y creció bajo la tutela de [[Pericles|el político que dirigió Atenas en su época de mayor esplendor]]. Era guapo, rico, elocuente y audaz. Plutarco cuenta que, de niño, en una pelea de lucha, mordió la mano de su rival para no caer. El otro le reprochó que mordía como las mujeres. Él respondió que mordía como los leones."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Su gran amigo fue Sócrates. El filósofo lo quería y trataba de apartarlo de los aduladores. Plutarco dice que Alcibíades oía a Sócrates y lloraba, pero después volvía a las fiestas. Esa tensión entre lo que sabía que debía hacer y lo que le daba aplausos lo acompañó toda la vida."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Plutarco cuenta una anécdota famosa. Alcibíades tenía un perro hermoso, que le había costado una fortuna. Le cortó la cola. Cuando sus amigos le dijeron que toda Atenas lo criticaba, se rió."
+   },
+   {
+    "tipo": "cita",
+    "texto": "Eso es justo lo que quiero: que los atenienses hablen de esto, para que no digan algo peor de mí.",
+    "fuente": "Plutarco, Vida de Alcibíades"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Es una lección temprana de manejo de la reputación. Alcibíades entendía que la gente siempre habla, y prefería elegir él de qué."
+   },
+   {
+    "tipo": "imagen",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bust_Alcibiades_Musei_Capitolini_MC1160.jpg?width=900",
+    "alt": "Busto antiguo de mármol identificado como Alcibíades",
+    "pie": "Busto identificado como Alcibíades, en los Museos Capitolinos de Roma.",
+    "credito": "Wikimedia Commons"
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "El camaleón"
+   },
+   {
+    "tipo": "texto",
+    "texto": "En el 415 a. C., Alcibíades convenció a Atenas de lanzar una enorme expedición contra Sicilia. Justo antes de zarpar, alguien mutiló en una noche las estatuas de Hermes de la ciudad. Sus enemigos lo acusaron también de burlarse de los misterios sagrados. Lo llamaron a juicio cuando ya estaba en camino. En lugar de volver, huyó a Esparta, el enemigo."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Ahí empezó la etapa más asombrosa de su vida. En Esparta se cortaba el pelo, se bañaba en agua fría y comía el pan negro de los soldados. Después pasó a la corte de un sátrapa persa y superó a los persas en lujo. Plutarco lo resume con una imagen que se volvió célebre."
+   },
+   {
+    "tipo": "cita",
+    "texto": "Se decía que podía cambiar de forma con más rapidez que el camaleón; pero el camaleón no puede volverse blanco, y Alcibíades se asimilaba por igual a lo bueno y a lo malo.",
+    "fuente": "Plutarco, Vida de Alcibíades"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Ese don lo hizo indispensable en todos lados y confiable en ninguno. Aconsejó a los espartanos contra Atenas, luego negoció con los persas, y en el 407 a. C. volvió a Atenas como héroe. Duró poco. Tras una derrota de uno de sus lugartenientes, lo culparon y se fue otra vez. Murió asesinado en Frigia hacia el 404 a. C., rodeado por hombres que prendieron fuego a su casa."
+   },
+   {
+    "tipo": "pregunta",
+    "pregunta": "¿Qué quiere decir Plutarco al compararlo con un camaleón que «sí puede volverse blanco»?",
+    "opciones": [
+     "Que Alcibíades era tímido y se escondía",
+     "Que se adaptaba a cualquier entorno, tanto a lo bueno como a lo malo",
+     "Que cambiaba de opinión por razones filosóficas"
+    ],
+    "correcta": 1,
+    "explicacion": "El camaleón tiene límites; Alcibíades no. Podía imitar la austeridad espartana o el lujo persa, y por eso nadie sabía cuál era su verdadero carácter."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "El guerrero que no sabía ceder"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Coriolano vivió casi un siglo antes, en la Roma que acababa de expulsar a sus reyes. Se llamaba Cayo Marcio. Su padre murió pronto y lo crió su madre, Volumnia. Plutarco subraya que todo lo que hacía en la guerra lo hacía para que ella estuviera orgullosa."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Ganó su apodo en el 493 a. C., en el sitio de Corioli, una ciudad de los volscos. Entró casi solo por una puerta abierta y abrió paso a los romanos. Desde entonces se le llamó Coriolano. Era incorruptible: rechazó el botín y pidió solo la libertad de un amigo prisionero."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Pero tenía un defecto que Plutarco no perdona: el desprecio. Miraba a la plebe como a una masa ingrata. En una escasez de grano, se opuso a repartir trigo barato al pueblo y atacó a los [[tribunos de la plebe|magistrados romanos elegidos para defender a los ciudadanos comunes frente a los patricios]]. Lo llevaron a juicio y lo desterraron."
+   },
+   {
+    "tipo": "cita",
+    "texto": "Ignoraba que quien se dedica a la vida pública debe evitar, sobre todo, la terquedad, que, como dice Platón, es compañera de la soledad.",
+    "fuente": "Plutarco, Vida de Coriolano"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Plutarco cuenta que, muy joven, Coriolano ganó la [[corona cívica|corona de hojas de roble que Roma daba a quien salvaba la vida de un ciudadano en batalla]] por proteger a un soldado caído. Otros jóvenes, dice, se conforman con el primer honor. Él tomó cada premio como una deuda: tenía que superarlo en la siguiente campaña. Esa ambición lo hizo grande en el campo de batalla y frágil en la plaza pública, donde los votos no se ganan con espadas."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Cuando pidió el consulado, la costumbre obligaba a mostrar al pueblo las cicatrices de guerra. Coriolano lo hizo, y la plebe estuvo a punto de votar por él. Pero el día de la elección llegó escoltado por los patricios, con aire de superioridad. El pueblo cambió de opinión. Plutarco no culpa al pueblo: culpa al candidato que no supo disimular su desprecio."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "La madre ante las murallas"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Coriolano no aceptó el destierro como un castigo: lo convirtió en venganza. Se pasó al bando de los volscos, sus viejos enemigos, y se alió con su jefe, Tulo Aufidio. Al frente de su ejército marchó contra Roma y acampó a pocos kilómetros de la ciudad."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Roma mandó embajadores, luego sacerdotes. Él no cedió. Al final salieron las mujeres: su madre Volumnia, su esposa y sus hijos. Volumnia le habló con una dureza que solo ella podía usar. Le dijo que, si atacaba Roma, tendría que pasar primero sobre el cuerpo de su madre."
+   },
+   {
+    "tipo": "imagen",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Le_Sueur_Volumnie_et_V%C3%A9turie_devant_Coriolan_Louvre.jpg?width=900",
+    "alt": "Pintura de las mujeres de la familia de Coriolano suplicándole ante su ejército",
+    "pie": "Las mujeres de su familia ante Coriolano, según Eustache Le Sueur (Museo del Louvre).",
+    "credito": "Wikimedia Commons"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Coriolano tomó la mano de su madre y retiró el ejército. Plutarco pone en su boca una frase amarga."
+   },
+   {
+    "tipo": "cita",
+    "texto": "Madre, has obtenido una victoria feliz para tu patria, pero fatal para tu hijo.",
+    "fuente": "Plutarco, Vida de Coriolano"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Tenía razón. Los volscos lo consideraron un traidor y lo mataron poco después. El hombre que no se doblaba ante nadie solo se dobló ante su madre, y ese gesto lo destruyó."
+   },
+   {
+    "tipo": "nota",
+    "titulo": "¿Volumnia o Veturia?",
+    "texto": "Plutarco llama Volumnia a la madre de Coriolano. El historiador Tito Livio la llama Veturia y da a Volumnia como esposa. Muchos historiadores dudan incluso de que Coriolano haya existido tal como lo cuenta la tradición: puede ser una leyenda con un núcleo real."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Dos defectos, un mismo final"
+   },
+   {
+    "tipo": "texto",
+    "texto": "En su comparación, Plutarco ve dos excesos opuestos. Alcibíades era demasiado flexible: cedía a cada público para ganárselo. Coriolano era demasiado rígido: no cedía ante nadie y despreciaba ganarse a la gente. Uno perdió la confianza por adaptarse a todo; el otro, por no adaptarse a nada."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Plutarco reconoce que Alcibíades fue el más hábil y Coriolano el más íntegro. A Coriolano nadie pudo comprarlo; a Alcibíades todos podían seducirlo. Pero el resultado fue el mismo: dos hombres extraordinarios que pelearon contra la ciudad que los formó."
+   },
+   {
+    "tipo": "pregunta",
+    "pregunta": "Según Plutarco, ¿cuál fue el defecto principal de Coriolano?",
+    "opciones": [
+     "La avaricia: aceptaba sobornos",
+     "La cobardía en el campo de batalla",
+     "La terquedad y el desprecio por el pueblo"
+    ],
+    "correcta": 2,
+    "explicacion": "Coriolano era valiente e incorruptible, pero su rigidez y su desprecio por la plebe le costaron el destierro. Plutarco cita a Platón: la terquedad es compañera de la soledad."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Hay un último matiz. Plutarco escribe estas vidas en parejas, un griego y un romano, como si fueran un espejo. No busca juzgar a la historia, sino ayudar al lector a examinarse. Al comparar a Alcibíades y Coriolano, la pregunta no es cuál fue peor, sino cuál de los dos excesos nos amenaza más a cada uno."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Para quien dirige una empresa o una marca, la lección es incómoda. Hay líderes Alcibíades: encantan a cada inversionista y a cada cliente, y terminan sin una identidad propia. Y hay líderes Coriolano: tienen razón en lo técnico y desprecian a quien no lo entiende, y terminan solos. El punto medio no es la tibieza. Es saber qué no se negocia y en qué sí conviene ceder."
+   }
+  ],
+  "paraLlevar": [
+   "Quien se adapta a todos termina sin que nadie confíe en él.",
+   "Quien no cede ante nadie termina solo, aunque tenga razón.",
+   "El carácter es saber qué no se negocia, no negarse a negociar."
+  ],
+  "repaso": [
+   {
+    "pregunta": "¿Por qué Alcibíades le cortó la cola a su perro, según Plutarco?",
+    "respuesta": "Para que los atenienses hablaran de eso y no de algo peor sobre él."
+   },
+   {
+    "pregunta": "¿Quién convenció a Coriolano de no atacar Roma?",
+    "respuesta": "Su madre, Volumnia (Veturia, según Tito Livio), junto con su esposa y sus hijos."
+   }
+  ],
+  "proximo": "Capítulo 4: Pericles y Fabio Máximo, el poder de la paciencia.",
+  "fuentes": [
+   {
+    "nombre": "Proyecto Gutenberg: Plutarch's Lives (trad. Dryden, rev. A. H. Clough)",
+    "url": "https://www.gutenberg.org/ebooks/674"
+   },
+   {
+    "nombre": "Wikipedia: Vidas paralelas",
+    "url": "https://es.wikipedia.org/wiki/Vidas_paralelas"
+   }
+  ],
+  "nota": "Citas traducidas por AUXO a partir de la edición de dominio público de las Vidas de Plutarco traducidas por John Dryden y revisadas por A. H. Clough."
+ },
+ "palabra": {
+  "palabra": "Síncopa",
+  "categoria": "sustantivo femenino",
+  "pronunciacion": "SÍN-co-pa",
+  "definicion": "En música, desplazamiento del acento a un tiempo débil del compás, que crea la sensación de un ritmo que se adelanta o tropieza. En gramática, pérdida de un sonido en medio de una palabra.",
+  "origen": "Del latín tardío *syncŏpa*, y este del griego *synkopḗ*, «corte», de *syn*, «con», y *kóptein*, «cortar». La misma raíz da «síncope», el desmayo: un corte breve.",
+  "ejemplo": "La síncopa del jazz es lo que hace que la Rhapsody in Blue suene a ciudad y no a salón del siglo XIX.",
+  "repaso": {
+   "pregunta": "¿Qué es una síncopa en música?",
+   "respuesta": "El desplazamiento del acento a un tiempo débil del compás."
+  }
+ },
+ "frances": {
+  "frase": "Qu'est-ce que vous faites pour le réveillon ?",
+  "traduccion": "¿Qué van a hacer para la cena de fin de año?",
+  "pronunciacion": "kes-kö vu FET pur lö re-ve-YÓN",
+  "uso": "El *réveillon* es la gran cena de la víspera: el de Navidad (24) y el de la Saint-Sylvestre (31). Es la pregunta natural entre colegas o conocidos en estos días, igual que aquí «¿dónde vas a cenar el 31?».",
+  "variante": "Entre amigos: «Tu fais quoi pour le Nouvel An ?». Para responder: «On le fête en famille» (lo celebramos en familia).",
+  "repaso": {
+   "pregunta": "¿Cómo preguntas en francés qué hará alguien para la cena de fin de año?",
+   "respuesta": "Qu'est-ce que vous faites pour le réveillon ?"
+  }
+ },
+ "microexamen": [
+  {
+   "origen": "Historia",
+   "pregunta": "¿Cómo supo Gershwin que debía escribir la Rhapsody in Blue para el concierto de Whiteman?",
+   "opciones": [
+    "Por una carta de Whiteman con contrato y fecha",
+    "Por un artículo del New-York Tribune que su hermano Ira le leyó",
+    "Porque se la encargó Rajmáninov tras oírlo tocar"
+   ],
+   "correcta": 1,
+   "explicacion": "La noche del 3 de enero de 1924, Ira le leyó el anuncio del Tribune, que decía que George ya trabajaba en un «concierto de jazz»."
+  },
+  {
+   "origen": "Noticias",
+   "pregunta": "¿Cómo terminó la sesión de emergencia del Consejo de Seguridad sobre el ataque a Cuba?",
+   "opciones": [
+    "Con una resolución que condenó a Estados Unidos",
+    "Con un veto de Estados Unidos a una resolución",
+    "Sin votación, sin resolución y sin declaración conjunta"
+   ],
+   "correcta": 2,
+   "explicacion": "Tras más de tres horas y más de 30 intervenciones, no se votó nada; Estados Unidos no tuvo que usar su veto."
+  },
+  {
+   "origen": "Facts",
+   "pregunta": "¿Qué día no existió en Samoa?",
+   "opciones": [
+    "El viernes 30 de diciembre de 2011",
+    "El 1 de enero de 2000",
+    "El 29 de febrero de 2012"
+   ],
+   "correcta": 0,
+   "explicacion": "Samoa pasó del jueves 29 al sábado 31 de diciembre de 2011 para alinearse con Australia y Nueva Zelanda."
+  }
+ ]
+}
