@@ -1,0 +1,883 @@
+{
+ "schemaVersion": 6,
+ "id": "auxo-2026-12-31",
+ "numero": 70,
+ "fecha": "2026-12-31",
+ "disponibleDesde": "2026-12-31T08:00:00-06:00",
+ "titulo": "1959: Kind of Blue, el disco que se grabó casi sin ensayar",
+ "temporada": {
+  "id": "t12",
+  "numero": 12,
+  "titulo": "La música que hay que conocer",
+  "episodio": 5,
+  "totalEpisodios": 6
+ },
+ "portada": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Miles_Davis_by_Palumbo.jpg?width=900",
+  "alt": "Miles Davis con su trompeta, fotografiado por Tom Palumbo",
+  "pie": "Miles Davis en los años cincuenta. En 1959 grabó Kind of Blue en dos tardes.",
+  "credito": "Wikimedia Commons"
+ },
+ "calentamiento": [
+  {
+   "pregunta": "¿Quién inventó el famoso glissando de clarinete que abre la Rhapsody in Blue?",
+   "respuesta": "El clarinetista Ross Gorman, en un ensayo; a Gershwin le gustó y lo dejó.",
+   "origen": "Edición #69"
+  },
+  {
+   "pregunta": "¿Qué es una síncopa en música?",
+   "respuesta": "Desplazar el acento a un tiempo débil del compás, como hace el jazz.",
+   "origen": "Edición #69"
+  },
+  {
+   "pregunta": "¿Qué representaba la *idée fixe* en la Sinfonía fantástica de Berlioz?",
+   "respuesta": "A la amada; volvía transformada en cada movimiento.",
+   "origen": "Edición #67"
+  }
+ ],
+ "noticias": [
+  {
+   "id": "n1",
+   "ambito": "mexico",
+   "ambitoTexto": "México",
+   "fecha": "2026-12-30",
+   "historiaEnCurso": {
+    "id": "tasas-banxico",
+    "titulo": "Tasas de Banxico y el peso",
+    "capitulo": 24,
+    "dondeIbamos": "El 21 de diciembre el peso bajó de 20 por dólar: cerró en 19.93, su mejor jornada desde el 4 de noviembre."
+   },
+   "titular": "El dólar vuelve a pasar de 20 pesos en el penúltimo día del año",
+   "quePaso": "El miércoles 30 de diciembre el peso cerró en 20.0310 por dólar. Un día antes estaba en 19.8937: perdió 13.73 centavos, una caída de 0.69%. En el día llegó a un máximo de 20.0621, según Mundo Ejecutivo.\n\nLa causa principal fueron las minutas de la reunión de diciembre de la Reserva Federal. Reforzaron la idea de que las tasas en Estados Unidos seguirán altas en 2027, y que la mayoría de sus miembros ve apropiado subirlas más si hace falta.",
+   "aMiQue": "Hecho: con el dólar arriba de 20, todo lo que se importa o se cotiza en dólares cuesta más en pesos: botellas, latas, maquinaria, publicidad digital y software. Interpretación: para una marca premium que compra insumos en dólares, este es el tipo de cambio con el que conviene presupuestar enero, no el de 19.90 de hace diez días. Si exportas o cobras en dólares, el movimiento te favorece.",
+   "contexto": "La Fed ha subido su tasa dos veces este año y la tiene en 4.00–4.25%. Banxico hizo lo contrario: recortó en noviembre a 6.25%. Esa diferencia más chica le quita atractivo al *carry trade*, la estrategia de pedir prestado en dólares para invertir en pesos.\n\nSegún Monex, citado por Bloomberg Línea, el peso acumulaba una depreciación de 9.5% en el año al 29 de diciembre. En 2025 se había apreciado 15.7%.",
+   "queVigilar": "El cierre del 31 de diciembre dará el balance definitivo del año. Después: la inflación de la segunda quincena de diciembre, la minuta de Banxico en enero y su próxima decisión de tasas en febrero.",
+   "fuentes": [
+    {
+     "nombre": "Mundo Ejecutivo: dólar supera los 20 pesos (30 dic 2026)",
+     "url": "https://www.mundoejecutivo.com.mx/actualidad/dolar-supera-20-pesos-tipo-cambio-30-diciembre-2026/"
+    }
+   ]
+  },
+  {
+   "id": "n2",
+   "ambito": "mundo",
+   "ambitoTexto": "Mundo",
+   "fecha": "2026-12-30",
+   "historiaEnCurso": {
+    "id": "cuba-eeuu-2026",
+    "titulo": "Estados Unidos contra Cuba",
+    "capitulo": 3,
+    "dondeIbamos": "El 29 de diciembre el Consejo de Seguridad de la ONU sesionó más de tres horas sin votación ni declaración. México propuso un acuerdo para permitir el envío de combustible a la isla."
+   },
+   "titular": "Trump habla de «conversaciones extremadamente buenas» con Cuba, sin decir con quién",
+   "quePaso": "Desde Mar-a-Lago, Donald Trump dijo el 30 de diciembre que el secretario de Estado Marco Rubio ha tenido «conversaciones extremadamente buenas». No reveló con quién ni qué se está negociando, según Euronews. Washington sostiene que su ataque del 28 de diciembre estaba justificado; La Habana lo rechaza.\n\nAl mismo tiempo, el secretario de Seguridad Nacional, Markwayne Mullin, dijo a Townhall que su departamento prepara con la Marina un plan para interceptar en el mar a quienes intenten salir de Cuba si hay un éxodo. Citó la crisis de los balseros de 1994. El papa León XIV pidió negociaciones urgentes y respeto a la soberanía cubana.",
+   "aMiQue": "Hecho: no hay acuerdo público sobre combustible, vuelos ni presos. Interpretación: una salida negociada bajaría la tensión en el Caribe y la volatilidad del peso; un éxodo, en cambio, presionaría las rutas migratorias que pasan por México. Para un viaje de negocios o una promoción con destino en el Caribe, conviene esperar a que haya algo firmado.",
+   "contexto": "Según CiberCuba, el canciller cubano Bruno Rodríguez anunció el 28 de diciembre la ruptura de relaciones con Washington y la suspensión de los vuelos de repatriación. Organizaciones de derechos humanos denuncian detenciones y vigilancia; Amnistía Internacional pidió a Miguel Díaz-Canel liberar a los presos de conciencia.\n\nEl Vaticano ya ayudó al acercamiento entre ambos países en 2014.",
+   "queVigilar": "Si se revela el canal de negociación, si hay nuevos ataques y qué pasa con los vuelos después del 4 de enero.",
+   "fuentes": [
+    {
+     "nombre": "Euronews Hoy: noticias del 30 de diciembre de 2026",
+     "url": "https://es.euronews.com/2026/12/30/euronews-hoy-las-noticias-del-miercoles-30-de-diciembre-de-2026-trump-celebra-las-conversa"
+    },
+    {
+     "nombre": "CiberCuba: EE. UU. se prepara para frenar un posible éxodo (30 dic 2026)",
+     "url": "https://en.cibercuba.com/noticias/2026-12-30-u1-e13-s27061-nid349618-eeuu-prepara-frenar-posible-exodo-cuba"
+    }
+   ]
+  },
+  {
+   "id": "n3",
+   "ambito": "mundo",
+   "ambitoTexto": "Mundo",
+   "fecha": "2026-12-28",
+   "historiaEnCurso": {
+    "id": "eeuu-china-tregua",
+    "titulo": "Tregua comercial Estados Unidos–China",
+    "capitulo": 3,
+    "dondeIbamos": "El 24 de diciembre Trump dijo a NBC que firmaría la ley que bloquea la venta de chips de IA avanzados a China. Pekín prometió «contramedidas resueltas»."
+   },
+   "titular": "La ley que bloquea chips avanzados a China entra en vigor mañana, sin la firma de Trump",
+   "quePaso": "Trump cambió de postura: no vetará la Ley de Modernización de Controles a la Exportación, pero tampoco la firmará. En Truth Social la llamó «innecesaria» y advirtió que causará «un daño serio» a la relación con China. Sin firma ni veto, se vuelve ley el 1 de enero de 2027, según Fortune.\n\nEl Congreso la aprobó por unanimidad. Fija en ley los controles sobre semiconductores avanzados que antes dependían de decisiones del gobierno.",
+   "aMiQue": "Hecho: el lunes 28 cayeron las acciones de chips en Asia: SMIC 5.6%, Samsung 2.7%, SK Hynix 2.4%. Interpretación: si China responde limitando las tierras raras, subirían costos de electrónica, autos y empaques con componentes electrónicos. Para México puede ser oportunidad: más empresas buscarán fabricar fuera de China.",
+   "contexto": "Según Reuters, citada por Fortune, China estudia ampliar las restricciones a la exportación de tierras raras, incluso con una prohibición total. Aun así, el 23 de diciembre ambos países extendieron su tregua comercial hasta el 10 de julio.\n\nUna estratega de Floodlines Research, Anna Wu, lo resumió así: que Trump no la firme «no cambia» el efecto de la ley.",
+   "queVigilar": "La primera respuesta oficial de Pekín después del 1 de enero y si toca las tierras raras.",
+   "fuentes": [
+    {
+     "nombre": "Fortune: las acciones de chips en Asia caen por la ley de controles (28 dic 2026)",
+     "url": "https://fortune.com/2026/12/28/asian-chip-stocks-slide-trump-export-control-bill/"
+    }
+   ]
+  }
+ ],
+ "historia": {
+  "tarjetas": [
+   {
+    "tipo": "adivina",
+    "gancho": "El disco de jazz más vendido de la historia se grabó en dos tardes, casi sin ensayar. Y durante treinta años sonó mal sin que nadie lo notara.",
+    "contexto": "Nueva York, 2 de marzo de 1959. Seis músicos llegan al estudio de Columbia en la calle 30, una antigua iglesia convertida en sala de grabación. El jefe es [[Miles Davis|trompetista y compositor estadounidense (1926–1991), una de las figuras centrales del jazz del siglo XX]], de 32 años.\n\nLos músicos no traen partituras completas. Davis les reparte unos esbozos: unas pocas escalas y una idea de cada pieza. Quiere atrapar lo que pasa cuando nadie sabe del todo qué va a tocar.",
+    "pregunta": "Kind of Blue se volvió el disco de jazz más vendido. ¿Cuál fue su gran defecto técnico durante décadas?",
+    "opciones": [
+     "Una grabadora lenta hizo que la primera cara sonara más rápida y aguda de lo que se tocó",
+     "Se perdió la cinta original y todas las copias salieron de un disco de prueba",
+     "El pianista tocó desafinado y nadie se atrevió a repetir la toma"
+    ],
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Miles_Davis_by_Palumbo.jpg?width=900",
+     "alt": "Miles Davis con su trompeta, fotografiado por Tom Palumbo",
+     "pie": "Miles Davis en los años cincuenta, fotografiado por Tom Palumbo.",
+     "credito": "Wikimedia Commons"
+    }
+   },
+   {
+    "tipo": "historia",
+    "titulo": "Dos tardes y unos esbozos",
+    "texto": "En 1959 el jazz moderno era el [[bebop|estilo nacido en los años cuarenta, de tempos rápidos y armonías que cambian cada pocos compases]]: acordes que cambian a toda velocidad y solistas que corren detrás de ellos. Davis estaba cansado de esa carrera. Llevaba meses experimentando con otra idea: el [[jazz modal|forma de jazz en la que los solos se construyen sobre una o dos escalas («modos») que duran muchos compases, en lugar de muchos acordes]].\n\nLa idea es sencilla de decir y difícil de tocar. En lugar de veinte acordes, el músico recibe una escala y mucho espacio. Ya no puede esconderse en la velocidad. Tiene que inventar una melodía.\n\nPara probarla reunió a un grupo excepcional: John Coltrane en el saxo tenor, Julian «Cannonball» Adderley en el alto, Paul Chambers en el bajo y Jimmy Cobb en la batería. Al piano llamó a [[Bill Evans|pianista estadounidense (1929–1980) conocido por sus armonías delicadas, influido por Ravel y Debussy]], que ya había dejado la banda pero conocía como nadie lo que Davis buscaba. Evans le había presentado la música de Ravel y de Bartók. Para «Freddie Freeloader», la pieza más cercana al blues, Davis usó a su pianista de entonces, Wynton Kelly.\n\nSegún NPR, Davis quería capturar la espontaneidad de los músicos en la primera toma. Por eso apenas les dio contornos. La segunda sesión llegó siete semanas después, el 22 de abril. Con dos tardes de trabajo quedaron cinco piezas: «So What», «Freddie Freeloader», «Blue in Green», «All Blues» y «Flamenco Sketches».\n\nEl disco salió el 17 de agosto de 1959. Nunca dejó de venderse.",
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Miles_Davis,_(Gottlieb_06851)_(cropped).jpg?width=900",
+     "alt": "Miles Davis joven, fotografiado por William P. Gottlieb",
+     "pie": "Miles Davis hacia finales de los años cuarenta, cuando tocaba bebop.",
+     "credito": "Wikimedia Commons"
+    }
+   },
+   {
+    "tipo": "giro",
+    "titulo": "La grabadora que corría lenta",
+    "texto": "Durante unos treinta años, quien escuchó «So What», «Freddie Freeloader» y «Blue in Green» oyó una versión ligeramente equivocada. Un motor de la grabadora de tres pistas de Columbia giraba más despacio de lo debido: alrededor de 1.25% más lento, según la revista *Tape Op*.\n\nUna cinta grabada lenta suena más rápida y más aguda al reproducirse a velocidad normal. Así, la primera cara del disco quedó un poco por encima de la afinación real. Los músicos que intentaban tocar encima del disco notaban algo raro: los instrumentos no coincidían con la afinación estándar.\n\nA finales de los años ochenta, ingenieros de Sony encontraron una cinta de respaldo grabada en otra máquina, a la velocidad correcta. Desde entonces las reediciones corrigen la primera cara, según *Stereophile*.\n\nLo sorprendente es otra cosa: el error no impidió que el disco se volviera el más vendido de la historia del jazz. Lo que la gente amaba no era la afinación exacta. Era el espacio, el silencio entre notas y la sensación de estar oyendo a seis músicos pensar en voz alta."
+   },
+   {
+    "tipo": "herramienta",
+    "nombre": "Dar el marco, no el guion",
+    "texto": "Davis no les dio a sus músicos lo que tenían que tocar. Les dio un marco estrecho (una escala, un ambiente, una forma) y libertad total dentro de él. El resultado fue más original que cualquier partitura.\n\n1) **Define pocas reglas y que sean claras.** Una escala, no veinte acordes. En un equipo: el objetivo, el límite de presupuesto y la fecha.\n\n2) **Elige gente que sepa improvisar.** El marco abierto solo funciona con personas que dominan su oficio. Davis eligió a los mejores de su generación.\n\n3) **Llega preparado, no ensayado.** Los esbozos eran trabajo previo. La espontaneidad no es improvisar sin pensar: es pensar antes para poder soltarse después.\n\n4) **Respeta la primera toma.** Muchas veces la primera versión tiene una energía que la décima pierde. Guárdala antes de pulirla.\n\n5) **Acepta los defectos que no tocan lo esencial.** Un error técnico no hundió a Kind of Blue. Distingue entre lo que hay que corregir y lo que nadie va a notar."
+   },
+   {
+    "tipo": "dondeMas",
+    "titulo": "El marco estrecho en los negocios",
+    "texto": "**En una marca.** Un buen manual de marca funciona como la escala de Davis: fija colores, tono y lo que nunca se dice. Dentro de eso, el diseñador o el bartender que crea un coctel puede improvisar. Una marca de bebidas que dicta cada publicación pierde frescura; una que no fija nada pierde identidad.\n\n**En una junta.** Una reunión con una sola pregunta clara y quince minutos produce más ideas que una agenda de diez puntos. Es el «So What» de las juntas: dos escalas y mucho espacio.\n\n**En lo personal.** Aprender francés con una sola regla (hablar diez minutos al día, aunque sea mal) funciona mejor que un plan perfecto que nunca empieza."
+   },
+   {
+    "tipo": "llevaloATuVida",
+    "pregunta": "¿Dónde estás dando un guion completo cuando bastaría con un marco claro?",
+    "texto": "Piensa en una tarea que hoy dictas paso a paso. Pregúntate cuáles son las dos o tres reglas que de verdad importan y qué pasaría si dejaras libre todo lo demás."
+   },
+   {
+    "tipo": "paraRecordar",
+    "frase": "Un marco estrecho y gente que sabe tocar producen más que la partitura perfecta."
+   }
+  ],
+  "paraProfundizar": {
+   "titulo": "NPR: la historia de Kind of Blue (en inglés)",
+   "url": "https://www.npr.org/2011/01/04/10862796/miles-davis-kind-of-blue",
+   "minutos": 8
+  },
+  "repaso": [
+   {
+    "pregunta": "¿Qué es el jazz modal que Davis exploró en Kind of Blue?",
+    "respuesta": "Improvisar sobre una o dos escalas que duran muchos compases, en lugar de muchos acordes que cambian rápido."
+   },
+   {
+    "pregunta": "¿Por qué la primera cara de Kind of Blue sonó más aguda durante décadas?",
+    "respuesta": "Porque una grabadora de Columbia corría alrededor de 1.25% más lenta; al reproducir la cinta a velocidad normal, sonaba más rápida y aguda."
+   }
+  ],
+  "fuentes": [
+   {
+    "nombre": "NPR: Miles Davis, Kind of Blue (2011)",
+    "url": "https://www.npr.org/2011/01/04/10862796/miles-davis-kind-of-blue"
+   },
+   {
+    "nombre": "Stereophile: Happy Kind of Blue Day (2009)",
+    "url": "https://stereophile.com/content/happy-kind-blue-day"
+   },
+   {
+    "nombre": "Tape Op: reedición de Kind of Blue con velocidad corregida (2025)",
+    "url": "https://tapeop.com/blog/2025/12/13/miles-davis-kind-of-blue-corrected-speed-reissue-from-analogue-productions"
+   }
+  ]
+ },
+ "materias": [
+  {
+   "materia": "Religiones y grandes textos",
+   "pilar": "cultura",
+   "formato": "mitoRealidad",
+   "titulo": "¿Adán y Eva comieron una manzana?",
+   "contexto": "Casi todos imaginamos la escena igual: Eva, la serpiente y una manzana roja. La vemos en cuadros, en anuncios y hasta en el logotipo de una empresa de computadoras.\n\nPero abre el libro del [[Génesis|primer libro de la Biblia hebrea y cristiana, que narra la creación y los orígenes de la humanidad]] y busca la palabra «manzana».",
+   "pregunta": "¿Qué fruta nombra el Génesis como el fruto prohibido?",
+   "opciones": [
+    "Ninguna: solo dice «fruto»",
+    "La manzana",
+    "El higo"
+   ],
+   "correcta": 0,
+   "revelacion": "**Mito.** El texto hebreo solo habla del «fruto» del árbol del conocimiento del bien y del mal, con una palabra genérica. La palabra hebrea para manzana no aparece en la historia. Los comentaristas judíos propusieron otras candidatas: el higo (porque luego se cubren con hojas de higuera), la uva, el trigo o la cidra. «No sabemos qué era. No hay indicios de que fuera una manzana», resume el rabino Ari Zivotofsky, citado por Live Science.\n\n¿De dónde salió entonces? Una teoría popular apunta a un juego de palabras del latín: *malum* significa «mal» y *mālum*, «manzana». Pero la historia lo trata como hipótesis sin prueba firme. Lo que sí está documentado es el arte: en el siglo XII se pintaban uvas o granadas; hacia 1250, en Francia, ya dominaba la manzana. Durero la grabó en 1504 y Milton la nombró en *El paraíso perdido* en 1667.\n\nLa imagen se fijó por el arte y la lengua, no por el texto. Es un buen recordatorio: muchas cosas que «todos saben» de un libro antiguo vienen de sus ilustradores.",
+   "idea": "Lo que creemos que dice un gran texto muchas veces lo pusieron sus pintores.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Adam_Eva,_Durer,_1504.jpg?width=900",
+    "alt": "Grabado de Adán y Eva de Alberto Durero, con Eva tomando una manzana",
+    "pie": "Adán y Eva, grabado de Alberto Durero (1504): la manzana ya era la fruta de la escena.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "History.com: ¿era una manzana el fruto prohibido?",
+    "url": "https://www.history.com/articles/apple-forbidden-fruit-bible"
+   },
+   "wiki": "Adán y Eva",
+   "claves": [
+    {
+     "nombre": "Alberto Durero",
+     "quien": "Pintor y grabador alemán (1471–1528); su Adán y Eva de 1504 fijó la manzana en el imaginario europeo.",
+     "wiki": "Alberto Durero"
+    },
+    {
+     "nombre": "Vulgata",
+     "quien": "La traducción latina de la Biblia hecha por Jerónimo a fines del siglo IV; fue el texto de la Iglesia occidental durante mil años.",
+     "wiki": "Vulgata"
+    },
+    {
+     "nombre": "El paraíso perdido",
+     "quien": "Poema épico de John Milton (1667) sobre la caída de Adán y Eva; menciona la manzana.",
+     "wiki": "El paraíso perdido"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué fruta nombra el Génesis como fruto prohibido?",
+    "respuesta": "Ninguna: solo dice «fruto». La manzana se fijó después, sobre todo por el arte europeo desde el siglo XIII."
+   }
+  },
+  {
+   "materia": "Economía y mercados",
+   "pilar": "patrimonio",
+   "formato": "sigueDinero",
+   "titulo": "Diciembre de 1994: el dólar pasó de 3.46 a 5.60 pesos en una semana",
+   "contexto": "Hoy el dólar ronda los 20 pesos y es noticia. Hace 32 años, en estas mismas fechas, México vivió algo mucho peor. El 19 de diciembre de 1994, tres semanas después de que Ernesto Zedillo asumiera la presidencia, el dólar costaba 3.46 pesos.\n\nEse día el gobierno anunció que ampliaría 15% la [[banda cambiaria|rango dentro del cual el banco central permite que se mueva el tipo de cambio antes de intervenir]].",
+   "pregunta": "Si tenías una deuda de 10,000 dólares el 19 de diciembre de 1994, ¿cuánto creció en pesos en solo ocho días?",
+   "opciones": [
+    "Alrededor de 5%",
+    "Alrededor de 60%",
+    "Se duplicó"
+   ],
+   "correcta": 1,
+   "revelacion": "Creció alrededor de 60%. Según Infobae, el 20 de diciembre el dólar llegó a 3.99. El 21, en una reunión nocturna, el gobierno decidió dejarlo flotar. El 22 cerró en 4.99 y el 27 en 5.60: una depreciación de 62% en una semana. Esos 10,000 dólares pasaron de 34,600 a 56,000 pesos.\n\n**Sigue el dinero.** El país tenía muchas deudas de corto plazo atadas al dólar y muy pocas reservas para defender el peso. Tras el asesinato de Colosio y el alza de tasas de la Reserva Federal, los inversionistas se fueron. Las tasas de interés se dispararon y miles de familias y empresas con créditos en pesos no pudieron pagar. La pobreza patrimonial pasó de 52.4% en 1994 a 69% en 1996, según cifras del Coneval citadas por Infobae. El gobierno convirtió deuda bancaria privada en deuda pública con el [[Fobaproa|Fondo Bancario de Protección al Ahorro, usado para rescatar a los bancos tras la crisis de 1994]].\n\nEl nombre «error de diciembre» lo popularizó el expresidente Carlos Salinas, que culpó al nuevo gobierno. El secretario de Hacienda, Jaime Serra, dejó el cargo y lo sustituyó Guillermo Ortiz. La lección para cualquier negocio: el riesgo no es el tipo de cambio alto, sino deber en una moneda y cobrar en otra.",
+   "idea": "La devaluación no quiebra a quien gana en dólares: quiebra a quien debe en dólares y cobra en pesos.",
+   "fuente": {
+    "nombre": "Infobae: qué fue el «error de diciembre» de 1994",
+    "url": "https://www.infobae.com/mexico/2024/12/22/que-fue-el-error-de-diciembre-de-1994-este-fue-el-impacto-que-tuvo-en-la-economia-mexicana/"
+   },
+   "wiki": "Crisis económica en México de 1994",
+   "claves": [
+    {
+     "nombre": "Ernesto Zedillo",
+     "quien": "Presidente de México de 1994 a 2000; la devaluación ocurrió en su primer mes de gobierno.",
+     "wiki": "Ernesto Zedillo"
+    },
+    {
+     "nombre": "Tipos de cambio en México",
+     "quien": "La historia de los regímenes cambiarios del peso, del tipo fijo a la libre flotación.",
+     "wiki": "Tipos de cambio en México"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Cuánto se depreció el peso entre el 19 y el 27 de diciembre de 1994?",
+    "respuesta": "Alrededor de 62%: el dólar pasó de 3.46 a 5.60 pesos."
+   }
+  },
+  {
+   "materia": "Derecho y poder",
+   "pilar": "mundo",
+   "formato": "elCaso",
+   "titulo": "Albuquerque, 1992: el café de McDonald's que no fue una demanda frívola",
+   "contexto": "Es el ejemplo favorito de quienes dicen que en Estados Unidos se demanda por todo: una señora se tiró un café encima y McDonald's le pagó millones. El caso se volvió chiste de televisión.\n\nLos hechos: el 27 de febrero de 1992, Stella Liebeck, de 79 años, compró un café en el autoservicio de un McDonald's de Albuquerque. Iba de pasajera; su nieto estacionó el auto para que ella le pusiera crema y azúcar. Al quitar la tapa, el café se le derramó sobre las piernas.",
+   "pregunta": "¿Qué convenció al jurado de castigar a McDonald's?",
+   "opciones": [
+    "Que la señora era muy mayor y el jurado se compadeció",
+    "Que la empresa sabía del riesgo: servía el café a 82–88 °C y tenía más de 700 quejas por quemaduras",
+    "Que el empleado le entregó el vaso sin tapa"
+   ],
+   "correcta": 1,
+   "revelacion": "El café estaba a entre 180 y 190 °F (82–88 °C), la temperatura que McDonald's exigía a sus franquicias. Liebeck sufrió [[quemaduras de tercer grado|quemaduras que destruyen todas las capas de la piel y suelen requerir injertos]] en 6% de la piel, pasó ocho días en el hospital y necesitó injertos. Pidió 20,000 dólares para cubrir sus gastos; la empresa le ofreció 800. En el juicio salió que McDonald's había recibido más de 700 quejas por quemaduras entre 1982 y 1992.\n\nEl 18 de agosto de 1994 el jurado la declaró 20% responsable y a McDonald's 80%. Le dio 160,000 dólares de compensación y 2.7 millones de [[daños punitivos|indemnización extra que castiga una conducta grave, no solo repara el daño]]: el equivalente a dos días de ventas de café de la cadena. El juez bajó los punitivos a 480,000 dólares; el total quedó en 640,000. Después las partes cerraron un acuerdo confidencial.\n\nLa versión del «café millonario» sirvió a las campañas para limitar las demandas. Para una marca de consumo, la lección es otra: si sabes de un riesgo y lo repites por política, el problema ya no es un accidente sino una decisión.",
+   "idea": "Un accidente que tu empresa ya conocía deja de ser accidente: es una decisión.",
+   "fuente": {
+    "nombre": "Public Citizen: los mitos del caso del café de McDonald's",
+    "url": "https://www.citizen.org/article/legal-myths-the-mcdonalds-hot-coffee-case/"
+   },
+   "wiki": "McDonald's",
+   "claves": [
+    {
+     "nombre": "McDonald's",
+     "quien": "La cadena de comida rápida demandada; servía el café muy caliente para que durara más.",
+     "wiki": "McDonald's"
+    },
+    {
+     "nombre": "Responsabilidad civil",
+     "quien": "La obligación de reparar el daño causado a otro; base de las demandas por productos defectuosos.",
+     "wiki": "Responsabilidad civil"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿En qué se basó el jurado para fijar 2.7 millones de dólares de daños punitivos contra McDonald's?",
+    "respuesta": "En el equivalente a dos días de ventas de café de la cadena; el juez lo bajó después a 480,000."
+   }
+  },
+  {
+   "materia": "Productos digitales escalables",
+   "pilar": "patrimonio",
+   "formato": "sigueDinero",
+   "titulo": "Monument Valley, 2014: un juego hermoso, 852,000 dólares de costo y 95% de piratería",
+   "contexto": "En abril de 2014, el estudio londinense ustwo lanzó Monument Valley, un juego de rompecabezas para celular inspirado en las ilusiones ópticas de Escher. Se pagaba una sola vez: sin anuncios ni compras dentro del juego, justo cuando la industria apostaba por lo gratuito.\n\nEn enero de 2015, ustwo hizo algo raro: publicó sus números.",
+   "pregunta": "El juego costó 852,000 dólares. ¿Cuánto había ingresado en sus primeros nueve meses?",
+   "opciones": [
+    "Unos 900,000 dólares: apenas recuperó la inversión",
+    "Unos 5.9 millones de dólares",
+    "Unos 40 millones de dólares"
+   ],
+   "correcta": 1,
+   "revelacion": "Ingresó 5,858,625 dólares hasta enero de 2015, casi siete veces su costo, según TechCrunch y Engadget. Vendió 2.44 millones de copias oficiales. Solo el día del lanzamiento en iOS facturó 145,530 dólares.\n\n**Sigue el dinero.** El 81.7% de los ingresos vino de Apple, 13.9% de Android y 4.3% de Amazon. En Android, ustwo estimó una tasa de [[piratería|copia y uso de un programa sin pagar la licencia]] de alrededor de 95%: casi nadie pagó. Luego hicieron una expansión, Forgotten Shores, que costó 549,000 dólares y 29 semanas; la compró 24% de los clientes. Copiar el juego no les costaba nada, pero hacerlo bien costó más de un año de trabajo.\n\nLa lección: en un producto digital el costo está al principio, no en cada copia. Por eso importa tanto en qué tienda vendes, qué tan fácil es copiarlo y si vas a cobrar una vez o seguir cobrando con expansiones.",
+   "idea": "En lo digital, el costo está en hacer la primera copia; el negocio está en dónde y cómo cobras las siguientes.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Monument_Valley_Logo.svg?width=900",
+    "alt": "Logotipo del videojuego Monument Valley",
+    "pie": "Monument Valley (ustwo, 2014): pago único, sin anuncios.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "TechCrunch: el equipo de Monument Valley revela costos y ganancias (2015)",
+    "url": "https://techcrunch.com/2015/01/15/monument-valley-team-reveals-the-cost-and-reward-of-making-a-hit-ios-game"
+   },
+   "wiki": "Monument Valley (videojuego)",
+   "claves": [
+    {
+     "nombre": "M. C. Escher",
+     "quien": "Artista neerlandés (1898–1972) de las escaleras imposibles que inspiraron el juego.",
+     "wiki": "M. C. Escher"
+    },
+    {
+     "nombre": "Monument Valley (videojuego)",
+     "quien": "El juego de ustwo de 2014, ganador de premios de diseño por su arte.",
+     "wiki": "Monument Valley (videojuego)"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué porcentaje de los ingresos de Monument Valley vino de las tiendas de Apple?",
+    "respuesta": "81.7%; en Android la piratería se estimó en alrededor de 95%."
+   }
+  }
+ ],
+ "hechos": [
+  {
+   "materia": "Retórica y oratoria",
+   "pilar": "mente",
+   "epoca": "1945",
+   "titulo": "El discurso que acabó una guerra nunca dijo «rendición»",
+   "dato": "El 15 de agosto de 1945, a mediodía, los japoneses oyeron por primera vez la voz de su emperador. En cuatro minutos y medio anunció el fin de la guerra sin usar la palabra «rendición».",
+   "explicacion": "Hirohito habló en japonés clásico de corte, con palabras que la gente común casi no usaba, y la radio sonaba mal. Muchos no entendieron qué decía hasta que un locutor lo explicó. El emperador decía que el gobierno aceptaba la «declaración conjunta» de Potsdam y pedía «soportar lo insoportable».\n\nEl discurso se grabó en disco la noche anterior. Esa misma noche, cientos de oficiales asaltaron el palacio para destruir la grabación y seguir la guerra. Los discos se escondieron, uno en una bolsa de almuerzo, y llegaron a la radio. Es un ejemplo extremo de cómo un mensaje indirecto puede salvar la cara de quien pierde.",
+   "fuente": {
+    "nombre": "Wikipedia: Hirohito surrender broadcast",
+    "url": "https://en.wikipedia.org/wiki/Hirohito_surrender_broadcast"
+   },
+   "wiki": "Discurso del emperador Hirohito",
+   "claves": [
+    {
+     "nombre": "Incidente de Kyūjō",
+     "quien": "El intento de golpe de oficiales japoneses para robar el disco y evitar la rendición.",
+     "wiki": "Incidente de Kyūjō"
+    },
+    {
+     "nombre": "Día de la Victoria sobre Japón",
+     "quien": "La fecha que marca el fin de la Segunda Guerra Mundial en Asia.",
+     "wiki": "Día de la Victoria sobre Japón"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué palabra evitó Hirohito en su discurso del 15 de agosto de 1945?",
+    "respuesta": "«Rendición»: habló de aceptar la declaración conjunta de Potsdam."
+   }
+  },
+  {
+   "materia": "Liderazgo e influencia",
+   "pilar": "caracter",
+   "epoca": "1964",
+   "titulo": "Los maestros creyeron que unos niños eran brillantes, y esos niños subieron",
+   "dato": "En 1964, en una escuela de California, dijeron a los maestros que un examen había detectado a los alumnos que iban a «florecer». Los niños se habían elegido al azar, y aun así los de primer grado subieron en promedio más de 27 puntos de CI.",
+   "explicacion": "El psicólogo de Harvard Robert Rosenthal y la directora Lenore Jacobson publicaron el estudio en 1968 con el nombre *Pygmalion in the Classroom*. La explicación: los maestros trataban distinto a quienes esperaban más, con más atención, tiempo y paciencia. Es el [[efecto Pigmalión|fenómeno por el que las expectativas de otros sobre una persona influyen en su desempeño]].\n\nEl estudio original recibió críticas serias por sus datos, y el efecto suele ser más pequeño que aquel salto. Pero revisiones posteriores de cientos de experimentos confirman que existe. Para quien dirige un equipo, la consecuencia es clara: lo que esperas de alguien se nota en cómo lo tratas.",
+   "fuente": {
+    "nombre": "Discover: Being Honest About the Pygmalion Effect (2015)",
+    "url": "https://www.discovermagazine.com/being-honest-about-the-pygmalion-effect-1660"
+   },
+   "wiki": "Efecto Pigmalión",
+   "claves": [
+    {
+     "nombre": "Efecto Pigmalión",
+     "quien": "La profecía que se cumple a sí misma en el aula y en el trabajo.",
+     "wiki": "Efecto Pigmalión"
+    },
+    {
+     "nombre": "Profecía autocumplida",
+     "quien": "Una expectativa que provoca la conducta que la hace realidad.",
+     "wiki": "Profecía autocumplida"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué descubrió el estudio de Rosenthal y Jacobson?",
+    "respuesta": "Que alumnos elegidos al azar como «prometedores» mejoraron más, porque los maestros los trataban distinto."
+   }
+  },
+  {
+   "materia": "Deporte y aire libre",
+   "pilar": "cuerpo",
+   "epoca": "1925",
+   "titulo": "La carrera de esta noche en São Paulo empezó con 48 corredores casi a medianoche",
+   "dato": "El 31 de diciembre de 1925, 48 corredores salieron a las calles de São Paulo hacia las 11:40 de la noche. Era la primera San Silvestre, que hoy reúne a decenas de miles y se corre cada fin de año.",
+   "explicacion": "La creó el periodista Cásper Líbero, inspirado en una carrera nocturna que vio en Francia. Servía también para promover su periódico. Al principio solo podían correr brasileños; se abrió a extranjeros en 1945 y las mujeres compitieron por primera vez en 1975.\n\nDesde 1991 mide 15 kilómetros y ya no se corre de noche. En 2025 llegó a su edición 100 con más de 50,000 inscritos. Hoy se corre la 101. Su éxito inspiró «San Silvestres» en todo el mundo, incluida la de Madrid.",
+   "fuente": {
+    "nombre": "Estado de Minas: la carrera más famosa del último día del año (24 dic 2026)",
+    "url": "https://www.em.com.br/emfoco/2026/12/24/a-corrida-mais-famosa-do-ultimo-dia-do-ano-nasceu-de-uma-viagem-e-ja-largou-num-horario-bem-estranho/"
+   },
+   "wiki": "Carrera de San Silvestre",
+   "claves": [
+    {
+     "nombre": "Carrera de San Silvestre",
+     "quien": "Las carreras populares del 31 de diciembre, nacidas en São Paulo.",
+     "wiki": "Carrera de San Silvestre"
+    },
+    {
+     "nombre": "Nochevieja",
+     "quien": "La última noche del año y sus tradiciones en distintos países.",
+     "wiki": "Nochevieja"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Dónde y cuándo nació la carrera de San Silvestre?",
+    "respuesta": "En São Paulo, el 31 de diciembre de 1925, creada por el periodista Cásper Líbero."
+   }
+  },
+  {
+   "materia": "Música",
+   "pilar": "cultura",
+   "epoca": "1799",
+   "titulo": "«Auld Lang Syne» no se canta con la melodía que eligió Burns",
+   "dato": "La canción de despedida más famosa del mundo la escribió Robert Burns en 1788, pero la melodía que hoy cantamos la puso otra persona en 1799, tres años después de su muerte.",
+   "explicacion": "Burns contó que la había oído cantar a un anciano; quizá inventó la anécdota. Partió de una canción que ya existía y se publicó en 1796 en el *Scots Musical Museum* con una melodía lenta y melancólica. El editor George Thomson la unió en 1799 a otra tonada de violín, «The Miller's Wedding», y esa es la que se quedó.\n\nThomson incluso mandó a Viena la melodía para que la arreglara un compositor de la corte. La canción viajó por reuniones sociales y teatros hasta volverse el himno de cada medianoche de Año Nuevo. Es un buen caso de cómo una obra se vuelve clásica por quien la edita, no solo por quien la escribe.",
+   "fuente": {
+    "nombre": "The Conversation: cómo Auld Lang Syne cambió de melodía (2015)",
+    "url": "https://theconversation.com/how-auld-lang-syne-switched-tunes-en-route-to-world-domination-52556"
+   },
+   "wiki": "Auld Lang Syne",
+   "claves": [
+    {
+     "nombre": "Robert Burns",
+     "quien": "Poeta nacional de Escocia (1759–1796), autor de la letra.",
+     "wiki": "Robert Burns"
+    },
+    {
+     "nombre": "Auld Lang Syne",
+     "quien": "La canción escocesa de «los viejos tiempos», cantada al dar las doce.",
+     "wiki": "Auld Lang Syne"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Quién unió «Auld Lang Syne» a la melodía que hoy cantamos?",
+    "respuesta": "El editor George Thomson, en 1799, tres años después de la muerte de Burns."
+   }
+  },
+  {
+   "materia": "Ciudades del mundo",
+   "pilar": "mundo",
+   "epoca": "1907",
+   "titulo": "La esfera de Times Square existe porque Nueva York prohibió los fuegos artificiales",
+   "dato": "Nueva York prohibió los fuegos artificiales de Año Nuevo en Times Square. En respuesta, en 1907 el dueño del New York Times bajó una esfera de hierro y madera con cien focos. Hoy pesa más de cinco toneladas.",
+   "explicacion": "La idea venía de los barcos. Desde 1833, el Observatorio de Greenwich dejaba caer una «bola horaria» a una hora exacta para que los capitanes ajustaran sus cronómetros. Adolph Ochs, dueño del periódico, convirtió esa señal náutica en espectáculo. La primera esfera medía 1.5 metros y pesaba unos 320 kilos.\n\nSolo dejó de bajar en 1942 y 1943, por el apagón de luces de la guerra. La actual, la Constellation Ball, se estrenó en noviembre de 2025 para recibir 2026: mide 3.8 metros y pesa 12,350 libras (unas 5.6 toneladas), con 5,280 cristales y luces LED. Esta noche hará su segundo descenso.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Times_Square_New_Year%27s_Eve_Ball_2009.jpg?width=900",
+    "alt": "La esfera de cristal de Times Square iluminada",
+    "pie": "La esfera de Times Square en 2009, antes de su versión más reciente.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Times Square Alliance: historia de la esfera de Año Nuevo",
+    "url": "https://www.timessquarenyc.org/nye/nye-history-times-square-ball"
+   },
+   "wiki": "Times Square",
+   "claves": [
+    {
+     "nombre": "Times Square",
+     "quien": "La plaza de Manhattan que tomó su nombre del New York Times.",
+     "wiki": "Times Square"
+    },
+    {
+     "nombre": "Observatorio de Greenwich",
+     "quien": "El observatorio de Londres donde se instaló la primera bola horaria en 1833.",
+     "wiki": "Real Observatorio de Greenwich"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Por qué empezó a bajar una esfera en Times Square en 1907?",
+    "respuesta": "Porque la ciudad prohibió los fuegos artificiales; el dueño del New York Times la ideó a partir de las bolas horarias de los barcos."
+   }
+  },
+  {
+   "materia": "Productos digitales escalables",
+   "pilar": "patrimonio",
+   "epoca": "1978",
+   "titulo": "El primer spam fue un anuncio de computadoras enviado a 397 personas",
+   "dato": "El 3 de mayo de 1978, un vendedor de Digital Equipment Corporation mandó el mismo correo a 397 cuentas de ARPANET, la red militar que antecedió a internet. Anunciaba presentaciones de sus nuevas computadoras.",
+   "explicacion": "Gary Thuerk quería ahorrarse escribir uno por uno. La reacción fue rápida y muy negativa: un usuario se quejó de que el mensaje le había saturado el sistema. Guinness lo registra como el spam electrónico más antiguo, y el correo original aún existe.\n\nEnviar un mensaje más casi no cuesta nada, igual que copiar un archivo. Esa misma ventaja que hace rentables los productos digitales hizo que el correo masivo no solicitado llegara a ser hasta 90% de todos los correos, según el Museo de Historia de la Computación. El nombre «spam» vino después, de una parodia de Monty Python.",
+   "fuente": {
+    "nombre": "Computer History Museum: 3 de mayo, el primer spam",
+    "url": "https://www.computerhistory.org/tdih/may/3/"
+   },
+   "wiki": "Correo basura",
+   "claves": [
+    {
+     "nombre": "Correo basura",
+     "quien": "Los mensajes masivos no solicitados, el lado oscuro del costo casi cero de enviar.",
+     "wiki": "Correo basura"
+    },
+    {
+     "nombre": "Spam (Monty Python)",
+     "quien": "El sketch de 1970 que dio nombre al correo basura.",
+     "wiki": "Spam (Monty Python)"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué anunciaba el primer spam de 1978?",
+    "respuesta": "Presentaciones de computadoras de Digital Equipment Corporation; se envió a 397 cuentas de ARPANET."
+   }
+  },
+  {
+   "materia": "Ciencia y tecnología",
+   "pilar": "futuro",
+   "epoca": "2027",
+   "titulo": "En un mes, Reino Unido apaga la red telefónica de cobre que usó por más de un siglo",
+   "dato": "El 31 de enero de 2027, Reino Unido retirará su red telefónica analógica. En octubre de 2026 aún había cerca de un millón de líneas sin pasar a lo digital.",
+   "explicacion": "La [[red telefónica conmutada|la red de teléfonos fijos tradicional, que lleva la voz por cables de cobre]] se reemplaza por llamadas por internet. La fecha original era fines de 2025, pero se aplazó porque muchos aparatos dependían de ella: alarmas, botones de teleasistencia para personas mayores, terminales de pago y teléfonos de ascensores.\n\nQuien no migre no se quedará totalmente sin línea: pasará a un servicio de emergencia limitado, mucho más caro para su proveedor. Es una lección de infraestructura: lo difícil de apagar una tecnología vieja no es el cable, sino todo lo que se conectó a él sin que nadie lo anotara.",
+   "fuente": {
+    "nombre": "ISPreview: Openreach advierte de un millón de líneas analógicas por migrar (oct 2026)",
+    "url": "https://www.ispreview.co.uk/index.php/2026/10/openreach-warn-1-million-analogue-uk-phone-lines-yet-to-make-digital-switch.html"
+   },
+   "wiki": "Red telefónica conmutada",
+   "claves": [
+    {
+     "nombre": "Red telefónica conmutada",
+     "quien": "La red de telefonía fija analógica que se está apagando en varios países.",
+     "wiki": "Red telefónica conmutada"
+    },
+    {
+     "nombre": "Voz sobre IP",
+     "quien": "La tecnología que lleva las llamadas por internet y reemplaza al cobre.",
+     "wiki": "Voz sobre IP"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué fecha tiene Reino Unido para retirar su red telefónica analógica?",
+    "respuesta": "El 31 de enero de 2027."
+   }
+  },
+  {
+   "materia": "Etiqueta y protocolo",
+   "pilar": "gusto",
+   "epoca": "Siglo XIX",
+   "titulo": "El cuchillo de pescado era de nuevos ricos",
+   "dato": "Hasta la década de 1880, los manuales de etiqueta ingleses recomendaban comer el pescado con dos tenedores, o con un tenedor y un trozo de pan. El cuchillo de pescado, hoy símbolo de mesa elegante, se veía como una novedad de clase media.",
+   "explicacion": "Apareció a inicios del siglo XIX y se popularizó desde 1850 gracias a la galvanoplastia, patentada por George Elkington en 1840: permitía cubiertos plateados baratos. Las familias que ascendían compraban juegos completos con piezas especiales para todo.\n\nLas familias de dinero viejo usaban la platería heredada, anterior a esos inventos. Por eso, según el Victoria and Albert Museum, en algunos círculos nunca se aceptaron esos cubiertos nuevos. Todavía en 1998 un diario británico lo llamó «otra horrible mejora victoriana». La etiqueta también marca quién llegó antes.",
+   "fuente": {
+    "nombre": "Victoria and Albert Museum: cuchillo de pescado (1899–1900)",
+    "url": "https://collections.vam.ac.uk/item/O48546/fish-knife-goldsmiths-and-silversmiths/"
+   },
+   "wiki": "Cubertería",
+   "claves": [
+    {
+     "nombre": "Galvanoplastia",
+     "quien": "La técnica de cubrir un metal con otro por electricidad; abarató la platería en el siglo XIX.",
+     "wiki": "Galvanoplastia"
+    },
+    {
+     "nombre": "Época victoriana",
+     "quien": "El reinado de Victoria (1837–1901), cuando la clase media llenó la mesa de cubiertos especiales.",
+     "wiki": "Época victoriana"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Con qué recomendaban comer el pescado los manuales ingleses antes de 1880?",
+    "respuesta": "Con dos tenedores, o con un tenedor y un trozo de pan."
+   }
+  }
+ ],
+ "lectura": {
+  "libro": "Vidas paralelas, selección",
+  "autor": "Plutarco",
+  "capitulo": {
+   "numero": 4,
+   "total": 6,
+   "titulo": "Pericles y Fabio Máximo: el poder de la paciencia"
+  },
+  "minutos": 9,
+  "imagen": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pericles_Pio-Clementino_Inv269.jpg?width=900",
+   "alt": "Busto de Pericles con casco corintio",
+   "pie": "Pericles, el Olímpico.",
+   "credito": "Wikimedia Commons"
+  },
+  "secciones": [
+   {
+    "tipo": "texto",
+    "texto": "¿Qué vale más en un líder: la audacia que arrastra multitudes o la paciencia que soporta el desprecio? Plutarco unió en este par a dos hombres que gobernaron en tiempos de guerra. Uno, Pericles, convirtió a Atenas en la ciudad más brillante de Grecia. El otro, Quinto Fabio Máximo, salvó a Roma negándose a pelear."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Los dos compartían algo raro: soportaron la impopularidad sin cambiar de rumbo. Plutarco los admira por eso. No por ganar batallas, sino por algo más difícil: tener razón cuando nadie se la daba."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Una pregunta sobre perritos"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Plutarco abre la vida de Pericles con una anécdota sobre Roma. Cuenta que César vio en la ciudad a unos extranjeros ricos que cargaban perritos y monos en brazos y los acariciaban. César preguntó si en su país las mujeres no tenían hijos. Era un reproche: gastaban su afecto en lo que no lo merecía."
+   },
+   {
+    "tipo": "texto",
+    "texto": "A Plutarco le sirve para explicar por qué escribe. La mente, dice, también se alimenta de lo que mira. Por eso conviene mirar vidas que inspiren a imitarlas. No basta admirar una obra bella; hay que querer parecerse a quien obró bien."
+   },
+   {
+    "tipo": "cita",
+    "texto": "La virtud, en cuanto se ve en acción, nos dispone de inmediato a admirar lo hecho y a desear imitar a quien lo hizo.",
+    "fuente": "Plutarco, Vida de Pericles, 2"
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "El olímpico"
+   },
+   {
+    "tipo": "texto",
+    "texto": "[[Pericles|político y general ateniense (c. 495–429 a. C.) que dirigió Atenas en su época de mayor esplendor]] nació hacia el 495 a. C. en una familia noble. Plutarco cuenta que tenía la cabeza alargada y desproporcionada, y que por eso los escultores lo representaban siempre con casco. Los poetas cómicos se burlaban de él llamándolo «cabeza de cebolla»."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Su maestro más importante fue el filósofo [[Anaxágoras|filósofo griego del siglo V a. C. que enseñó que una mente, el *nous*, ordena el universo]]. De él aprendió a no dejarse llevar por supersticiones y a mantener la calma. Plutarco cuenta que un hombre lo insultó todo un día en la plaza. Pericles siguió trabajando sin responder. Al anochecer, el hombre lo siguió hasta su casa sin dejar de insultarlo. Pericles, ya en la puerta, pidió a un sirviente que tomara una antorcha y acompañara a aquel hombre a la suya."
+   },
+   {
+    "tipo": "imagen",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pericles_Pio-Clementino_Inv269.jpg?width=900",
+    "alt": "Busto de mármol de Pericles con casco corintio, Museos Vaticanos",
+    "pie": "Pericles con casco, copia romana de un original griego. Plutarco dice que el casco escondía su cabeza alargada.",
+    "credito": "Wikimedia Commons"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Su forma de hablar le valió un apodo: «el Olímpico». Decían que tronaba y relampagueaba al hablar, como Zeus. Pero lo usaba poco. Plutarco dice que se reservaba para los grandes asuntos, como la galera sagrada que solo se usaba en ocasiones solemnes. Lo demás lo dejaba a sus amigos."
+   },
+   {
+    "tipo": "cita",
+    "texto": "No se dejaba ver en todas partes ni hablaba de cualquier asunto; se reservaba, como la galera de Salamina, para las grandes ocasiones.",
+    "fuente": "Plutarco, Vida de Pericles, 7"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Ahí hay una técnica que vale hoy: quien habla de todo pierde peso. Quien habla poco y en el momento justo es escuchado."
+   },
+   {
+    "tipo": "pregunta",
+    "pregunta": "¿Por qué, según Plutarco, Pericles hablaba en público pocas veces?",
+    "opciones": [
+     "Porque era tímido y le costaba hablar",
+     "Para reservar su voz a los grandes asuntos y que pesara más",
+     "Porque la ley ateniense limitaba sus discursos"
+    ],
+    "correcta": 1,
+    "explicacion": "Plutarco lo compara con la galera de Salamina, que solo se usaba en ocasiones solemnes: hablar poco hacía que sus palabras pesaran más."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "El Partenón y el precio de la belleza"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Con Pericles, Atenas levantó el [[Partenón|templo dedicado a Atenea en la Acrópolis de Atenas, construido entre 447 y 432 a. C.]] y otros edificios de la Acrópolis. Sus rivales lo acusaron de gastar el dinero de los aliados de la liga contra Persia en adornar la ciudad «como a una mujer vanidosa». Pericles respondió que Atenas cumplía con proteger a los aliados, y que el dinero, una vez pagado, era de quien prestaba el servicio."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Plutarco añade un detalle que parece moderno: las obras dieron trabajo a canteros, carpinteros, orfebres, marineros y carreteros. La belleza fue también una política de empleo. Y se hizo rápido: obras que parecían para generaciones se terminaron en pocos años. Plutarco escribe que, siglos después, seguían pareciendo recién hechas."
+   },
+   {
+    "tipo": "cita",
+    "texto": "Cada una de esas obras, ya entonces, era antigua por su belleza; y hoy está fresca y nueva, como recién terminada.",
+    "fuente": "Plutarco, Vida de Pericles, 13"
+   },
+   {
+    "tipo": "texto",
+    "texto": "La parte oscura llegó con la guerra del Peloponeso contra Esparta, en el 431 a. C. Pericles ordenó a los campesinos refugiarse tras las murallas y dejar que el enemigo arrasara sus campos. Era una estrategia prudente: Atenas dominaba el mar y Esparta no podía tomar la ciudad. Pero ver arder sus tierras enfureció a los atenienses. Luego llegó la peste a la ciudad abarrotada. Pericles perdió a sus hijos y murió en el 429 a. C."
+   },
+   {
+    "tipo": "texto",
+    "texto": "En su lecho de muerte, cuenta Plutarco, sus amigos enumeraban sus victorias. Él los interrumpió: eso lo había hecho la fortuna, y otros generales también. Lo que más le enorgullecía era otra cosa: que ningún ateniense se había vestido de luto por su culpa."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "El que esperaba"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Dos siglos después, Roma vivía su peor momento. El cartaginés Aníbal había cruzado los Alpes con su ejército y elefantes, y destrozaba a las legiones una tras otra. En el 217 a. C. Roma nombró dictador a [[Quinto Fabio Máximo|político y general romano (c. 280–203 a. C.), llamado *Cunctator*, «el que retrasa», por su estrategia contra Aníbal]]."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Fabio entendió algo que los demás no querían ver: Aníbal era mejor en batalla, pero estaba lejos de casa, sin refuerzos fáciles. Así que no le dio batalla. Lo seguía por las colinas, cortaba sus provisiones y atacaba solo a los grupos sueltos. Es lo que hoy llamamos [[tácticas fabianas|estrategia de desgastar a un enemigo más fuerte evitando las batallas decisivas]]."
+   },
+   {
+    "tipo": "imagen",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Statue_of_Fabius_Cunctator_at_Great_Parterre,_Sch%C3%B6nbrunn.jpg?width=900",
+    "alt": "Estatua de Fabio Cunctator en los jardines del palacio de Schönbrunn, Viena",
+    "pie": "Fabio Máximo, «el que retrasa», en los jardines de Schönbrunn, Viena.",
+    "credito": "Wikimedia Commons"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Roma lo despreció. Lo llamaron cobarde y «el pedagogo de Aníbal», porque lo seguía como el esclavo que acompaña a un niño. Su propio jefe de caballería, Minucio, lo criticaba en público. Fabio no se movió. Plutarco pone en su boca una frase que vale para cualquier líder:"
+   },
+   {
+    "tipo": "cita",
+    "texto": "Sería más cobarde de lo que dicen si, por miedo a burlas y reproches, abandonara mis propias decisiones.",
+    "fuente": "Plutarco, Vida de Fabio Máximo, 5"
+   },
+   {
+    "tipo": "nota",
+    "titulo": "La prueba de Minucio",
+    "texto": "Roma dio a Minucio el mismo poder que a Fabio. Minucio atacó, cayó en una trampa de Aníbal y estaba a punto de ser destruido. Fabio bajó de las colinas y lo rescató. Aníbal comentó que siempre había dicho que esa nube que flotaba sobre los montes acabaría por descargar una tormenta. Minucio reconoció su error ante sus soldados y volvió a obedecer a Fabio."
+   },
+   {
+    "tipo": "texto",
+    "texto": "La prueba definitiva llegó en el 216 a. C., cuando Roma abandonó la estrategia de Fabio y buscó una gran batalla en Cannas. Fue el peor desastre de su historia. Entonces todos volvieron a mirarlo. Roma aprendió a esperar, y Aníbal nunca pudo tomarla."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Cuando la prudencia envejece"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Plutarco no esconde el lado débil de Fabio. Años después, ya viejo, recuperó la ciudad de Tarento en el 209 a. C., uno de sus grandes logros. Pero cuando el joven [[Escipión|Publio Cornelio Escipión, el Africano (236–183 a. C.), general romano que derrotó a Aníbal en Zama]] propuso llevar la guerra a África y atacar Cartago directamente, Fabio se opuso con todas sus fuerzas."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Dijo que era una aventura temeraria y que primero había que expulsar a Aníbal de Italia. Plutarco sugiere que también pesaban los celos: el viejo general no quería que un joven terminara con brillo la guerra que él había sostenido con paciencia. Escipión fue a África de todos modos. Aníbal tuvo que volver a defender su ciudad y fue derrotado en Zama en el 202 a. C. Fabio no lo vio: había muerto poco antes."
+   },
+   {
+    "tipo": "texto",
+    "texto": "La lección es fina. La paciencia que salvó a Roma en un momento podía frenarla en otro. Una virtud aplicada fuera de su tiempo se convierte en defecto. Saber esperar exige también saber cuándo dejar de esperar."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Lo que comparten"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Pericles y Fabio pidieron lo mismo a sus ciudades: aguantar. No pelear donde el enemigo es más fuerte. Ver cómo arden los campos sin salir a defenderlos. Es la decisión más impopular que puede tomar un líder, porque parece no hacer nada."
+   },
+   {
+    "tipo": "pregunta",
+    "pregunta": "¿Qué tienen en común las estrategias de Pericles y de Fabio frente a sus enemigos?",
+    "opciones": [
+     "Ambos buscaron una batalla decisiva lo antes posible",
+     "Ambos evitaron pelear donde el enemigo era más fuerte y soportaron la impopularidad",
+     "Ambos pagaron a mercenarios para no arriesgar a sus ciudadanos"
+    ],
+    "correcta": 1,
+    "explicacion": "Pericles encerró a los atenienses tras las murallas y Fabio evitó las batallas con Aníbal; los dos aguantaron burlas y enojo por esa prudencia."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Plutarco nota una diferencia. Pericles tuvo el respaldo de Atenas casi toda su vida y aun así lo multaron al final. Fabio gobernó contra la opinión general y la convenció con resultados. Uno tuvo más poder; el otro, más mérito al resistir."
+   },
+   {
+    "tipo": "texto",
+    "texto": "La lección es incómoda para quien dirige una empresa o una marca. A veces lo correcto es no lanzar, no gastar, no responder al rival. Y eso, durante un tiempo, se ve como debilidad."
+   }
+  ],
+  "paraLlevar": [
+   "Quien habla de todo pierde peso: reserva tu voz para lo importante.",
+   "Esperar también es una estrategia, aunque parezca no hacer nada.",
+   "Mantener una decisión correcta bajo burlas es más difícil que ganar una batalla."
+  ],
+  "repaso": [
+   {
+    "pregunta": "¿Por qué llamaban «Cunctator» a Fabio Máximo?",
+    "respuesta": "Porque retrasaba la batalla: desgastaba a Aníbal sin enfrentarlo directamente."
+   },
+   {
+    "pregunta": "¿De qué se enorgullecía Pericles en su lecho de muerte, según Plutarco?",
+    "respuesta": "De que ningún ateniense se había vestido de luto por su culpa."
+   }
+  ],
+  "proximo": "Capítulo 5: Arístides y Catón el Viejo, la honradez como poder.",
+  "fuentes": [
+   {
+    "nombre": "Proyecto Gutenberg: Plutarch's Lives (trad. Dryden, rev. A. H. Clough)",
+    "url": "https://www.gutenberg.org/ebooks/674"
+   },
+   {
+    "nombre": "Wikipedia: Vidas paralelas",
+    "url": "https://es.wikipedia.org/wiki/Vidas_paralelas"
+   }
+  ],
+  "nota": "Citas traducidas por AUXO a partir de la edición de dominio público de las Vidas de Plutarco traducidas por John Dryden y revisadas por A. H. Clough."
+ },
+ "palabra": {
+  "palabra": "Postrimería",
+  "categoria": "sustantivo femenino (más usado en plural)",
+  "pronunciacion": "pos-tri-me-RÍ-a",
+  "definicion": "Último periodo o última etapa de algo: de un año, de una época o de la vida.",
+  "origen": "Del latín *postrēmus*, «el último», superlativo de *posterus*, «el que viene después».",
+  "ejemplo": "En las postrimerías de 2026, el peso volvió a pasar de 20 por dólar.",
+  "repaso": {
+   "pregunta": "¿Qué significa «en las postrimerías del año»?",
+   "respuesta": "En su última etapa, en sus días finales."
+  }
+ },
+ "frances": {
+  "frase": "Trinquons à la nouvelle année !",
+  "traduccion": "¡Brindemos por el año nuevo!",
+  "pronunciacion": "tran-KÓN a la nu-VEL a-NÉ",
+  "uso": "*Trinquer* es chocar las copas al brindar. Es la frase de medianoche en una cena de la Saint-Sylvestre o en una celebración de empresa. Después se dice «Bonne année !» y, entre amigos, se dan la *bise*.",
+  "variante": "Más formal: «Je lève mon verre à la nouvelle année» (levanto mi copa por el año nuevo). Respuesta corta: «À la vôtre !» (¡a la suya!).",
+  "repaso": {
+   "pregunta": "¿Cómo propones en francés un brindis por el año nuevo?",
+   "respuesta": "Trinquons à la nouvelle année !"
+  }
+ },
+ "microexamen": [
+  {
+   "origen": "Historia",
+   "pregunta": "¿Por qué la primera cara de Kind of Blue sonó más aguda durante décadas?",
+   "opciones": [
+    "Porque Davis pidió afinar la banda más alto",
+    "Porque una grabadora de Columbia corría más lenta de lo debido",
+    "Porque el disco se prensó en una fábrica distinta"
+   ],
+   "correcta": 1,
+   "explicacion": "Un motor de la grabadora de tres pistas giraba alrededor de 1.25% más lento; al reproducir a velocidad normal, sonaba más rápido y agudo."
+  },
+  {
+   "origen": "Noticias",
+   "pregunta": "¿Qué empujó al dólar arriba de 20 pesos el 30 de diciembre?",
+   "opciones": [
+    "Las minutas de la Fed, que reforzaron tasas altas en Estados Unidos en 2027",
+    "Un alza sorpresa de la tasa de Banxico",
+    "La firma del acuerdo comercial con Estados Unidos"
+   ],
+   "correcta": 0,
+   "explicacion": "Las minutas de diciembre de la Reserva Federal reforzaron expectativas de tasas restrictivas; el peso cerró en 20.0310."
+  },
+  {
+   "origen": "Materias",
+   "pregunta": "¿Cómo calculó el jurado los 2.7 millones de dólares de daños punitivos contra McDonald's en 1994?",
+   "opciones": [
+    "Con el costo de los injertos de piel de Liebeck",
+    "Como el equivalente a dos días de ventas de café de la cadena",
+    "Multiplicando por diez lo que ella pidió"
+   ],
+   "correcta": 1,
+   "explicacion": "El jurado tomó dos días de ventas de café, unos 1.35 millones por día; el juez lo bajó después a 480,000 dólares."
+  }
+ ],
+ "libro": null,
+ "proximo": "Síntesis: cómo escuchar música con oídos de experto"
+}
