@@ -1,0 +1,874 @@
+{
+ "schemaVersion": 6,
+ "id": "auxo-2027-01-01",
+ "numero": 71,
+ "fecha": "2027-01-01",
+ "disponibleDesde": "2027-01-01T08:00:00-06:00",
+ "titulo": "Síntesis: cómo escuchar música con oídos de experto",
+ "temporada": {
+  "id": "t12",
+  "numero": 12,
+  "titulo": "La música que hay que conocer",
+  "episodio": 6,
+  "totalEpisodios": 6
+ },
+ "calentamiento": [
+  {
+   "pregunta": "¿Qué es el jazz modal que Miles Davis exploró en Kind of Blue?",
+   "respuesta": "Improvisar sobre una o dos escalas que duran muchos compases, en lugar de muchos acordes que cambian rápido.",
+   "origen": "Edición #70"
+  },
+  {
+   "pregunta": "¿Qué hacía la *idée fixe* en la Sinfonía fantástica de Berlioz?",
+   "respuesta": "Representaba a la amada y volvía transformada en cada movimiento.",
+   "origen": "Edición #67"
+  },
+  {
+   "pregunta": "¿Qué significa «écfrasis»?",
+   "respuesta": "Describir con palabras (o con música) una obra de arte visual, como hizo Músorgski con los cuadros de Hartmann.",
+   "origen": "Edición #68"
+  }
+ ],
+ "portada": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Miles_Davis_by_Palumbo.jpg?width=900",
+  "alt": "Miles Davis con su trompeta, fotografiado por Tom Palumbo",
+  "pie": "De Monteverdi a Miles Davis: seis episodios para aprender a escuchar.",
+  "credito": "Wikimedia Commons"
+ },
+ "noticias": [
+  {
+   "id": "n1",
+   "ambito": "mexico",
+   "ambitoTexto": "México",
+   "fecha": "2026-12-31",
+   "historiaEnCurso": {
+    "id": "tasas-banxico",
+    "titulo": "Tasas de Banxico y el peso",
+    "capitulo": 25,
+    "dondeIbamos": "El 30 de diciembre el dólar pasó de 20 pesos por las minutas de la Reserva Federal."
+   },
+   "titular": "El peso cierra 2026 en 20.05 por dólar: su peor año desde 2024",
+   "quePaso": "El 31 de diciembre el tipo de cambio cerró en 20.0453 pesos por dólar, según el Banco de México. Un año antes estaba en 18.0080. El dólar subió 11.31%; visto desde el peso, la moneda mexicana perdió 10.16% de su valor.\n\nLa caída se concentró al final. El 4 de septiembre el peso tocó su mejor nivel del año, 16.89. Desde ahí perdió cuatro meses seguidos. Solo hubo cinco cierres arriba de 20, todos en diciembre.",
+   "aMiQue": "Hecho: todo lo que pagas en dólares cuesta hoy alrededor de 11% más en pesos que hace un año: insumos importados, envases, maquinaria, software y anuncios digitales. Interpretación: si tu marca premium compra afuera y vende en pesos, este es el momento de revisar márgenes y precios de lista de 2027. Si exportas o cobras en dólares, el año te favoreció.",
+   "contexto": "Janneth Quiroz, de Monex, citada por EFE, atribuye el movimiento a un dólar fuerte, a la menor diferencia de tasas y a que el *carry trade* dejó de ser tan rentable. «A ello se sumó un entorno de incertidumbre geopolítica y mayor cautela entre los inversionistas», dijo.\n\nLa diferencia entre la tasa de Banxico (6.25%) y la de la Reserva Federal (4.00–4.25%) quedó en 2 puntos. Gabriela Siller, de Banco Base, dice que es un mínimo histórico y que podría bajar a 1.25 puntos.",
+   "queVigilar": "Banco Base espera que el dólar cierre 2027 en 20.50 pesos; es una proyección, no un hecho. Lo próximo: la inflación de la segunda quincena de diciembre, la minuta de Banxico en enero y su decisión de tasas en febrero.",
+   "fuentes": [
+    {
+     "nombre": "Expansión: el peso cerró 2026 con su mayor depreciación desde 2024 (31 dic 2026)",
+     "url": "https://expansion.mx/mercados/2026/12/31/peso-mexicano-cerro-2026-mayor-derpeciacion-desde-2024"
+    },
+    {
+     "nombre": "MVS Noticias / EFE: peso cierra 2026 con depreciación de 11.31% (31 dic 2026)",
+     "url": "https://mvsnoticias.com/economia/2026/12/31/peso-mexicano-cierra-2026-con-depreciacion-del-1131-758664.html"
+    }
+   ]
+  },
+  {
+   "id": "n2",
+   "ambito": "jalisco",
+   "ambitoTexto": "Guadalajara y Jalisco",
+   "fecha": "2026-12-31",
+   "titular": "El pasaje en Jalisco se queda en 11 pesos todo 2027",
+   "quePaso": "El gobierno de Jalisco confirmó que la tarifa general del transporte público seguirá en 11 pesos durante 2027, tanto en efectivo como con tarjeta o pago electrónico. Lo fija el acuerdo DIGELAG ACU 063/2026, firmado por el gobernador Pablo Lemus y vigente desde hoy, 1 de enero.\n\nSe mantienen las tarifas preferentes: 5 pesos para estudiantes, 5.50 para otros perfiles registrados y viaje gratis para niños de 5 a 12 años. Siguen los subsidios de 50% y 100% para maestros, personas con discapacidad, adultos mayores y madres jefas de familia.",
+   "aMiQue": "Hecho: el costo de moverse en transporte público no sube este año en el área metropolitana. Interpretación: para quien emplea personal en Guadalajara o Zapopan, es un costo menos que presionará sueldos y ausentismo en enero. También es un dato para calcular el costo real de traslado si abres un punto de venta o contratas en otra zona de la ciudad.",
+   "contexto": "La propuesta salió del Comité Técnico Tarifario, que aprobó un dictamen en su sesión del 14 de diciembre y lo envió al Ejecutivo. Según El Informador, el gobierno lo presenta como una medida que «garantiza certidumbre económica a los pasajeros cotidianos».\n\nLa nota no detalla cuánto costará el subsidio ni si hay tarifas distintas por sistema (Tren Ligero, Mi Macro o camiones).",
+   "queVigilar": "La publicación del acuerdo en el Periódico Oficial El Estado de Jalisco, que le da plenos efectos, y el monto del subsidio en el presupuesto estatal de 2027.",
+   "fuentes": [
+    {
+     "nombre": "El Informador: Jalisco mantiene tarifa de 11 pesos en el transporte público para 2027 (31 dic 2026)",
+     "url": "https://www.informador.mx/jalisco/jalisco-mantiene-tarifa-de-11-pesos-en-el-transporte-publico-para-2027-20261231-0030.html"
+    }
+   ]
+  },
+  {
+   "id": "n3",
+   "ambito": "mundo",
+   "ambitoTexto": "Mundo",
+   "fecha": "2026-12-31",
+   "historiaEnCurso": {
+    "id": "golfo-petroleo",
+    "titulo": "Tensión en el Golfo y precio del petróleo",
+    "capitulo": 50,
+    "dondeIbamos": "A mediados de diciembre, tras ataques a por lo menos ocho petroleros, el Brent rondaba 88 a 90 dólares."
+   },
+   "titular": "El Brent cierra 2026 con su mayor alza en cinco años: cerca de 48%",
+   "quePaso": "El jueves 31 de diciembre, último día hábil del año, el Brent para marzo subió 6.01 dólares (7.1%) y cerró en 90.33 dólares por barril, según The National. En el año ganó alrededor de 48%, su mayor alza desde 2021. En 2025 había caído 18.5%.\n\nEl salto del último día siguió a reportes de The New York Times y The Wall Street Journal: el gobierno de Trump evaluó nuevos ataques contra Irán en una reunión en Mar-a-Lago. Trump dijo después que no había «nada inminente», pero que Irán se estaba «portando mal».",
+   "aMiQue": "Hecho: la gasolina, el diésel, el plástico PET y el flete se mueven con el petróleo, con algo de retraso. Interpretación: para una marca de bebidas o suplementos, un petróleo volátil encarece envases y distribución justo cuando el dólar también está caro. Conviene presupuestar el primer trimestre con margen para logística.",
+   "contexto": "La guerra que empezó a finales de febrero ahogó el tráfico por el estrecho de Ormuz. El Brent promedió 64.60 dólares en enero y 102.80 en abril, con picos arriba de 126. Un alto el fuego lo bajó a unos 84 en junio y julio; nuevos ataques a petroleros lo subieron a 108.40 en octubre.\n\nHoy las exportaciones iraníes están frenadas por un bloqueo naval de Estados Unidos. «El bloqueo ha detenido con éxito las exportaciones de crudo y condensado de Irán», dijo Homayoun Falakshahi, de Kpler.",
+   "queVigilar": "Las proyecciones apuntan a un petróleo más barato en 2027 (la EIA estima un promedio de 85 dólares para el Brent), pero todo depende de Irán: si hay ataques nuevos, si se levanta el bloqueo y qué hace el nuevo Congreso de Estados Unidos, que se instala el 3 de enero.",
+   "fuentes": [
+    {
+     "nombre": "The National: Brent posts biggest annual gain in five years (1 ene 2027)",
+     "url": "https://www.thenationalnews.com/business/energy/2027/01/01/brent-posts-biggest-annual-gain-in-five-years-as-iran-looms-over-2027/"
+    },
+    {
+     "nombre": "Business Standard: crude oil price sharply up on Middle East tensions (1 ene 2027)",
+     "url": "https://www.business-standard.com/markets/news/crude-oil-price-sharply-up-on-escalating-middle-east-tensions-127010100280_1.html"
+    }
+   ]
+  }
+ ],
+ "historia": {
+  "tarjetas": [
+   {
+    "tipo": "adivina",
+    "gancho": "Uno de los mejores violinistas del mundo tocó 43 minutos en una estación de metro, con un violín de 3.5 millones de dólares. Casi nadie se detuvo.",
+    "contexto": "Washington, viernes 12 de enero de 2007, hora punta de la mañana. En la estación L'Enfant Plaza, un joven con gorra de béisbol abre el estuche de un violín en el suelo y empieza a tocar.\n\nEs [[Joshua Bell|violinista estadounidense nacido en 1967, uno de los solistas más reconocidos de su generación]]. Tres días antes había llenado el Symphony Hall de Boston, donde un asiento apenas «bastante bueno» costaba 100 dólares. Hoy toca gratis, y nadie sabe quién es.",
+    "pregunta": "Por delante de Bell pasaron 1,097 personas. ¿Cuántas se detuvieron a escuchar por lo menos un minuto?",
+    "opciones": [
+     "Siete",
+     "Alrededor de 150",
+     "Casi la mitad"
+    ]
+   },
+   {
+    "tipo": "historia",
+    "titulo": "El experimento del Washington Post",
+    "texto": "La idea fue del periodista Gene Weingarten, de la revista del *Washington Post*. Quería saber algo incómodo: si la belleza se reconoce sola o si necesita un marco. Un teatro, un boleto caro, un programa de mano, un público que guarda silencio.\n\nBell aceptó. Llevó su violín, el «Gibson ex Huberman», hecho por Antonio Stradivari en 1713. Eligió piezas exigentes. Abrió con la [[Chacona|quinto movimiento de la Partita n.º 2 para violín solo de Bach, una de las obras más difíciles y admiradas del repertorio]] de Bach, siguió con el *Ave Maria* de Schubert, «Estrellita» de Manuel Ponce, una pieza de Massenet y una gavota de Bach. Cerró otra vez con la Chacona.\n\nUna cámara escondida grabó todo. La gente pasaba con café, con prisa, con audífonos. La pregunta no era si Bell tocaba bien. Era si alguien lo iba a notar."
+   },
+   {
+    "tipo": "giro",
+    "titulo": "Siete personas, 32 dólares y los niños",
+    "texto": "En 43 minutos pasaron 1,097 personas. Solo siete se detuvieron a escuchar al menos un minuto. Veintisiete le dejaron dinero: 32.17 dólares en total, más un billete de 20 de la única persona que lo reconoció, Stacy Furukawa, empleada del Departamento de Comercio.\n\nEl dato más extraño fue otro. Todos los niños que pasaron intentaron detenerse a mirar. Y cada vez, un padre o una madre se los llevó de la mano. Weingarten cuenta el caso de Evan, de tres años, a quien su mamá apuró hacia la salida.\n\nEl artículo, «Pearls Before Breakfast», se volvió uno de los textos más citados sobre arte y atención. La conclusión no es que la gente no sepa de música. Es que escuchar es una decisión: sin tiempo ni atención, ni Bach con un Stradivarius suena a algo."
+   },
+   {
+    "tipo": "herramienta",
+    "nombre": "Las cuatro preguntas del oyente",
+    "texto": "Esta temporada recorrió seis formas de escuchar. Se pueden reducir a cuatro preguntas que sirven para cualquier música, de Monteverdi a un comercial de televisión.\n\n**1. ¿Qué se repite?** La [[idée fixe|melodía recurrente que Berlioz usó para representar a la amada en la Sinfonía fantástica]] de Berlioz y el tema de la *Promenade* de Músorgski enseñan que la memoria es el ancla del oyente. Cuando reconoces algo que vuelve, ya estás escuchando.\n\n**2. ¿Qué cambia?** Lo que vuelve casi nunca vuelve igual: más rápido, en otro instrumento, en tono menor. Ahí está la historia.\n\n**3. ¿Quién lleva la melodía?** En L'Orfeo es la voz; en la *Rhapsody in Blue*, un clarinete; en *Kind of Blue*, la trompeta que sale del silencio. Sigue a ese personaje.\n\n**4. ¿Dónde está la tensión y cuándo se resuelve?** Una disonancia, una [[síncopa|desplazamiento del acento a un tiempo débil del compás]], un crescendo. La música es una promesa que tarda en cumplirse.\n\nCuatro minutos de atención con estas preguntas valen más que una hora de fondo."
+   },
+   {
+    "tipo": "dondeMas",
+    "titulo": "Dónde más aparece",
+    "texto": "**En el negocio.** El experimento de Bell es un caso sobre contexto y precio percibido. El mismo producto, con el mismo nivel, vale 100 dólares en una sala y 32 en un pasillo. Una marca premium no vende solo lo que hay en la botella: vende el marco en que se descubre. Por eso importan el punto de venta, la presentación y el momento.\n\n**En la vida diaria.** Hoy la música casi siempre suena de fondo: en el coche, en el súper, mientras trabajas. No tiene nada de malo. Pero si quieres escuchar de verdad, haz lo que hicieron los niños del metro: detente. Elige una pieza, quítate las notificaciones y aplícale las cuatro preguntas."
+   },
+   {
+    "tipo": "llevaloATuVida",
+    "pregunta": "¿Cuándo fue la última vez que escuchaste una pieza completa sin hacer nada más?",
+    "texto": "Prueba esta semana: elige una de las obras de la temporada (la Chacona de Bach sirve también) y escúchala una sola vez con atención plena. Nota qué vuelve, qué cambia, quién canta y dónde está la tensión."
+   },
+   {
+    "tipo": "paraRecordar",
+    "frase": "La belleza no se anuncia sola: hay que detenerse para oírla."
+   }
+  ],
+  "paraProfundizar": {
+   "titulo": "TIME: Joshua Bell vuelve a tocar en una estación de Washington, esta vez con público (2014, en inglés)",
+   "url": "https://time.com/3450389/violinist-joshua-bell-performs-in-union-station",
+   "minutos": 4
+  },
+  "repaso": [
+   {
+    "pregunta": "¿Cuántas personas se detuvieron a escuchar a Joshua Bell en el metro de Washington en 2007?",
+    "respuesta": "Siete, de 1,097 que pasaron en 43 minutos."
+   },
+   {
+    "pregunta": "¿Cuáles son las cuatro preguntas del oyente?",
+    "respuesta": "¿Qué se repite? ¿Qué cambia? ¿Quién lleva la melodía? ¿Dónde está la tensión y cuándo se resuelve?"
+   }
+  ],
+  "fuentes": [
+   {
+    "nombre": "Gene Weingarten, «Pearls Before Breakfast», The Washington Post Magazine (2007), copia del texto",
+    "url": "https://www.oocities.org/soho/cafe/4728/pearlsbeforebreakfast.html"
+   },
+   {
+    "nombre": "TIME: Joshua Bell en Union Station (2014)",
+    "url": "https://time.com/3450389/violinist-joshua-bell-performs-in-union-station"
+   }
+  ]
+ },
+ "materias": [
+  {
+   "materia": "Música",
+   "pilar": "cultura",
+   "formato": "miraEscucha",
+   "titulo": "Viena, 1 de enero: el concierto más visto del año nació en 1939",
+   "contexto": "Hoy al mediodía, hora de Viena, la [[Orquesta Filarmónica de Viena|orquesta fundada en 1842, una de las más prestigiosas del mundo]] toca valses y polkas en la Sala Dorada del Musikverein. Se transmite a más de 90 países. Este año dirige por primera vez Tugan Sokhiev, y el programa celebra los 200 años de Josef Strauss.\n\nParece una tradición imperial, de los tiempos de Francisco José. Pero el primer concierto se dio mucho después.",
+   "pregunta": "¿Cuándo y en qué circunstancias se dio el primer Concierto de Año Nuevo de la Filarmónica de Viena?",
+   "opciones": [
+    "En 1939, bajo el régimen nazi, para una campaña de recaudación",
+    "En 1867, para celebrar El Danubio azul",
+    "En 1955, para festejar la salida de las tropas aliadas"
+   ],
+   "correcta": 0,
+   "revelacion": "El primer concierto fue el 31 de diciembre de 1939, por la mañana, dirigido por Clemens Krauss. Austria era parte de la Alemania nazi desde 1938 y la guerra había empezado tres meses antes. Según la propia orquesta, todo lo recaudado fue a la campaña nazi de «ayuda de invierno para la guerra». La orquesta reconoce hoy que esos conciertos fueron parte de la estrategia de «propaganda a través del entretenimiento». Desde 1941 se celebra el 1 de enero.\n\nCómo escucharlo: fíjate en el final. El bis es la [[Marcha Radetzky|marcha de Johann Strauss padre (1848) dedicada al mariscal Radetzky tras su victoria en Custoza]], que se toca ahí desde 1946. El público aplaude al ritmo, fuerte o suave según indica el director; esas palmas dirigidas empezaron en 1958. La marcha celebraba la victoria del mariscal Radetzky, de 81 años, sobre el ejército del Reino de Cerdeña en Custoza, en 1848.\n\nHasta 2019 la orquesta tocaba un arreglo de Leopold Weninger, que se afilió al partido nazi en 1932. Desde el concierto de 2020 usa una edición propia, revisada por su biblioteca, para desligarla de ese pasado. Una misma marcha alegre guarda varias capas de historia.",
+   "idea": "Una tradición que parece eterna puede tener un origen incómodo, y conocerlo cambia cómo se escucha.",
+   "fuente": {
+    "nombre": "Filarmónica de Viena: tradición e historia del Concierto de Año Nuevo",
+    "url": "https://www.wienerphilharmoniker.at/en/newyearsconcert/tradition-and-history"
+   },
+   "wiki": "Concierto de Año Nuevo de Viena",
+   "claves": [
+    {
+     "nombre": "Johann Strauss padre",
+     "quien": "Compositor vienés (1804–1849), autor de la Marcha Radetzky y padre de Johann y Josef Strauss.",
+     "wiki": "Johann Strauss (padre)"
+    },
+    {
+     "nombre": "Orquesta Filarmónica de Viena",
+     "quien": "La orquesta que organiza el concierto; se gobierna a sí misma desde 1842.",
+     "wiki": "Orquesta Filarmónica de Viena"
+    },
+    {
+     "nombre": "Leopold Weninger",
+     "quien": "Arreglista alemán cuya versión de la Marcha Radetzky se tocó hasta 2019; fue miembro del partido nazi.",
+     "wiki": "Leopold Weninger"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Por qué la Filarmónica de Viena cambió en 2020 el arreglo de la Marcha Radetzky?",
+    "respuesta": "Porque el que usaba era de Leopold Weninger, miembro del partido nazi; hizo una edición propia para desligarla de ese pasado."
+   }
+  },
+  {
+   "materia": "Etiqueta y protocolo",
+   "pilar": "gusto",
+   "formato": "comoFunciona",
+   "titulo": "Nengajō: las tarjetas que Japón entrega todas juntas el 1 de enero",
+   "contexto": "Esta mañana, en Japón, los carteros reparten millones de tarjetas postales al mismo tiempo. Son los *nengajō*, las felicitaciones de Año Nuevo. Se envían a familiares, amigos, clientes y jefes.\n\nLa regla es precisa: si la echas al buzón antes del 25 de diciembre, el correo la guarda y la entrega justo el 1 de enero.",
+   "pregunta": "¿Qué haces en Japón si un familiar cercano murió durante el año?",
+   "opciones": [
+    "No envías nengajō y avisas antes con otra tarjeta",
+    "Envías nengajō con borde negro",
+    "Envías el doble de tarjetas para agradecer el apoyo"
+   ],
+   "correcta": 0,
+   "revelacion": "Cuando hay luto, no se envían felicitaciones. La costumbre es mandar antes una tarjeta de luto para avisar que ese año no habrá saludo, y así nadie te escribe por error. El propio servicio postal cambia gratis las tarjetas de Año Nuevo que ya no podrás usar por la muerte de un familiar cercano.\n\nEl sistema tiene historia. Japón introdujo la postal en 1873, y en 1899 algunas oficinas empezaron el manejo especial de tarjetas de Año Nuevo; se extendió a todo el país en 1905. Desde 1950 muchas llevan un número de lotería, los *otoshidama-tsuki*, con premios que se sortean en enero.\n\nPero la costumbre se apaga. En 2004 se emitieron 4,460 millones de tarjetas. Para 2027 la emisión inicial fue de unos 556 millones, la decimosexta baja seguida. Influyen el correo electrónico, las redes y el precio: en octubre de 2024 la postal subió de 63 a 85 yenes.",
+   "idea": "La etiqueta también es logística: saber cuándo no felicitar es tan importante como felicitar.",
+   "fuente": {
+    "nombre": "Japan Post: emisión de tarjetas de Año Nuevo 2026 (comunicado, 29 ago 2025)",
+    "url": "https://www.post.japanpost.jp/notification/pressrelease/2025/00_honsha/0829_02_01.pdf"
+   },
+   "wiki": "Año Nuevo japonés",
+   "claves": [
+    {
+     "nombre": "Japan Post",
+     "quien": "El servicio postal japonés, que retiene y entrega las tarjetas el 1 de enero.",
+     "wiki": "Japan Post"
+    },
+    {
+     "nombre": "Año Nuevo japonés",
+     "quien": "*Shōgatsu*, la fiesta más importante del calendario japonés, con sus propios rituales y comidas.",
+     "wiki": "Año Nuevo japonés"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué tarjeta se manda en Japón cuando hubo una muerte en la familia durante el año?",
+    "respuesta": "Una tarjeta de luto, antes de Año Nuevo, para avisar que no habrá felicitación."
+   }
+  },
+  {
+   "materia": "Ciencia y tecnología",
+   "pilar": "futuro",
+   "formato": "comoFunciona",
+   "titulo": "1 de enero de 1983: el día que internet cambió de idioma",
+   "contexto": "Hace 44 años, en un día como hoy, unas 400 computadoras de [[ARPANET|la red militar y académica de Estados Unidos, antecesora directa de internet]] tenían que cambiar de protocolo. Las que no lo hicieran quedarían desconectadas.\n\nLa red usaba un sistema llamado NCP desde 1970. Ese 1 de enero pasó al que todavía usas hoy para leer esto.",
+   "pregunta": "¿Qué protocolo adoptó ARPANET el 1 de enero de 1983?",
+   "opciones": [
+    "TCP/IP",
+    "HTTP",
+    "Wi-Fi"
+   ],
+   "correcta": 0,
+   "revelacion": "El plan lo escribió [[Jon Postel|informático estadounidense (1943–1998), uno de los administradores clave de internet en sus inicios]] en 1981. La base venía de un artículo de 1974 de Vint Cerf y Bob Kahn. Cerf recuerda que después se repartieron botones que decían «Sobreviví al cambio a TCP/IP».\n\nCómo funciona: el protocolo IP parte cada mensaje en paquetes y les pone una dirección de destino, como sobres. Cada paquete puede viajar por un camino distinto. TCP, en el otro extremo, los recibe, los reordena, pide de nuevo los que se perdieron y confirma que llegó todo. IP lleva; TCP cuida.\n\nLa clave fue que TCP/IP no dependía de una red concreta. Cualquier red podía conectarse con otra si hablaba ese idioma. El viejo sistema solo admitía 256 computadoras; las direcciones de 32 bits de IP permiten unos 4,000 millones. De ahí el nombre: *inter-net*, una red entre redes.",
+   "idea": "Internet no es un cable: es un acuerdo sobre cómo hablar.",
+   "fuente": {
+    "nombre": "Vint Cerf en el blog de Google: el nacimiento del internet moderno (2013)",
+    "url": "https://blog.google/topics/innovation-technology/marking-birth-of-modern-day-internet/"
+   },
+   "wiki": "Protocolo de control de transmisión",
+   "claves": [
+    {
+     "nombre": "Vint Cerf",
+     "quien": "Coautor de TCP/IP con Bob Kahn; llamado a menudo «padre de internet».",
+     "wiki": "Vinton Cerf"
+    },
+    {
+     "nombre": "ARPANET",
+     "quien": "La red creada en 1969 con fondos del Departamento de Defensa de Estados Unidos.",
+     "wiki": "ARPANET"
+    },
+    {
+     "nombre": "Jon Postel",
+     "quien": "Autor del plan de transición y editor de los documentos técnicos de la red.",
+     "wiki": "Jon Postel"
+    }
+   ],
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Arpanet_logical_map,_march_1977.png?width=900",
+    "alt": "Mapa lógico de ARPANET en marzo de 1977",
+    "pie": "ARPANET en 1977: cada caja es una computadora conectada. Seis años después cambiaron todas de idioma el mismo día.",
+    "credito": "Wikimedia Commons"
+   },
+   "repaso": {
+    "pregunta": "¿Qué hace TCP y qué hace IP?",
+    "respuesta": "IP parte el mensaje en paquetes y los dirige; TCP los reordena, pide los perdidos y confirma que todo llegó."
+   }
+  },
+  {
+   "materia": "Productos digitales escalables",
+   "pilar": "patrimonio",
+   "formato": "sigueDinero",
+   "titulo": "Strava: cómo se gana dinero con los propósitos de enero",
+   "contexto": "Enero es el mes de los propósitos: correr, ir al gimnasio, bajar de peso. Strava, la app donde millones registran sus carreras y rodadas, lo sabe mejor que nadie. Tiene más de 250 millones de usuarios registrados en más de 185 países.\n\nLa mayoría nunca paga. Usa la versión gratuita para subir sus actividades y ver las de sus amigos.",
+   "pregunta": "Según los datos de Strava y Runna publicados en diciembre, ¿qué día de enero de 2027 se abandonan más propósitos?",
+   "opciones": [
+    "El segundo martes de enero: el 12",
+    "El 1 de febrero",
+    "El último domingo de enero"
+   ],
+   "correcta": 0,
+   "revelacion": "Strava llama a ese día *Quitter's Day*, el día de los que se rinden. En 2020 lo calculó con más de 822 millones de actividades de 2019. Para 2027 el estudio con Runna, la app de planes de carrera que Strava compró en 2025, apunta al martes 12 de enero. Los usuarios con una meta fueron 15% más propensos a mantenerse, y los planes ligados a una carrera tuvieron 45% más de cumplimiento.\n\nSigue el dinero: el modelo es [[freemium|modelo de negocio que regala una versión básica y cobra por funciones avanzadas]]. Lo gratuito atrae a la red social; lo que se cobra (planes, análisis, rutas) se vende por suscripción. En Estados Unidos cuesta 11.99 dólares al mes o 79.99 al año (precio de 2023). Producir una suscripción más casi no cuesta: el software ya está hecho.\n\nAsí creció el valor. En mayo de 2025 la empresa se valuó en 2,200 millones de dólares; en una venta de acciones a empleados en diciembre de 2026 la cifra fue de 3,200 millones. Su director dijo en 2025 que iba rumbo a 500 millones de dólares de ingresos anuales recurrentes. Strava no publica cuántos usuarios pagan; ese dato es su secreto mejor guardado.",
+   "idea": "En un producto digital, la versión gratis es el canal de ventas; la constancia del usuario es el producto.",
+   "fuente": {
+    "nombre": "Endurance Business: Strava y Runna señalan el segundo martes de enero como Quitter's Day (18 dic 2026)",
+    "url": "https://endurance.biz/2026/industry-news/strava-x-runna-data-pinpoints-second-tuesday-of-january-as-quitters-day/"
+   },
+   "wiki": "Modelo de negocio",
+   "claves": [
+    {
+     "nombre": "Economía conductual",
+     "quien": "Estudia por qué decidimos distinto de lo que planeamos, como abandonar un propósito en enero.",
+     "wiki": "Economía conductual"
+    },
+    {
+     "nombre": "Gratificación aplazada",
+     "quien": "La capacidad de renunciar a algo inmediato por un beneficio futuro; el corazón de cualquier propósito.",
+     "wiki": "Gratificación aplazada"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué es el Quitter's Day de Strava?",
+    "respuesta": "El día de enero en que, según sus datos, más gente abandona sus propósitos; para 2027, el martes 12."
+   }
+  }
+ ],
+ "hechos": [
+  {
+   "materia": "Mente y decisiones",
+   "pilar": "mente",
+   "epoca": "1993",
+   "titulo": "Preferimos sufrir más tiempo si el final es menos malo",
+   "dato": "En un experimento de 1993, 22 de 32 voluntarios eligieron repetir la versión más larga de una prueba dolorosa: 90 segundos con la mano en agua helada en vez de 60.",
+   "explicacion": "La versión larga era igual a la corta (60 segundos a 14 °C) más 30 segundos en los que el agua se entibiaba apenas, a unos 15 °C. Tenía más dolor en total, pero terminaba un poco mejor. La memoria no suma el dolor: se queda con el peor momento y con el final. Kahneman y sus colegas lo llamaron la [[regla del pico final|tendencia a juzgar una experiencia por su momento más intenso y por cómo termina]].\n\nTres años después, Redelmeier y Kahneman encontraron lo mismo en pacientes de colonoscopia. Vale para unas vacaciones, un servicio al cliente o una cena: el cierre pesa más de lo que parece.",
+   "fuente": {
+    "nombre": "Kahneman et al., «When More Pain Is Preferred to Less», Psychological Science (1993)",
+    "url": "https://ius.uzh.ch/dam/jcr:5ae9adc9-61ec-4174-b37c-4b752f36c23b/Kahnemann%20et%20al.%20-%20When%20More%20Pain%20is%20Preferred%20to%20Less%20(1993).pdf"
+   },
+   "wiki": "Regla del pico final",
+   "claves": [
+    {
+     "nombre": "Teoría prospectiva",
+     "quien": "La teoría de Kahneman y Tversky sobre cómo decidimos con riesgo; le valió a Kahneman el Nobel de Economía.",
+     "wiki": "Teoría prospectiva"
+    },
+    {
+     "nombre": "Pensar rápido, pensar despacio",
+     "quien": "El libro de Kahneman (2011) que explica este y otros sesgos.",
+     "wiki": "Pensar rápido, pensar despacio"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué dos momentos pesan más en el recuerdo de una experiencia, según la regla del pico final?",
+    "respuesta": "El momento más intenso y el final."
+   }
+  },
+  {
+   "materia": "Disciplina y hábitos",
+   "pilar": "caracter",
+   "epoca": "1851",
+   "titulo": "Tolstói anotaba cada día en qué había fallado, y por qué",
+   "dato": "Antes de escribir *Guerra y paz*, el joven Tolstói llevaba un «diario de debilidades» con columnas para la pereza, la indecisión y la sensualidad. En 1851 anotó: «Desperté tarde por pereza».",
+   "explicacion": "Empezó su diario en 1847, internado en un hospital. Escribió listas de «reglas de vida»: despertar a las cinco, acostarse antes de las diez, caminar una hora diaria, comer con moderación, hacer una sola cosa a la vez.\n\nLo revelador es cuánto fallaba. En marzo de 1851 registraba casi a diario sus tropiezos, cada uno con su etiqueta: «no estudié inglés por pereza», «no lo acompañé a la salida (cobardía)». Sus cuadernos tenían una columna para «el futuro» y otra para «el pasado», pero ninguna para el presente. Tolstói muestra que escribir reglas es fácil; lo difícil, y lo útil, es mirar con honestidad cuándo no se cumplen.",
+   "fuente": {
+    "nombre": "Open Culture: el diario de Tolstói de 1851",
+    "url": "https://www.openculture.com/2015/01/leo-tolstoys-masochistic-diary.html"
+   },
+   "wiki": "León Tolstói",
+   "claves": [
+    {
+     "nombre": "Guerra y paz",
+     "quien": "La novela de Tolstói (1865–1869) sobre Rusia en tiempos de Napoleón.",
+     "wiki": "Guerra y paz"
+    },
+    {
+     "nombre": "Jean-Jacques Rousseau",
+     "quien": "Filósofo ginebrino cuyas *Confesiones* inspiraron a Tolstói a usar el diario para examinarse.",
+     "wiki": "Jean-Jacques Rousseau"
+    }
+   ],
+   "profundizar": {
+    "titulo": "The Marginalian: cómo encontró Tolstói su propósito (diarios de juventud)",
+    "url": "https://www.themarginalian.org/2016/05/16/leo-tolstoy-purpose-diaries-youth/"
+   },
+   "repaso": {
+    "pregunta": "¿Qué registraba Tolstói en su «diario de debilidades»?",
+    "respuesta": "Sus fallas diarias, clasificadas en columnas como pereza, indecisión y sensualidad."
+   }
+  },
+  {
+   "materia": "Salud y longevidad",
+   "pilar": "cuerpo",
+   "epoca": "2026",
+   "titulo": "El «enero seco» nació de una media maratón y hoy lo intentan millones",
+   "dato": "Alcohol Change UK calcula que 17.5 millones de adultos británicos (32%) planeaban dejar el alcohol en enero de 2026. Todo empezó en 2011 con una sola persona que entrenaba para una carrera.",
+   "explicacion": "Emily Robinson dejó de beber en enero de 2011 para preparar una media maratón en febrero. Notó que dormía mejor, tenía más energía y bajó de peso. Al año siguiente entró a trabajar a Alcohol Change UK, y en 2013 se organizó el primer *Dry January* oficial, con 4,000 participantes.\n\nLo interesante es lo que pasa después del mes. Un estudio de Richard de Visser, de la Universidad de Sussex, siguió a participantes de 2019: en agosto seguían bebiendo menos que a principios de año, mientras que un grupo de comparación no cambió. Es evidencia de un estudio observacional, no una receta personal.",
+   "fuente": {
+    "nombre": "Universidad de Sussex: Dry January y el consumo de alcohol meses después",
+    "url": "https://www.sussex.ac.uk/broadcast/read/50562"
+   },
+   "wiki": "Sobriedad",
+   "claves": [
+    {
+     "nombre": "Bebida alcohólica",
+     "quien": "Cualquier bebida con etanol; su consumo es un factor de riesgo estudiado en muchas enfermedades.",
+     "wiki": "Bebida alcohólica"
+    },
+    {
+     "nombre": "Universidad de Sussex",
+     "quien": "Universidad británica donde se hizo el estudio de seguimiento de Dry January.",
+     "wiki": "Universidad de Sussex"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Cómo empezó el Dry January?",
+    "respuesta": "Con Emily Robinson, que dejó el alcohol en enero de 2011 para entrenar una media maratón; el primer Dry January oficial fue en 2013 con 4,000 personas."
+   }
+  },
+  {
+   "materia": "Arquitectura y diseño",
+   "pilar": "cultura",
+   "epoca": "2016",
+   "titulo": "Parte de las cenizas de Barragán se convirtieron en un diamante",
+   "dato": "En 2016, la artista Jill Magid convirtió parte de las cenizas del arquitecto tapatío Luis Barragán en un diamante de dos quilates y lo ofreció como anillo de compromiso a cambio de su archivo.",
+   "explicacion": "El archivo profesional de Barragán, premio Pritzker en 1980, está en Suiza desde los años noventa. Lo tiene Federica Zanco, al frente de la Fundación Barragán, ligada a la empresa de muebles Vitra. Magid, con permisos de la familia y del gobierno mexicano, retiró parte de las cenizas de la Rotonda de los Jaliscienses Ilustres, en Guadalajara, y dejó en su lugar un caballo de plata del mismo peso.\n\nLa «propuesta» era cambiar el anillo por la devolución del archivo a México. No funcionó. El archivo abrió a investigadores en 2022, pero sigue en Suiza. La obra abrió un debate sobre quién es dueño de la memoria de un creador: su país, su familia o quien compró sus papeles.",
+   "fuente": {
+    "nombre": "Dezeen: las cenizas de Barragán convertidas en diamante (2016)",
+    "url": "https://www.dezeen.com/2016/07/29/jill-magid-luis-barragan-remains-turned-into-diamond-trade-for-archive/amp/"
+   },
+   "wiki": "Luis Barragán Morfín",
+   "claves": [
+    {
+     "nombre": "Casa Luis Barragán",
+     "quien": "La casa-estudio del arquitecto en Tacubaya, Ciudad de México; Patrimonio de la Humanidad desde 2004.",
+     "wiki": "Casa Luis Barragán"
+    },
+    {
+     "nombre": "Premio Pritzker",
+     "quien": "El premio más prestigioso de arquitectura; Barragán lo ganó en 1980, el segundo en recibirlo.",
+     "wiki": "Premio Pritzker"
+    }
+   ],
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/JLHernandezMendoza-LuisBarragan_1981.JPG?width=900",
+    "alt": "Luis Barragán en 1981",
+    "pie": "Luis Barragán en 1981, un año después de recibir el Premio Pritzker.",
+    "credito": "Wikimedia Commons"
+   },
+   "repaso": {
+    "pregunta": "¿Qué ofreció Jill Magid a cambio del archivo de Barragán?",
+    "respuesta": "Un anillo con un diamante hecho con parte de las cenizas del arquitecto."
+   }
+  },
+  {
+   "materia": "Derecho y poder",
+   "pilar": "mundo",
+   "epoca": "1752",
+   "titulo": "En Inglaterra, el año legal empezaba el 25 de marzo",
+   "dato": "Hasta 1752, en Inglaterra el año nuevo legal no empezaba el 1 de enero sino el 25 de marzo. Por eso el año de 1751 duró solo 282 días.",
+   "explicacion": "La Ley del Calendario de 1750 hizo dos cambios. Primero, movió el inicio del año legal al 1 de enero, como ya hacía Escocia desde 1600; así, 1751 fue un año corto, del 25 de marzo al 31 de diciembre. Segundo, adoptó el calendario gregoriano: al miércoles 2 de septiembre de 1752 le siguió el jueves 14.\n\nQueda una huella en los impuestos. El año fiscal personal británico termina el 5 de abril, once días después del antiguo 25 de marzo, porque las fechas de pago se recorrieron para no perder esos días. La famosa protesta «devuélvannos nuestros once días» probablemente es un mito nacido de un cuadro satírico de Hogarth.",
+   "fuente": {
+    "nombre": "Wikipedia: Calendar (New Style) Act 1750",
+    "url": "https://en.wikipedia.org/wiki/Calendar_(New_Style)_Act_1750"
+   },
+   "wiki": "Cambio al calendario gregoriano",
+   "claves": [
+    {
+     "nombre": "Estilo Antiguo y Estilo Nuevo",
+     "quien": "Las notaciones para fechar documentos antes y después del cambio de calendario.",
+     "wiki": "Estilo Antiguo y Estilo Nuevo"
+    },
+    {
+     "nombre": "Calendario gregoriano",
+     "quien": "El calendario que promulgó el papa Gregorio XIII en 1582 y que usa hoy casi todo el mundo.",
+     "wiki": "Calendario gregoriano"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Por qué el año fiscal británico empieza el 6 de abril?",
+    "respuesta": "Porque el año legal empezaba el 25 de marzo y, al cambiar al calendario gregoriano en 1752, las fechas se recorrieron once días."
+   }
+  },
+  {
+   "materia": "Negocios y estrategia",
+   "pilar": "patrimonio",
+   "epoca": "2006",
+   "titulo": "Los gimnasios ganan con los socios que no van",
+   "dato": "Un estudio de 2006 encontró que quienes pagaban más de 70 dólares al mes de gimnasio iban en promedio 4.3 veces al mes: más de 17 dólares por visita, cuando el pase por visita costaba 10.",
+   "explicacion": "Los economistas Stefano DellaVigna y Ulrike Malmendier analizaron datos de tres gimnasios de Estados Unidos. Los socios con cuota mensual habrían ahorrado en promedio unos 600 dólares durante su membresía si hubieran pagado por visita. Al inscribirse sobreestimaban cuánto iban a ir: compraban al «yo del futuro» disciplinado, no al real.\n\nLa [[economía conductual|rama de la economía que estudia cómo las personas deciden en la práctica, con sesgos y límites]] llama a esto exceso de confianza sobre el propio autocontrol. Muchos modelos de suscripción funcionan igual. Por eso las inscripciones suben en enero y las cuotas se cobran todo el año.",
+   "fuente": {
+    "nombre": "DellaVigna y Malmendier, «Paying Not to Go to the Gym», American Economic Review (2006)",
+    "url": "https://eml.berkeley.edu/%7Eulrike/Papers/gym.pdf"
+   },
+   "wiki": "Economía conductual",
+   "claves": [
+    {
+     "nombre": "Teoría del empujoncito",
+     "quien": "La idea de Thaler y Sunstein de diseñar opciones para ayudar a decidir mejor sin prohibir nada.",
+     "wiki": "Teoría del empujoncito"
+    },
+    {
+     "nombre": "Sesgos cognitivos",
+     "quien": "Errores sistemáticos de juicio, como sobreestimar el propio autocontrol.",
+     "wiki": "Anexo:Sesgos cognitivos"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Cuánto pagaban por visita los socios de gimnasio del estudio de 2006?",
+    "respuesta": "Más de 17 dólares, cuando el pase por visita costaba 10."
+   }
+  },
+  {
+   "materia": "El cosmos",
+   "pilar": "futuro",
+   "epoca": "2028",
+   "titulo": "En 2028 despegará un helicóptero nuclear rumbo a Titán",
+   "dato": "La NASA lanzará Dragonfly, un dron de ocho rotores del tamaño de un coche, entre el 5 y el 25 de julio de 2028. Llegará en 2034 a Titán, la luna de Saturno, y volará de un sitio a otro.",
+   "explicacion": "Titán tiene una atmósfera más densa que la de la Tierra y una gravedad mucho menor, así que volar ahí es más fácil que aquí. Dragonfly funcionará con un generador nuclear que recarga su batería, porque la luz del Sol es muy débil a esa distancia. Su misión es estudiar la química orgánica de la superficie, un laboratorio de cómo pudo empezar la vida.\n\nLa misión cuesta unos 3,350 millones de dólares y la construye el Laboratorio de Física Aplicada de la Universidad Johns Hopkins. En marzo de 2026 empezó su integración, y en octubre completó su primer «vuelo» simulado en tiempo real con su computadora de vuelo.",
+   "fuente": {
+    "nombre": "NASA: Dragonfly completa su primer vuelo simulado (23 oct 2026)",
+    "url": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/"
+   },
+   "wiki": "Dragonfly (sonda)",
+   "claves": [
+    {
+     "nombre": "Titán",
+     "quien": "La mayor luna de Saturno, con lagos de metano y una atmósfera densa de nitrógeno.",
+     "wiki": "Titán (satélite)"
+    },
+    {
+     "nombre": "Ingenuity",
+     "quien": "El pequeño helicóptero que voló en Marte desde 2021; demostró que se puede volar en otro mundo.",
+     "wiki": "Mars Helicopter Ingenuity"
+    }
+   ],
+   "profundizar": {
+    "titulo": "NASA: contrato de lanzamiento de Dragonfly (2024)",
+    "url": "https://www.nasa.gov/news-release/nasa-awards-launch-services-contract-for-dragonfly-mission/?linkId=669489573"
+   },
+   "repaso": {
+    "pregunta": "¿Cuándo llegará Dragonfly a Titán?",
+    "respuesta": "En 2034, tras un lanzamiento previsto en julio de 2028."
+   }
+  },
+  {
+   "materia": "Gastronomía, vino y destilados",
+   "pilar": "gusto",
+   "epoca": "1975",
+   "titulo": "La rosca de Reyes del presidente francés no lleva figurita",
+   "dato": "Desde 1975, la *galette des rois* gigante que los panaderos ofrecen cada enero al presidente de Francia se hace sin *fève*, la figurita que convierte en rey a quien la encuentra.",
+   "explicacion": "La tradición empezó con Valéry Giscard d'Estaing. La razón es simbólica: el presidente representa a la República, y no puede ser coronado rey ni siquiera en broma. Francia abolió la monarquía hace más de dos siglos, y el Elíseo cuida esos detalles.\n\nCada año la Confederación Nacional de la Panadería elige a un panadero distinto y le avisa con unos dos meses de anticipación. En una edición reciente se hicieron tres *galettes* de 1.20 metros de diámetro y una treintena de pequeñas, todas sin figurita. Es el pariente francés de nuestra [[rosca de Reyes|pan dulce del 6 de enero; en México, quien encuentra el niño invita los tamales el 2 de febrero]].",
+   "fuente": {
+    "nombre": "Sortir à Paris: la galette del Elíseo nunca lleva fève",
+    "url": "https://www.sortiraparis.com/en/what-to-visit-in-paris/history-heritage/articles/335783-did-you-know-that-the-galette-des-rois-served-at-the-elysee-palace-never-includes-a-feve"
+   },
+   "wiki": "Galette des Rois",
+   "claves": [
+    {
+     "nombre": "Roscón de Reyes",
+     "quien": "La versión española del pan de Reyes, de donde viene la rosca mexicana.",
+     "wiki": "Roscón de Reyes"
+    },
+    {
+     "nombre": "Epifanía",
+     "quien": "La fiesta cristiana del 6 de enero que recuerda la visita de los Magos.",
+     "wiki": "Epifanía"
+    },
+    {
+     "nombre": "Presidente de Francia",
+     "quien": "El jefe de Estado francés, que vive y despacha en el Palacio del Elíseo.",
+     "wiki": "Presidente de Francia"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Por qué la galette del Elíseo no lleva fève?",
+    "respuesta": "Porque el presidente representa a la República y no puede ser «coronado» rey."
+   }
+  }
+ ],
+ "lectura": {
+  "libro": "Vidas paralelas, selección",
+  "autor": "Plutarco",
+  "capitulo": {
+   "numero": 5,
+   "total": 6,
+   "titulo": "Arístides y Catón el Viejo: la honradez como poder"
+  },
+  "minutos": 9,
+  "imagen": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Patrizio_Torlonia.jpg?width=900",
+   "alt": "Busto romano de un anciano conocido como el Patricio Torlonia",
+   "pie": "El llamado «Patricio Torlonia», busto romano del siglo I a. C. que a veces se ha identificado con Catón el Viejo.",
+   "credito": "Wikimedia Commons"
+  },
+  "secciones": [
+   {
+    "tipo": "texto",
+    "texto": "¿Se puede tener poder sin ser rico? ¿Y se puede ser rico sin perder la virtud? Plutarco juntó en este par a dos hombres que respondieron de forma opuesta. Uno, Arístides, fue tan honrado que murió pobre. El otro, Catón, fue tan austero que se hizo rico."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Ninguno era carismático al estilo de Alejandro o de Alcibíades. Su fuerza era otra: la reputación. Un griego y un romano separados por casi tres siglos que demostraron que la integridad, bien administrada, también es una forma de poder."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "El hombre al que apodaban «el Justo»"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Arístides vivió en Atenas en el siglo V a. C., el de las guerras contra Persia. Fue uno de los generales en Maratón, en el 490 a. C. Pero su fama no venía de las batallas. Venía de su manera de juzgar. Los atenienses le decían «el Justo», un apodo que ningún rey había tenido."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Su rival era [[Temístocles|político y general ateniense (c. 524–459 a. C.), artífice de la flota que venció a Persia en Salamina]], brillante, ambicioso y flexible. Temístocles quería convertir a Atenas en potencia naval. Arístides desconfiaba de él y se le oponía casi por principio. La ciudad se dividió entre los dos."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Atenas tenía un mecanismo para resolver esos choques: el [[ostracismo|votación anual en la que los atenienses podían desterrar por diez años, sin juicio, a un ciudadano considerado demasiado poderoso]]. Cada ciudadano escribía un nombre en un pedazo de cerámica, un *óstrakon*. Si se juntaban suficientes votos, el más votado se iba al exilio diez años."
+   },
+   {
+    "tipo": "imagen",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AGMA_Ostrakon_Thémistocle_1.jpg?width=900",
+    "alt": "Fragmento de cerámica con el nombre de Temístocles grabado",
+    "pie": "Un *óstrakon* con el nombre de Temístocles, del Museo del Ágora de Atenas. Con fragmentos así se votaba el destierro.",
+    "credito": "Wikimedia Commons"
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "El voto que escribió él mismo"
+   },
+   {
+    "tipo": "texto",
+    "texto": "En el 482 a. C. el ostracismo se volvió contra Arístides. Plutarco cuenta la escena más famosa de su vida. Durante la votación, un campesino que no sabía escribir se le acercó. No lo reconoció. Le dio su pedazo de cerámica y le pidió que escribiera un nombre: «Arístides»."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Arístides le preguntó si ese hombre le había hecho algún daño. La respuesta es una de las frases más amargas de la historia política."
+   },
+   {
+    "tipo": "cita",
+    "texto": "«Ninguno», dijo, «ni siquiera conozco al hombre; pero estoy cansado de oír que en todas partes lo llamen el Justo».",
+    "fuente": "Plutarco, Vida de Arístides, 7"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Arístides no dijo nada. Escribió su propio nombre en el *óstrakon* y se lo devolvió. Fue desterrado. La anécdota muestra algo que Plutarco entendía bien: la fama de virtud también despierta envidia. Ser admirado por todos es, a veces, una forma de volverse insoportable."
+   },
+   {
+    "tipo": "pregunta",
+    "pregunta": "¿Qué nombre escribió Arístides en el óstrakon que le pidió el campesino?",
+    "opciones": [
+     "El de Temístocles",
+     "El suyo propio",
+     "Ninguno: se negó a escribir"
+    ],
+    "correcta": 1,
+    "explicacion": "Escribió su propio nombre, sin decir nada, aunque eso contribuyó a su destierro."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Rivales, pero en el mismo barco"
+   },
+   {
+    "tipo": "texto",
+    "texto": "El exilio duró poco. En el 480 a. C. Jerjes invadió Grecia con un ejército enorme, y Atenas llamó de vuelta a los desterrados. Antes de la [[batalla de Salamina|victoria naval griega sobre la flota persa en el 480 a. C., en el estrecho entre Salamina y el Ática]], Arístides cruzó de noche, entre barcos enemigos, para llegar a la tienda de Temístocles."
+   },
+   {
+    "tipo": "texto",
+    "texto": "No fue a reclamarle nada. Fue a proponerle una tregua personal. Plutarco pone en su boca estas palabras:"
+   },
+   {
+    "tipo": "cita",
+    "texto": "Temístocles, dejemos por ahora nuestra vana e infantil disputa y entremos en una competencia segura y honrosa: rivalizar por la salvación de Grecia.",
+    "fuente": "Plutarco, Vida de Arístides, 8"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Temístocles mandaría y Arístides aconsejaría. Ganaron. Después, Arístides fue el encargado de fijar cuánto pagaría cada ciudad aliada a la nueva [[Liga de Delos|alianza de ciudades griegas encabezada por Atenas desde el 478 a. C. contra Persia]]. Manejó sumas enormes y nadie pudo acusarlo de quedarse con una sola moneda."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Murió tan pobre que no dejó ni para su funeral. La ciudad pagó su tumba y dio a cada una de sus dos hijas una dote de tres mil dracmas. El hombre que administró el tesoro de Grecia no tenía con qué casarlas."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Catón, el campesino que gobernó Roma"
+   },
+   {
+    "tipo": "texto",
+    "texto": "[[Catón el Viejo|Marco Porcio Catón (234–149 a. C.), político, militar y escritor romano, famoso por su severidad como censor]] nació casi tres siglos después, en una familia de campesinos. Peleó contra Aníbal desde joven y subió, cargo por cargo, hasta el consulado. Su orgullo era vivir como un labrador: bebía el mismo vino que sus trabajadores y comía con ellos."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Plutarco cuenta que nunca usó una prenda de más de cien dracmas y que vendió un tapiz babilónico heredado porque ninguna de sus casas de campo tenía siquiera las paredes enlucidas. La austeridad no era pose. Era su programa político."
+   },
+   {
+    "tipo": "texto",
+    "texto": "En el 184 a. C. fue elegido censor, el magistrado que vigilaba las costumbres. Fue implacable. Expulsó del Senado a un hombre por besar a su esposa a plena luz del día frente a su hija. Gravó los lujos: joyas, carruajes y vestidos caros se valuaban a diez veces su precio para cobrar más impuestos."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Roma le levantó una estatua en el templo de la Salud. La inscripción no hablaba de sus victorias, sino de cómo había enderezado a la república con disciplina. Catón, sin embargo, había dicho antes una frase que resume su carácter:"
+   },
+   {
+    "tipo": "cita",
+    "texto": "«Preferiría mucho más que me preguntaran por qué no tengo una estatua que por qué la tengo».",
+    "fuente": "Plutarco, Vida de Catón el Viejo, 19"
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Los higos de Cartago"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Catón tenía defectos que Plutarco no esconde. Despreciaba a los filósofos griegos; cuando llegaron a Roma Carnéades y otros embajadores atenienses en el 155 a. C., pidió despacharlos rápido para que los jóvenes no se «infectaran» de literatura griega. Plutarco comenta que el tiempo le dio la razón a los griegos, no a él."
+   },
+   {
+    "tipo": "texto",
+    "texto": "También era duro con sus esclavos: los vendía cuando envejecían para no alimentar bocas inútiles. Plutarco lo reprocha sin rodeos. Tratar a un sirviente como a una bestia de carga, escribe, revela un temperamento demasiado rígido."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Y tenía una obsesión: Cartago. Un día sacudió su toga en el Senado y dejó caer unos higos africanos, grandes y frescos. Los senadores los admiraron. Catón les recordó que la tierra que los producía estaba a solo tres días de navegación de Roma. Desde entonces terminaba todos sus discursos, fuera cual fuera el tema, con la misma idea: Cartago debía ser destruida. Roma lo hizo en el 146 a. C., tres años después de la muerte de Catón."
+   },
+   {
+    "tipo": "pregunta",
+    "pregunta": "¿Qué mostró Catón en el Senado para convencer a Roma del peligro de Cartago?",
+    "opciones": [
+     "Un mapa de la flota cartaginesa",
+     "Unos higos africanos frescos",
+     "Una carta de Aníbal"
+    ],
+    "correcta": 1,
+    "explicacion": "Dejó caer higos africanos frescos para mostrar que Cartago estaba a solo tres días de navegación."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "El juicio de Plutarco"
+   },
+   {
+    "tipo": "texto",
+    "texto": "¿Quién fue mejor? Plutarco compara con cuidado. En la administración de la casa gana Catón: hizo crecer su patrimonio y su familia dio senadores y generales durante generaciones. La pobreza de Arístides, en cambio, tuvo un efecto dañino: hizo parecer que la justicia arruina a las familias."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Pero en el carácter, Plutarco se inclina por Arístides. Lo ve libre de ambición y de envidia, mientras que Catón era jactancioso y rencoroso. Su conclusión sobre el dinero es sorprendentemente moderna:"
+   },
+   {
+    "tipo": "cita",
+    "texto": "La pobreza no es deshonrosa en sí misma, sino cuando es prueba de pereza, intemperancia, lujo y descuido.",
+    "fuente": "Plutarco, Comparación de Arístides y Catón, 3"
+   },
+   {
+    "tipo": "nota",
+    "titulo": "Para un emprendedor",
+    "texto": "Arístides y Catón muestran dos formas de capital: la reputación y el patrimonio. Arístides acumuló la primera y descuidó la segunda. Catón cuidó ambas, pero su dureza le ganó enemigos. La lección no es elegir entre honradez y riqueza, sino que la honradez visible, sostenida en el tiempo, se convierte en autoridad."
+   }
+  ],
+  "paraLlevar": [
+   "La fama de virtud también despierta envidia: no esperes que todos la aplaudan.",
+   "Un rival puede ser aliado cuando el objetivo común es más grande que la disputa.",
+   "La austeridad es un programa, no una pose: se demuestra en cómo vives, no en lo que predicas."
+  ],
+  "repaso": [
+   {
+    "pregunta": "¿Por qué el campesino quería desterrar a Arístides?",
+    "respuesta": "Porque estaba cansado de oír que lo llamaran «el Justo», aunque ni siquiera lo conocía."
+   },
+   {
+    "pregunta": "¿Qué frase repetía Catón al final de sus discursos?",
+    "respuesta": "Que Cartago debía ser destruida."
+   }
+  ],
+  "proximo": "Capítulo 6: Solón y Publícola, la ley que sobrevive a su autor.",
+  "fuentes": [
+   {
+    "nombre": "Plutarco, Vida de Arístides (trad. John Dryden), University of Pennsylvania",
+    "url": "https://knarf.english.upenn.edu/Plutarch/aristide.html"
+   },
+   {
+    "nombre": "Plutarco, Vida de Catón el Viejo (trad. John Dryden), MIT Internet Classics Archive",
+    "url": "https://classics.mit.edu/Plutarch/mar_cato.html"
+   },
+   {
+    "nombre": "Plutarco, Comparación de Arístides y Catón (trad. John Dryden)",
+    "url": "https://knarf.english.upenn.edu/Plutarch/aristcat.html"
+   },
+   {
+    "nombre": "Proyecto Gutenberg: Plutarch's Lives (trad. Dryden, rev. A. H. Clough)",
+    "url": "https://www.gutenberg.org/ebooks/674"
+   }
+  ],
+  "nota": "Citas traducidas por AUXO a partir de la traducción de dominio público de las Vidas de Plutarco hecha por John Dryden."
+ },
+ "palabra": {
+  "palabra": "Albricias",
+  "categoria": "sustantivo femenino plural; también interjección",
+  "pronunciacion": "al-BRI-cias",
+  "definicion": "Regalo que se da a quien trae una buena noticia. Como interjección, expresa alegría por algo que se anuncia.",
+  "origen": "Del árabe hispánico *albúšra*, «la buena noticia».",
+  "ejemplo": "¡Albricias! El pasaje en Guadalajara no sube en 2027.",
+  "repaso": {
+   "pregunta": "¿Qué significaba originalmente «albricias»?",
+   "respuesta": "El regalo que se daba a quien traía una buena noticia; viene del árabe «la buena noticia»."
+  }
+ },
+ "frances": {
+  "frase": "Bonne année, bonne santé !",
+  "traduccion": "¡Feliz año y buena salud!",
+  "pronunciacion": "bon a-NÉ, bon san-TÉ",
+  "uso": "Es la felicitación clásica de enero en Francia. Se dice en persona durante todo el mes, no solo el día 1: al saludar a colegas, al vecino o al comerciante de siempre. En la oficina suele acompañar la primera reunión del año.",
+  "variante": "Forma completa y cálida: «Bonne année et surtout bonne santé !» (feliz año y, sobre todo, buena salud). Por escrito y en negocios: «Tous mes vœux de réussite pour 2027» (mis mejores deseos de éxito para 2027).",
+  "repaso": {
+   "pregunta": "¿Cómo se felicita el año en francés deseando salud?",
+   "respuesta": "Bonne année, bonne santé !"
+  }
+ },
+ "microexamen": [
+  {
+   "origen": "Historia",
+   "pregunta": "¿Qué hacían los niños que pasaban frente a Joshua Bell en el metro de Washington?",
+   "opciones": [
+    "Lo ignoraban, igual que los adultos",
+    "Intentaban detenerse a mirarlo, y sus padres se los llevaban",
+    "Le pedían que tocara canciones infantiles"
+   ],
+   "correcta": 1,
+   "explicacion": "Según Weingarten, todos los niños intentaron detenerse, y cada vez un padre o una madre los apuró."
+  },
+  {
+   "origen": "Noticias",
+   "pregunta": "¿En cuánto cerró el tipo de cambio el 31 de diciembre de 2026, según Banxico?",
+   "opciones": [
+    "18.01 pesos por dólar",
+    "19.40 pesos por dólar",
+    "20.05 pesos por dólar"
+   ],
+   "correcta": 2,
+   "explicacion": "Cerró en 20.0453; un año antes estaba en 18.0080."
+  },
+  {
+   "origen": "Materias",
+   "pregunta": "¿En qué contexto se dio el primer Concierto de Año Nuevo de la Filarmónica de Viena?",
+   "opciones": [
+    "El 31 de diciembre de 1939, bajo el régimen nazi, para una campaña de recaudación",
+    "El 1 de enero de 1900, para recibir el nuevo siglo",
+    "El 1 de enero de 1955, al salir las tropas aliadas"
+   ],
+   "correcta": 0,
+   "explicacion": "Lo dirigió Clemens Krauss; lo recaudado fue a la campaña nazi de ayuda de invierno para la guerra."
+  }
+ ],
+ "libro": null,
+ "proximo": "1810: la conspiración de Querétaro y el plan que se adelantó"
+}

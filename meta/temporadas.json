@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31",
+ "actualizado": "2027-01-01",
  "lista": [
   {
    "episodios": [
@@ -383,14 +383,15 @@
      "titulo": "1924: Gershwin y la Rhapsody in Blue, el clarinete que unió el jazz y la sala de conciertos"
     },
     {
-     "titulo": "1959: Kind of Blue, el disco que se grabó casi sin ensayar",
-     "fecha": "2026-12-31"
+     "fecha": "2026-12-31",
+     "titulo": "1959: Kind of Blue, el disco que se grabó casi sin ensayar"
     },
     {
-     "titulo": "Síntesis: cómo escuchar música con oídos de experto"
+     "titulo": "Síntesis: cómo escuchar música con oídos de experto",
+     "fecha": "2027-01-01"
     }
    ],
-   "estado": "en_curso",
+   "estado": "terminada",
    "id": "t12",
    "nota": "Empieza el 2026-12-27, después de t11 (marcas/patrimonio). Se evitaron el Mesías de Händel (materia 8 dic), Mozart (fact 6 nov) y la Novena de Beethoven.",
    "numero": 12,
@@ -398,12 +399,32 @@
    "titulo": "La música que hay que conocer"
   },
   {
-   "episodios": [],
-   "estado": "pendiente",
+   "episodios": [
+    {
+     "titulo": "1810: la conspiración de Querétaro y el plan que se adelantó"
+    },
+    {
+     "titulo": "1847: los San Patricios, los irlandeses que pelearon por México"
+    },
+    {
+     "titulo": "1938: la expropiación petrolera y las gallinas que se donaron para pagarla"
+    },
+    {
+     "titulo": "1968: los Juegos Olímpicos y el silencio de Tlatelolco"
+    },
+    {
+     "titulo": "1985: el sismo y la ciudad que se organizó sola"
+    },
+    {
+     "titulo": "Síntesis: cómo leer la historia de México sin mitos"
+    }
+   ],
+   "estado": "en_curso",
    "id": "t13",
    "numero": 13,
    "para": "Entender el país con contexto.",
-   "titulo": "México que no te contaron"
+   "titulo": "México que no te contaron",
+   "nota": "Empieza el 2027-01-02, después de t12 (música/cultura). Se evitó repetir el TLCAN/EZLN (materia 29 dic 2026) y la Torre Latinoamericana (materia 12 dic 2026)."
   },
   {
    "episodios": [],
