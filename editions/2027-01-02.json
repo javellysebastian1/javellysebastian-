@@ -1,0 +1,895 @@
+{
+ "schemaVersion": 6,
+ "id": "auxo-2027-01-02",
+ "numero": 72,
+ "fecha": "2027-01-02",
+ "disponibleDesde": "2027-01-02T08:00:00-06:00",
+ "titulo": "1810: la conspiración de Querétaro y el plan que se adelantó",
+ "temporada": {
+  "id": "t13",
+  "numero": 13,
+  "titulo": "México que no te contaron",
+  "episodio": 1,
+  "totalEpisodios": 6
+ },
+ "portada": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/La_Ilustre_Corregidora_Mar%C3%ADa_Josefa_Ortiz_de_Dom%C3%ADnguez.jpg?width=900",
+  "alt": "Retrato de Josefa Ortiz de Domínguez",
+  "pie": "Josefa Ortiz de Domínguez, la corregidora de Querétaro. Encerrada bajo llave, logró que el aviso saliera esa misma noche.",
+  "credito": "Wikimedia Commons"
+ },
+ "calentamiento": [
+  {
+   "pregunta": "¿Cuántas personas se detuvieron a escuchar a Joshua Bell en el metro de Washington en 2007?",
+   "respuesta": "Siete, de 1,097 que pasaron en 43 minutos.",
+   "origen": "Edición #71"
+  },
+  {
+   "pregunta": "¿Qué dice la regla del pico final?",
+   "respuesta": "Que juzgamos una experiencia por su momento más intenso y por cómo termina, no por el total.",
+   "origen": "Edición #71"
+  },
+  {
+   "pregunta": "¿Qué frase repetía Catón el Viejo al final de sus discursos?",
+   "respuesta": "Que Cartago debía ser destruida.",
+   "origen": "Edición #71"
+  }
+ ],
+ "noticias": [
+  {
+   "id": "n1",
+   "ambito": "mundo",
+   "ambitoTexto": "Mundo",
+   "fecha": "2027-01-02",
+   "historiaEnCurso": {
+    "id": "golfo-petroleo",
+    "titulo": "Tensión en el Golfo y precio del petróleo",
+    "capitulo": 51,
+    "dondeIbamos": "El 31 de diciembre, NYT y Axios reportaban que Trump evaluaba reanudar los ataques contra Irán; Irán respondió que tenía «las armas cargadas»."
+   },
+   "titular": "Estados Unidos e Israel atacan Irán; Irán responde contra Israel y países árabes del Golfo",
+   "quePaso": "El viernes 1 de enero, Estados Unidos e Israel lanzaron nuevos ataques contra Irán con misiles, bombardeos y drones. Según el ejército israelí, los blancos fueron el programa nuclear, centros de misiles, defensas aéreas y mandos militares. El diario Ara reporta que la ofensiva alcanzó 27 ciudades, entre ellas Teherán y Mashhad.\n\nIsrael confirmó un ataque dirigido al líder supremo, Mojtaba Jamenei, y dijo no conocer el resultado. Este sábado 2, Irán respondió con misiles y drones contra Israel, Arabia Saudita, Emiratos, Catar, Jordania, Kuwait, Baréin, Irak y Omán, según el mismo diario. No hay todavía cifras confiables de víctimas.",
+   "aMiQue": "Hecho: el Golfo produce y transporta una parte enorme del petróleo del mundo, y los mercados abren el lunes con esta noticia. Interpretación: si el crudo sube, suben después la gasolina, los fletes y los envases de plástico. Para una marca de bebidas o suplementos con insumos importados, conviene revisar inventarios y costos logísticos esta semana, antes de que lleguen las facturas nuevas.",
+   "contexto": "La guerra empezó hace unos diez meses con ataques de Estados Unidos e Israel. Hubo una tregua de 60 días en junio, fuego cruzado en agosto y septiembre, y un bloqueo naval estadounidense a puertos iraníes. El 31 de diciembre, el canciller Abbas Araghchi advirtió: «Nuestras poderosas fuerzas armadas están listas y cargadas». Reuters citó ese día a medios iraníes que reportaron siete petroleros incendiados por minas en Ormuz, dato que Reuters no pudo verificar.\n\nEl presidente iraní, Masud Pezeshkian, dijo ahora que la respuesta sería «contundente» y que sus enemigos no tendrán «más éxito que en anteriores ocasiones».",
+   "queVigilar": "El precio del Brent en la apertura del lunes, el estado del estrecho de Ormuz y si se confirma qué pasó con Jamenei. También la reacción del nuevo Congreso de Estados Unidos, que se instala el 3 de enero.",
+   "fuentes": [
+    {
+     "nombre": "Extra: Estados Unidos e Israel lanzan nuevos ataques contra Irán (1 ene 2027)",
+     "url": "https://www.extra.ec/noticia/mundo/estados-unidos-e-israel-lanzan-nuevos-ataques-iran-trump-confirma-ofensiva-militar-172514.html"
+    },
+    {
+     "nombre": "Ara: Irán lanza una respuesta «contundente» y ataca cerca de una decena de países árabes (2 ene 2027)",
+     "url": "https://es.ara.cat/internacional/oriente-proximo/iran-lanza-respuesta-contundente-ee-uu-e-israel-ataca-cerca-decena-paises-arabes_1_5958937.html"
+    },
+    {
+     "nombre": "Extra: A horas de 2027, Irán advierte «tenemos las armas cargadas» (31 dic 2026)",
+     "url": "https://www.extra.ec/noticia/mundo/horas-2027-iran-advierte-estados-unidos-e-israel-armas-estan-cargadas-172381.html"
+    }
+   ]
+  },
+  {
+   "id": "n2",
+   "ambito": "mexico",
+   "ambitoTexto": "México",
+   "fecha": "2027-01-01",
+   "titular": "Desde el 1 de enero: salario mínimo de 348.12 pesos, semana de 46 horas y registro electrónico de asistencia",
+   "quePaso": "El 1 de enero entró en vigor el nuevo salario mínimo: 348.12 pesos diarios en la zona general (+10.5%) y 462.91 en la frontera norte (+5%). Equivale a unos 10,589 pesos al mes en la zona general, según el cálculo de Ámbito con el factor de la resolución.\n\nEl mismo día empezó la reducción gradual de la jornada: de 48 a 46 horas semanales en 2027, 44 en 2028, 42 en 2029 y 40 en 2030. Además, los patrones deben llevar un registro electrónico de la hora de entrada y salida de cada trabajador.",
+   "aMiQue": "Hecho: una empresa con personal operativo paga más por cada día y recibe dos horas menos por semana, sin poder bajar el sueldo. La falta de registro electrónico puede costar multas de hasta 586,550 pesos, según Expansión. Interpretación: en planta, bodega, reparto o punto de venta, revisa turnos y horas extra ahora. Y verifica que tu sistema de asistencia cumpla; es el cambio más fácil de pasar por alto.",
+   "contexto": "La reforma constitucional se publicó en el Diario Oficial el 1 de mayo de 2026. Las horas extra dobles siguen topadas en 9 por semana en 2027 y las triples en 4; ordinarias más extra no pueden pasar de 12 en un día. La Secretaría del Trabajo calcula unos 7.4 millones de trabajadores alcanzados por el aumento, según Ámbito.\n\nExpansión identifica como sectores más expuestos la manufactura continua, la logística, los restaurantes, el comercio y los centros de contacto.",
+   "queVigilar": "Las reglas de la autoridad laboral sobre el registro electrónico y sus excepciones. Y el 3 de marzo entran las reglas de la «Ley Silla»: nadie debe estar de pie más de 2.5 horas seguidas sin un descanso de al menos 10 minutos.",
+   "fuentes": [
+    {
+     "nombre": "Expansión: reforma de 40 horas, más salario y nuevas reglas laborales en 2027 (14 dic 2026)",
+     "url": "https://expansion.mx/finanzas-personales/2026/12/14/aumento-salario-reduccion-laboral-cambios-trabajo-en-2027"
+    },
+    {
+     "nombre": "Ámbito: publican nuevo salario mínimo en el DOF; reglas de horas extra (21 dic 2026)",
+     "url": "https://www.ambito.com/mexico/economia/publican-nuevo-salario-minimo-el-dof-este-lunes-asi-quedan-las-reglas-horas-extra-y-los-pagos-minimos-61-oficios-partir-enero-2027-n6358078"
+    },
+    {
+     "nombre": "UnoTV: más salario, menos horas y descansos obligatorios en 2027 (8 dic 2026)",
+     "url": "https://www.unotv.com/nacional/mas-salario-menos-horas-de-trabajo-y-descansos-obligatorios-los-cambios-laborales-que-vienen-en-2027/"
+    }
+   ]
+  }
+ ],
+ "historia": {
+  "tarjetas": [
+   {
+    "tipo": "adivina",
+    "gancho": "Encerrada bajo llave en su propia casa, una mujer tenía que avisar que la conspiración estaba descubierta. Lo logró.",
+    "contexto": "Querétaro, septiembre de 1810. Desde hacía meses, un grupo se reunía en casas respetables de la ciudad. Se presentaban como una [[academia literaria|tertulia para leer y comentar libros, la fachada que usaban los conspiradores]]. En realidad preparaban un levantamiento contra el gobierno virreinal.\n\nEntre ellos estaban el corregidor Miguel Domínguez y su esposa, Josefa Ortiz. Pero el secreto se filtró. El corregidor recibió la orden de catear casas de sus propios compañeros. Antes de salir, cerró la puerta y se llevó la llave. Josefa quedó encerrada.",
+    "pregunta": "¿Cómo logró Josefa Ortiz que el aviso saliera de la casa?",
+    "opciones": [
+     "Golpeó el piso con el pie para llamar al alcaide de la cárcel, que vivía abajo, y le habló a través de la puerta",
+     "Escondió una nota dentro de una canasta de pan que salió con una sirvienta",
+     "Bajó por una ventana y cabalgó ella misma hasta San Miguel"
+    ],
+    "imagen": {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/La_Ilustre_Corregidora_Mar%C3%ADa_Josefa_Ortiz_de_Dom%C3%ADnguez.jpg?width=900",
+     "alt": "Retrato de Josefa Ortiz de Domínguez",
+     "pie": "Josefa Ortiz de Domínguez, la corregidora de Querétaro. Encerrada bajo llave, logró que el aviso saliera esa misma noche.",
+     "credito": "Wikimedia Commons"
+    }
+   },
+   {
+    "tipo": "historia",
+    "titulo": "Una academia literaria que no leía libros",
+    "texto": "Las reuniones empezaron hacia 1808, primero en casa del presbítero José María Sánchez y después también en la del corregidor. Iban abogados como Mariano Laso de la Vega, comerciantes como los hermanos Epigmenio y Emeterio González, el teniente Justo Baca y militares de San Miguel el Grande: [[Ignacio Allende|capitán criollo de San Miguel el Grande, jefe militar de la conspiración]] y Juan Aldama. También el cura de Dolores, Miguel Hidalgo.\n\nEl reparto estaba decidido. Allende sería el general, Aldama su segundo e Hidalgo encabezaría el movimiento popular. La meta declarada era formar una junta que gobernara en nombre de Fernando VII, preso de Napoleón, y sacar a los españoles de los cargos públicos.\n\nLa fecha elegida era el 1 de octubre de 1810. Había tiempo para juntar armas, y se guardaban pólvora y cartuchos en casas de confianza.\n\nPero una conspiración con tantos socios es una conspiración con muchas bocas. Desde agosto llegaban avisos a las autoridades. Un empleado de correos, José Mariano Galván, delató el plan. Joaquín Arias, uno de los conjurados, se denunció a sí mismo ante un alcalde. El 13 de septiembre, un cura y juez eclesiástico dio nombres y lugares: las armas estaban en casa de los González. El nombre del corregidor aparecía en la lista.\n\nMiguel Domínguez quedó atrapado. Para no parecer cómplice, tuvo que dirigir el cateo. Esa noche arrestó a los hermanos González, sus propios compañeros de tertulia."
+   },
+   {
+    "tipo": "giro",
+    "titulo": "Tres golpes, una cerradura y noventa kilómetros",
+    "texto": "Antes de salir, el corregidor encerró a su esposa, quizá para protegerla, quizá para que no hiciera nada. Pero Josefa tenía un aliado justo debajo de su cuarto: [[Ignacio Pérez|alcaide (jefe) de la cárcel de Querétaro, que vivía en la planta baja de la casa de gobierno]], el alcaide de la cárcel.\n\nSegún las versiones reunidas en Wikipedia, ella golpeó el piso con el pie, una señal que tenían acordada. Pérez subió y ella le habló a través de la puerta, algunos dicen que por el ojo de la cerradura. El mensaje: el plan está descubierto; hay que avisar a Allende.\n\nPérez montó esa noche. Llegó a San Miguel al amanecer, no encontró a Allende y le dio la noticia a Juan Aldama. Juntos cabalgaron a Dolores. Llegaron al curato hacia las 2 de la madrugada del 16 de septiembre.\n\nHidalgo escuchó y decidió. Según el relato de la época, dijo: «veo que estamos perdidos y que no queda más recurso que ir a coger gachupines». Esa misma mañana liberó a los presos, llamó a misa y levantó a más de 600 hombres con lanzas y machetes. El plan para el 1 de octubre empezó dos semanas antes.\n\n**Lo que no está claro.** Las fuentes no coinciden en detalles. Unas dicen que el cateo y el aviso fueron el 13 de septiembre; otras, el 15. Unas hablan de taconazos en el piso; otras, de tres golpes. Y las palabras exactas del [[Grito de Dolores|la convocatoria de Hidalgo en Dolores, la madrugada del 16 de septiembre de 1810]] se conservan en varias versiones distintas. Lo firme es la secuencia: delación, cateo, aviso, cabalgata y un levantamiento adelantado."
+   },
+   {
+    "tipo": "herramienta",
+    "nombre": "La pregunta del reloj: ¿qué cuesta más, esperar o actuar ya?",
+    "texto": "Cuando un plan se descubre antes de tiempo, quedan tres salidas: abortar, esperar o adelantar. Hidalgo no tenía las armas completas ni la fecha prevista. Tenía otra cosa: la certeza de que esperar significaba la cárcel.\n\nLa herramienta es comparar dos costos. **El costo de equivocarse** actuando con información incompleta. Y **el costo de la demora**, lo que pierdes cada día que esperas. Casi siempre medimos el primero y olvidamos el segundo.\n\nSirve una distinción que popularizó Jeff Bezos: hay decisiones que son «puertas de dos sentidos», que se pueden deshacer, y «puertas de un sentido», que no. Las primeras conviene tomarlas rápido. Las segundas merecen más análisis, salvo cuando quedarse quieto también es una puerta de un sentido. Esa era la situación de Dolores: no hacer nada también era irreversible."
+   },
+   {
+    "tipo": "dondeMas",
+    "titulo": "Cuando esperar también es decidir",
+    "texto": "**En el negocio.** Un competidor anuncia un producto parecido al tuyo tres meses antes de tu lanzamiento. El plan decía «esperar a tener el empaque perfecto». Pregúntate qué cuesta cada semana de espera: anaqueles, atención de los distribuidores, la primera impresión del consumidor. A veces conviene salir con la versión suficiente y mejorar después.\n\n**En lo legal.** Un abogado sabe que los plazos cambian el cálculo. Una prescripción o una caducidad convierten la espera en una decisión que no se puede deshacer.\n\n**En la vida diaria.** Una oferta de trabajo con fecha límite, una casa que otro también quiere. Si no decides, alguien o el calendario decide por ti."
+   },
+   {
+    "tipo": "llevaloATuVida",
+    "pregunta": "¿Qué decisión estás posponiendo porque no tienes toda la información?",
+    "texto": "Piensa en ella y pregúntate dos cosas: si me equivoco, ¿puedo corregir? Y si espero un mes, ¿qué pierdo? Si el error es reversible y la espera cuesta, ya tienes tu respuesta."
+   },
+   {
+    "tipo": "paraRecordar",
+    "frase": "Cuando el plan se descubre, quedarse quieto también es una decisión."
+   }
+  ],
+  "paraProfundizar": {
+   "titulo": "México Desconocido: la Conspiración de Querétaro, en qué consistió y quiénes la impulsaron",
+   "url": "https://www.mexicodesconocido.com.mx/conspiracion-de-queretaro.html",
+   "minutos": 6
+  },
+  "repaso": [
+   {
+    "pregunta": "¿Para qué fecha estaba planeado originalmente el levantamiento de 1810?",
+    "respuesta": "Para el 1 de octubre; se adelantó al 16 de septiembre porque la conspiración fue descubierta."
+   },
+   {
+    "pregunta": "¿Quién llevó el aviso de Josefa Ortiz desde Querétaro hasta San Miguel?",
+    "respuesta": "Ignacio Pérez, alcaide de la cárcel, que encontró a Juan Aldama y cabalgó con él a Dolores."
+   }
+  ],
+  "fuentes": [
+   {
+    "nombre": "Wikipedia: Conspiración de Querétaro",
+    "url": "https://es.wikipedia.org/wiki/Conspiraci%C3%B3n_de_Quer%C3%A9taro"
+   },
+   {
+    "nombre": "Wikipedia: Ignacio Pérez Álvarez",
+    "url": "https://es.wikipedia.org/wiki/Ignacio_P%C3%A9rez_%C3%81lvarez"
+   },
+   {
+    "nombre": "Wikipedia: Josefa Ortiz de Domínguez",
+    "url": "https://es.wikipedia.org/wiki/Josefa_Ortiz_de_Dominguez"
+   },
+   {
+    "nombre": "Wikipedia: Casa de la Corregidora",
+    "url": "https://es.wikipedia.org/wiki/Casa_de_la_Corregidora"
+   },
+   {
+    "nombre": "México Desconocido: la Conspiración de Querétaro",
+    "url": "https://www.mexicodesconocido.com.mx/conspiracion-de-queretaro.html"
+   }
+  ]
+ },
+ "materias": [
+  {
+   "materia": "Liderazgo e influencia",
+   "pilar": "caracter",
+   "formato": "queHarias",
+   "titulo": "SAS, 1981: la aerolínea que se salvó con 50,000 «momentos de verdad»",
+   "contexto": "Estocolmo, 1981. Jan Carlzon, de unos 40 años, toma el mando de [[SAS|Scandinavian Airlines, la aerolínea conjunta de Suecia, Noruega y Dinamarca]]. La empresa pierde unos 17 millones de dólares al año. Una encuesta de ese año la pone en el lugar 14 de 17 aerolíneas europeas en puntualidad.\n\nTodos esperan el recorte clásico: menos rutas, menos personal, menos gasto.",
+   "pregunta": "Eres Carlzon y tienes un año para demostrar algo. ¿Por dónde empiezas?",
+   "opciones": [
+    "Recortas costos en todas las áreas por igual, como todos esperan",
+    "Apuestas por el viajero de negocios y das poder de decisión al personal que atiende al cliente",
+    "Compras aviones nuevos para cambiar la imagen de la marca"
+   ],
+   "revelacion": "Carlzon eligió la segunda. Decidió que SAS sería la aerolínea del viajero de negocios y puso el foco en la puntualidad y el servicio. Con el consultor danés Claus Møller lanzó el programa «Putting People First», que entrenó a miles de empleados. La regla era clara: ningún empleado de primera línea tenía que esperar el permiso de un supervisor para resolver el problema de un pasajero.\n\nSu idea central eran los **momentos de verdad**. En su libro (1985 en sueco, 1987 en inglés) hizo la cuenta: 10 millones de pasajeros al año, cada uno en contacto con unos cinco empleados, unos 15 segundos cada vez. Eran 50 millones de momentos al año en que se decidía si SAS era buena o mala. «Tenemos 50,000 momentos de verdad cada día», repetía.\n\nEn un año SAS fue la aerolínea más puntual de Europa. En 1982 ganó 54 millones de dólares, y la revista *Air Transport World* la nombró aerolínea del año por 1983. La historia no terminó perfecta: la competencia alcanzó a SAS y Carlzon salió a fines de 1993 o inicios de 1994, según la fuente. Pero su idea sigue en cualquier manual de servicio.",
+   "idea": "Una marca se decide en segundos, en manos de quien atiende, no en la oficina del director.",
+   "fuente": {
+    "nombre": "Wikipedia (inglés): Jan Carlzon",
+    "url": "https://en.wikipedia.org/wiki/Jan_Carlzon"
+   },
+   "wiki": "Scandinavian Airlines System",
+   "claves": [
+    {
+     "nombre": "Scandinavian Airlines System",
+     "quien": "La aerolínea de Suecia, Noruega y Dinamarca que Carlzon rescató entre 1981 y 1983.",
+     "wiki": "Scandinavian Airlines System"
+    },
+    {
+     "nombre": "Servicio al cliente",
+     "quien": "El terreno donde Carlzon ubicó la ventaja de SAS: cada contacto con el pasajero.",
+     "wiki": "Servicio al cliente"
+    },
+    {
+     "nombre": "Empoderamiento",
+     "quien": "Dar a quien atiende la autoridad para resolver sin pedir permiso, eje del programa de SAS.",
+     "wiki": "Empoderamiento"
+    }
+   ],
+   "profundizar": {
+    "titulo": "CustomerThink: entrevista con Jan Carlzon sobre «Moments of Truth» (2006, en inglés)",
+    "url": "https://customerthink.com/jan_carlzon_moments_of_truth/"
+   },
+   "repaso": {
+    "pregunta": "¿Qué llamaba Jan Carlzon «momentos de verdad»?",
+    "respuesta": "Cada contacto de unos 15 segundos entre un empleado y un pasajero, en el que se decide si la empresa es buena o mala; calculaba 50,000 al día."
+   }
+  },
+  {
+   "materia": "Arquitectura y diseño",
+   "pilar": "cultura",
+   "formato": "comoFunciona",
+   "titulo": "La Santa Capilla de París: cómo se levanta un muro casi todo de vidrio",
+   "contexto": "París, 1248. En la isla de la Cité, el rey [[Luis IX de Francia|rey de Francia (1214–1270), canonizado como san Luis]] consagra una capilla pequeña para guardar una reliquia: la que se veneraba como la corona de espinas de Cristo. La había comprado en 1239 por una suma enorme.\n\nQuien entra a la capilla alta casi no ve muros. Ve vitrales de unos 15 metros de alto, uno junto a otro, que cuentan la Biblia en más de mil escenas. Parece que el techo flota sobre luz.",
+   "pregunta": "Si casi no hay muro, ¿qué sostiene el techo de piedra?",
+   "opciones": [
+    "Contrafuertes exteriores muy profundos y refuerzos de hierro ocultos en la piedra",
+    "Arbotantes, los arcos exteriores que usan las grandes catedrales",
+    "Un vidrio más grueso de lo normal, que trabaja como pared"
+   ],
+   "correcta": 0,
+   "revelacion": "El truco es mover el peso hacia afuera. En el gótico, las bóvedas no empujan hacia abajo de forma pareja: concentran su empuje en pocos puntos. En la Santa Capilla esos puntos caen sobre [[contrafuerte|pilar macizo adosado por fuera a un muro para resistir el empuje lateral de las bóvedas]]s robustos pegados al exterior. Entre contrafuerte y contrafuerte, el muro ya no carga nada. Por eso puede convertirse en ventana.\n\nComo la capilla es estrecha, no necesitó los arbotantes de catedrales como Notre-Dame. A cambio, sus constructores reforzaron la piedra con tirantes y grapas de hierro que amarran la estructura, y las varillas de los vitrales también ayudan a resistir el viento.\n\nCómo mirarla: entra a la capilla baja, oscura y de techo bajo, y sube por la escalera angosta. El contraste es deliberado: de la sombra a la luz. Luego busca los contrafuertes por fuera. Ahí está la otra mitad del milagro, la que nadie fotografía.",
+   "idea": "En el gótico, la luz es un problema de ingeniería resuelto: el peso se va afuera para que adentro quede el vidrio.",
+   "fuente": {
+    "nombre": "Wikipedia: Santa Capilla (París)",
+    "url": "https://es.wikipedia.org/wiki/Santa_Capilla_(Par%C3%ADs)"
+   },
+   "wiki": "Santa Capilla (París)",
+   "claves": [
+    {
+     "nombre": "Luis IX de Francia",
+     "quien": "El rey que mandó construirla para guardar las reliquias de la Pasión.",
+     "wiki": "Luis IX de Francia"
+    },
+    {
+     "nombre": "Arquitectura gótica",
+     "quien": "El estilo que llevó el peso a los contrafuertes para abrir los muros a la luz.",
+     "wiki": "Arquitectura gótica"
+    },
+    {
+     "nombre": "Vitral",
+     "quien": "Vidrio de colores unido con plomo; en la Santa Capilla cubre casi todo el muro.",
+     "wiki": "Vitral"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Por qué los muros de la Santa Capilla pueden ser casi todo vidrio?",
+    "respuesta": "Porque el empuje de las bóvedas se concentra en contrafuertes exteriores reforzados con hierro; entre ellos, el muro no carga peso."
+   }
+  },
+  {
+   "materia": "Ciudades del mundo",
+   "pilar": "mundo",
+   "formato": "miraEscucha",
+   "titulo": "Marrakech, Yamaa el Fna: la plaza que inventó el «patrimonio oral»",
+   "contexto": "Marrakech, al caer la tarde. En la plaza de Yamaa el Fna aparecen, como cada día, narradores rodeados de corros de gente, músicos, encantadores de serpientes, curanderos y cientos de puestos de comida humeante. Al amanecer no queda casi nada: la plaza se arma y se desarma a diario.\n\nEn 2001, la UNESCO hizo algo que nunca había hecho: declaró esta plaza obra maestra del patrimonio de la humanidad. Pero no por sus edificios.",
+   "pregunta": "¿Qué protegió la UNESCO en Yamaa el Fna?",
+   "opciones": [
+    "Lo que ocurre en ella: narradores, músicos y oficios que se transmiten de boca en boca",
+    "La mezquita que da nombre a la plaza",
+    "El trazado de la ciudad almorávide del siglo XI"
+   ],
+   "correcta": 0,
+   "revelacion": "Protegió lo invisible. En junio de 1997, la UNESCO reunió en Marrakech a un grupo de intelectuales, entre ellos el escritor español Juan Goytisolo, que vivía en la ciudad y defendía la plaza frente a proyectos de modernización. De esa reunión salió la idea de un [[patrimonio oral|tradiciones vivas que se transmiten de persona a persona: relatos, música, fiestas y oficios]] de la humanidad. En 2001 la plaza fue de las primeras proclamadas; en 2008 quedó inscrita en la lista del patrimonio inmaterial.\n\nEl nombre guarda su propia historia. Según la explicación más aceptada que recoge Wikipedia, el sultán Ahmad al-Mansur (1578–1603) empezó ahí una gran mezquita que quedó inconclusa. La gente la llamó, con ironía, «la mezquita de la ruina». Otras versiones hablan de ejecuciones y cabezas expuestas. Ninguna es del todo segura.\n\nCómo mirarla: sube al atardecer a una terraza de los cafés del borde y observa cómo se forman los corros. El centro de cada círculo es un narrador. Fíjate en que la plaza cambia de uso según la hora. Esa es la obra: no está hecha de piedra, sino de gente que vuelve cada día.",
+   "idea": "Hay lugares cuyo valor no está en lo construido, sino en lo que la gente hace ahí todos los días.",
+   "fuente": {
+    "nombre": "Wikipedia: Plaza de Yamaa el Fna",
+    "url": "https://es.wikipedia.org/wiki/Plaza_de_Yamaa_el_Fna"
+   },
+   "wiki": "Plaza de Yamaa el Fna",
+   "claves": [
+    {
+     "nombre": "Marrakech",
+     "quien": "Ciudad de Marruecos fundada por los almorávides en 1070; la plaza es su corazón.",
+     "wiki": "Marrakech"
+    },
+    {
+     "nombre": "Juan Goytisolo",
+     "quien": "Escritor español (1931–2017) que vivió en Marrakech y participó en la reunión de la UNESCO de 1997.",
+     "wiki": "Juan Goytisolo"
+    },
+    {
+     "nombre": "Patrimonio cultural inmaterial",
+     "quien": "La categoría de la UNESCO para tradiciones vivas, que la plaza ayudó a crear.",
+     "wiki": "Patrimonio cultural inmaterial"
+    }
+   ],
+   "profundizar": {
+    "titulo": "UNESCO: El espacio cultural de la plaza Yamaa el Fna",
+    "url": "https://ich.unesco.org/es/RL/el-espacio-cultural-de-la-plaza-yamaa-el-fna-00014"
+   },
+   "repaso": {
+    "pregunta": "¿Por qué Yamaa el Fna fue especial para la UNESCO en 2001?",
+    "respuesta": "Porque se protegió lo que ocurre en la plaza (narradores, músicos, oficios), no un edificio; ayudó a crear el concepto de patrimonio oral e inmaterial."
+   }
+  },
+  {
+   "materia": "Productos digitales escalables",
+   "pilar": "patrimonio",
+   "formato": "sigueDinero",
+   "titulo": "WinRAR: la prueba de 40 días que nunca termina, y sí es negocio",
+   "contexto": "Casi cualquiera que ha usado una computadora con Windows ha visto el aviso: «su periodo de prueba de 40 días ha terminado». Y casi todos han hecho lo mismo: cerrar la ventana y seguir usando el programa. Funciona igual, desde 1995.\n\nEl formato RAR lo creó el programador ruso Yevgueni Roshal en 1993; WinRAR llegó en 1995. Más de 30 años después, la empresa sigue viva.",
+   "pregunta": "Si casi ningún usuario doméstico paga, ¿de dónde sale el dinero de WinRAR?",
+   "opciones": [
+    "De empresas y gobiernos que compran licencias por volumen",
+    "De publicidad escondida dentro del programa",
+    "De vender los datos de sus usuarios"
+   ],
+   "correcta": 0,
+   "revelacion": "De las licencias corporativas. Un particular puede ignorar el aviso, pero una empresa o una dependencia que instala el programa en cientos de equipos se arriesga a una auditoría de software. Para ellas, pagar es más barato que el riesgo. Desde 2002, la alemana win.rar GmbH vende las licencias; la individual cuesta alrededor de 30 euros o dólares, según el país.\n\nEl usuario que no paga no es una pérdida: es [[distribución|la forma en que un producto llega a sus compradores]] gratuita. Millones de personas aprenden a usar WinRAR en casa y luego lo piden en la oficina. El programa nunca se bloquea, así que nunca genera enojo. Y la broma del «periodo de prueba eterno» se volvió publicidad: cuando alguien pagó, la propia empresa lo celebró en redes.\n\nLa amenaza llegó en 2023, cuando Windows 11 empezó a abrir archivos RAR por su cuenta. Aun así, en junio de 2026 salió WinRAR 7.23 y la cuenta oficial escribió: «Gracias a todos sus pagos recientes, pudimos desarrollar una nueva versión». No hay cifras públicas de ingresos: es una empresa privada, y las estimaciones que circulan no están verificadas.",
+   "idea": "Cobrarle a quien más arriesga por no pagar puede valer más que cobrarle a todos.",
+   "fuente": {
+    "nombre": "Xataka México: después de 30 años de darle a cancelar, la estrategia de WinRAR (1 jul 2026)",
+    "url": "https://www.xataka.com.mx/empresas-y-economia/despues-30-anos-dandole-a-cancelar-cada-vez-gente-esta-pagando-winrar-no-posible-negar-que-su-estrategia-fue-genialidad"
+   },
+   "wiki": "Yevgueni Roshal",
+   "claves": [
+    {
+     "nombre": "Yevgueni Roshal",
+     "quien": "Programador ruso nacido en 1972, creador del formato RAR y de WinRAR.",
+     "wiki": "Yevgueni Roshal"
+    },
+    {
+     "nombre": "RAR",
+     "quien": "El formato de compresión que Roshal presentó en 1993; abrirlo es gratis, crearlo requiere WinRAR.",
+     "wiki": "RAR"
+    },
+    {
+     "nombre": "Shareware",
+     "quien": "Modelo de probar antes de pagar, que WinRAR llevó a su versión más tolerante.",
+     "wiki": "Shareware"
+    }
+   ],
+   "profundizar": {
+    "titulo": "Hipertextual: la historia de WinRAR (2024)",
+    "url": "https://hipertextual.com/2024/08/historia-winrar"
+   },
+   "repaso": {
+    "pregunta": "¿Quién paga realmente las licencias de WinRAR?",
+    "respuesta": "Sobre todo empresas y gobiernos que lo instalan en muchos equipos y no pueden arriesgarse a usarlo sin licencia."
+   }
+  }
+ ],
+ "hechos": [
+  {
+   "materia": "Filosofía para vivir",
+   "pilar": "mente",
+   "epoca": "1654",
+   "titulo": "Pascal llevó ocho años una nota cosida en el abrigo",
+   "dato": "Cuando Blaise Pascal murió en 1662, encontraron un papel cosido en el forro de su ropa. Describía una sola noche de 1654 y empezaba con una palabra: «FUEGO».",
+   "explicacion": "La nota fecha la experiencia con precisión de bitácora: lunes 23 de noviembre de 1654, «desde cerca de las diez y media de la noche hasta cerca de la medianoche y media». Pascal, matemático e inventor de una calculadora mecánica, vivió esa noche una conversión religiosa. La escribió y la llevó siempre consigo, sin contárselo a nadie.\n\nSe conoce como el [[Memorial de Pascal|texto breve en que Pascal registró su experiencia mística de 1654]]. Muestra algo que Pascal defendería en sus *Pensamientos*: que hay certezas que no vienen del cálculo. Lo dijo así: «El corazón tiene razones que la razón no conoce».",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Blaise_pascal.jpg?width=900",
+    "alt": "Retrato de Blaise Pascal",
+    "pie": "Blaise Pascal (1623–1662), matemático, físico y filósofo francés.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "CCEL: Blaise Pascal, Memorial (texto e introducción)",
+    "url": "https://www.ccel.org/ccel/pascal/memorial.i.html"
+   },
+   "wiki": "Blaise Pascal",
+   "claves": [
+    {
+     "nombre": "Blaise Pascal",
+     "quien": "Matemático y filósofo francés (1623–1662), autor de los Pensamientos.",
+     "wiki": "Blaise Pascal"
+    },
+    {
+     "nombre": "Pensamientos",
+     "quien": "Las notas que Pascal dejó para una defensa del cristianismo, publicadas después de su muerte.",
+     "wiki": "Pensamientos (Pascal)"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Dónde se encontró el Memorial de Pascal?",
+    "respuesta": "Cosido en el forro de su ropa, después de su muerte en 1662."
+   }
+  },
+  {
+   "materia": "Relaciones y vida social",
+   "pilar": "caracter",
+   "epoca": "2019",
+   "titulo": "Devolvemos más carteras cuando traen más dinero",
+   "dato": "En un experimento con 17,303 carteras «perdidas» en 40 países, la gente devolvió más las que tenían dinero. Casi todos los expertos predijeron lo contrario.",
+   "explicacion": "Los investigadores entregaron carteras en recepciones de hoteles, bancos y oficinas de 355 ciudades, diciendo que las habían encontrado. Sin dinero, se reportó el 40%. Con 13.45 dólares, el 51%. Con 94.15 dólares, el 72%. El patrón se dio en 38 de 40 países. Las dos excepciones fueron México y Perú, donde el dinero no aumentó la devolución.\n\nSegún el equipo de Alain Cohn y Michel Maréchal, publicado en *Science*, pesan dos cosas: el altruismo hacia el dueño y no querer verse a uno mismo como ladrón. Quedarse con más dinero se siente más como robar. Subestimamos la [[honestidad|cualidad de actuar conforme a la verdad y a lo justo, aunque nadie lo vea]] de los desconocidos.",
+   "fuente": {
+    "nombre": "Universidad de Míchigan: moral concerns override desire to profit from finding a lost wallet (20 jun 2019)",
+    "url": "https://news.umich.edu/moral-concerns-override-desire-to-profit-from-finding-a-lost-wallet"
+   },
+   "wiki": "Honestidad",
+   "claves": [
+    {
+     "nombre": "Honestidad",
+     "quien": "La virtud que el experimento midió en 40 países con carteras perdidas.",
+     "wiki": "Honestidad"
+    },
+    {
+     "nombre": "Economía conductual",
+     "quien": "La rama que estudia cómo decidimos en la realidad, no en el modelo del interés puro.",
+     "wiki": "Economía conductual"
+    }
+   ],
+   "profundizar": {
+    "titulo": "Scientific American: las carteras con más dinero se devuelven más (en inglés)",
+    "url": "https://www.scientificamerican.com/article/missing-wallets-with-more-cash-are-more-likely-to-be-returned/"
+   },
+   "repaso": {
+    "pregunta": "En el experimento de las carteras, ¿qué pasó cuando llevaban más dinero?",
+    "respuesta": "Se devolvieron más: del 40% sin dinero al 51% con 13.45 dólares y al 72% con 94.15 dólares."
+   }
+  },
+  {
+   "materia": "Deporte y aire libre",
+   "pilar": "cuerpo",
+   "epoca": "2026",
+   "titulo": "África recibió su primer evento olímpico hace apenas dos meses",
+   "dato": "Del 31 de octubre al 13 de noviembre de 2026, Dakar organizó los Juegos Olímpicos de la Juventud. Fue la primera vez que un evento olímpico se celebró en África.",
+   "explicacion": "Los Juegos estaban previstos para 2022 y se aplazaron por la pandemia. Reunieron a unos 2,650 deportistas de 205 delegaciones en 25 deportes, con sedes en Dakar, Diamniadio y la playa de Saly. Hubo disciplinas nuevas para el ciclo olímpico, como el [[béisbol5|versión urbana del béisbol que se juega con la mano y una pelota de goma, sin bate ni guante]] y el breaking.\n\nChina encabezó el medallero con 18 oros; Senegal fue sexto con 5 oros. México logró 14 medallas, 3 de plata y 11 de bronce, su mejor cosecha en estos Juegos. África llevaba más de un siglo fuera del mapa olímpico como sede; Dakar abre la puerta a una candidatura mayor.",
+   "fuente": {
+    "nombre": "Al Jazeera: Dakar 2026 Youth Olympics come to an end (15 nov 2026)",
+    "url": "https://www.aljazeera.com/sports/2026/11/15/dakar-youth-olympics-2026-senegal-games-come-to-an-end"
+   },
+   "wiki": "Juegos Olímpicos de la Juventud de Dakar 2026",
+   "claves": [
+    {
+     "nombre": "Juegos Olímpicos de la Juventud",
+     "quien": "Competencia olímpica para atletas de 15 a 18 años, creada en 2010.",
+     "wiki": "Juegos Olímpicos de la Juventud"
+    },
+    {
+     "nombre": "Dakar",
+     "quien": "Capital de Senegal y primera ciudad africana en organizar un evento olímpico.",
+     "wiki": "Dakar"
+    }
+   ],
+   "profundizar": {
+    "titulo": "El Siglo de Torreón: Dakar finaliza con 14 medallas para México",
+    "url": "https://www.elsiglodetorreon.com.mx/noticia/2026/dakar-finaliza-con-14-medallas-aztecas.html"
+   },
+   "repaso": {
+    "pregunta": "¿Qué tuvieron de histórico los Juegos Olímpicos de la Juventud de Dakar 2026?",
+    "respuesta": "Fueron el primer evento olímpico celebrado en África."
+   }
+  },
+  {
+   "materia": "Literatura y mitología",
+   "pilar": "cultura",
+   "epoca": "1966",
+   "titulo": "Cien años de soledad viajó a Buenos Aires en dos envíos por falta de dinero",
+   "dato": "En 1966, García Márquez y Mercedes Barcha no tenían los 82 pesos para enviar el manuscrito completo a la editorial. Mandaron la primera mitad y el resto después de ir al empeño.",
+   "explicacion": "El libro tomó unos 13 meses de escritura en la Ciudad de México, de julio de 1965 a agosto de 1966. La familia vivió de deudas y de lo que iba empeñando. Según el biógrafo Gerald Martin, citado por Paul Elie, al empeño fueron el teléfono, el refrigerador, el radio y joyas. Al salir del correo, Mercedes soltó una pregunta: «¿Y si después de todo esto es una mala novela?».\n\nEl destino era la [[Editorial Sudamericana|casa editora de Buenos Aires que publicó la novela en 1967]], donde la esperaba el editor Francisco Porrúa. La novela salió de la imprenta el 30 de mayo de 1967 y en su primera semana vendió 8,000 ejemplares en Argentina.",
+   "fuente": {
+    "nombre": "Paul Elie, «The Secret History of One Hundred Years of Solitude», Berkley Center / Vanity Fair (2015)",
+    "url": "https://berkleycenter.georgetown.edu/essays/the-secret-history-of-one-hundred-years-of-solitude"
+   },
+   "wiki": "Cien años de soledad",
+   "claves": [
+    {
+     "nombre": "Gabriel García Márquez",
+     "quien": "Escritor colombiano (1927–2014), Nobel de Literatura 1982; escribió la novela en México.",
+     "wiki": "Gabriel García Márquez"
+    },
+    {
+     "nombre": "Mercedes Barcha",
+     "quien": "Esposa de García Márquez, quien sostuvo la casa mientras él escribía.",
+     "wiki": "Mercedes Barcha"
+    }
+   ],
+   "profundizar": {
+    "titulo": "Harry Ransom Center: la historia de Cien años de soledad en documentos (en inglés)",
+    "url": "https://sites.utexas.edu/ransomcentermagazine/2017/05/22/a-history-of-one-hundred-years-of-solitude-in-documents/"
+   },
+   "repaso": {
+    "pregunta": "¿Por qué el manuscrito de Cien años de soledad se envió en dos partes?",
+    "respuesta": "Porque García Márquez y Mercedes Barcha no tenían los 82 pesos del envío completo; mandaron la mitad y el resto tras ir al empeño."
+   }
+  },
+  {
+   "materia": "Historia y geopolítica",
+   "pilar": "mundo",
+   "epoca": "1932",
+   "titulo": "El ejército australiano salió a combatir a los emús, y se retiró",
+   "dato": "En noviembre de 1932, Australia mandó soldados con dos ametralladoras contra unos 20,000 emús que destrozaban cultivos de trigo. El jefe reportó 9,860 cartuchos disparados y 986 aves muertas.",
+   "explicacion": "Tras la Primera Guerra Mundial, muchos veteranos recibieron tierras en Australia Occidental para sembrar trigo. La Gran Depresión hundió los precios y, encima, llegaron los emús. El mayor Meredith, de la artillería real australiana, fue enviado con ametralladoras Lewis. Los emús se dispersaban en grupos pequeños, corrían rápido y aguantaban heridas. La tropa se retiró el 8 de noviembre, volvió el 12 y se fue del todo en diciembre.\n\nMeredith presumió «diez cartuchos por baja confirmada», pero otras estimaciones dan muchas menos aves muertas. Lo que sí funcionó después fue otra cosa: un sistema de recompensas por emú abatido, con 57,034 cobros en seis meses de 1934. La [[Guerra del Emú|operación militar australiana de 1932 contra los emús en Australia Occidental]] enseña que un problema disperso no se resuelve con una herramienta concentrada.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lewis_Gun_during_Emu_War.jpg?width=900",
+    "alt": "Soldados australianos con una ametralladora Lewis en 1932",
+    "pie": "Una ametralladora Lewis durante la operación contra los emús en Australia Occidental, 1932.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Wikipedia: Guerra del Emú",
+    "url": "https://es.wikipedia.org/wiki/Guerra_del_Em%C3%BA"
+   },
+   "wiki": "Guerra del Emú",
+   "claves": [
+    {
+     "nombre": "Dromaius novaehollandiae",
+     "quien": "El emú, ave corredora australiana que puede superar los 45 km/h.",
+     "wiki": "Dromaius novaehollandiae"
+    },
+    {
+     "nombre": "Ametralladora Lewis",
+     "quien": "El arma de la Primera Guerra Mundial que se usó contra los emús.",
+     "wiki": "Ametralladora Lewis"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué resolvió mejor el problema de los emús en Australia, después de la operación militar de 1932?",
+    "respuesta": "Un sistema de recompensas por ave abatida: 57,034 cobros en seis meses de 1934."
+   }
+  },
+  {
+   "materia": "Inversión y finanzas personales",
+   "pilar": "patrimonio",
+   "epoca": "Siglos XIV–XVI",
+   "titulo": "«Bancarrota» viene de un banco de madera, pero quizá nadie lo rompió",
+   "dato": "La palabra viene del italiano *banca rotta*, «banco roto». La escena del cambista al que le rompían la mesa en la plaza se repite mucho, pero es difícil de documentar.",
+   "explicacion": "En las ciudades italianas medievales, los cambistas trabajaban sobre una mesa o banco en la plaza. De esa *banca* viene «banco». Cuando uno quebraba, se decía que su banco estaba roto. Es un hecho lingüístico bien establecido; el español tomó la palabra del italiano.\n\nLo dudoso es lo literal. La historia de que la autoridad partía la mesa a golpes para humillar al quebrado suena bien y circula en artículos y clases, pero los textos que la cuentan rara vez citan una fuente de la época. Lo prudente es verla como metáfora: quebrar era perder el lugar donde uno hacía negocios. La [[quiebra|situación legal de quien no puede pagar sus deudas]] sigue siendo, en el fondo, eso.",
+   "fuente": {
+    "nombre": "CaixaBank Esfera: el origen de la palabra bancarrota",
+    "url": "https://www.caixabank.com/es/esfera/content/origen-palabra-bancarrota"
+   },
+   "wiki": "Bancarrota",
+   "claves": [
+    {
+     "nombre": "Cambista",
+     "quien": "Comerciante que cambiaba monedas; su mesa en la plaza dio nombre al banco.",
+     "wiki": "Cambista"
+    },
+    {
+     "nombre": "Banca",
+     "quien": "El negocio del dinero, cuyo nombre nació de la mesa de los cambistas italianos.",
+     "wiki": "Banca"
+    }
+   ],
+   "profundizar": {
+    "titulo": "Etymonline: bankrupt (etimología, en inglés)",
+    "url": "https://www.etymonline.com/es/word/bankrupt"
+   },
+   "repaso": {
+    "pregunta": "¿De qué expresión italiana viene «bancarrota»?",
+    "respuesta": "De banca rotta, «banco roto»; la escena de romper la mesa del cambista es difícil de documentar."
+   }
+  },
+  {
+   "materia": "IA y el futuro",
+   "pilar": "futuro",
+   "epoca": "2026",
+   "titulo": "El gran avance científico de 2026, según Science, fue la IA en matemáticas",
+   "dato": "La revista *Science* eligió como avance del año 2026 el salto de la inteligencia artificial en las matemáticas. Algunas de las pruebas más sonadas todavía esperan verificación independiente.",
+   "explicacion": "Durante 2026, varios laboratorios anunciaron contraejemplos y demostraciones obtenidos con ayuda de sistemas de IA. El caso más comentado fue una propuesta de demostración de la [[hipótesis de Riemann|conjetura de 1859 sobre la distribución de los números primos, uno de los problemas del milenio]], presentada en noviembre con ayuda de IA; según la prensa que cubrió el anuncio, aún requiere revisión de otros matemáticos. Otras afirmaciones, como la solución de Navier-Stokes, son todavía más discutidas.\n\nLo importante es el cambio de oficio. Hasta hace poco, la IA servía para calcular o buscar. Ahora propone ideas que los matemáticos deben comprobar. El cuello de botella ya no es generar pruebas, sino verificarlas.",
+   "fuente": {
+    "nombre": "Science: «Science's 2026 Breakthrough of the Year: AI transforms math»",
+    "url": "https://www.science.org/content/article/breakthrough-2026"
+   },
+   "wiki": "Hipótesis de Riemann",
+   "claves": [
+    {
+     "nombre": "Hipótesis de Riemann",
+     "quien": "La conjetura de Bernhard Riemann (1859) sobre los números primos; premio de un millón de dólares.",
+     "wiki": "Hipótesis de Riemann"
+    },
+    {
+     "nombre": "Problemas del milenio",
+     "quien": "Siete problemas matemáticos con premio del Instituto Clay, elegidos en el año 2000.",
+     "wiki": "Problemas del milenio"
+    }
+   ],
+   "repaso": {
+    "pregunta": "¿Qué eligió la revista Science como avance del año 2026?",
+    "respuesta": "El salto de la inteligencia artificial en las matemáticas."
+   }
+  },
+  {
+   "materia": "Oficios del lujo y estilo",
+   "pilar": "gusto",
+   "epoca": "1924",
+   "titulo": "El 4810 de una pluma Montblanc es una montaña",
+   "dato": "La pluma Meisterstück de Montblanc, lanzada en 1924, lleva grabado el número 4810. Es la altura en metros del Mont Blanc, la montaña más alta de los Alpes.",
+   "explicacion": "La marca tomó su nombre de la montaña, en la frontera entre Francia e Italia. Su emblema blanco, que muchos creen una estrella, representa la cima nevada vista desde arriba, con sus valles glaciares. El número aparece en el capuchón y en la plumilla de oro, que la marca dice fabricar en un proceso de 35 pasos.\n\nEs una lección de marca: convertir un dato geográfico en firma. Para reconocer una Meisterstück auténtica, los conocedores revisan justo esos detalles: el grabado del 4810, la plumilla de oro de 14 o 18 quilates y el emblema bien definido. La altura oficial del Mont Blanc varía un poco con la nieve cada año, pero la pluma se quedó con la cifra clásica.",
+   "imagen": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Montblanc-F%C3%BCller_-_Meisterst%C3%BCck_4810_Pix-9708.jpg?width=900",
+    "alt": "Pluma Montblanc Meisterstück 4810",
+    "pie": "Una Montblanc Meisterstück: el 4810 grabado recuerda la altura del Mont Blanc.",
+    "credito": "Wikimedia Commons"
+   },
+   "fuente": {
+    "nombre": "Montblanc: 100 años de Meisterstück",
+    "url": "https://www.montblanc.com/en-ca/discover/campaign/100-years"
+   },
+   "wiki": "Montblanc (empresa)",
+   "claves": [
+    {
+     "nombre": "Montblanc (empresa)",
+     "quien": "Fabricante alemán de instrumentos de escritura y artículos de lujo, con sede en Hamburgo.",
+     "wiki": "Montblanc (empresa)"
+    },
+    {
+     "nombre": "Mont Blanc",
+     "quien": "La montaña más alta de los Alpes, entre Francia e Italia, que da nombre a la marca.",
+     "wiki": "Mont Blanc"
+    },
+    {
+     "nombre": "Pluma estilográfica",
+     "quien": "Pluma con depósito de tinta; la Meisterstück es uno de sus modelos más célebres.",
+     "wiki": "Pluma estilográfica"
+    }
+   ],
+   "profundizar": {
+    "titulo": "Worn & Wound: un siglo de la Montblanc Meisterstück (2024, en inglés)",
+    "url": "https://wornandwound.com/an-icon-turns-100-a-century-of-the-montblanc-meisterstuck"
+   },
+   "repaso": {
+    "pregunta": "¿Qué significa el número 4810 grabado en una Montblanc Meisterstück?",
+    "respuesta": "La altura en metros del Mont Blanc."
+   }
+  }
+ ],
+ "lectura": {
+  "libro": "Vidas paralelas, selección",
+  "autor": "Plutarco",
+  "capitulo": {
+   "numero": 6,
+   "total": 6,
+   "titulo": "Solón y Publícola: la ley que sobrevive a su autor"
+  },
+  "minutos": 9,
+  "secciones": [
+   {
+    "tipo": "texto",
+    "texto": "¿Sirve de algo escribir leyes si los poderosos pueden romperlas? Esa pregunta abre el último par de esta selección. Plutarco junta a un legislador griego y a un cónsul romano separados por un siglo. Uno escribió leyes para Atenas. El otro las defendió en Roma, y copió algunas de ellas."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Con este capítulo cerramos las *Vidas paralelas*. Después de conquistadores, oradores y generales, Plutarco termina con dos hombres cuya obra no fue una batalla, sino un sistema. Su pregunta de fondo es muy moderna: ¿qué hace que una regla dure más que quien la dicta?"
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Atenas al borde de estallar"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Solón nació hacia el 640 a. C. en una familia noble, pero empobrecida. Fue comerciante y poeta. Cuando Atenas lo nombró [[arconte|uno de los magistrados principales de Atenas; el arconte epónimo daba nombre al año]], hacia el 594 a. C., la ciudad estaba partida en dos. Los ricos tenían la tierra. Los pobres debían tanto que muchos trabajaban como siervos de sus acreedores, y algunos habían sido vendidos como esclavos."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Los pobres pedían repartir la tierra. Los ricos querían que nada cambiara. Solón no dio a ninguno todo lo que pedía. Su primera medida fue perdonar las deudas que pesaban sobre las personas y las tierras. Plutarco explica el nombre que le dieron los atenienses: la [[seisachtheia|la «sacudida de cargas», medida de Solón que canceló las deudas y prohibió la esclavitud por deudas]], que traduce como «un alivio, o descarga»."
+   },
+   {
+    "tipo": "texto",
+    "texto": "El gesto tuvo un costo incómodo. Algunos amigos de Solón, avisados de antemano, pidieron préstamos para comprar tierras antes de la ley. Los atenienses los apodaron «los que cortan deudas». Plutarco no lo esconde: incluso una buena reforma puede aprovecharla alguien cercano al reformador."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Telarañas y promesas"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Mientras escribía sus leyes, Solón recibió la visita de Anacarsis, un sabio escita famoso por su franqueza. Anacarsis se burló del proyecto. Pensaba que ninguna ley escrita podía frenar la codicia."
+   },
+   {
+    "tipo": "cita",
+    "texto": "Las leyes escritas son como telarañas: atrapan a los débiles y a los pobres, pero los ricos y poderosos las rompen con facilidad.",
+    "fuente": "Plutarco, Vida de Solón (palabras de Anacarsis)"
+   },
+   {
+    "tipo": "texto",
+    "texto": "La respuesta de Solón es la mejor idea de todo el capítulo. No dijo que los poderosos respetarían la ley por bondad. Dijo algo más frío:"
+   },
+   {
+    "tipo": "cita",
+    "texto": "Los hombres cumplen sus acuerdos cuando ninguna de las partes gana nada rompiéndolos.",
+    "fuente": "Plutarco, Vida de Solón (respuesta de Solón)"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Por eso, añadió, ajustaría sus leyes para que a todos les conviniera más ser justos que violarlas. Es una teoría de los incentivos escrita hace 2,600 años. Una buena regla no depende de la virtud de quien la cumple: hace que cumplirla sea lo más sensato."
+   },
+   {
+    "tipo": "pregunta",
+    "pregunta": "¿Qué respondió Solón a la crítica de que las leyes son como telarañas?",
+    "opciones": [
+     "Que los poderosos respetarían la ley por miedo a los dioses",
+     "Que la gente cumple los acuerdos cuando nadie gana rompiéndolos",
+     "Que pondría guardias armados en cada tribunal"
+    ],
+    "correcta": 1,
+    "explicacion": "Solón apostó por los incentivos: diseñar leyes para que a todos les conviniera más cumplirlas que violarlas."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Escribió sus leyes en tablas de madera giratorias, los [[axones|tablas o rodillos de madera donde se escribieron las leyes de Solón, expuestos al público en Atenas]], y las estableció por cien años. Después hizo algo que casi ningún gobernante hace: se fue. Pidió permiso para ausentarse diez años, para que nadie le exigiera cambiar las leyes y los atenienses se acostumbraran a ellas sin él."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "«Nadie es feliz antes del final»"
+   },
+   {
+    "tipo": "texto",
+    "texto": "En sus viajes, según Plutarco, Solón visitó a Creso, el rey de Lidia, famoso por su riqueza. Creso le mostró sus tesoros y le preguntó quién era el hombre más feliz que conocía. Esperaba oír su propio nombre."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Solón nombró a Telo, un ateniense sin fama. Había vivido en una ciudad próspera, tuvo hijos buenos, y murió peleando por su patria, honrado por todos. Creso se ofendió. Solón le explicó su criterio: solo llamamos feliz a quien la fortuna acompañó hasta el final. La vida puede cambiar en un día."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Años después, Creso perdió su reino ante Ciro de Persia y fue puesto en una hoguera para morir. Entonces gritó tres veces: «¡Oh, Solón!». Ciro le preguntó por qué, escuchó la historia y le perdonó la vida. Plutarco mismo reconoce que la cronología del encuentro es dudosa, pero le parece demasiado instructiva para descartarla."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "La terquedad de un anciano"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Al volver, Solón encontró la ciudad otra vez dividida. Su pariente Pisístrato se preparaba para hacerse tirano. Solón, ya viejo, lo denunció en público cuando casi nadie se atrevía. Alguien le preguntó qué lo hacía tan valiente."
+   },
+   {
+    "tipo": "cita",
+    "texto": "«Mi vejez».",
+    "fuente": "Plutarco, Vida de Solón"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Pisístrato tomó el poder de todos modos. Pero, curiosamente, respetó muchas leyes de Solón y lo trató con honores. La persona perdió; el sistema sobrevivió."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Publícola, el cónsul que derribó su propia casa"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Publio Valerio vivió en Roma a fines del siglo VI a. C. Ayudó a expulsar al último rey, Tarquinio el Soberbio, y fue uno de los primeros [[cónsul romano|cada uno de los dos magistrados supremos de la República romana, elegidos por un año]]es de la República. Pronto los romanos sospecharon de él. Gobernaba solo y construía una casa grande en lo alto de la colina Velia, sobre el foro. Parecía un palacio de rey."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Valerio no discutió. Esa misma noche mandó derribar la casa hasta los cimientos. Al amanecer, los romanos vieron el terreno vacío, y el cónsul tuvo que pedir alojamiento a sus amigos. Después, el pueblo le dio un lugar para vivir, menos majestuoso que el suyo."
+   },
+   {
+    "tipo": "texto",
+    "texto": "También cambió los símbolos. Separó las hachas de los haces de varas que cargaban sus escoltas, las [[fasces|haces de varas con un hacha, símbolo del poder de castigar de los magistrados romanos]], y al entrar en la asamblea los inclinaba ante el pueblo. Dio a cualquier condenado el derecho de apelar al pueblo contra la sentencia de los cónsules. Y puso el tesoro público en el templo de Saturno. Los romanos lo llamaron Publícola, «el que cuida al pueblo»."
+   },
+   {
+    "tipo": "pregunta",
+    "pregunta": "¿Qué hizo Publio Valerio cuando los romanos sospecharon que quería ser rey?",
+    "opciones": [
+     "Mandó ejecutar a quienes lo acusaban",
+     "Derribó su propia casa en una sola noche",
+     "Renunció y se fue de Roma diez años"
+    ],
+    "correcta": 1,
+    "explicacion": "Demolió durante la noche la casa que construía sobre la colina Velia, y tuvo que pedir alojamiento a sus amigos."
+   },
+   {
+    "tipo": "texto",
+    "texto": "Cuando murió, el pueblo decretó un funeral público. Cada ciudadano aportó una pequeña moneda, un *quadrans*, para pagarlo. Las mujeres, por acuerdo propio, lo lloraron un año entero."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "El juicio de Plutarco"
+   },
+   {
+    "tipo": "texto",
+    "texto": "En su comparación, Plutarco encuentra un hilo hermoso. Solón dijo que Telo era el hombre más feliz: vivió bien, tuvo buenos hijos y murió con honra. Publícola tuvo exactamente esa vida. Lo que Solón deseó como el bien más grande, escribe Plutarco, Publícola lo tuvo y lo disfrutó hasta su muerte."
+   },
+   {
+    "tipo": "cita",
+    "texto": "Varias de sus leyes, de hecho, las trasladó a Roma, como la de permitir a los acusados apelar al pueblo.",
+    "fuente": "Plutarco, Comparación de Solón y Publícola"
+   },
+   {
+    "tipo": "texto",
+    "texto": "Pero Solón fue el original. No siguió el ejemplo de nadie, aunque tuvo que ver cómo su constitución caía en manos de un tirano. Publícola, en cambio, vio su república firme. Uno inventó; el otro probó que el invento funcionaba."
+   },
+   {
+    "tipo": "nota",
+    "titulo": "Cierre de las Vidas paralelas",
+    "texto": "En seis capítulos vimos seis formas de poder: la conquista (Alejandro y César), la palabra (Demóstenes y Cicerón), el talento sin rumbo (Alcibíades y Coriolano), la prudencia (Pericles y Fabio), la reputación (Arístides y Catón) y la ley (Solón y Publícola). Plutarco escribía para formar el carácter de sus lectores, no para contar batallas. Su apuesta es que un ejemplo bien contado enseña más que una regla."
+   }
+  ],
+  "paraLlevar": [
+   "Una buena regla no depende de la virtud de quien la cumple: hace que cumplirla convenga.",
+   "Nadie es feliz antes del final; la fortuna de hoy no garantiza la de mañana.",
+   "Quien crea un sistema debe saber retirarse para que el sistema funcione sin él."
+  ],
+  "repaso": [
+   {
+    "pregunta": "¿Con qué comparó Anacarsis las leyes escritas?",
+    "respuesta": "Con telarañas: atrapan a los débiles y pobres, pero los poderosos las rompen."
+   },
+   {
+    "pregunta": "¿Por qué Plutarco dice que Publícola hizo realidad la idea de felicidad de Solón?",
+    "respuesta": "Porque vivió y murió como Telo, el hombre que Solón llamó el más feliz: con buena vida, buenos hijos y una muerte honrada."
+   }
+  ],
+  "proximo": "Nuevo libro: Discurso del método, de René Descartes. Capítulo 1: dudar de todo para empezar de nuevo.",
+  "fuentes": [
+   {
+    "nombre": "Plutarco, Vida de Solón (trad. John Dryden), University of Pennsylvania",
+    "url": "https://knarf.english.upenn.edu/Plutarch/solon.html"
+   },
+   {
+    "nombre": "Plutarco, Vida de Publícola (trad. John Dryden), Constitution Society",
+    "url": "https://constitution.org/1-History/rom/plutarch/poplicola.htm"
+   },
+   {
+    "nombre": "Plutarco, Comparación de Publícola y Solón (trad. John Dryden)",
+    "url": "https://knarf.english.upenn.edu/Plutarch/popsolon.html"
+   }
+  ],
+  "nota": "Citas traducidas por AUXO a partir de la traducción de dominio público de las Vidas de Plutarco hecha por John Dryden."
+ },
+ "palabra": {
+  "palabra": "Conciliábulo",
+  "categoria": "sustantivo masculino",
+  "pronunciacion": "con-si-lia-BU-lo",
+  "definicion": "Junta o reunión de personas para tratar algo que se quiere mantener en secreto, casi siempre ilícito o contra alguien.",
+  "origen": "Del latín *conciliabŭlum*, lugar de reunión, derivado de *concilium*, asamblea.",
+  "ejemplo": "Las tertulias literarias de Querétaro eran, en realidad, un conciliábulo contra el virrey.",
+  "repaso": {
+   "pregunta": "¿Qué es un conciliábulo?",
+   "respuesta": "Una reunión para tratar en secreto algo ilícito o contra alguien."
+  }
+ },
+ "frances": {
+  "frase": "Faisons le point en début de semaine.",
+  "traduccion": "Hagamos un balance a principios de semana.",
+  "pronunciacion": "fe-SÓN le puán an de-BÚ de se-MÉN",
+  "uso": "«Faire le point» es poner en orden dónde está un asunto: qué se hizo, qué falta y qué sigue. Es la frase de oficina por excelencia en Francia para proponer una reunión de seguimiento, por correo o en persona.",
+  "variante": "Más formal: «Je vous propose de faire un point d'étape lundi.» (Le propongo una reunión de avance el lunes.) Entre colegas: «On fait le point demain ?»",
+  "repaso": {
+   "pregunta": "¿Cómo propones en francés hacer un balance a principios de semana?",
+   "respuesta": "Faisons le point en début de semaine."
+  }
+ },
+ "microexamen": [
+  {
+   "origen": "Historia",
+   "pregunta": "¿Quién llevó a Dolores la noticia de que la conspiración de Querétaro había sido descubierta?",
+   "opciones": [
+    "Josefa Ortiz, disfrazada de arriero",
+    "Ignacio Pérez, junto con Juan Aldama",
+    "Epigmenio González, tras escapar del cateo"
+   ],
+   "correcta": 1,
+   "explicacion": "El alcaide Ignacio Pérez cabalgó a San Miguel, encontró a Juan Aldama y juntos llegaron a Dolores hacia las 2 de la madrugada del 16 de septiembre."
+  },
+  {
+   "origen": "Noticias",
+   "pregunta": "¿Cuántas horas semanales es la jornada máxima en México desde el 1 de enero de 2027?",
+   "opciones": [
+    "46 horas",
+    "44 horas",
+    "40 horas"
+   ],
+   "correcta": 0,
+   "explicacion": "Baja de 48 a 46 horas en 2027; llegará a 40 en 2030."
+  },
+  {
+   "origen": "Facts",
+   "pregunta": "En el experimento de las 17,303 carteras, ¿qué pasó en la mayoría de los países?",
+   "opciones": [
+    "La gente devolvió menos las carteras con dinero",
+    "El dinero no cambió nada",
+    "La gente devolvió más las carteras con dinero"
+   ],
+   "correcta": 2,
+   "explicacion": "En 38 de 40 países, más dinero significó más devoluciones; México y Perú fueron las excepciones."
+  }
+ ],
+ "libro": null,
+ "proximo": "1847: los San Patricios, los irlandeses que pelearon por México"
+}
